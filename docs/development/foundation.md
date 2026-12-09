@@ -14,7 +14,7 @@ R4.2 は Gradle 9.2.1 の ZIP を 8.14 系の Wrapper JAR で取得していた�
 
 ## 新規チェックアウトからビルドする
 
-JDK 25 と Git を用意する。以下は空の作業先を使う Linux の例。`REV` には再現したい PR の検証対象コミット SHA を入れる。依存物はネットワークから取得する。[Temurin JDK 25](https://adoptium.net/temurin/releases/?version=25)
+JDK 25 と Git を用意する。以下は空の作業先を使う Linux の例。`REV` には再現したい PR の検証対象コミット SHA を入れる。依存物はネットワークから取得する。公開ランナーによる Maven Central の HTTP 429 を受け、Central のライブラリと Gradle プラグインの推移依存には Google が公開するミラーを先に照会する。[ミラーの提供元](https://docs.cloud.google.com/docs/buildpacks/java#hosted_maven_central_mirror) [Temurin JDK 25](https://adoptium.net/temurin/releases/?version=25)
 
 ```bash
 read -r -p '検証対象コミットの完全な SHA: ' REV

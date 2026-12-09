@@ -7,7 +7,10 @@ group = 'dev.liferp'
 version = mod_version
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
-repositories { mavenCentral() }
+repositories {
+    maven { url = uri('https://maven-central.storage-download.googleapis.com/maven2/') }
+    mavenCentral()
+}
 
 neoForge {
     version = neo_version
