@@ -29,9 +29,17 @@
 
 旧の検版票は別PDFの記録だったため、[比較履歴](proof/recovered-history/README.md)へ分けた。今回の検版票はすべて上記PDFのSHAに結び付く。
 
-## 保存後に行う確認
+## GitHub保存後の再取得確認
 
-この保存単位ではPDF・画像・組版・検版記録と、ルートREADME・進捗表・01-01索引を一緒に更新する。次にGitHubの固定コミットを取得し直し、PDFの30頁・SHAと、編集モデル30点・数値・図・組版の全ファイルのGit blob SHAを照合する。その証拠は `proof/publication-verification.json` に追記する。
+比較資料の保存点は [`801b8eff162439015776843d5a23d41cf5c1c14b`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/801b8eff162439015776843d5a23d41cf5c1c14b)。PDF・画像・組版・検版記録と、ルートREADME・進捗表・01-01索引を同じコミットへ保存した。
+
+その固定コミットをGitHubから別のディレクトリへ新規取得し、以下を確認した。取得先はローカルのGitオブジェクトを共有するalternatesを使っていない。
+
+- PDFは30頁、SHA-256は上記検版対象と完全一致。全30頁を元の検版と同じ描画・画像調査順で再描画し、各PNGのSHAも一致。
+- 成人の編集モデル30点すべてをJSONとして開き直し、各15メッシュ・Generic形式を確認。Blockbench実アプリでの確認ではない。
+- 数値・画像・組版・索引・検版記録を含む、同コミットの全330ファイルでGit blob SHAと作業版のバイト一致を確認。
+
+証拠：[固定コミットからの再取得と全ファイル照合](proof/publication-verification.json)。今回の追記ではPDF・比較画像・編集モデル・組版・数値は変更せず、再取得記録と入口の現在地・次の作業を更新する。次はけーくんの案・部位・条件ごとのレビュー。
 
 ## 採否と未確認
 
