@@ -1,0 +1,20 @@
+name: LifeRP foundation
+on:
+  push:
+    branches: [codex/minimal-mod-foundation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  display:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Probe X11 and software OpenGL
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends mesa-utils xvfb xauth
+          xvfb-run -a -s '-screen 0 854x480x24 +extension GLX' glxinfo -B | tee render-host.log
+          grep -q 'OpenGL renderer string:' render-host.log
