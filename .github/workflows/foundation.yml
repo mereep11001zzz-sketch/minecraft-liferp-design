@@ -1,73 +1,128 @@
-name: Retain the reviewed distribution and captures
+name: LifeRP foundation
+
 on:
-  push:
-    branches: [codex/minimal-mod-foundation]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      eula:
+        description: 'I accept the Minecraft EULA for this disposable server (https://www.minecraft.net/eula)'
+        type: boolean
+        default: false
+
 permissions:
-  actions: read
-  contents: write
+  contents: read
+
 jobs:
-  retain:
+  verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 45
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      ALSOFT_DRIVERS: 'null'
+      LIFERP_ACCEPT_EULA: ${{ inputs.eula == true || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && contains(github.event.pull_request.body, '[x] Disposable server EULA accepted')) }}
     steps:
-      - name: Read the verified run
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Verify wrapper and record the host
         run: |
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16345601452/zip" > dist.zip
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16345274654/zip" > evidence.zip
-          unzip -q dist.zip -d dist
-          unzip -q evidence.zip -d evidence
-      - name: Store the approved files as Git objects
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: python
+          echo '423cb469ccc0ecc31f0e4e1c309976198ccb734cdcbb7029d4bda0f18f57e8d9  gradle/wrapper/gradle-wrapper.jar' | sha256sum -c
+          echo "GRADLE_USER_HOME=$RUNNER_TEMP/foundation-gradle" >> "$GITHUB_ENV"
+          git rev-parse HEAD
+          java -version
+          cat /etc/os-release
+      - name: Probe the display
         run: |
-          import base64, hashlib, json, os, re, struct, subprocess, zipfile
-          from pathlib import Path
-          result = json.loads(Path('evidence/result.json').read_text())
-          jar = Path('dist/liferp-0.1.0.jar')
-          digest = hashlib.sha256(jar.read_bytes()).hexdigest()
-          assert result['stage'] == 'complete' and not result['failed_checks']
-          assert result['commit'] == 'c5b4c90614f535236e4294f79b354dec3eec1aa3'
-          assert digest == result['sha256'] == result['client_jar_sha256'] == '8906e45b5abf311a377c3b6514cffa66407cc65ff0d5ffb554c68a4661751fd0'
-          server = json.loads(Path('evidence/server-artifact.json').read_text())
-          assert digest == server['installed_sha256']
-          with zipfile.ZipFile(jar) as z:
-              assert {n for n in z.namelist() if not n.endswith('/')} == {
-                  'dev/liferp/LifeRP.class', 'META-INF/MANIFEST.MF', 'META-INF/neoforge.mods.toml'}
-          paths = [jar, Path('dist/SHA256SUMS')]
-          paths += [Path('evidence') / n for n in ['title.png', 'first.png', 'reentry.png', 'result.json', 'server-artifact.json', 'render-host.log', 'TEST-dev.liferp.DistributionTest.xml']]
-          video = Path('evidence/first.mp4')
-          if video.is_file():
-              paths.append(video)
-          elif Path('evidence/recording.txt').is_file():
-              paths.append(Path('evidence/recording.txt'))
-          media = {}
-          for path in paths:
-              if path.suffix == '.png':
-                  data = path.read_bytes()
-                  assert data.startswith(b'\x89PNG\r\n\x1a\n')
-                  media[path.name] = dict(zip(('width', 'height'), struct.unpack('>II', data[16:24])))
-          summary = {'run': 'https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/actions/runs/48427661228', 'commit': result['commit'], 'mod': 'liferp', 'version': '0.1.0', 'sha256': digest, 'screenshots': media}
-          if video.is_file():
-              assert b'ftyp' in video.read_bytes()[:24]
-              summary['recording'] = {'filename': video.name, 'bytes': video.stat().st_size}
-          manifest = Path('capture.json')
-          manifest.write_text(json.dumps(summary, indent=2) + '\n')
-          paths.append(manifest)
-          selected = []
-          pattern = re.compile(r'Trial (title|first|reentry) \||LifeRP loaded: liferp|Starting minecraft server version|Starting Minecraft server on|logged in with entity id|LifeRPTrial (joined|left) the game|players online:.*LifeRPTrial|LIFERP_(PLAYER|SAVED_SCORE)_|Saved the game|Saving (players|worlds)|Stopping server')
-          for name in ['title', 'server-1', 'first', 'server-2', 'reentry']:
-              selected.append('--- ' + name + '.log ---')
-              lines = Path('evidence', name + '.log').read_text(errors='replace').splitlines()
-              selected.extend(line for line in lines if pattern.search(line))
-          log = Path('runtime.log')
-          log.write_text('\n'.join(selected) + '\n')
-          paths.append(log)
-          for path in paths:
-              data = path.read_bytes()
-              payload = json.dumps({'encoding':'base64','content':base64.b64encode(data).decode()})
-              sha = subprocess.check_output(['gh','api','--method','POST','repos/' + os.environ['GITHUB_REPOSITORY'] + '/git/blobs','--input','-','--jq','.sha'], input=payload, text=True).strip()
-              assert re.fullmatch('[0-9a-f]{40}', sha)
-              print('PROOF_OBJECT', path.name, sha, flush=True)
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends mesa-utils xvfb xauth openbox wmctrl xdotool ffmpeg tesseract-ocr tesseract-ocr-eng
+          xvfb-run -a -s '-screen 0 854x480x24 +extension GLX' glxinfo -B | tee "$RUNNER_TEMP/render-host.log"
+          grep -q 'OpenGL renderer string:' "$RUNNER_TEMP/render-host.log"
+      - name: Resolve dependencies, test and build the distribution
+        run: |
+          ./gradlew --no-daemon --max-workers=2 clean test build
+          (cd build/libs && sha256sum liferp-0.1.0.jar | tee SHA256SUMS)
+          cat build/test-results/test/TEST-*.xml
+      - name: Upload the distribution
+        id: dist
+        uses: actions/upload-artifact@v4
+        with:
+          name: liferp-0.1.0
+          path: |
+            build/libs/liferp-0.1.0.jar
+            build/libs/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 90
+      - name: Prepare a client with no LifeRP source set
+        run: ./gradlew -p verification/client --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx2g prepareIsolatedClient
+      - name: Exercise the distribution under X11
+        run: |
+          xvfb-run -a -s '-screen 0 854x480x24 +extension GLX' bash -euc '
+            openbox > "$RUNNER_TEMP/openbox.log" 2>&1 &
+            python3 ci/verify.py
+          '
+      - name: Collect diagnostics
+        if: always()
+        run: |
+          mkdir -p evidence
+          if test -f "$RUNNER_TEMP/render-host.log"; then cp "$RUNNER_TEMP/render-host.log" evidence/; fi
+          if test -f build/test-results/test/TEST-dev.liferp.DistributionTest.xml; then cp build/test-results/test/TEST-dev.liferp.DistributionTest.xml evidence/; fi
+          if test -f evidence/result.json; then cat evidence/result.json; fi
+          for log in evidence/{title,first,reentry,server-1,server-2}.log; do
+            if test -f "$log"; then
+              echo "== $log =="
+              grep -E 'LifeRP loaded:|joined the game|left the game|players online:|Saved the game|LIFERP_SAVED_SCORE_' "$log" | tail -20 || true
+              if test "${{ job.status }}" = 'failure'; then tail -30 "$log"; fi
+            fi
+          done
+      - name: Upload logs, game screenshots and recording
+        id: proof
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: foundation-evidence
+          path: evidence/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Link the title screen
+        if: always() && hashFiles('evidence/title.png') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          path: evidence/title.png
+          archive: false
+          retention-days: 90
+      - name: Link the first entry
+        if: always() && hashFiles('evidence/first.png') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          path: evidence/first.png
+          archive: false
+          retention-days: 90
+      - name: Link the reentry
+        if: always() && hashFiles('evidence/reentry.png') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          path: evidence/reentry.png
+          archive: false
+          retention-days: 90
+      - name: Link the gameplay clip
+        if: always() && hashFiles('evidence/first.mp4') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          path: evidence/first.mp4
+          archive: false
+          retention-days: 90
+      - name: Link outputs
+        if: always()
+        env:
+          DIST_URL: ${{ steps.dist.outputs.artifact-url }}
+          PROOF_URL: ${{ steps.proof.outputs.artifact-url }}
+        run: |
+          echo "Build commit $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          echo >> "$GITHUB_STEP_SUMMARY"
+          if test -n "$DIST_URL"; then echo "- [Distribution JAR and SHA-256]($DIST_URL)" >> "$GITHUB_STEP_SUMMARY"; fi
+          if test -n "$PROOF_URL"; then echo "- [Verification evidence]($PROOF_URL)" >> "$GITHUB_STEP_SUMMARY"; fi

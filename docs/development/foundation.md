@@ -66,9 +66,22 @@ LIBGL_ALWAYS_SOFTWARE=1 ALSOFT_DRIVERS=null \
 
 GitHub に残すのは配布 MOD、検証結果、実画面と関連ログ。Minecraft 本体・ライブラリ・使い捨てワールド・アカウント情報は配布対象外。GitHub-hosted runner の標準枠を使い、外部公開サーバーや個人の Minecraft アカウントを利用しない。
 
+### 固定した検証結果
+
+Ubuntu 24.04、Temurin JDK 25、Xvfb／llvmpipe で `c5b4c906` を検証した。クライアント・専用サーバーの読込ログはいずれも `LifeRP loaded: liferp 0.1.0`。初回のプレイヤーに付与したタグとワールドのスコア `95528825` は、専用サーバーの正常終了・再起動・再入場を経て照合できた。配布 JAR の SHA-256 は初回クリーンビルドとも一致した。[検証コミット](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/c5b4c90614f535236e4294f79b354dec3eec1aa3) ／ [実行ログと全成果物](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/actions/runs/48427661228)
+
+| 記録 | 固定保存したファイル |
+| --- | --- |
+| ビルドした配布物 | [LifeRP JAR](evidence/0.1.0/liferp-0.1.0.jar) ／ [SHA-256](evidence/0.1.0/SHA256SUMS) ／ [テスト 2 件の結果](evidence/0.1.0/TEST-dev.liferp.DistributionTest.xml) |
+| 実画面・操作 | [タイトル](evidence/0.1.0/title.png) ／ [初回入場](evidence/0.1.0/first.png) ／ [再入場](evidence/0.1.0/reentry.png) ／ [6 秒のプレイ動画](evidence/0.1.0/first.mp4) |
+| 読込・保存・再入場 | [両側のログ抜粋](evidence/0.1.0/runtime.log) ／ [各検査の結果](evidence/0.1.0/result.json) ／ [専用サーバーの JAR 照合](evidence/0.1.0/server-artifact.json) |
+| 実行環境 | [OpenGL](evidence/0.1.0/render-host.log) ／ [撮影記録](evidence/0.1.0/capture.json) |
+
+修正前には公開ランナーで Maven Central の HTTP 429 が 2 回発生し、ビルド開始前のプラグイン依存解決で停止した。公開ミラーを使った上記の実行で、空の Gradle キャッシュから復旧を確認した。[失敗した実行](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/actions/runs/48426829092)
+
 ## Windows で同じ配布 JAR を確認する
 
-1. 確認する本人が、対象 CI の `liferp-0.1.0` と `foundation-evidence` を展開し、PR に記録された配布 JAR の SHA-256 を用意する。Windows 用 Temurin **JDK 25** と公式 Minecraft Launcher を入れる。公式ランチャーでの手動プレイには本人が利用できる Minecraft Java Edition アカウントを使う。[JDK 25](https://adoptium.net/temurin/releases/?version=25) ／ [Minecraft Launcher](https://www.minecraft.net/download)
+1. 上の固定版の配布 JAR を GitHub の **Download raw file** で保存し、同じ表の SHA-256 を用意する。別の CI 実行を確認する場合は、その実行の `liferp-0.1.0` を展開して同梱の `SHA256SUMS` を使う。Windows 用 Temurin **JDK 25** と公式 Minecraft Launcher を入れる。公式ランチャーでの手動プレイには本人が利用できる Minecraft Java Edition アカウントを使う。[JDK 25](https://adoptium.net/temurin/releases/?version=25) ／ [Minecraft Launcher](https://www.minecraft.net/download)
 2. NeoForge **26.1.2.130** の `installer.jar` を取得する。同じ配布ディレクトリの `.jar.sha256` でインストーラー自体も照合できる。[固定版の配布一覧](https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.130/)
 3. 以下を PowerShell で実行する。入力するパスは展開済み MOD JAR と NeoForge インストーラーのフルパス。新規ディレクトリ配下にだけテストデータを作る。
 
