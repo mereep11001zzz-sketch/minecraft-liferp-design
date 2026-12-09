@@ -78,3 +78,9 @@
 - [新01正本・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/4fc663488ed408c5f566ad4baba47644d3d55a86/docs/experience-design/phase-01-person.md)
 - [旧素体照合手順・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/4fc663488ed408c5f566ad4baba47644d3d55a86/docs/specs/01.0-natural-body.md)
 - [Blockbench Minecraft Style Guide](https://blockbench.net/wiki/guides/minecraft-style-guide/) の Modeling / Texturing を参照。公式ガイドとプロジェクト固有の試験値を区別した。
+
+## 今回刊行する比較資料
+
+P01-01-R1、成人15案・30頁。比較の範囲と試験値は上記を維持する。[PDF](review.pdf)と[頁索引](page-map.json)、[検版記録](publication-audit.md)から案別原本へたどれる。無地／表面は5-6頁で同一形状を横並びとし、25-27頁は同じ椅子・取っ手で目線・支持・到達を示す。目線追加の導出は[目線原本](contact-eye-metrics.json)。外形、姿勢原本、16px/mは回収版のまま。
+
+推奨はN0を比較基準にし、E1/N0/E2/E3の輪郭とV群の量感を独立に選ぶ構成。V2は無地で腕・太腿の量感を読みやすい。N0の試験寸法を本編標準として採用する提案ではなく、今回はけーくんの採否を未記入で残す。

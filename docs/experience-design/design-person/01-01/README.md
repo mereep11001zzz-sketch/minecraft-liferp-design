@@ -1,27 +1,60 @@
 # 新01-01｜素体と体格差
 
-**成人の比較提案。採用未判定。** 新01「人体・内面・全身動作」のうち01-01だけを扱う。旧地形の `design-01/`、新01-02〜01-09、本番MODには変更を加えない。
+**成人15案・30頁の比較PDFを全頁検版済み。採用未判定。** 正本は `mereep11001zzz-sketch/minecraft-liferp-design` の `main`。新01の中の01-01成人比較だけを扱う。
 
-- 出発版：[4fc6634](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/4fc663488ed408c5f566ad4baba47644d3d55a86)。作業開始時に対象ブランチと同一で、後続保存なしを照合。
-- 正本：[新01の範囲](../../phase-01-person.md)、[旧01.0の照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)。
-- この冊子の定義：[設計と判定条件](design.md)。出典と採用範囲は `source-audit.md` に記録する。
-- 保存先：`docs/experience-design/design-person/01-01/`。旧地形資料と別に管理する。
+## 最初に開くもの
 
-## 現在の状態
+- [30頁比較PDF](review.pdf)：1頁の一覧 → 4頁の輪郭 → 5-6頁の無地／テクスチャ → 25-27頁の共用寸法。
+- [設計と判定条件](design.md) ／ [頁と案ID・図・形状SHAの対応](page-map.json)。
+- [刊行監査](publication-audit.md)：今回のPDFのSHA・全頁検版・数値と図の一致・確認範囲。
+- [新01の正本](../../phase-01-person.md) ／ [全体の進捗](../../progress.md)。
 
-成人15案の数値・30編集モデル・30テクスチャと検査・生成ツールを旧保存点 `5e27f26` から回収した。[回収記録](recovery-checkpoint.md) ／ [ファイル照合表](recovery-manifest.json)。比較画像と30頁PDF・組版元も前の環境で確認できた。次はそれらの回収保存と全頁再検版。すべて比較提案であり、採用済み人物やゲーム共通寸法を表さない。
+## 比較できること
 
-- [成人15案の数値原本](candidates.json) ／ [カメラ条件](cameras.json) ／ [接点測定](contact-metrics.json)
-- [編集モデル](models/) ／ [テクスチャ](textures/) ／ [検査記録](geometry-checks.json) ／ [再現手順](tools/MODEL_README.md)
+| 頁 | 比較 |
+|---|---|
+| 1 | 全15案、今回選ぶ点、各案の詳細頁 |
+| 2 | 新旧の原本と提案・採用の区別 |
+| 3 | 肩、胸の奥行、骨盤の外幅、胴脚配分を一条件ずつ変更 |
+| 4 | E1/N0/E2/E3の複合輪郭。男性的／中間／女性的／幅のある見え方 |
+| 5-6 | V1/N0/V2/V3の量感。無地と同一形状のテクスチャを横並び |
+| 7 | X1/X2で輪郭と量感を独立に組み合わせる |
+| 8-9 | 成人の身長差、目線・接点、全15案の寸法 |
+| 10-24 | 全15案それぞれの四面・斜め・4m/8m・寸法・変更値 |
+| 25-27 | 同じ取っ手と椅子で目線、足裏、座面、到達の関係 |
+| 28 | 今回に含めない年齢差、後続の関節・動作との接続 |
+| 29 | 推奨構成、けーくんのレビュー票（採否未記入） |
+| 30 | 編集原本・再現・出典・確認範囲 |
 
-## 原本の扱い
+## 原本と再現
 
-`references/r79/` は旧V2の比較原本を取得したまま保存したもの。取得時のGit blob SHAを照合済み。旧資料の「adopted」表記は旧プロジェクトの履歴であり、新LifeRPの人物ID・採用元画像・素体版が対応した証拠ではない。
+| 保存物 | 入口 |
+|---|---|
+| 設計・出典 | [設計書](design.md)、[出典調査](source-audit.md)、[全26設計＋5実装の参照影響](phase-impact.md) |
+| 数値と撮影条件 | [15案の数値](candidates.json)、[カメラ](cameras.json)、[接点](contact-metrics.json)、[目線](contact-eye-metrics.json) |
+| 編集モデル30点 | [models](models/)：各案の `-plain.bbmodel` と `-texture.bbmodel`。例：[N0無地](models/N0-plain.bbmodel)、[V2無地](models/V2-plain.bbmodel)、[V2表面](models/V2-texture.bbmodel) |
+| 表面と比較図 | [テクスチャ30点](textures/)、[比較画像201点](figures/) |
+| 組版と出力 | [編集HTML](review.html)、[組版Python](tools/build_review.py)、[CSS](tools/review.css)、[PDF出力](tools/print_review.py) |
+| 手順と監査 | [再現手順](tools/MODEL_README.md)、[保存PDF検査](tools/verify_review.py)、[数値監査](numeric-audit.md)、[検版証拠](proof/) |
 
-新見本は数値から作る設計用3Dと編集データ。実際のBlockbenchで開いていないものは **Blockbench未確認** と明記する。外部レンダリング・JSON整合・PDF検版を、Blockbench確認やゲーム内合格に読み替えない。
+HTMLをローカルで開く場合は `figures/` を含むこのディレクトリごと取得する。生成済みモデルはGeneric形式の編集データで、実アプリ内のリグ完成品ではない。
 
-## 再開時
+## 回収と保存
 
-1. 新リポジトリ `minecraft-liferp-design/main` の最新保存を確認し、このディレクトリの原本・図・組版・刊行記録を優先する。
-2. 比較案のID・版・形状ハッシュと頁索引を照合する。保存済みの原本・図は再作成しない。
-3. 未保存・未確認の工程だけを続ける。ユーザーの採否は部位・視点・条件ごとに別記録する。
+新正本の開始点は `3142cd195e52ace4ddf42adb7a9be46c0dcb9980`。旧保存点 `5e27f2677939e22bdeeca0e4da342db763c71d31` の98原本を照合し、成人数値・編集原本を新側の `5db06d21135e4069bbc5e1e9db64462244b58868` へ保存。その後、前の環境から201画像・30頁PDF・組版元を回収し、既存成果を用いて不足を修正した。[回収記録](recovery-checkpoint.md) ／ [照合マニフェスト](recovery-manifest.json)。
+
+旧R79の3原本は `references/r79/` に比較用として保持。旧資料の「adopted」は旧V2の履歴で、新LifeRPの採用済み素体・人物IDの対応を示さない。旧側には書き込んでいない。
+
+## 現在地と次の作業
+
+保存したPDFの全30頁を開き直し、画像178配置の画素一致、寸法450表示値、横並び、文字の収まりを検版した。次はこのまとまりをGitHubの固定コミットから再取得し、PDFと編集原本の同一性を記録して、その固定リンクでレビューする。
+
+推奨はN0を比較基準にし、E1/N0/E2/E3の輪郭とV群の量感を独立に選ぶ構成。代表的な筋肉の量感はV2で確認できる。これは本編標準寸法の採用確定ではない。
+
+Blockbenchでの実開き・編集・再保存、MOD実機、関節可動域、着座や把持の成立、年齢別素体は未確認・今回対象外。新01-02以降・旧地形・他フェーズの設計や既存の採否は変更していない。
+
+## 次のチャットで再開するとき
+
+1. 新リポジトリ `main` の先頭とこの索引を確認する。新側の後続成果を優先し、旧側へ書き込まない。
+2. [刊行監査](publication-audit.md)のPDF SHA、[頁索引](page-map.json)、案ID・形状SHAを照合する。保存済みのモデル・画像・PDFを作り直さない。
+3. 固定コミットの再取得記録があれば読み、完了済み工程を繰り返さず、けーくんの採否または不足する工程から続ける。

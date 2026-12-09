@@ -1,0 +1,83 @@
+@font-face{font-family:NotoJP;src:url('file:///usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc');font-weight:400}
+@font-face{font-family:NotoJP;src:url('file:///usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc');font-weight:700}
+@page{size:A3 landscape;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#dfe7e2;color:#233b3b;font-family:NotoJP,sans-serif;font-size:16px;line-height:1.48;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:420mm;height:297mm;padding:12mm 13mm 11mm;position:relative;break-after:page;background:#fbfcf9;overflow:hidden}
+.page:last-child{break-after:auto}
+.eyebrow{font-size:13px;letter-spacing:.14em;color:#497770;font-weight:700;margin-bottom:6px}
+h1{font-size:31px;line-height:1.35;margin:0 0 8px;font-weight:700;letter-spacing:.025em}
+h2{font-size:21px;line-height:1.4;margin:0 0 10px;color:#244f4b}
+h3{font-size:18px;line-height:1.4;margin:0 0 6px}
+p{margin:0 0 10px}
+.dek{font-size:16px;color:#4d6662;max-width:1430px;margin-bottom:15px}
+.footer{position:absolute;bottom:6mm;left:13mm;right:13mm;border-top:1px solid #bdcdc5;padding-top:7px;font-size:12px;display:flex;justify-content:space-between;color:#58716a}
+.badge{display:inline-block;font-size:12px;padding:3px 7px;border-radius:3px;background:#e4eeea;color:#32655e;margin-right:7px;font-weight:700}
+.amber{background:#f6ebcd;color:#7a5b26}
+.small{font-size:13px;line-height:1.5;color:#526862}
+.tiny{font-size:11px;line-height:1.4}
+.muted{color:#60746f}
+.callout{background:#e9f1ec;border-left:5px solid #4a8071;padding:12px 16px;margin:12px 0}
+.note{background:#f5efdf;border-left:5px solid #ba9659;padding:12px 16px;margin:12px 0}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.cols4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cols5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.frame{border:1px solid #c9d8cf;border-radius:5px;overflow:hidden;background:#f0f2ed}
+.frame img{display:block;max-width:100%;object-fit:contain;margin:auto}
+.label{font-size:13px;padding:6px 9px;background:#e8efea;color:#365a53;display:flex;justify-content:space-between}
+.label strong{font-size:15px}
+.card{border:1px solid #cad7d0;border-radius:5px;padding:10px 12px;background:#fff}
+.card .id{font-size:19px;font-weight:700;color:#2d6b60}
+.overview{display:grid;grid-template-columns:repeat(5,1fr);gap:12px 17px}
+.overview .card{height:268px;padding:7px 12px}
+.overview img{display:block;height:194px;width:100%;object-fit:contain;background:#f0f2ed}
+.overview .cardhead{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:4px}
+.overview .name{font-size:13px;font-weight:700}
+.overview .meta{font-size:11px;margin-top:4px;color:#536f65}
+.comparison .frame img{width:100%;height:310px}
+.comparison .secondary img{height:310px}
+.comparison .card{min-height:100px;margin-top:8px}
+.comparison .caption{font-size:14px;line-height:1.5;margin-top:7px}
+.detail-four{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.detail-four img{height:320px;width:100%}
+.detail-bottom{display:grid;grid-template-columns:300px 470px 1fr;gap:18px;margin-top:14px}
+.detail-bottom .oblique img{height:320px;width:100%}
+.distance-pair{display:block;width:100%;min-width:0}
+.distance-pair .frame img{width:100%;height:auto}
+.distance-pair .frame{display:block;width:100%;margin-bottom:8px}
+.distance-pair .label{font-size:11px;padding:3px 6px}
+.distance-pair .frame img{height:167px;width:100%}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin:8px 0 12px;background:#fff}
+th,td{padding:8px 10px;border-bottom:1px solid #d2ded6;vertical-align:top;overflow-wrap:anywhere}
+th{background:#35695e;color:white;text-align:left;font-size:13px;font-weight:700}
+td{font-size:14px;line-height:1.45}
+tr:nth-child(even) td{background:#eff4ef}
+.metric{margin:0 0 8px}
+.metric td,.metric th{font-size:11.5px;padding:4px 7px}
+.metric td:first-child{width:42%}
+.numeric{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.delta{font-size:12px;line-height:1.5;padding:8px 10px;background:#eaf0ec;border-radius:4px}
+.table-dense td,.table-dense th{font-size:13px;padding:6px 8px}
+.table-overview td,.table-overview th{font-size:13px;padding:9px 7px}
+.decision td{height:58px;font-size:14px}
+.sources li{margin-bottom:10px;font-size:14px}
+a{color:#246858;text-decoration:none;border-bottom:1px solid #85ad9e}
+.diagram{background:#f0f2ed;padding:12px;border-radius:5px}
+.figwide{display:block;width:100%;object-fit:contain;max-height:690px}
+.mini-stats{font-size:13px;line-height:1.55;margin-top:8px}
+.keyline{display:flex;gap:10px;margin:10px 0 14px}
+.keyline span{background:#edf2ec;padding:7px 12px;border-radius:3px;font-size:13px}
+ul{padding-left:22px;margin:8px 0 15px}
+li{margin-bottom:7px}
+@media screen{.page{margin:16px auto;box-shadow:0 2px 15px #78958b44}}
+@media print{html,body{background:white}.page{margin:0;box-shadow:none}}
+
+/* Identical geometry: plain and textured views are always adjacent. */
+.volume-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px}
+.volume-card h3{font-size:17px;margin:0 0 5px}
+.surface-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.surface-pair .frame img{height:285px;width:100%}
+.volume-card .caption{font-size:13px;line-height:1.45;margin-top:6px}
+.cross-comparison .comparison .frame img{height:275px}
+.cross-comparison .comparison .caption{font-size:13px;line-height:1.5}

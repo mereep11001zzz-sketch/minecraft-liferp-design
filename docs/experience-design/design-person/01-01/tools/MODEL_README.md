@@ -80,3 +80,20 @@ python tools/model_landmarks.py
 | `blockbench_opened` / `blockbench_verified` / `game_verified` | いずれもfalse。アプリ実開き・ゲーム組込みを実施していないことを明示。 |
 
 独立した数値監査やPDFの検版は、それぞれの監査記録と区別して読む。静的な寸法の整合だけでは、肩や膝の変形、全身の非貫通、自然な座位、手掌と取っ手の接触、把持、性能、採用人物への一致は判定できない。
+
+## 保存された比較PDFの再現と検査
+
+現行の図と数値から組版だけを出し直す場合、モデル生成は不要。01-01ディレクトリで実行する。
+
+```bash
+python -m pip install -r tools/requirements-model.txt -r tools/requirements-review.txt
+python tools/build_review.py
+python tools/print_review.py
+python tools/verify_review.py
+```
+
+WeasyPrint 70.0とNoto Sans CJKで日本語HTMLをPDFにし、フォントをPDFへ埋め込む。`verify_review.py` は保存PDFの頁数、178画像配置の画素一致、全案450表示寸法、5-6頁の横並びと同縮尺、頁外文字を検査する。実アプリ・ゲーム・採用の検査ではない。全頁の目視検版は別に必要。
+
+接点図の紫の目線注記も再描画する場合だけ、組版前に `python tools/annotate_contacts.py` を実行する。保存済み姿勢JSONの頭部移動から目位置を導出し、13図と `contact-eye-metrics.json` を出力する。`candidates.json`、元モデル、姿勢モデル、テクスチャ、`contact-metrics.json` は再生成・変更しない。`build_review.py` はこの追加の目線原本も読む。
+
+現行刊行PDFは[刊行監査](../publication-audit.md)のSHAで識別する。再出力時はバイナリが変わることがあるため、以前の検版票を自動的に流用しない。

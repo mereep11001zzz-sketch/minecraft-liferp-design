@@ -1,0 +1,361 @@
+{
+  "schema": "liferp-person-01-01-contact-eye-v1",
+  "status": "External dimension-comparison render / Blockbench未確認 / Minecraft未確認 / 未採用",
+  "unit": "16 u = 1 m; eye heights measured above floor Y=0",
+  "eye_marker_rgb": [
+    142,
+    88,
+    166
+  ],
+  "eye_line_meaning": "Horizontal reference at the proposed eye landmark; not an adopted in-game camera or visibility test",
+  "measurement_method": "Transfer the standing eye landmark by the exact translation of the preserved posed head; body and pose originals remain unchanged",
+  "comparisons": [
+    {
+      "id": "N0",
+      "seat": {
+        "eye_u": [
+          0.0,
+          20.35,
+          -1.25
+        ],
+        "eye_height_u": 20.35,
+        "eye_height_m": 1.271875,
+        "standing_eye_u": [
+          0.0,
+          25.8,
+          -2.75
+        ],
+        "saved_head_translation_u": [
+          0.0,
+          -5.45,
+          1.5
+        ],
+        "head_translation_max_deviation_u": 0.0,
+        "derivation": "eye_u = candidates.anchors_u.eye + mean(saved posed head vertices - saved standing head vertices); all head vertices must have the same translation",
+        "source_posed_model": "models/N0-seat-pose.json",
+        "source_posed_model_sha256": "3ce4d38bd109e28d94e96c3cdd57c4137069f7b3a3335d33c570462cabcbc617",
+        "source_geometry_sha256": "c6e30781d09f5bc1220434b7312f80e4ec91565ccf945eb5bf215adec0b0bdee",
+        "figures": [
+          "figures/N0-seat-side.png",
+          "figures/N0-seat-front.png"
+        ]
+      },
+      "handle": {
+        "eye_u": [
+          0.0,
+          25.8,
+          -2.75
+        ],
+        "eye_height_u": 25.8,
+        "eye_height_m": 1.6125,
+        "standing_eye_u": [
+          0.0,
+          25.8,
+          -2.75
+        ],
+        "saved_head_translation_u": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head_translation_max_deviation_u": 0.0,
+        "derivation": "eye_u = candidates.anchors_u.eye + mean(saved posed head vertices - saved standing head vertices); all head vertices must have the same translation",
+        "source_posed_model": "models/N0-handle-pose.json",
+        "source_posed_model_sha256": "07649ef807bf8999407356566ac1d61ef06a1208faf47ba4119d3df115750bd1",
+        "source_geometry_sha256": "c6e30781d09f5bc1220434b7312f80e4ec91565ccf945eb5bf215adec0b0bdee",
+        "figures": [
+          "figures/N0-handle-side.png"
+        ]
+      }
+    },
+    {
+      "id": "E3",
+      "seat": {
+        "eye_u": [
+          0.0,
+          20.35,
+          -1.25
+        ],
+        "eye_height_u": 20.35,
+        "eye_height_m": 1.271875,
+        "standing_eye_u": [
+          0.0,
+          25.8,
+          -2.75
+        ],
+        "saved_head_translation_u": [
+          0.0,
+          -5.45,
+          1.5
+        ],
+        "head_translation_max_deviation_u": 0.0,
+        "derivation": "eye_u = candidates.anchors_u.eye + mean(saved posed head vertices - saved standing head vertices); all head vertices must have the same translation",
+        "source_posed_model": "models/E3-seat-pose.json",
+        "source_posed_model_sha256": "0559910a55fcbe39ab852003c2f294c3735429ca96a8bc0f7027f2b2a705ae9f",
+        "source_geometry_sha256": "e6801d5b66ed38ba135f43026d84a3cbd864de287ab5371e309135b231d9a55e",
+        "figures": [
+          "figures/E3-seat-side.png",
+          "figures/E3-seat-front.png"
+        ]
+      }
+    },
+    {
+      "id": "V3",
+      "seat": {
+        "eye_u": [
+          0.0,
+          20.7,
+          -1.25
+        ],
+        "eye_height_u": 20.7,
+        "eye_height_m": 1.29375,
+        "standing_eye_u": [
+          0.0,
+          25.8,
+          -2.75
+        ],
+        "saved_head_translation_u": [
+          0.0,
+          -5.1,
+          1.5
+        ],
+        "head_translation_max_deviation_u": 0.0,
+        "derivation": "eye_u = candidates.anchors_u.eye + mean(saved posed head vertices - saved standing head vertices); all head vertices must have the same translation",
+        "source_posed_model": "models/V3-seat-pose.json",
+        "source_posed_model_sha256": "bd0d871e8202315398d2d6d5e7797290833077a76d67f1a5ff8635606d579048",
+        "source_geometry_sha256": "42fce96ade762fb2524e5edf4b7c2c83a1bb2e36e87d96f95022b355be115f57",
+        "figures": [
+          "figures/V3-seat-side.png",
+          "figures/V3-seat-front.png"
+        ]
+      }
+    },
+    {
+      "id": "H1",
+      "seat": {
+        "eye_u": [
+          0.0,
+          19.35,
+          -1.25
+        ],
+        "eye_height_u": 19.35,
+        "eye_height_m": 1.209375,
+        "standing_eye_u": [
+          0.0,
+          23.8,
+          -2.75
+        ],
+        "saved_head_translation_u": [
+          0.0,
+          -4.45,
+          1.5
+        ],
+        "head_translation_max_deviation_u": 0.0,
+        "derivation": "eye_u = candidates.anchors_u.eye + mean(saved posed head vertices - saved standing head vertices); all head vertices must have the same translation",
+        "source_posed_model": "models/H1-seat-pose.json",
+        "source_posed_model_sha256": "0d9a0f4988b1045e0d4d101f0fce6fdf14e8d093454f8fe10fc3216412f981b4",
+        "source_geometry_sha256": "c5c8bb771b778eae6f3f159e945519bf5f18f795b3fd39257e3bd10af3abad3e",
+        "figures": [
+          "figures/H1-seat-side.png",
+          "figures/H1-seat-front.png"
+        ]
+      },
+      "handle": {
+        "eye_u": [
+          0.0,
+          23.8,
+          -2.75
+        ],
+        "eye_height_u": 23.8,
+        "eye_height_m": 1.4875,
+        "standing_eye_u": [
+          0.0,
+          23.8,
+          -2.75
+        ],
+        "saved_head_translation_u": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head_translation_max_deviation_u": 0.0,
+        "derivation": "eye_u = candidates.anchors_u.eye + mean(saved posed head vertices - saved standing head vertices); all head vertices must have the same translation",
+        "source_posed_model": "models/H1-handle-pose.json",
+        "source_posed_model_sha256": "19dca24b55b1102e996087d8ef3bbdf15ee28b96583c4f75ab89687943b98d05",
+        "source_geometry_sha256": "c5c8bb771b778eae6f3f159e945519bf5f18f795b3fd39257e3bd10af3abad3e",
+        "figures": [
+          "figures/H1-handle-side.png"
+        ]
+      }
+    },
+    {
+      "id": "H2",
+      "seat": {
+        "eye_u": [
+          0.0,
+          21.35,
+          -1.25
+        ],
+        "eye_height_u": 21.35,
+        "eye_height_m": 1.334375,
+        "standing_eye_u": [
+          0.0,
+          27.8,
+          -2.75
+        ],
+        "saved_head_translation_u": [
+          0.0,
+          -6.45,
+          1.5
+        ],
+        "head_translation_max_deviation_u": 1.7763568394002505e-15,
+        "derivation": "eye_u = candidates.anchors_u.eye + mean(saved posed head vertices - saved standing head vertices); all head vertices must have the same translation",
+        "source_posed_model": "models/H2-seat-pose.json",
+        "source_posed_model_sha256": "ff15af98fe89ce4785597e2bdfa9e4f375fa0fc86ae396041b10788fae87d60e",
+        "source_geometry_sha256": "ad1e9d87170dc0d4d5158f1353aa1f3c8947c68b73ca77b1526071d1ef258f38",
+        "figures": [
+          "figures/H2-seat-side.png",
+          "figures/H2-seat-front.png"
+        ]
+      },
+      "handle": {
+        "eye_u": [
+          0.0,
+          27.8,
+          -2.75
+        ],
+        "eye_height_u": 27.8,
+        "eye_height_m": 1.7375,
+        "standing_eye_u": [
+          0.0,
+          27.8,
+          -2.75
+        ],
+        "saved_head_translation_u": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head_translation_max_deviation_u": 0.0,
+        "derivation": "eye_u = candidates.anchors_u.eye + mean(saved posed head vertices - saved standing head vertices); all head vertices must have the same translation",
+        "source_posed_model": "models/H2-handle-pose.json",
+        "source_posed_model_sha256": "fd8b1016b88024bd8b534422005058033f1660a7ead97a8316d5d2abacd8adc8",
+        "source_geometry_sha256": "ad1e9d87170dc0d4d5158f1353aa1f3c8947c68b73ca77b1526071d1ef258f38",
+        "figures": [
+          "figures/H2-handle-side.png"
+        ]
+      }
+    }
+  ],
+  "output_figure_count": 13,
+  "output_figures": {
+    "figures/N0-seat-side.png": "e3bdea5a1d053bdb565c7a79f1686a17a974888f0d40f9285fa8d9b09e62d883",
+    "figures/N0-seat-front.png": "89228bcbd74ae613bce69968d8c1310a73017d11587e618074d5482ce9f94477",
+    "figures/N0-handle-side.png": "7254cd1125097e09c74ac4a79908d0bd207a00be0ea4136dee74a46bec5b0461",
+    "figures/E3-seat-side.png": "3dec5752edaafdd1bc33b6811b1097274de73466d70777d0dc1c41c67fc35e50",
+    "figures/E3-seat-front.png": "8040d3d6db4a973c3f88be8f3bde46982d2a28265931c430c5d1f04e9ad79926",
+    "figures/V3-seat-side.png": "b851a80ee9f5c8142fd6857c92fb8533112fefcd2842f3b4f8e1235ceedad83e",
+    "figures/V3-seat-front.png": "d7bdc744a0e76d1ebc0cdb264121b91b24c9c1cd389e2a05cee41a0d991b756e",
+    "figures/H1-seat-side.png": "d020e117ad02006f0423de94dc7a9f6604a17127506f3858ca0bfe0116bb10db",
+    "figures/H1-seat-front.png": "a69b2d69dc04a50e857c30f655b372d1afa06c367503e600e8c239d82b2bebab",
+    "figures/H1-handle-side.png": "059e2eccea560b42d09650d60fef3c8ad27a47dc2c6803bad3008b98f831ca37",
+    "figures/H2-seat-side.png": "8610b33a94535add12b5b962bcbe5db63a61adeceeed9e87c3890afb9fa7c56f",
+    "figures/H2-seat-front.png": "0bac71ffb269fcddc7f5d8bdedd254f2a9cce35f24ff9aac8a24d445c514fef3",
+    "figures/H2-handle-side.png": "359072e48fac7a8d6944010213ef48ad3db10b89eb6f48147d048201d9aa3c17"
+  },
+  "protected_original_count": 87,
+  "protected_originals_sha256": {
+    "candidates.json": "234f9beb5324895ed823d6d24123ee4c727e33127fb62f70b9c1d085b1e1c731",
+    "contact-metrics.json": "05137801dbf8b5ac2085aa35246aaf14e1f9b385254bb396676458bfbf60d9d4",
+    "cameras.json": "246c96574f05b4be8d66273abbfb66297dff4730db15d706b0fef57996adaa47",
+    "geometry-checks.json": "359d9293a7046931b4b290c2b537d5e58e6d8bacfd381bc6f15fb6ff717b3da9",
+    "models/A1-plain.bbmodel": "ff5a2e7db08a2408a447bae2987e769fed2e15373f9eb799efd185042c5d55b0",
+    "models/A1-texture.bbmodel": "bd850dfba3e8da4c83a774138f66341294e69bdee05eed3b5264866f4e9e1706",
+    "models/A1.json": "ea7e76c91a0fd7469dc74e1ac3be6de9cbac5ead50fa2c113d4dc844c392c8a1",
+    "models/A2-plain.bbmodel": "024ed9c74b0f0e2e026ed48da8da9e60a51aedb578c30de59c8fa0642b57b3cc",
+    "models/A2-texture.bbmodel": "6b6e9193979d2c44209f2d47f291c6293e61e4b3de5545ba91bc580be332d995",
+    "models/A2.json": "786337b4dcd4ffd66e72e436ee9916590ca8d7c7392b02884c447ef5f580f71b",
+    "models/A3-plain.bbmodel": "1269e5b285833158e9843e7c479ffd5b6021eb9bd9709444a9c088a966092080",
+    "models/A3-texture.bbmodel": "9c6a6c83f59dcca2cfbb42285ce86a912ad9faa00c377fc64d5a2128e9f0c4f7",
+    "models/A3.json": "295836c7f8cc86a20b9a1c7dbaf151d937f7bec78445acb8f62c7908d71fca23",
+    "models/A4-plain.bbmodel": "b0e50fc74eb9e37ba31d2a4b89df3b7baf9aa980f629b959c6cc5b1f943cd0bb",
+    "models/A4-texture.bbmodel": "650e9a1b2699dd7f6ead04445ce0e106baeac8930f981d95cdba7a3257339294",
+    "models/A4.json": "a752ceebe712b0b92de4a0c76c044100d328323e703f4dfc8e88b824cdccfdf6",
+    "models/E1-plain.bbmodel": "5a70d7dab398a4abcabba723d9105e5f71edad00a2884f2b32094d17014c769c",
+    "models/E1-texture.bbmodel": "de71ee7c4be6add1f37e73e06090cfd030687571e43442f07c9d8c5063ffb266",
+    "models/E1.json": "ff5e74599e357903c886d6a4c892e213acc5a85c524beedd1c77e97e28dffa34",
+    "models/E2-plain.bbmodel": "fb23236da4a6629a1297bbfc9a14f09011b4017faa2fb3abe5068964db7348a6",
+    "models/E2-texture.bbmodel": "405d2f8a4680a6adb67bedca6de9681952a740938a7cee08316a8e524470e511",
+    "models/E2.json": "66895d897e49cc8977ee16c47045017b4cb510c378a75af17ae4485dc2d724a8",
+    "models/E3-plain.bbmodel": "571aef80ccc608e18d7f63a29e89f5aca4f9b9e454ab9798db2b97b221a319d1",
+    "models/E3-seat-pose.json": "0559910a55fcbe39ab852003c2f294c3735429ca96a8bc0f7027f2b2a705ae9f",
+    "models/E3-texture.bbmodel": "426ce5d47b7621914695139238eae112b1af3d9533d2152d805e70f77a0cb28d",
+    "models/E3.json": "61edacf09bcfce10d9ebe2898e38407f3770f2e89a9df2e8741df17340ddc80a",
+    "models/H1-handle-pose.json": "19dca24b55b1102e996087d8ef3bbdf15ee28b96583c4f75ab89687943b98d05",
+    "models/H1-plain.bbmodel": "4978920b6c63fb3d93eba44084f48616154ba64220ef7bc468776503aecc6346",
+    "models/H1-seat-pose.json": "0d9a0f4988b1045e0d4d101f0fce6fdf14e8d093454f8fe10fc3216412f981b4",
+    "models/H1-texture.bbmodel": "a4f9553f5d108ab8d2992faf33241ecac5d56fc492f26632d3b123100704c4ce",
+    "models/H1.json": "028f5d6c48dfde843540f0a1b0669f2ab5d9e787d0461fc237b1a569be1b933f",
+    "models/H2-handle-pose.json": "fd8b1016b88024bd8b534422005058033f1660a7ead97a8316d5d2abacd8adc8",
+    "models/H2-plain.bbmodel": "8ae1a2da9431999b33aae2a9539773f4326e1d32dfb2e58db01aab573ea6e919",
+    "models/H2-seat-pose.json": "ff15af98fe89ce4785597e2bdfa9e4f375fa0fc86ae396041b10788fae87d60e",
+    "models/H2-texture.bbmodel": "d97aab04acd59ad97142df4018dc5bc03f1076fe4fd4ca54727c073b2054c81d",
+    "models/H2.json": "d4186a23c4d2abc7d130efa4d65dbbe8bd39e8ece6e38ca2b3e1c4afc8bae7c0",
+    "models/N0-handle-pose.json": "07649ef807bf8999407356566ac1d61ef06a1208faf47ba4119d3df115750bd1",
+    "models/N0-plain.bbmodel": "9159c82789ef84ab4da6d08a0183f0d442e96862ac59871c2b6a0e416b9bbe50",
+    "models/N0-seat-pose.json": "3ce4d38bd109e28d94e96c3cdd57c4137069f7b3a3335d33c570462cabcbc617",
+    "models/N0-texture.bbmodel": "a5f85a98c27d05f0bf8a08594e677cd26df357d2656fb6d66ffc3b6752ace15e",
+    "models/N0.json": "2d28038f4d3c58c846d62651240860b9b5fe7a48110854b7659581847eb787fa",
+    "models/V1-plain.bbmodel": "c1006599b499a5f28a9e5a654f14e82cb327d93d7065a94ef0e114266ef22574",
+    "models/V1-texture.bbmodel": "fe1a2a6dc37e8a7a635610eb03ae55c517c706e8c370d73fdca7e2d408613070",
+    "models/V1.json": "1bce957c307364b96a61c35f3215886a91a91f5007ad6128271d3191f1714d4e",
+    "models/V2-plain.bbmodel": "c3a99ad389ad7fda92d9026158496890d750c62da082797948d7f5c0a2f5372b",
+    "models/V2-texture.bbmodel": "366d824671e6c1eae208780ec017b4aeadaf07f87da6c736e6f5e8c075af0dcf",
+    "models/V2.json": "0463971d94f787fbdcd6521dc569a14e21fa2006df72736f026e62b5604fc044",
+    "models/V3-plain.bbmodel": "d93debfe7d5c36e2814161c23162877777e8e7848e39d9d84e4bb61f46371e0d",
+    "models/V3-seat-pose.json": "bd0d871e8202315398d2d6d5e7797290833077a76d67f1a5ff8635606d579048",
+    "models/V3-texture.bbmodel": "9b5c3bb4a9f04b5f6ea0fde8eb773f3bbeac32c4bfc42943b596de037ccb19e2",
+    "models/V3.json": "55d3057343c160bbb3a9e4ecda88f2ee98b15b8ba8d85d5f45973d3eacf58612",
+    "models/X1-plain.bbmodel": "29f4a9c5850eeec08c17893aad39ea5c4322be8a3d60bb4a3de3d9c51d9bceea",
+    "models/X1-texture.bbmodel": "f783ee1460162779923ba4897fecf86d0bd6a92ccc2e0451f7800347c2d81ab6",
+    "models/X1.json": "3ca9a60a94216775f03deece453f769367741e1667b1fbe272e2737313fc1960",
+    "models/X2-plain.bbmodel": "0309cbb7ea2e5f320d50e64578e472e1073aee302a1d1af0ef4ce060cfd1c2e1",
+    "models/X2-texture.bbmodel": "f11c88809e6b93d3af67edace1130fe5c0f5c679e8839a0c1b62e63d0f1f19b9",
+    "models/X2.json": "b1afa0d8a7d41a3bca95ca8d13caade8e9dd96d9f1d3a4888ab876270cdb7a86",
+    "textures/A1-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/A1-texture.png": "7d59b999319888a2d16d9482f010a1816e0b5fd6b256849c58131ea93ac43464",
+    "textures/A2-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/A2-texture.png": "3e672453655a2a4f1bf19a80a41d37a561748de27e3c167813e61126ed5b0cce",
+    "textures/A3-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/A3-texture.png": "9dc0a59ec67ce71d4d85d6e0add33525480bd813482668e013cf3f6e99240ca6",
+    "textures/A4-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/A4-texture.png": "b976b4d7c9e3967f84d984715088b891ec6001f5ac48e36567670924ac3ba42b",
+    "textures/E1-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/E1-texture.png": "82b0dcdd8566b84bb70d4bada7747bd6e56241abc659ee5e66f427b7a80e37af",
+    "textures/E2-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/E2-texture.png": "01c2e90ede1d0f378ef1125a31a946c321fc9ff5d1e9566b33a13df298d2ba94",
+    "textures/E3-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/E3-texture.png": "6c422979b60790d65c7f86a6e5bc4019350b5ec90abaabfa8739461976ffb741",
+    "textures/H1-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/H1-texture.png": "158c183e0beabf3d43278489bcc30386cc9a0b52dfc6fd291981a68a0a0c29f7",
+    "textures/H2-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/H2-texture.png": "b976b4d7c9e3967f84d984715088b891ec6001f5ac48e36567670924ac3ba42b",
+    "textures/N0-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/N0-texture.png": "b976b4d7c9e3967f84d984715088b891ec6001f5ac48e36567670924ac3ba42b",
+    "textures/V1-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/V1-texture.png": "2abd02e58edc6aa41009132bd26e238066b1f0d5a9213976b83e26364e897fea",
+    "textures/V2-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/V2-texture.png": "a212936ed0fc6b9b490bd9891f40e198d650744735fd126ed938f4d5671ec213",
+    "textures/V3-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/V3-texture.png": "ac284046f3b41da3ee1a8435dea7b35d8a9d9731b5569ab2ea2556052c94fe0e",
+    "textures/X1-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/X1-texture.png": "98608667d50cd7471c876d854294b9716b7f0094b2f02cffe11056a842972424",
+    "textures/X2-plain.png": "f3941bcb191b285d15eb237c2f7c7712e51e7eca6f5f49a06b8679d1f388d42b",
+    "textures/X2-texture.png": "a28e482b76ca546e320986a0d0cb9a0304eabd88d71aa390fde3f40ff4e8f6e7"
+  },
+  "protected_originals_unchanged": true,
+  "limitations": [
+    "目線は比較用の提案点。一人称カメラ・視野・遮蔽の採用ではない。",
+    "座る・掴む動作、関節可動域、接触成立は未確認。"
+  ]
+}

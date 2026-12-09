@@ -4,9 +4,11 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**01-01「素体と体格差」：成人15案の数値・編集原本を回収済み、比較PDFを検版準備中。** 旧保存点 `5e27f26` と98ファイルを照合し、新側にない原本・30編集モデル・テクスチャ・検査と作業ツールを保存した。[回収記録](docs/experience-design/design-person/01-01/recovery-checkpoint.md)。設計は候補、Blockbench・MOD実装・実機は未確認。
+**01-01「素体と体格差」：成人15案の30頁比較PDFを全頁検版済み。** [比較PDF](docs/experience-design/design-person/01-01/review.pdf)を1頁から開き、輪郭は4頁、無地とテクスチャは5-6頁、椅子・取っ手は25-27頁で判断できる。
 
-次は回収できた比較画像・30頁PDF・組版元を保存し、全頁の図・文字・寸法を再検版する。公開済みの旧PDFは[進捗表](docs/experience-design/progress.md)から比較資料として開ける。
+数値原本、編集モデル30点、テクスチャ、比較画像201点、組版元、検版記録を保存。[01-01の索引](docs/experience-design/design-person/01-01/README.md) ／ [刊行監査](docs/experience-design/design-person/01-01/publication-audit.md)。旧保存点 `5e27f26` の原本と、前の作業環境の比較原稿を回収し、必要な組版修正と目線追記を行った。
+
+**次：GitHubの固定コミットからPDF・編集原本を再取得して照合し、そのリンクでけーくんのレビューへ。** 設計は候補。Blockbench・MOD・実機は未確認。成人の試験値を本編標準にせず、年齢差と01-02以降は今回の比較に含めない。
 
 ## 資料
 
