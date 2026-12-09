@@ -1,0 +1,3086 @@
+{
+  "schema": "liferp-person-01-01-v1",
+  "version": "proposal-r1",
+  "status": "comparison_proposals_not_adopted",
+  "unit": "16 u = 1 m",
+  "pixel_density_px_per_m": 16,
+  "all_candidates": [
+    {
+      "id": "N0",
+      "body_definition_id": "LRP-01-01-N0-proposal-r1",
+      "title": "比較の基準",
+      "group": "reference",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "比較専用の中間例。全案の固定基準。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {},
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.6,
+        "shoulder_joint_plane_outer_width": 0.588,
+        "chest_width": 0.375,
+        "chest_depth": 0.225,
+        "pelvis_width": 0.35,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "c6e30781d09f5bc1220434b7312f80e4ec91565ccf945eb5bf215adec0b0bdee",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/N0-front-plain.png",
+        "side": "figures/N0-side-plain.png",
+        "back": "figures/N0-back-plain.png",
+        "top": "figures/N0-top-plain.png",
+        "oblique": "figures/N0-oblique-plain.png",
+        "play4": "figures/N0-play4-plain.png",
+        "play8": "figures/N0-play8-plain.png",
+        "model_plain": "models/N0-plain.bbmodel",
+        "model_textured": "models/N0-texture.bbmodel",
+        "geometry": "models/N0.json",
+        "texture": "textures/N0-texture.png"
+      }
+    },
+    {
+      "id": "A1",
+      "body_definition_id": "LRP-01-01-A1-proposal-r1",
+      "title": "肩幅だけ広げる",
+      "group": "axis",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "肩中心間距離のみ +1.2 u。胸郭・骨盤・肉付きはN0と同じ。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 8.4,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": 1.2
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 8.4,
+        "shoulder_outer_width": 10.8,
+        "shoulder_joint_plane_outer_width": 10.608,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.525,
+        "shoulder_outer_width": 0.675,
+        "shoulder_joint_plane_outer_width": 0.663,
+        "chest_width": 0.375,
+        "chest_depth": 0.225,
+        "pelvis_width": 0.35,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -4.2,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          4.2,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -4.2,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          4.2,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -4.2,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          4.2,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "b407ba421e52e9f05750ffd4e4d872fb089b534e597c648f2d3bd278dd427e4b",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/A1-front-plain.png",
+        "side": "figures/A1-side-plain.png",
+        "back": "figures/A1-back-plain.png",
+        "top": "figures/A1-top-plain.png",
+        "oblique": "figures/A1-oblique-plain.png",
+        "play4": "figures/A1-play4-plain.png",
+        "play8": "figures/A1-play8-plain.png",
+        "model_plain": "models/A1-plain.bbmodel",
+        "model_textured": "models/A1-texture.bbmodel",
+        "geometry": "models/A1.json",
+        "texture": "textures/A1-texture.png"
+      }
+    },
+    {
+      "id": "A2",
+      "body_definition_id": "LRP-01-01-A2-proposal-r1",
+      "title": "胸の奥行きだけ増す",
+      "group": "axis",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "胸郭前後厚のみ +1.2 u。肩・骨盤・身長はN0と同じ。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 4.8,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "chest_depth": 1.2
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 4.8,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.6,
+        "shoulder_joint_plane_outer_width": 0.588,
+        "chest_width": 0.375,
+        "chest_depth": 0.3,
+        "pelvis_width": 0.35,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "61709a8f7a203e8bb0fcd4ffbc2a54b6cc29c525bb5d4f0ad556a4f2c460b15c",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/A2-front-plain.png",
+        "side": "figures/A2-side-plain.png",
+        "back": "figures/A2-back-plain.png",
+        "top": "figures/A2-top-plain.png",
+        "oblique": "figures/A2-oblique-plain.png",
+        "play4": "figures/A2-play4-plain.png",
+        "play8": "figures/A2-play8-plain.png",
+        "model_plain": "models/A2-plain.bbmodel",
+        "model_textured": "models/A2-texture.bbmodel",
+        "geometry": "models/A2.json",
+        "texture": "textures/A2-texture.png"
+      }
+    },
+    {
+      "id": "A3",
+      "body_definition_id": "LRP-01-01-A3-proposal-r1",
+      "title": "骨盤幅だけ広げる",
+      "group": "axis",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "骨盤外形の幅のみ +1.2 u。股関節中心は移動しない。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "pelvis_width": 1.2
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.6,
+        "shoulder_joint_plane_outer_width": 0.588,
+        "chest_width": 0.375,
+        "chest_depth": 0.225,
+        "pelvis_width": 0.425,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "9caea1fc943a7d6445b71f65d21129d535924db18c5af1820fa98c1ba85b8e3e",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/A3-front-plain.png",
+        "side": "figures/A3-side-plain.png",
+        "back": "figures/A3-back-plain.png",
+        "top": "figures/A3-top-plain.png",
+        "oblique": "figures/A3-oblique-plain.png",
+        "play4": "figures/A3-play4-plain.png",
+        "play8": "figures/A3-play8-plain.png",
+        "model_plain": "models/A3-plain.bbmodel",
+        "model_textured": "models/A3-texture.bbmodel",
+        "geometry": "models/A3.json",
+        "texture": "textures/A3-texture.png"
+      }
+    },
+    {
+      "id": "A4",
+      "body_definition_id": "LRP-01-01-A4-proposal-r1",
+      "title": "脚の配分を長くする",
+      "group": "axis",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "身長固定。股関節 +1.5 u、膝 +0.75 u。胴の配分を短くする。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 14.5,
+        "knee_y": 7.25,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "hip_y": 1.5,
+        "knee_y": 0.75
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 14.5,
+        "knee_y": 7.25,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 7.25,
+        "thigh_center_length": 7.25,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.6,
+        "shoulder_joint_plane_outer_width": 0.588,
+        "chest_width": 0.375,
+        "chest_depth": 0.225,
+        "pelvis_width": 0.35,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.90625,
+        "knee_y": 0.453125,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.453125,
+        "thigh_center_length": 0.453125,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          14.5,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          14.5,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          7.25,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          7.25,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.5178571428571429,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "b8fd33b6880c688c0036ef0727c7af4a11eb7bc197a86f3a73f797af6cc371a9",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/A4-front-plain.png",
+        "side": "figures/A4-side-plain.png",
+        "back": "figures/A4-back-plain.png",
+        "top": "figures/A4-top-plain.png",
+        "oblique": "figures/A4-oblique-plain.png",
+        "play4": "figures/A4-play4-plain.png",
+        "play8": "figures/A4-play8-plain.png",
+        "model_plain": "models/A4-plain.bbmodel",
+        "model_textured": "models/A4-texture.bbmodel",
+        "geometry": "models/A4.json",
+        "texture": "textures/A4-texture.png"
+      }
+    },
+    {
+      "id": "E1",
+      "body_definition_id": "LRP-01-01-E1-proposal-r1",
+      "title": "男性的に読む例",
+      "group": "combined",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "広い肩と比較的狭い骨盤の組合せ。性別の必須比率ではない。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 8.2,
+        "chest_width": 6.4,
+        "chest_depth": 4.0,
+        "pelvis_width": 5.2,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": 1.0,
+        "chest_width": 0.4,
+        "chest_depth": 0.4,
+        "pelvis_width": -0.4
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 8.2,
+        "shoulder_outer_width": 10.6,
+        "shoulder_joint_plane_outer_width": 10.408,
+        "chest_width": 6.4,
+        "chest_depth": 4.0,
+        "pelvis_width": 5.2,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.5125,
+        "shoulder_outer_width": 0.6625,
+        "shoulder_joint_plane_outer_width": 0.6505,
+        "chest_width": 0.4,
+        "chest_depth": 0.25,
+        "pelvis_width": 0.325,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -4.1,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          4.1,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -4.1,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          4.1,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -4.1,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          4.1,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "00f906daa201ab1ac9df311218915042d6a9d5a5128f306aa75ad7895ad4b716",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/E1-front-plain.png",
+        "side": "figures/E1-side-plain.png",
+        "back": "figures/E1-back-plain.png",
+        "top": "figures/E1-top-plain.png",
+        "oblique": "figures/E1-oblique-plain.png",
+        "play4": "figures/E1-play4-plain.png",
+        "play8": "figures/E1-play8-plain.png",
+        "model_plain": "models/E1-plain.bbmodel",
+        "model_textured": "models/E1-texture.bbmodel",
+        "geometry": "models/E1.json",
+        "texture": "textures/E1-texture.png"
+      }
+    },
+    {
+      "id": "E2",
+      "body_definition_id": "LRP-01-01-E2-proposal-r1",
+      "title": "女性的に読む例",
+      "group": "combined",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "狭めの肩・胸の厚み・広めの骨盤を組合せる。筋肉量はN0と同じ。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 6.6,
+        "chest_width": 5.8,
+        "chest_depth": 4.2,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.3,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": -0.6,
+        "chest_width": -0.2,
+        "chest_depth": 0.6,
+        "pelvis_width": 0.8,
+        "waist_width": -0.3
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 6.6,
+        "shoulder_outer_width": 9.0,
+        "shoulder_joint_plane_outer_width": 8.808,
+        "chest_width": 5.8,
+        "chest_depth": 4.2,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.3,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.4125,
+        "shoulder_outer_width": 0.5625,
+        "shoulder_joint_plane_outer_width": 0.5505,
+        "chest_width": 0.3625,
+        "chest_depth": 0.2625,
+        "pelvis_width": 0.4,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.26875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.3,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.3,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.3,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.3,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.3,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.3,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "c4d29cdfc24ecf7c5ec5ad009d0b77edb2df6d6601e2d244ab7faa68c2e1e27f",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/E2-front-plain.png",
+        "side": "figures/E2-side-plain.png",
+        "back": "figures/E2-back-plain.png",
+        "top": "figures/E2-top-plain.png",
+        "oblique": "figures/E2-oblique-plain.png",
+        "play4": "figures/E2-play4-plain.png",
+        "play8": "figures/E2-play8-plain.png",
+        "model_plain": "models/E2-plain.bbmodel",
+        "model_textured": "models/E2-texture.bbmodel",
+        "geometry": "models/E2.json",
+        "texture": "textures/E2-texture.png"
+      }
+    },
+    {
+      "id": "E3",
+      "body_definition_id": "LRP-01-01-E3-proposal-r1",
+      "title": "肩も骨盤も広い例",
+      "group": "combined",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "肩幅と骨盤幅を両方広げる。中間や幅のある読み取りを確認。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 8.2,
+        "chest_width": 6.4,
+        "chest_depth": 3.6,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": 1.0,
+        "chest_width": 0.4,
+        "pelvis_width": 1.2
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 8.2,
+        "shoulder_outer_width": 10.6,
+        "shoulder_joint_plane_outer_width": 10.408,
+        "chest_width": 6.4,
+        "chest_depth": 3.6,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.5125,
+        "shoulder_outer_width": 0.6625,
+        "shoulder_joint_plane_outer_width": 0.6505,
+        "chest_width": 0.4,
+        "chest_depth": 0.225,
+        "pelvis_width": 0.425,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -4.1,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          4.1,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -4.1,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          4.1,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -4.1,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          4.1,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "e6801d5b66ed38ba135f43026d84a3cbd864de287ab5371e309135b231d9a55e",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/E3-front-plain.png",
+        "side": "figures/E3-side-plain.png",
+        "back": "figures/E3-back-plain.png",
+        "top": "figures/E3-top-plain.png",
+        "oblique": "figures/E3-oblique-plain.png",
+        "play4": "figures/E3-play4-plain.png",
+        "play8": "figures/E3-play8-plain.png",
+        "model_plain": "models/E3-plain.bbmodel",
+        "model_textured": "models/E3-texture.bbmodel",
+        "geometry": "models/E3.json",
+        "texture": "textures/E3-texture.png"
+      }
+    },
+    {
+      "id": "V1",
+      "body_definition_id": "LRP-01-01-V1-proposal-r1",
+      "title": "細身",
+      "group": "volume",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "骨格中心と身長はN0。外形の量感だけを減らす。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 5.6,
+        "chest_depth": 3.2,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.2,
+        "waist_depth": 2.8,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 1.8,
+        "upper_arm_depth": 2.0,
+        "forearm_width": 1.7,
+        "forearm_depth": 1.8,
+        "thigh_width": 2.1,
+        "thigh_depth": 2.6,
+        "calf_width": 1.8,
+        "calf_depth": 1.9,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "chest_width": -0.4,
+        "chest_depth": -0.4,
+        "waist_width": -0.4,
+        "waist_depth": -0.4,
+        "upper_arm_width": -0.6,
+        "upper_arm_depth": -0.5,
+        "forearm_width": -0.3,
+        "forearm_depth": -0.2,
+        "thigh_width": -0.4,
+        "thigh_depth": -0.5,
+        "calf_width": -0.2,
+        "calf_depth": -0.3
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.0,
+        "shoulder_joint_plane_outer_width": 8.856,
+        "chest_width": 5.6,
+        "chest_depth": 3.2,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.2,
+        "waist_depth": 2.8,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 1.8,
+        "thigh_width": 2.1
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.5625,
+        "shoulder_joint_plane_outer_width": 0.5535,
+        "chest_width": 0.35,
+        "chest_depth": 0.2,
+        "pelvis_width": 0.35,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2625,
+        "waist_depth": 0.175,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.1125,
+        "thigh_width": 0.13125
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "20abf3dbd6db098c71fcd000fdab3757786de24070430176221ff31a18eb3441",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/V1-front-plain.png",
+        "side": "figures/V1-side-plain.png",
+        "back": "figures/V1-back-plain.png",
+        "top": "figures/V1-top-plain.png",
+        "oblique": "figures/V1-oblique-plain.png",
+        "play4": "figures/V1-play4-plain.png",
+        "play8": "figures/V1-play8-plain.png",
+        "model_plain": "models/V1-plain.bbmodel",
+        "model_textured": "models/V1-texture.bbmodel",
+        "geometry": "models/V1.json",
+        "texture": "textures/V1-texture.png"
+      }
+    },
+    {
+      "id": "V2",
+      "body_definition_id": "LRP-01-01-V2-proposal-r1",
+      "title": "引き締まった量感",
+      "group": "volume",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "骨格中心と身長はN0。腕・胸・太腿の量感を形で増やす。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.5,
+        "chest_depth": 4.1,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.9,
+        "upper_arm_depth": 3.0,
+        "forearm_width": 2.2,
+        "forearm_depth": 2.3,
+        "thigh_width": 2.9,
+        "thigh_depth": 3.5,
+        "calf_width": 2.3,
+        "calf_depth": 2.5,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "chest_width": 0.5,
+        "chest_depth": 0.5,
+        "upper_arm_width": 0.5,
+        "upper_arm_depth": 0.5,
+        "forearm_width": 0.2,
+        "forearm_depth": 0.3,
+        "thigh_width": 0.4,
+        "thigh_depth": 0.4,
+        "calf_width": 0.3,
+        "calf_depth": 0.3
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 10.1,
+        "shoulder_joint_plane_outer_width": 9.868,
+        "chest_width": 6.5,
+        "chest_depth": 4.1,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.9,
+        "thigh_width": 2.9
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.63125,
+        "shoulder_joint_plane_outer_width": 0.61675,
+        "chest_width": 0.40625,
+        "chest_depth": 0.25625,
+        "pelvis_width": 0.35,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.18125,
+        "thigh_width": 0.18125
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "18a192965e2a61f0861c631c29e73e879e7a5212bc1af90806949258feecf6da",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/V2-front-plain.png",
+        "side": "figures/V2-side-plain.png",
+        "back": "figures/V2-back-plain.png",
+        "top": "figures/V2-top-plain.png",
+        "oblique": "figures/V2-oblique-plain.png",
+        "play4": "figures/V2-play4-plain.png",
+        "play8": "figures/V2-play8-plain.png",
+        "model_plain": "models/V2-plain.bbmodel",
+        "model_textured": "models/V2-texture.bbmodel",
+        "geometry": "models/V2.json",
+        "texture": "textures/V2-texture.png"
+      }
+    },
+    {
+      "id": "V3",
+      "body_definition_id": "LRP-01-01-V3-proposal-r1",
+      "title": "肉付きの量感",
+      "group": "volume",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "骨格中心と身長はN0。腹・骨盤表面・四肢の肉付きを増やす。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.5,
+        "chest_depth": 4.4,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 4.6,
+        "waist_width": 6.3,
+        "waist_depth": 4.6,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 3.0,
+        "upper_arm_depth": 3.1,
+        "forearm_width": 2.4,
+        "forearm_depth": 2.5,
+        "thigh_width": 3.4,
+        "thigh_depth": 3.8,
+        "calf_width": 2.4,
+        "calf_depth": 2.6,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "chest_width": 0.5,
+        "chest_depth": 0.8,
+        "pelvis_width": 1.2,
+        "pelvis_depth": 0.8,
+        "waist_width": 1.7,
+        "waist_depth": 1.4,
+        "upper_arm_width": 0.6,
+        "upper_arm_depth": 0.6,
+        "forearm_width": 0.4,
+        "forearm_depth": 0.5,
+        "thigh_width": 0.9,
+        "thigh_depth": 0.7,
+        "calf_width": 0.4,
+        "calf_depth": 0.4
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 10.2,
+        "shoulder_joint_plane_outer_width": 9.96,
+        "chest_width": 6.5,
+        "chest_depth": 4.4,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 4.6,
+        "waist_width": 6.3,
+        "waist_depth": 4.6,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 3.0,
+        "thigh_width": 3.4
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.6375,
+        "shoulder_joint_plane_outer_width": 0.6225,
+        "chest_width": 0.40625,
+        "chest_depth": 0.275,
+        "pelvis_width": 0.425,
+        "pelvis_depth": 0.2875,
+        "waist_width": 0.39375,
+        "waist_depth": 0.2875,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.1875,
+        "thigh_width": 0.2125
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "42fce96ade762fb2524e5edf4b7c2c83a1bb2e36e87d96f95022b355be115f57",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/V3-front-plain.png",
+        "side": "figures/V3-side-plain.png",
+        "back": "figures/V3-back-plain.png",
+        "top": "figures/V3-top-plain.png",
+        "oblique": "figures/V3-oblique-plain.png",
+        "play4": "figures/V3-play4-plain.png",
+        "play8": "figures/V3-play8-plain.png",
+        "model_plain": "models/V3-plain.bbmodel",
+        "model_textured": "models/V3-texture.bbmodel",
+        "geometry": "models/V3.json",
+        "texture": "textures/V3-texture.png"
+      }
+    },
+    {
+      "id": "X1",
+      "body_definition_id": "LRP-01-01-X1-proposal-r1",
+      "title": "E2骨格 × 筋肉量",
+      "group": "cross",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "E2の骨格にV2と同じ量感差分。女性的な輪郭と筋肉量を分離。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 6.6,
+        "chest_width": 6.3,
+        "chest_depth": 4.699999999999999,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.3,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.9,
+        "upper_arm_depth": 3.0,
+        "forearm_width": 2.2,
+        "forearm_depth": 2.3,
+        "thigh_width": 2.9,
+        "thigh_depth": 3.5,
+        "calf_width": 2.3,
+        "calf_depth": 2.5,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": -0.6,
+        "chest_width": 0.3,
+        "chest_depth": 1.1,
+        "pelvis_width": 0.8,
+        "waist_width": -0.3,
+        "upper_arm_width": 0.5,
+        "upper_arm_depth": 0.5,
+        "forearm_width": 0.2,
+        "forearm_depth": 0.3,
+        "thigh_width": 0.4,
+        "thigh_depth": 0.4,
+        "calf_width": 0.3,
+        "calf_depth": 0.3
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 6.6,
+        "shoulder_outer_width": 9.5,
+        "shoulder_joint_plane_outer_width": 9.268,
+        "chest_width": 6.3,
+        "chest_depth": 4.699999999999999,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.3,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.9,
+        "thigh_width": 2.9
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.4125,
+        "shoulder_outer_width": 0.59375,
+        "shoulder_joint_plane_outer_width": 0.57925,
+        "chest_width": 0.39375,
+        "chest_depth": 0.29375,
+        "pelvis_width": 0.4,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.26875,
+        "waist_depth": 0.2,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.18125,
+        "thigh_width": 0.18125
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.3,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.3,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.3,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.3,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.3,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.3,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "39acc9f5685e0585104fdf40d8e71876939bff94a651716f7b0add9830d7e235",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/X1-front-plain.png",
+        "side": "figures/X1-side-plain.png",
+        "back": "figures/X1-back-plain.png",
+        "top": "figures/X1-top-plain.png",
+        "oblique": "figures/X1-oblique-plain.png",
+        "play4": "figures/X1-play4-plain.png",
+        "play8": "figures/X1-play8-plain.png",
+        "model_plain": "models/X1-plain.bbmodel",
+        "model_textured": "models/X1-texture.bbmodel",
+        "geometry": "models/X1.json",
+        "texture": "textures/X1-texture.png"
+      }
+    },
+    {
+      "id": "X2",
+      "body_definition_id": "LRP-01-01-X2-proposal-r1",
+      "title": "E1骨格 × 肉付き",
+      "group": "cross",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "E1の骨格にV3と同じ量感差分。男性的な輪郭と肉付きを分離。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 8.2,
+        "chest_width": 6.9,
+        "chest_depth": 4.800000000000001,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 4.6,
+        "waist_width": 6.3,
+        "waist_depth": 4.6,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 3.0,
+        "upper_arm_depth": 3.1,
+        "forearm_width": 2.4,
+        "forearm_depth": 2.5,
+        "thigh_width": 3.4,
+        "thigh_depth": 3.8,
+        "calf_width": 2.4,
+        "calf_depth": 2.6,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": 1.0,
+        "chest_width": 0.9,
+        "chest_depth": 1.2,
+        "pelvis_width": 0.8,
+        "pelvis_depth": 0.8,
+        "waist_width": 1.7,
+        "waist_depth": 1.4,
+        "upper_arm_width": 0.6,
+        "upper_arm_depth": 0.6,
+        "forearm_width": 0.4,
+        "forearm_depth": 0.5,
+        "thigh_width": 0.9,
+        "thigh_depth": 0.7,
+        "calf_width": 0.4,
+        "calf_depth": 0.4
+      },
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 8.2,
+        "shoulder_outer_width": 11.2,
+        "shoulder_joint_plane_outer_width": 10.959999999999999,
+        "chest_width": 6.9,
+        "chest_depth": 4.800000000000001,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 4.6,
+        "waist_width": 6.3,
+        "waist_depth": 4.6,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 3.0,
+        "thigh_width": 3.4
+      },
+      "metrics_m": {
+        "height": 1.75,
+        "eye_height": 1.6125,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.5125,
+        "shoulder_outer_width": 0.7,
+        "shoulder_joint_plane_outer_width": 0.685,
+        "chest_width": 0.43125,
+        "chest_depth": 0.3,
+        "pelvis_width": 0.4,
+        "pelvis_depth": 0.2875,
+        "waist_width": 0.39375,
+        "waist_depth": 0.2875,
+        "hip_y": 0.8125,
+        "knee_y": 0.40625,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.2625,
+        "forearm_length": 0.25625,
+        "arm_to_fingertip": 0.625,
+        "standing_hand_tip_y": 0.65625,
+        "geometric_overhead_tip_y": 1.90625,
+        "seated_lower_leg_to_sole": 0.40625,
+        "thigh_center_length": 0.40625,
+        "upper_arm_width": 0.1875,
+        "thigh_width": 0.2125
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -4.1,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          4.1,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -4.1,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          4.1,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -4.1,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          4.1,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4642857142857143,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "eb03b892aaaab67bf1bcf788aaf6ad2f78d4212206571faa25d171234e9f7058",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/X2-front-plain.png",
+        "side": "figures/X2-side-plain.png",
+        "back": "figures/X2-back-plain.png",
+        "top": "figures/X2-top-plain.png",
+        "oblique": "figures/X2-oblique-plain.png",
+        "play4": "figures/X2-play4-plain.png",
+        "play8": "figures/X2-play8-plain.png",
+        "model_plain": "models/X2-plain.bbmodel",
+        "model_textured": "models/X2-texture.bbmodel",
+        "geometry": "models/X2.json",
+        "texture": "textures/X2-texture.png"
+      }
+    },
+    {
+      "id": "H1",
+      "body_definition_id": "LRP-01-01-H1-proposal-r1",
+      "title": "低い身長の成人例",
+      "group": "height",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "H26 u。頭・手・足の寸法を保ち、胴と四肢の長さを配分。",
+      "parameters_u": {
+        "height": 26.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 12.0,
+        "knee_y": 6.0,
+        "ankle_y": 1.5,
+        "shoulder_y": 18.5,
+        "elbow_y": 14.9,
+        "wrist_y": 11.3,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "height": -2.0,
+        "hip_y": -1.0,
+        "knee_y": -0.5,
+        "shoulder_y": -2.0,
+        "elbow_y": -1.4,
+        "wrist_y": -0.9
+      },
+      "metrics_u": {
+        "height": 26.0,
+        "eye_height": 23.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 12.0,
+        "knee_y": 6.0,
+        "ankle_y": 1.5,
+        "upper_arm_length": 3.5999999999999996,
+        "forearm_length": 3.5999999999999996,
+        "arm_to_fingertip": 8.899999999999999,
+        "standing_hand_tip_y": 9.600000000000001,
+        "geometric_overhead_tip_y": 27.4,
+        "seated_lower_leg_to_sole": 6.0,
+        "thigh_center_length": 6.0,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.625,
+        "eye_height": 1.4875,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.6,
+        "shoulder_joint_plane_outer_width": 0.588,
+        "chest_width": 0.375,
+        "chest_depth": 0.225,
+        "pelvis_width": 0.35,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.75,
+        "knee_y": 0.375,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.225,
+        "forearm_length": 0.225,
+        "arm_to_fingertip": 0.55625,
+        "standing_hand_tip_y": 0.6,
+        "geometric_overhead_tip_y": 1.7125,
+        "seated_lower_leg_to_sole": 0.375,
+        "thigh_center_length": 0.375,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          23.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          12.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          12.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.0,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.0,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          18.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          18.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          14.9,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          14.9,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          11.3,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          11.3,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.46153846153846156,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "c5c8bb771b778eae6f3f159e945519bf5f18f795b3fd39257e3bd10af3abad3e",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/H1-front-plain.png",
+        "side": "figures/H1-side-plain.png",
+        "back": "figures/H1-back-plain.png",
+        "top": "figures/H1-top-plain.png",
+        "oblique": "figures/H1-oblique-plain.png",
+        "play4": "figures/H1-play4-plain.png",
+        "play8": "figures/H1-play8-plain.png",
+        "model_plain": "models/H1-plain.bbmodel",
+        "model_textured": "models/H1-texture.bbmodel",
+        "geometry": "models/H1.json",
+        "texture": "textures/H1-texture.png"
+      }
+    },
+    {
+      "id": "H2",
+      "body_definition_id": "LRP-01-01-H2-proposal-r1",
+      "title": "高い身長の成人例",
+      "group": "height",
+      "status": "比較提案・未採用・Blockbench未確認",
+      "person_id": null,
+      "version": "proposal-r1",
+      "note": "H30 u。頭・手・足の寸法を保ち、胴と四肢の長さを配分。",
+      "parameters_u": {
+        "height": 30.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 14.0,
+        "knee_y": 7.0,
+        "ankle_y": 1.5,
+        "shoulder_y": 22.5,
+        "elbow_y": 17.7,
+        "wrist_y": 13.1,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "height": 2.0,
+        "hip_y": 1.0,
+        "knee_y": 0.5,
+        "shoulder_y": 2.0,
+        "elbow_y": 1.4,
+        "wrist_y": 0.9
+      },
+      "metrics_u": {
+        "height": 30.0,
+        "eye_height": 27.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 14.0,
+        "knee_y": 7.0,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.800000000000001,
+        "forearm_length": 4.6,
+        "arm_to_fingertip": 11.1,
+        "standing_hand_tip_y": 11.4,
+        "geometric_overhead_tip_y": 33.6,
+        "seated_lower_leg_to_sole": 7.0,
+        "thigh_center_length": 7.0,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "metrics_m": {
+        "height": 1.875,
+        "eye_height": 1.7375,
+        "sole_y": 0.0,
+        "head_width": 0.375,
+        "head_depth": 0.34375,
+        "shoulder_center_span": 0.45,
+        "shoulder_outer_width": 0.6,
+        "shoulder_joint_plane_outer_width": 0.588,
+        "chest_width": 0.375,
+        "chest_depth": 0.225,
+        "pelvis_width": 0.35,
+        "pelvis_depth": 0.2375,
+        "waist_width": 0.2875,
+        "waist_depth": 0.2,
+        "hip_y": 0.875,
+        "knee_y": 0.4375,
+        "ankle_y": 0.09375,
+        "upper_arm_length": 0.3,
+        "forearm_length": 0.2875,
+        "arm_to_fingertip": 0.69375,
+        "standing_hand_tip_y": 0.7125,
+        "geometric_overhead_tip_y": 2.1,
+        "seated_lower_leg_to_sole": 0.4375,
+        "thigh_center_length": 0.4375,
+        "upper_arm_width": 0.15,
+        "thigh_width": 0.15625
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          27.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          14.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          14.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          7.0,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          7.0,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          22.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          22.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          17.7,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          17.7,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          13.1,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          13.1,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "leg_to_height_ratio": 0.4666666666666667,
+      "sources": {
+        "parameters": "new numerical proposal",
+        "adopted_person_reference": null
+      },
+      "limitations": [
+        "目線・関節位置は寸法比較の目印。共通可動域は未決。",
+        "筋肉・脂肪の量は外形の比較ラベル。生理計測や体脂肪率ではない。"
+      ],
+      "geometry_sha256": "ad1e9d87170dc0d4d5158f1353aa1f3c8947c68b73ca77b1526071d1ef258f38",
+      "part_count": 15,
+      "face_count": 130,
+      "files": {
+        "front": "figures/H2-front-plain.png",
+        "side": "figures/H2-side-plain.png",
+        "back": "figures/H2-back-plain.png",
+        "top": "figures/H2-top-plain.png",
+        "oblique": "figures/H2-oblique-plain.png",
+        "play4": "figures/H2-play4-plain.png",
+        "play8": "figures/H2-play8-plain.png",
+        "model_plain": "models/H2-plain.bbmodel",
+        "model_textured": "models/H2-texture.bbmodel",
+        "geometry": "models/H2.json",
+        "texture": "textures/H2-texture.png"
+      }
+    }
+  ]
+}

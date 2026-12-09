@@ -1,0 +1,282 @@
+{
+  "unit": "u / 16 = m",
+  "status": "proposed dimension comparison only",
+  "chair_fixture": {
+    "top_y": 6.0,
+    "width": 8.0,
+    "depth": 8.0,
+    "back_front_z": 4.0,
+    "back_top_y": 15.0,
+    "hip_z": 1.5
+  },
+  "handle_fixture": {
+    "center": [
+      3.6,
+      20.0,
+      -10.5
+    ],
+    "width": 2.0,
+    "height": 1.0,
+    "depth": 1.0
+  },
+  "cameras": {
+    "side": {
+      "projection": "orthographic",
+      "eye": [
+        100,
+        14,
+        -3
+      ],
+      "target": [
+        0,
+        14,
+        -3
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "vertical_span_u": 34,
+      "resolution": [
+        960,
+        800
+      ]
+    },
+    "front": {
+      "projection": "orthographic",
+      "eye": [
+        0,
+        14,
+        -100
+      ],
+      "target": [
+        0,
+        14,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "vertical_span_u": 34,
+      "resolution": [
+        700,
+        800
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "id": "N0",
+      "seat": {
+        "hip_axis_y_u": 7.55,
+        "knee_axis_y_u": 7.55,
+        "knee_z_u": -5.0,
+        "sole_y_u": 1.05,
+        "proximal_thigh_contact_y_u": 6.0,
+        "seat_top_y_u": 6.0,
+        "seat_contact_error_u": 0.0,
+        "seat_width_clearance_u": 2.4000000000000004,
+        "torso_back_clearance_u": 0.6000000000000001,
+        "pose_angles_deg": {
+          "hip": 90,
+          "knee": 90,
+          "arm_forward": 30
+        },
+        "contact_meaning": "近位太腿下面を支持の目印とした仮座位。臀部変形・快適性・座る動作の成立は未確認。",
+        "numeric_model_geometry_sha256": "c6e30781d09f5bc1220434b7312f80e4ec91565ccf945eb5bf215adec0b0bdee",
+        "sole_y_m": 0.065625,
+        "seat_width_clearance_m": 0.15000000000000002,
+        "torso_back_clearance_m": 0.037500000000000006
+      },
+      "handle": {
+        "shoulder_u": [
+          3.6,
+          20.5,
+          0.0
+        ],
+        "target_u": [
+          3.6,
+          20.0,
+          -10.5
+        ],
+        "fingertip_bound_u": [
+          3.6,
+          20.024348505845506,
+          -9.988681377244376
+        ],
+        "target_distance_u": 10.51189802081432,
+        "straight_arm_bound_u": 10.0,
+        "shortfall_u": 0.5118980208143196,
+        "margin_inside_bound_u": 0,
+        "illustration_rotation_deg": 87.27368900609373,
+        "result": "中心目標が手先端面中心の直線到達長より外側（接触/把持未判定）",
+        "limitation": "肩から手先端面中心までの直線長と取っ手中心の距離を比較。手の角が先に表面へ触れる場合を含め、手掌全表面の接触/到達、可動域、把持、衝突は未判定。",
+        "target_distance_m": 0.656993626300895,
+        "straight_arm_bound_m": 0.625,
+        "shortfall_m": 0.03199362630089497,
+        "margin_inside_bound_m": 0.0
+      }
+    },
+    {
+      "id": "E3",
+      "seat": {
+        "hip_axis_y_u": 7.55,
+        "knee_axis_y_u": 7.55,
+        "knee_z_u": -5.0,
+        "sole_y_u": 1.05,
+        "proximal_thigh_contact_y_u": 6.0,
+        "seat_top_y_u": 6.0,
+        "seat_contact_error_u": 0.0,
+        "seat_width_clearance_u": 1.2000000000000002,
+        "torso_back_clearance_u": 0.6000000000000001,
+        "pose_angles_deg": {
+          "hip": 90,
+          "knee": 90,
+          "arm_forward": 30
+        },
+        "contact_meaning": "近位太腿下面を支持の目印とした仮座位。臀部変形・快適性・座る動作の成立は未確認。",
+        "numeric_model_geometry_sha256": "e6801d5b66ed38ba135f43026d84a3cbd864de287ab5371e309135b231d9a55e",
+        "sole_y_m": 0.065625,
+        "seat_width_clearance_m": 0.07500000000000001,
+        "torso_back_clearance_m": 0.037500000000000006
+      }
+    },
+    {
+      "id": "V3",
+      "seat": {
+        "hip_axis_y_u": 7.9,
+        "knee_axis_y_u": 7.9,
+        "knee_z_u": -5.0,
+        "sole_y_u": 1.4,
+        "proximal_thigh_contact_y_u": 6.0,
+        "seat_top_y_u": 6.0,
+        "seat_contact_error_u": 0.0,
+        "seat_width_clearance_u": 1.2000000000000002,
+        "torso_back_clearance_u": 0.20000000000000018,
+        "pose_angles_deg": {
+          "hip": 90,
+          "knee": 90,
+          "arm_forward": 30
+        },
+        "contact_meaning": "近位太腿下面を支持の目印とした仮座位。臀部変形・快適性・座る動作の成立は未確認。",
+        "numeric_model_geometry_sha256": "42fce96ade762fb2524e5edf4b7c2c83a1bb2e36e87d96f95022b355be115f57",
+        "sole_y_m": 0.0875,
+        "seat_width_clearance_m": 0.07500000000000001,
+        "torso_back_clearance_m": 0.012500000000000011
+      }
+    },
+    {
+      "id": "H1",
+      "seat": {
+        "hip_axis_y_u": 7.55,
+        "knee_axis_y_u": 7.55,
+        "knee_z_u": -4.5,
+        "sole_y_u": 1.55,
+        "proximal_thigh_contact_y_u": 6.0,
+        "seat_top_y_u": 6.0,
+        "seat_contact_error_u": 0.0,
+        "seat_width_clearance_u": 2.4000000000000004,
+        "torso_back_clearance_u": 0.6000000000000001,
+        "pose_angles_deg": {
+          "hip": 90,
+          "knee": 90,
+          "arm_forward": 30
+        },
+        "contact_meaning": "近位太腿下面を支持の目印とした仮座位。臀部変形・快適性・座る動作の成立は未確認。",
+        "numeric_model_geometry_sha256": "c5c8bb771b778eae6f3f159e945519bf5f18f795b3fd39257e3bd10af3abad3e",
+        "sole_y_m": 0.096875,
+        "seat_width_clearance_m": 0.15000000000000002,
+        "torso_back_clearance_m": 0.037500000000000006
+      },
+      "handle": {
+        "shoulder_u": [
+          3.6,
+          18.5,
+          0.0
+        ],
+        "target_u": [
+          3.6,
+          20.0,
+          -10.5
+        ],
+        "fingertip_bound_u": [
+          3.6,
+          19.758650070512054,
+          -8.81055049358438
+        ],
+        "target_distance_u": 10.606601717798213,
+        "straight_arm_bound_u": 8.899999999999999,
+        "shortfall_u": 1.7066017177982147,
+        "margin_inside_bound_u": 0,
+        "illustration_rotation_deg": 98.13010235415598,
+        "result": "中心目標が手先端面中心の直線到達長より外側（接触/把持未判定）",
+        "limitation": "肩から手先端面中心までの直線長と取っ手中心の距離を比較。手の角が先に表面へ触れる場合を含め、手掌全表面の接触/到達、可動域、把持、衝突は未判定。",
+        "target_distance_m": 0.6629126073623883,
+        "straight_arm_bound_m": 0.5562499999999999,
+        "shortfall_m": 0.10666260736238842,
+        "margin_inside_bound_m": 0.0
+      }
+    },
+    {
+      "id": "H2",
+      "seat": {
+        "hip_axis_y_u": 7.55,
+        "knee_axis_y_u": 7.55,
+        "knee_z_u": -5.5,
+        "sole_y_u": 0.55,
+        "proximal_thigh_contact_y_u": 6.0,
+        "seat_top_y_u": 6.0,
+        "seat_contact_error_u": 0.0,
+        "seat_width_clearance_u": 2.4000000000000004,
+        "torso_back_clearance_u": 0.6000000000000001,
+        "pose_angles_deg": {
+          "hip": 90,
+          "knee": 90,
+          "arm_forward": 30
+        },
+        "contact_meaning": "近位太腿下面を支持の目印とした仮座位。臀部変形・快適性・座る動作の成立は未確認。",
+        "numeric_model_geometry_sha256": "ad1e9d87170dc0d4d5158f1353aa1f3c8947c68b73ca77b1526071d1ef258f38",
+        "sole_y_m": 0.034375,
+        "seat_width_clearance_m": 0.15000000000000002,
+        "torso_back_clearance_m": 0.037500000000000006
+      },
+      "handle": {
+        "shoulder_u": [
+          3.6,
+          22.5,
+          0.0
+        ],
+        "target_u": [
+          3.6,
+          20.0,
+          -10.5
+        ],
+        "fingertip_bound_u": [
+          3.6,
+          19.92901214690296,
+          -10.798148983007572
+        ],
+        "target_distance_u": 10.793516572461451,
+        "straight_arm_bound_u": 11.1,
+        "shortfall_u": 0,
+        "margin_inside_bound_u": 0.3064834275385486,
+        "illustration_rotation_deg": 76.6075022462489,
+        "result": "中心目標が手先端面中心の直線到達長の内側（接触/把持未判定）",
+        "limitation": "肩から手先端面中心までの直線長と取っ手中心の距離を比較。手の角が先に表面へ触れる場合を含め、手掌全表面の接触/到達、可動域、把持、衝突は未判定。",
+        "target_distance_m": 0.6745947857788407,
+        "straight_arm_bound_m": 0.69375,
+        "shortfall_m": 0.0,
+        "margin_inside_bound_m": 0.01915521422115929
+      }
+    }
+  ],
+  "all_mesh_transforms": "rigid rotation + translation only; no scaling; same source vertices",
+  "cautions": [
+    "座位は支持点と足裏の差を見る仮姿勢。実際の座りやすさは未判定。",
+    "手の図は幾何学上限だけ。内側でも把持・可動域・衝突は別の採用が必要。",
+    "椅子と取っ手は比較治具でありゲーム共通寸法ではない。"
+  ]
+}

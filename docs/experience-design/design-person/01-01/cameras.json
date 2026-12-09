@@ -1,0 +1,213 @@
+{
+  "cameras": {
+    "front": {
+      "projection": "orthographic",
+      "eye": [
+        0,
+        15,
+        -100
+      ],
+      "target": [
+        0,
+        15,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "vertical_span_u": 34,
+      "resolution": [
+        700,
+        800
+      ]
+    },
+    "side": {
+      "projection": "orthographic",
+      "eye": [
+        100,
+        15,
+        0
+      ],
+      "target": [
+        0,
+        15,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "vertical_span_u": 34,
+      "resolution": [
+        700,
+        800
+      ]
+    },
+    "back": {
+      "projection": "orthographic",
+      "eye": [
+        0,
+        15,
+        100
+      ],
+      "target": [
+        0,
+        15,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "vertical_span_u": 34,
+      "resolution": [
+        700,
+        800
+      ]
+    },
+    "top": {
+      "projection": "orthographic",
+      "eye": [
+        0,
+        100,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "vertical_span_u": 34,
+      "resolution": [
+        700,
+        800
+      ]
+    },
+    "oblique": {
+      "projection": "orthographic",
+      "eye": [
+        42,
+        31,
+        -72
+      ],
+      "target": [
+        0,
+        14,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "vertical_span_u": 34,
+      "resolution": [
+        700,
+        800
+      ]
+    },
+    "play4": {
+      "projection": "perspective",
+      "eye": [
+        0,
+        26.4,
+        -64
+      ],
+      "target": [
+        0,
+        26.4,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "vertical_fov_deg": 55,
+      "resolution": [
+        1280,
+        720
+      ],
+      "distance_m": 4.0
+    },
+    "play8": {
+      "projection": "perspective",
+      "eye": [
+        0,
+        26.4,
+        -128
+      ],
+      "target": [
+        0,
+        26.4,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "vertical_fov_deg": 55,
+      "resolution": [
+        1280,
+        720
+      ],
+      "distance_m": 8.0
+    }
+  },
+  "light_direction": [
+    -0.4,
+    0.82,
+    -0.42
+  ],
+  "background_rgb": [
+    240,
+    242,
+    237
+  ],
+  "material_palette": {
+    "base": [
+      114,
+      155,
+      145
+    ],
+    "shadow": [
+      91,
+      135,
+      128
+    ],
+    "highlight": [
+      140,
+      174,
+      162
+    ]
+  },
+  "reference_cube_play_views": {
+    "from_u": [
+      -30,
+      0,
+      -8
+    ],
+    "to_u": [
+      -14,
+      16,
+      8
+    ],
+    "size_m": [
+      1,
+      1,
+      1
+    ]
+  },
+  "pose": "parallel stance; arms down; no assigned joint range",
+  "view_note": "4m/8m perspective images retain full 1280x720 viewport. Orthographic views share 34u vertical span including top."
+}

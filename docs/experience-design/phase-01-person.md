@@ -24,6 +24,6 @@
 
 ## 01-01の入口
 
-[01-01 素体と体格差：設計案・出典・比較原本](design-person/01-01/README.md)。成人比較の設計案を引き継いだ段階。新モデル・比較図・PDFは移行元の保存点では未保存。
+[01-01 素体と体格差：設計案・出典・比較原本](design-person/01-01/README.md)。成人15案の数値・編集原本・テクスチャと検査ツールを旧保存点 `5e27f26` から回収保存。比較画像・30頁PDF・組版元は回収できており、次に保存・全頁再検版する。採用未判定、Blockbench・実機未確認。
 
 [既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用、モデル制作はこの更新では決めない。
