@@ -72,6 +72,13 @@ jobs:
           if test -f "$RUNNER_TEMP/render-host.log"; then cp "$RUNNER_TEMP/render-host.log" evidence/; fi
           if test -f build/test-results/test/TEST-dev.liferp.DistributionTest.xml; then cp build/test-results/test/TEST-dev.liferp.DistributionTest.xml evidence/; fi
           if test -f evidence/result.json; then cat evidence/result.json; fi
+          for log in evidence/{title,first,reentry,server-1,server-2}.log; do
+            if test -f "$log"; then
+              echo "== $log =="
+              grep -E 'LifeRP loaded:|joined the game|left the game|players online:|Saved the game|LIFERP_SAVED_SCORE_' "$log" | tail -20 || true
+              if test "${{ job.status }}" = 'failure'; then tail -30 "$log"; fi
+            fi
+          done
       - name: Upload logs, game screenshots and recording
         id: proof
         if: always()
@@ -80,6 +87,34 @@ jobs:
           name: foundation-evidence
           path: evidence/
           if-no-files-found: warn
+          retention-days: 90
+      - name: Link the title screen
+        if: always() && hashFiles('evidence/title.png') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          path: evidence/title.png
+          archive: false
+          retention-days: 90
+      - name: Link the first entry
+        if: always() && hashFiles('evidence/first.png') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          path: evidence/first.png
+          archive: false
+          retention-days: 90
+      - name: Link the reentry
+        if: always() && hashFiles('evidence/reentry.png') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          path: evidence/reentry.png
+          archive: false
+          retention-days: 90
+      - name: Link the gameplay clip
+        if: always() && hashFiles('evidence/first.mp4') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          path: evidence/first.mp4
+          archive: false
           retention-days: 90
       - name: Link outputs
         if: always()

@@ -1,11 +1,14 @@
 """Exercise the packaged mod in a temporary client and an installed dedicated server."""
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
 import sys
 import tempfile
+import traceback
+from uuid import uuid4
 
 from dedicated import digest, prepare
 
@@ -16,13 +19,39 @@ EVIDENCE = PROJECT / "evidence"
 LOAD_MESSAGE = "LifeRP loaded: liferp 0.1.0"
 
 
-def play(phase, game, server_log=None):
+def play(phase, game, server=None, player_tag=None):
     args = [sys.executable, str(PROJECT / "ci/client.py"), phase,
             "--runtime", str(RUNTIME), "--instance", str(game),
             "--evidence", str(EVIDENCE), "--jar", str(JAR)]
-    if server_log is not None:
-        args.extend(["--server-log", str(server_log), "--address", "127.0.0.1:25565"])
-    subprocess.run(args, check=True)
+    if server is None:
+        subprocess.run(args, check=True)
+        return
+
+    log = EVIDENCE / f"server-{server.generation}.log"
+    args.extend(["--server-log", str(log), "--address", f"127.0.0.1:{server.port}"])
+    start = server.mark()
+    with subprocess.Popen(args) as client:
+        # Observe the player while connected. client.py drives the GUI and exits on its own.
+        for _ in range(60):
+            try:
+                server.wait(r"LifeRPTrial joined the game", after=start, timeout=5)
+                break
+            except TimeoutError:
+                if client.poll() is not None:
+                    raise RuntimeError(f"Client exited before joining (see {phase}.log)")
+        else:
+            raise TimeoutError(f"No join for {phase} in {log.name}")
+
+        query = server.mark()
+        if phase == "first":
+            server.command(f"tag LifeRPTrial add {player_tag}")
+        signal = f"LIFERP_PLAYER_{phase.upper()}_{player_tag}"
+        server.command(f"execute if entity @a[name=LifeRPTrial,tag={player_tag}] run say {signal}")
+        observed = server.wait(r"\[Server\]\s+" + signal + r"\s*$", after=query, timeout=15)
+        if client.wait() != 0:
+            raise RuntimeError(f"Client failed after joining (see {phase}.log)")
+    server.wait(r"LifeRPTrial left the game", after=start)
+    return observed
 
 
 def verify(root, result):
@@ -35,31 +64,46 @@ def verify(root, result):
     if result["client_jar_sha256"] != result["sha256"]:
         raise ValueError("Client copy differs from the build output")
 
-    result["stage"] = "client title"
-    play("title", game)
-    result["title"] = "pass"
-    if os.environ.get("LIFERP_ACCEPT_EULA", "false").lower() != "true":
-        result["stage"] = "server skipped (EULA acceptance not supplied)"
-        return
+    errors = result["failed_checks"] = {}
 
-    result["stage"] = "server installation"
-    server = prepare(root, JAR, EVIDENCE, eula_accepted=True)
-    for number, phase in enumerate(("first", "reentry"), 1):
-        result["stage"] = f"server {number} start"
-        with server.running():
-            server.wait(LOAD_MESSAGE.replace(".", r"\."), timeout=5)
-            if number == 2:
-                result["stage"] = "read saved score after restart"
-                result["persisted_score"] = server.verify_marker()
-            result["stage"] = f"{phase} connection and rendering"
-            play(phase, game, EVIDENCE / f"server-{number}.log")
-            server.wait(r"LifeRPTrial joined the game")
-            server.wait(r"LifeRPTrial left the game")
-            result[phase] = "pass"
-            if number == 1:
-                result["stage"] = "save and stop first server"
-                server.write_marker()
-    result["stage"] = "complete"
+    def check(name, operation):
+        result["stage"] = name
+        try:
+            value = operation()
+        except Exception as error:
+            errors[name] = f"{type(error).__name__}: {error}"
+            result[name] = "failed"
+            traceback.print_exc()
+            return None
+        result[name] = "pass"
+        return value
+
+    check("title", lambda: play("title", game))
+    if os.environ.get("LIFERP_ACCEPT_EULA", "false").lower() == "true":
+        result["stage"] = "server installation"
+        server = prepare(root, JAR, EVIDENCE, eula_accepted=True)
+        player_tag = "liferp_ci_" + uuid4().hex
+        result["player_tag"] = player_tag
+
+        def run_server(phase):
+            with server.running():
+                server.wait(re.escape(LOAD_MESSAGE), timeout=5)
+                if phase == "reentry":
+                    result["persisted_score"] = check("world_reload", server.verify_marker)
+                result[f"player_tag_{phase}"] = check(phase, lambda: play(phase, game, server, player_tag))
+                if phase == "first":
+                    check("world_save", server.write_marker)
+
+        # Save and restart even if the graphical client fails; retain each independent result.
+        check("server_first_start_stop", lambda: run_server("first"))
+        check("server_second_start_stop", lambda: run_server("reentry"))
+        result["stage"] = "complete"
+    else:
+        result["stage"] = result["server"] = "server skipped (EULA acceptance not supplied)"
+
+    if errors:
+        result["stage"] = "incomplete"
+        raise RuntimeError("Failed checks: " + ", ".join(errors))
 
 
 def main():

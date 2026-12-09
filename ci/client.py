@@ -119,34 +119,56 @@ def world_capture():
     check_image(source)
     shutil.copyfile(source, picture)
     if session == "first":
-        video = output / "first.mp4"
-        recorder = sp.Popen(["ffmpeg", "-y", "-nostdin", "-loglevel", "error", "-f", "x11grab",
-                             "-framerate", "12", "-video_size", "854x480", "-i", os.environ["DISPLAY"],
-                             "-t", "6", "-an", "-c:v", "libx264", "-preset", "ultrafast",
-                             "-pix_fmt", "yuv420p", "-threads", "2", "-movflags", "+faststart", video])
-        try:
-            time.sleep(0.7)
-            for _ in range(7):
-                run(["xdotool", "mousemove_relative", "--", "11", "2"])
-                time.sleep(0.12)
-            run(["xdotool", "keydown", "w"])
+        walk_and_record()
+
+
+def walk_and_record():
+    with tempfile.TemporaryDirectory() as directory:
+        video = Path(directory) / "first.mp4"
+        diagnostics = Path(directory) / "encoder.log"
+        with diagnostics.open("w") as encoder_log:
             try:
-                time.sleep(1.5)
+                recorder = sp.Popen(["ffmpeg", "-y", "-nostdin", "-loglevel", "error",
+                                     "-f", "x11grab", "-framerate", "12", "-video_size", "854x480",
+                                     "-i", os.environ["DISPLAY"], "-t", "6", "-an", "-c:v", "libx264",
+                                     "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-threads", "2",
+                                     "-movflags", "+faststart", video], stderr=encoder_log)
+            except OSError as error:
+                recorder = None
+                (output / "recording.txt").write_text(f"Could not start the encoder: {error}\n")
+            try:
+                time.sleep(0.7)
+                for _ in range(7):
+                    run(["xdotool", "mousemove_relative", "--", "11", "2"])
+                    time.sleep(0.12)
+                run(["xdotool", "keydown", "w"])
+                try:
+                    time.sleep(1.5)
+                finally:
+                    run(["xdotool", "keyup", "w"])
+
+                if recorder is not None:
+                    try:
+                        status = recorder.wait(timeout=20)
+                        if status != 0:
+                            raise RuntimeError(f"ffmpeg exited with status {status}")
+                        frames = run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", video, "-vf",
+                                      "fps=2,scale=64:36", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                      "-threads", "1", "-"])
+                        stride = 64 * 36 * 3
+                        if len(frames) < 6 * stride or not any(
+                                sum(abs(a - b) > 12 for a, b in zip(frames[:stride], frames[i:i + stride]))
+                                > stride // 40 for i in range(stride, len(frames), stride)):
+                            raise RuntimeError("No visible scene movement in recording")
+                        shutil.copyfile(video, output / "first.mp4")
+                    except (OSError, sp.SubprocessError, RuntimeError) as error:
+                        (output / "first.mp4").unlink(missing_ok=True)
+                        detail = diagnostics.read_text(errors="replace")[-2000:].strip()
+                        (output / "recording.txt").write_text(f"Could not retain the recording: {error}\n{detail}\n")
             finally:
-                run(["xdotool", "keyup", "w"])
-            if recorder.wait(timeout=20) != 0:
-                raise RuntimeError("ffmpeg could not record the game")
-        finally:
-            if recorder.poll() is None:
-                recorder.kill()
-                recorder.wait()
-        frames = run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", video, "-vf",
-                      "fps=2,scale=64:36", "-f", "rawvideo", "-pix_fmt", "rgb24", "-threads", "1", "-"])
-        stride = 64 * 36 * 3
-        if len(frames) < 6 * stride or not any(
-                sum(abs(a - b) > 12 for a, b in zip(frames[:stride], frames[i:i + stride])) > stride // 40
-                for i in range(stride, len(frames), stride)):
-            raise RuntimeError("No visible scene movement in recording")
+                if recorder is not None and recorder.poll() is None:
+                    recorder.kill()
+                    recorder.wait()
 
 
 jar = args.jar.resolve(strict=True)

@@ -25,4 +25,4 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 Minecraft Java 26.1.2、NeoForge 26.1.2.130、JDK 25、Gradle Wrapper 9.2.1 を使う。新規チェックアウトで `./gradlew --no-daemon clean test build`（Windows は `.\gradlew.bat --no-daemon clean test build`）を実行すると、`build/libs/liferp-0.1.0.jar` を生成する。
 
-[検証と Windows 導入の手順](docs/development/foundation.md) ／ [配布 JAR と実画面を検査する GitHub Actions](.github/workflows/foundation.yml)
+[検証と Windows 導入の手順](docs/development/foundation.md) ／ [配布 JAR と実画面を検査する GitHub Actions](.github/workflows/foundation.yml) ／ [土台の検証結果・JAR・撮影記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/pull/1)

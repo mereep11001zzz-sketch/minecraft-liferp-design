@@ -35,7 +35,7 @@ sha256sum build/libs/liferp-0.1.0.jar
 
 ## クラウドで再現する
 
-PR の **Checks → LifeRP foundation** から該当コミットの実行を開く。通常の PR はビルドとタイトル表示まで検査する。このリポジトリ内の PR でサーバー運用者が EULA に同意して本文に `[x] Disposable server EULA accepted` と記載した場合、使い捨て専用サーバーへの接続まで検査する。手動実行は **Actions → LifeRP foundation → Run workflow** で対象ブランチを選び、同意した実行に限り `eula` を有効にする。手動起動にはワークフローの default branch への登録とリポジトリへの書き込み権限が必要。PR 作成と GitHub-hosted runner の利用には対象リポジトリで GitHub Actions が有効であることが必要。[ワークフロー](../../.github/workflows/foundation.yml) ／ [Minecraft EULA](https://www.minecraft.net/eula)
+PR の **Checks → LifeRP foundation** から該当コミットの実行を開く。通常の PR はビルドとタイトル表示まで検査する。このリポジトリ内の PR でサーバー運用者が EULA に同意して本文に `[x] Disposable server EULA accepted` と記載した場合、使い捨て専用サーバーへの接続まで検査する。手動実行は **Actions → LifeRP foundation → Run workflow** で対象ブランチを選び、同意した実行に限り `eula` を有効にする。PR 本文に後から同意を記入する場合は、その後の新しいコミットまたは PR の再オープンで検査を起動する。手動起動にはワークフローの default branch への登録とリポジトリへの書き込み権限が必要。PR 作成と GitHub-hosted runner の利用には対象リポジトリで GitHub Actions が有効であることが必要。[ワークフロー](../../.github/workflows/foundation.yml) ／ [Minecraft EULA](https://www.minecraft.net/eula)
 
 Linux で同じ検査を行うには、ワークフローと同じ JDK 25、Python 3.11 以降、Xvfb・Mesa のソフトウェア OpenGL、Openbox、wmctrl、xdotool、Tesseract の英語データ、FFmpeg を用意する。CI のセットアップでクライアントのランタイムを用意し、同じ仮想ディスプレイを開いて実行する。ゲームとローダーは実行環境で公式配布元から取得する。検証用クライアントは ModDevGradle の標準開発プロフィールを使用し、LifeRP のソースを持たない独立プロジェクトで用意する。Java を別プロセスで起動して、一時ディレクトリの `mods/` から配布 JAR を読む。専用サーバーは NeoForge の公式インストーラーで構築する。スクリプトはリポジトリ直下から起動し、各検査には新しい作業先と `evidence/` を使う。
 
@@ -52,15 +52,17 @@ LIBGL_ALWAYS_SOFTWARE=1 ALSOFT_DRIVERS=null \
 
 ### 証拠と合格条件
 
-実行ページの **Artifacts** にある `liferp-0.1.0` が配布物、`foundation-evidence` がログ・画像などの検証記録。GitHub の artifact ダウンロードにはサインインが必要な場合がある。PR から対象 SHA の実行を開き、次を照合する。
+実行ページの **Artifacts** にある `liferp-0.1.0` が配布物、`foundation-evidence` がログ・画像などの検証記録。保存期間は最長 90 日。成功した撮影の `title.png`、`first.png`、`reentry.png` と `first.mp4` は同じ実行の Artifacts から個別に開ける。GitHub の artifact ダウンロードにはサインインが必要な場合がある。PR から対象 SHA の実行を開き、次を照合する。
 
 | 工程 | 合格条件 |
 | --- | --- |
 | ビルド | 新規チェックアウトのテストが通り、JAR 名・バージョン・SHA-256 が記録される |
 | クライアント | 配布 JAR を置いた隔離インスタンスの起動ログに `LifeRP loaded: liferp 0.1.0`。タイトルの実画面が読める |
 | 初回接続 | 同一ハッシュの JAR を置いた専用サーバーでも同じ読込ログが出る。入場ログ、ワールドの実画面、ゲーム内入力の応答がそろう |
-| 保存・再入場 | テスト用の値を保存し、専用サーバーを正常終了して同じディレクトリで起動。再入場ログ・実画面・保存値の一致を確認する |
+| 保存・再入場 | テスト用の値を保存し、専用サーバーを正常終了して同じディレクトリで起動。再入場ログと実画面を取得し、ワールドの保存スコアと初回参加中に付与したプレイヤータグの両方を照合する |
 | 中断 | 最後に通った工程と最初に失敗した工程のログを記録。スクリーンショット・録画は取得できた実画面の範囲を明記する |
+
+初回のクリーン実行では 2 件の配布テスト、タイトル、初回接続、保存・再起動後のスコア照合と再入場が通った。比較する配布 JAR の SHA-256 は `8906e45b5abf311a377c3b6514cffa66407cc65ff0d5ffb554c68a4661751fd0`。[初回実行のログと成果物](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/actions/runs/48425870556)
 
 GitHub に残すのは配布 MOD、検証結果、実画面と関連ログ。Minecraft 本体・ライブラリ・使い捨てワールド・アカウント情報は配布対象外。GitHub-hosted runner の標準枠を使い、外部公開サーバーや個人の Minecraft アカウントを利用しない。
 
