@@ -1,20 +1,93 @@
 name: LifeRP foundation
+
 on:
-  push:
-    branches: [codex/minimal-mod-foundation]
+  pull_request:
   workflow_dispatch:
+    inputs:
+      eula:
+        description: 'I accept the Minecraft EULA for this disposable server (https://www.minecraft.net/eula)'
+        type: boolean
+        default: false
+
 permissions:
   contents: read
+
 jobs:
-  display:
+  verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 45
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      ALSOFT_DRIVERS: 'null'
+      LIFERP_ACCEPT_EULA: ${{ inputs.eula == true || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && contains(github.event.pull_request.body, '[x] Disposable server EULA accepted')) }}
     steps:
-      - name: Probe X11 and software OpenGL
-        env:
-          LIBGL_ALWAYS_SOFTWARE: '1'
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Verify wrapper and record the host
+        run: |
+          echo '423cb469ccc0ecc31f0e4e1c309976198ccb734cdcbb7029d4bda0f18f57e8d9  gradle/wrapper/gradle-wrapper.jar' | sha256sum -c
+          echo "GRADLE_USER_HOME=$RUNNER_TEMP/foundation-gradle" >> "$GITHUB_ENV"
+          git rev-parse HEAD
+          java -version
+          cat /etc/os-release
+      - name: Probe the display
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends mesa-utils xvfb xauth
-          xvfb-run -a -s '-screen 0 854x480x24 +extension GLX' glxinfo -B | tee render-host.log
-          grep -q 'OpenGL renderer string:' render-host.log
+          sudo apt-get install -y --no-install-recommends mesa-utils xvfb xauth openbox wmctrl xdotool ffmpeg tesseract-ocr tesseract-ocr-eng
+          xvfb-run -a -s '-screen 0 854x480x24 +extension GLX' glxinfo -B | tee "$RUNNER_TEMP/render-host.log"
+          grep -q 'OpenGL renderer string:' "$RUNNER_TEMP/render-host.log"
+      - name: Resolve dependencies, test and build the distribution
+        run: |
+          ./gradlew --no-daemon --max-workers=2 clean test build
+          (cd build/libs && sha256sum liferp-0.1.0.jar | tee SHA256SUMS)
+          cat build/test-results/test/TEST-*.xml
+      - name: Upload the distribution
+        id: dist
+        uses: actions/upload-artifact@v4
+        with:
+          name: liferp-0.1.0
+          path: |
+            build/libs/liferp-0.1.0.jar
+            build/libs/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 90
+      - name: Prepare a client with no LifeRP source set
+        run: ./gradlew -p verification/client --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx2g prepareIsolatedClient
+      - name: Exercise the distribution under X11
+        run: |
+          xvfb-run -a -s '-screen 0 854x480x24 +extension GLX' bash -euc '
+            openbox > "$RUNNER_TEMP/openbox.log" 2>&1 &
+            python3 ci/verify.py
+          '
+      - name: Collect diagnostics
+        if: always()
+        run: |
+          mkdir -p evidence
+          if test -f "$RUNNER_TEMP/render-host.log"; then cp "$RUNNER_TEMP/render-host.log" evidence/; fi
+          if test -f build/test-results/test/TEST-dev.liferp.DistributionTest.xml; then cp build/test-results/test/TEST-dev.liferp.DistributionTest.xml evidence/; fi
+          if test -f evidence/result.json; then cat evidence/result.json; fi
+      - name: Upload logs, game screenshots and recording
+        id: proof
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: foundation-evidence
+          path: evidence/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Link outputs
+        if: always()
+        env:
+          DIST_URL: ${{ steps.dist.outputs.artifact-url }}
+          PROOF_URL: ${{ steps.proof.outputs.artifact-url }}
+        run: |
+          echo "Build commit $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          echo >> "$GITHUB_STEP_SUMMARY"
+          if test -n "$DIST_URL"; then echo "- [Distribution JAR and SHA-256]($DIST_URL)" >> "$GITHUB_STEP_SUMMARY"; fi
+          if test -n "$PROOF_URL"; then echo "- [Verification evidence]($PROOF_URL)" >> "$GITHUB_STEP_SUMMARY"; fi

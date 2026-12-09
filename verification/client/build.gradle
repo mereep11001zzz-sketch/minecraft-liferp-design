@@ -1,0 +1,29 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+neoForge {
+    version = '26.1.2.130'
+    runs {
+        client { client() }
+    }
+}
+
+// This standalone build has no LifeRP sources or project dependencies.
+// The verification process starts Java from the instance containing mods/<release JAR>.
+tasks.register('prepareIsolatedClient') {
+    dependsOn 'createMinecraftArtifacts', 'downloadAssets', 'prepareClientRun'
+
+    doLast {
+        def runtimeFiles = tasks.named('runClient').get().classpathProvider.files.findAll { it.isFile() }
+        if (!runtimeFiles.any { it.name == 'minecraft-patched-26.1.2.130.jar' }) {
+            throw new GradleException('Missing the pinned NeoForge client on the runtime classpath')
+        }
+
+        def classpathFile = layout.buildDirectory.file('classpath.txt').get().asFile
+        classpathFile.setText(runtimeFiles.collect { it.absolutePath }.join(File.pathSeparator), 'UTF-8')
+    }
+}

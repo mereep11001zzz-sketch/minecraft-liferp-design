@@ -20,3 +20,9 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 旧実装と過去のレビューは [旧リポジトリ](https://github.com/mereep11001zzz-sketch/minecraft-liferp) に保持。引き継ぎ元は [`331593b`](https://github.com/mereep11001zzz-sketch/minecraft-liferp/commit/331593bb841b015bcc249a1de96d0fb460a58c5b)。旧01「地形・地表・歩行」は新14から参照し、新01の人体とは混ぜない。
 
 設計・比較・レビューを先に進める。Codexが実装に使うのは、対象設計が採用され、原本・仕様・受入条件がGitHubから開けるようになってから。
+
+## 配布 JAR の開発環境
+
+Minecraft Java 26.1.2、NeoForge 26.1.2.130、JDK 25、Gradle Wrapper 9.2.1 を使う。新規チェックアウトで `./gradlew --no-daemon clean test build`（Windows は `.\gradlew.bat --no-daemon clean test build`）を実行すると、`build/libs/liferp-0.1.0.jar` を生成する。
+
+[検証と Windows 導入の手順](docs/development/foundation.md) ／ [配布 JAR と実画面を検査する GitHub Actions](.github/workflows/foundation.yml)
