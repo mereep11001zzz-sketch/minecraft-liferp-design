@@ -24,6 +24,10 @@
 
 ## 01-01の入口
 
-[01-01 素体と体格差：成人15案・30頁比較PDFと編集原本](design-person/01-01/README.md)。全頁検版とGitHub固定コミットからのPDF・編集原本の再取得確認済み。次はけーくんのレビュー。比較PDFは1頁の一覧、4頁の輪郭、5-6頁の無地／表面、25-27頁の椅子・取っ手から判断できる。01-01成人比較の刊行であり、新01全体の完了・採用を示さない。設計採用未判定、Blockbench・実機未確認。
+[01-01 素体と体格差：成人男性2案・女性2案の標準素体設定画 P01-01-S2](design-person/01-01/standard-cuboid-s2/README.md)。4案とも未採用。部品の寸法・位置・回転を定義した同一構造から、正面・側面・背面と接続の拡大図を示す。[4案比較画像](design-person/01-01/standard-cuboid-s2/images/00-comparison.png) → [01-01索引](design-person/01-01/README.md) の順で確認する。
 
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用、モデル制作はこの更新では決めない。
+次はけーくんが男女の基準候補をそれぞれ選び、その後にBlockbenchで再現する。今回は設定画と構造メモの比較まで。本番3D制作・リグ・MOD実装・Codex起動・採用確定は行わない。[今回の確認範囲と検証記録](design-person/01-01/standard-cuboid-s2/verification.md)。新01全体の完了を示さず、01-02以降の関節・内面・動作の設計は引き続き別に扱う。
+
+前の2Dラフは不採用として履歴を保持する。R1の[成人15案・30頁PDFと編集原本](design-person/01-01/README.md#r1-history)も比較履歴として保持し、PDF本体・原本・刊行監査は今回上書きしない。R1の全頁検版・固定コミットからの再取得確認はR1資料の記録であり、S2の検証・採用結果ではない。
+
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補の採用、固定寸法、関節の採用、本番モデル制作はこの更新では決めない。

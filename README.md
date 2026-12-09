@@ -4,11 +4,13 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**01-01「素体と体格差」：成人15案の30頁比較PDFを全頁検版済み。** [比較PDF](docs/experience-design/design-person/01-01/review.pdf)を1頁から開き、輪郭は4頁、無地とテクスチャは5-6頁、椅子・取っ手は25-27頁で判断できる。
+**01-01「素体と体格差」：成人男性2案・女性2案の標準素体候補 P01-01-S2。4案とも未採用。** [4案の比較画像](docs/experience-design/design-person/01-01/standard-cuboid-s2/images/00-comparison.png) → [各案の三面図・接続・胸の支点](docs/experience-design/design-person/01-01/standard-cuboid-s2/README.md) の順に確認する。
 
-数値原本、編集モデル30点、テクスチャ、比較画像201点、組版元、検版記録を保存。[01-01の索引](docs/experience-design/design-person/01-01/README.md) ／ [刊行監査](docs/experience-design/design-person/01-01/publication-audit.md)。旧保存点 `5e27f26` の原本と、前の作業環境の比較原稿を回収し、必要な組版修正と目線追記を行った。
+部品の幅・高さ・奥行き・位置・回転から、同一縮尺・同一姿勢の正面・側面・背面を起こした設定画。完成イメージと構造図を対応させる。[構造メモ](docs/experience-design/design-person/01-01/standard-cuboid-s2/structure.md) ／ [部品座標の原本](docs/experience-design/design-person/01-01/standard-cuboid-s2/geometry.json) ／ [確認範囲と検証記録](docs/experience-design/design-person/01-01/standard-cuboid-s2/verification.md)。設計用ブランチ `design/01-01-standard-cuboid-candidates` で管理する。
 
-**GitHub固定版からPDFと編集原本を再取得して一致を確認済み。次：けーくんが1→4→5-6→25-27頁を見て、案・部位・条件ごとにレビューする。** [再取得の証拠](docs/experience-design/design-person/01-01/proof/publication-verification.json)。 設計は候補。Blockbench・MOD・実機は未確認。成人の試験値を本編標準にせず、年齢差と01-02以降は今回の比較に含めない。
+**次：けーくんが男性・女性の基準候補をそれぞれ選び、次の工程でBlockbenchによる再現を行う。** 本番3D制作・リグ・MOD実装・Codex起動・採用確定は今回の範囲に含めない。前の2Dラフは不採用として履歴を保持する。
+
+R1の成人15案・30頁PDF、編集原本30点、比較画像、組版と検版記録は[比較履歴](docs/experience-design/design-person/01-01/README.md#r1-history)として保持。[R1 PDF](docs/experience-design/design-person/01-01/review.pdf) ／ [R1の刊行監査](docs/experience-design/design-person/01-01/publication-audit.md)。R1の保存状態と今回の4案の採否は別管理。
 
 ## 資料
 

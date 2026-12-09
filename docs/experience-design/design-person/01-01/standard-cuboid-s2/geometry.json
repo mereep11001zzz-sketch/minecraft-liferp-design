@@ -1,0 +1,2832 @@
+{
+  "schema": "liferp-setting-sheet/1",
+  "revision": "P01-01-S2",
+  "date_jst": "2026-12-10",
+  "base_commit": "560c505920f5aec769d1f10bc51f495851fe71e9",
+  "status": "UNADOPTED_CANDIDATES",
+  "purpose": "Numerical construction drawing source only. No production Blockbench model or animation rig.",
+  "units": {
+    "block_m": 1,
+    "u_per_block": 16,
+    "u_m": 0.0625,
+    "texture_px_per_u": 1,
+    "comparison_height_u": 28,
+    "comparison_height_m": 1.75,
+    "note": "28u is a provisional comparison setting, not a population average or an adopted game standard. All cuboid edge lengths are integers >=1u; half-unit origins support symmetry and internal overlap, without subpixel detail boxes."
+  },
+  "coordinates": {
+    "origin": "Ground midway between feet",
+    "x_positive": "character left",
+    "y_positive": "up",
+    "z_positive": "back; front is -Z",
+    "left_right": "L/R always character anatomical left/right",
+    "rotation": "R_x about pivot; y_new=py+(y-py)*cos(a)-(z-pz)*sin(a); z_new=pz+(y-py)*sin(a)+(z-pz)*cos(a)",
+    "views": {
+      "front": "camera -Z, screen right +X, screen up +Y",
+      "side": "camera +X (character left), screen right +Z (front at left), screen up +Y",
+      "back": "camera +Z, screen right -X, screen up +Y"
+    }
+  },
+  "pose": {
+    "name": "P0 parallel standing",
+    "all_limb_rotations_deg": [
+      0,
+      0,
+      0
+    ],
+    "foot_ground_y": 0,
+    "head_top_y": 28,
+    "shoulder_top_y": 21,
+    "waist_reference_y": 15,
+    "hip_pivot_y": 12.5,
+    "knee_pivot_y": 7,
+    "elbow_pivot_y": 15,
+    "feet_parallel": true,
+    "leg_axis_x": [
+      -2,
+      2
+    ],
+    "note": "Side structure view makes arms transparent at their exact positions; no limb repositioning or exploding."
+  },
+  "surface_policy": {
+    "model": "silhouette, ribcage/pelvis depth, limb volume, hand plus thumb, female chest angle",
+    "texture": "eyes, mouth, minimal hair patch, collarbones, navel, fingers, toes; no modeled nipples, genital details, muscles or pores",
+    "finish_color": "same warm clay body, small eye/hair reference texture, flat modesty color painted on existing faces; no clothing geometry",
+    "structure_color": "diagram parts only; not final skin materials",
+    "seams": "no dark joint bands in finish; hidden/core edges dashed only in structure"
+  },
+  "candidates": [
+    {
+      "id": "M1",
+      "sex": "男性",
+      "title": "胸郭を長く、腰を一段絞る",
+      "accent": "#227B80",
+      "difference": "M2より胸郭の下端を1u下げ、腰幅を1u絞る。正面の胸郭→腰、側面の骨盤→大腿で比較。",
+      "status": "unadopted_candidate",
+      "height_u": 28,
+      "parts": [
+        {
+          "id": "HD",
+          "label_ja": "頭",
+          "from": [
+            -3,
+            22,
+            -3
+          ],
+          "to": [
+            3,
+            28,
+            3
+          ],
+          "size": [
+            6,
+            6,
+            6
+          ],
+          "pivot": [
+            0,
+            22,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "head",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "NK",
+          "label_ja": "首",
+          "from": [
+            -1,
+            20,
+            -1
+          ],
+          "to": [
+            1,
+            23,
+            1
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "pivot": [
+            0,
+            21,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "neck",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "RC",
+          "label_ja": "胸郭・胸",
+          "from": [
+            -4,
+            16,
+            -2
+          ],
+          "to": [
+            4,
+            21,
+            2
+          ],
+          "size": [
+            8,
+            5,
+            4
+          ],
+          "pivot": [
+            0,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "AB",
+          "label_ja": "胴下部（腹・腰）",
+          "from": [
+            -3,
+            14,
+            -2
+          ],
+          "to": [
+            3,
+            17,
+            2
+          ],
+          "size": [
+            6,
+            3,
+            4
+          ],
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "PV",
+          "label_ja": "骨盤",
+          "from": [
+            -3.5,
+            12,
+            -2
+          ],
+          "to": [
+            3.5,
+            15,
+            2
+          ],
+          "size": [
+            7.0,
+            3,
+            4
+          ],
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "UA_L",
+          "label_ja": "上腕L",
+          "from": [
+            4,
+            15,
+            -1.5
+          ],
+          "to": [
+            6,
+            21,
+            1.5
+          ],
+          "size": [
+            2,
+            6,
+            3.0
+          ],
+          "pivot": [
+            5,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "EC_L",
+          "label_ja": "肘内芯L",
+          "from": [
+            4.5,
+            14,
+            -0.5
+          ],
+          "to": [
+            5.5,
+            16,
+            0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": true
+        },
+        {
+          "id": "FA_L",
+          "label_ja": "前腕L",
+          "from": [
+            4,
+            10,
+            -1.5
+          ],
+          "to": [
+            6,
+            15,
+            1.5
+          ],
+          "size": [
+            2,
+            5,
+            3.0
+          ],
+          "pivot": [
+            5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "HP_L",
+          "label_ja": "手の箱L",
+          "from": [
+            4,
+            8,
+            -1
+          ],
+          "to": [
+            6,
+            11,
+            1
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "pivot": [
+            5,
+            10.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TH_L",
+          "label_ja": "親指L",
+          "from": [
+            4,
+            9,
+            -1.5
+          ],
+          "to": [
+            5,
+            11,
+            -0.5
+          ],
+          "size": [
+            1,
+            2,
+            1.0
+          ],
+          "pivot": [
+            4.5,
+            10.5,
+            -0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TG_L",
+          "label_ja": "大腿L",
+          "from": [
+            0.5,
+            6.5,
+            -2
+          ],
+          "to": [
+            3.5,
+            13.5,
+            2
+          ],
+          "size": [
+            3.0,
+            7.0,
+            4
+          ],
+          "pivot": [
+            2,
+            12.5,
+            0.0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "SH_L",
+          "label_ja": "下腿L",
+          "from": [
+            0.5,
+            1.5,
+            -1.5
+          ],
+          "to": [
+            3.5,
+            7.5,
+            1.5
+          ],
+          "size": [
+            3.0,
+            6.0,
+            3.0
+          ],
+          "pivot": [
+            2,
+            7,
+            0.0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "FT_L",
+          "label_ja": "足L",
+          "from": [
+            0.5,
+            0,
+            -3
+          ],
+          "to": [
+            3.5,
+            2,
+            2
+          ],
+          "size": [
+            3.0,
+            2,
+            5
+          ],
+          "pivot": [
+            2,
+            1.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "UA_R",
+          "label_ja": "上腕R",
+          "from": [
+            -6,
+            15,
+            -1.5
+          ],
+          "to": [
+            -4,
+            21,
+            1.5
+          ],
+          "size": [
+            2,
+            6,
+            3.0
+          ],
+          "pivot": [
+            -5,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "EC_R",
+          "label_ja": "肘内芯R",
+          "from": [
+            -5.5,
+            14,
+            -0.5
+          ],
+          "to": [
+            -4.5,
+            16,
+            0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            -5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": true
+        },
+        {
+          "id": "FA_R",
+          "label_ja": "前腕R",
+          "from": [
+            -6,
+            10,
+            -1.5
+          ],
+          "to": [
+            -4,
+            15,
+            1.5
+          ],
+          "size": [
+            2,
+            5,
+            3.0
+          ],
+          "pivot": [
+            -5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "HP_R",
+          "label_ja": "手の箱R",
+          "from": [
+            -6,
+            8,
+            -1
+          ],
+          "to": [
+            -4,
+            11,
+            1
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "pivot": [
+            -5,
+            10.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TH_R",
+          "label_ja": "親指R",
+          "from": [
+            -5,
+            9,
+            -1.5
+          ],
+          "to": [
+            -4,
+            11,
+            -0.5
+          ],
+          "size": [
+            1,
+            2,
+            1.0
+          ],
+          "pivot": [
+            -4.5,
+            10.5,
+            -0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TG_R",
+          "label_ja": "大腿R",
+          "from": [
+            -3.5,
+            6.5,
+            -2
+          ],
+          "to": [
+            -0.5,
+            13.5,
+            2
+          ],
+          "size": [
+            3.0,
+            7.0,
+            4
+          ],
+          "pivot": [
+            -2,
+            12.5,
+            0.0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "SH_R",
+          "label_ja": "下腿R",
+          "from": [
+            -3.5,
+            1.5,
+            -1.5
+          ],
+          "to": [
+            -0.5,
+            7.5,
+            1.5
+          ],
+          "size": [
+            3.0,
+            6.0,
+            3.0
+          ],
+          "pivot": [
+            -2,
+            7,
+            0.0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "FT_R",
+          "label_ja": "足R",
+          "from": [
+            -3.5,
+            0,
+            -3
+          ],
+          "to": [
+            -0.5,
+            2,
+            2
+          ],
+          "size": [
+            3.0,
+            2,
+            5
+          ],
+          "pivot": [
+            -2,
+            1.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "sex": "男性",
+      "title": "胸郭を短く、腰から骨盤を通す",
+      "accent": "#4472A8",
+      "difference": "M1と肩幅・四肢寸法は共通。胸郭を1u短く、骨盤を1u高く・深くし、大腿を後方へ0.5u移す。構造側面で比較。",
+      "status": "unadopted_candidate",
+      "height_u": 28,
+      "parts": [
+        {
+          "id": "HD",
+          "label_ja": "頭",
+          "from": [
+            -3,
+            22,
+            -3
+          ],
+          "to": [
+            3,
+            28,
+            3
+          ],
+          "size": [
+            6,
+            6,
+            6
+          ],
+          "pivot": [
+            0,
+            22,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "head",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "NK",
+          "label_ja": "首",
+          "from": [
+            -1,
+            20,
+            -1
+          ],
+          "to": [
+            1,
+            23,
+            1
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "pivot": [
+            0,
+            21,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "neck",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "RC",
+          "label_ja": "胸郭・胸",
+          "from": [
+            -4,
+            17,
+            -2
+          ],
+          "to": [
+            4,
+            21,
+            2
+          ],
+          "size": [
+            8,
+            4,
+            4
+          ],
+          "pivot": [
+            0,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "AB",
+          "label_ja": "胴下部（腹・腰）",
+          "from": [
+            -3.5,
+            14,
+            -1.5
+          ],
+          "to": [
+            3.5,
+            18,
+            2.5
+          ],
+          "size": [
+            7.0,
+            4,
+            4.0
+          ],
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "PV",
+          "label_ja": "骨盤",
+          "from": [
+            -3.5,
+            12,
+            -2.5
+          ],
+          "to": [
+            3.5,
+            16,
+            2.5
+          ],
+          "size": [
+            7.0,
+            4,
+            5.0
+          ],
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "UA_L",
+          "label_ja": "上腕L",
+          "from": [
+            4,
+            15,
+            -1.5
+          ],
+          "to": [
+            6,
+            21,
+            1.5
+          ],
+          "size": [
+            2,
+            6,
+            3.0
+          ],
+          "pivot": [
+            5,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "EC_L",
+          "label_ja": "肘内芯L",
+          "from": [
+            4.5,
+            14,
+            -0.5
+          ],
+          "to": [
+            5.5,
+            16,
+            0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": true
+        },
+        {
+          "id": "FA_L",
+          "label_ja": "前腕L",
+          "from": [
+            4,
+            10,
+            -1.5
+          ],
+          "to": [
+            6,
+            15,
+            1.5
+          ],
+          "size": [
+            2,
+            5,
+            3.0
+          ],
+          "pivot": [
+            5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "HP_L",
+          "label_ja": "手の箱L",
+          "from": [
+            4,
+            8,
+            -1
+          ],
+          "to": [
+            6,
+            11,
+            1
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "pivot": [
+            5,
+            10.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TH_L",
+          "label_ja": "親指L",
+          "from": [
+            4,
+            9,
+            -1.5
+          ],
+          "to": [
+            5,
+            11,
+            -0.5
+          ],
+          "size": [
+            1,
+            2,
+            1.0
+          ],
+          "pivot": [
+            4.5,
+            10.5,
+            -0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TG_L",
+          "label_ja": "大腿L",
+          "from": [
+            0.5,
+            6.5,
+            -1.5
+          ],
+          "to": [
+            3.5,
+            13.5,
+            2.5
+          ],
+          "size": [
+            3.0,
+            7.0,
+            4.0
+          ],
+          "pivot": [
+            2,
+            12.5,
+            0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "SH_L",
+          "label_ja": "下腿L",
+          "from": [
+            0.5,
+            1.5,
+            -1.5
+          ],
+          "to": [
+            3.5,
+            7.5,
+            1.5
+          ],
+          "size": [
+            3.0,
+            6.0,
+            3.0
+          ],
+          "pivot": [
+            2,
+            7,
+            0.0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "FT_L",
+          "label_ja": "足L",
+          "from": [
+            0.5,
+            0,
+            -3
+          ],
+          "to": [
+            3.5,
+            2,
+            2
+          ],
+          "size": [
+            3.0,
+            2,
+            5
+          ],
+          "pivot": [
+            2,
+            1.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "UA_R",
+          "label_ja": "上腕R",
+          "from": [
+            -6,
+            15,
+            -1.5
+          ],
+          "to": [
+            -4,
+            21,
+            1.5
+          ],
+          "size": [
+            2,
+            6,
+            3.0
+          ],
+          "pivot": [
+            -5,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "EC_R",
+          "label_ja": "肘内芯R",
+          "from": [
+            -5.5,
+            14,
+            -0.5
+          ],
+          "to": [
+            -4.5,
+            16,
+            0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            -5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": true
+        },
+        {
+          "id": "FA_R",
+          "label_ja": "前腕R",
+          "from": [
+            -6,
+            10,
+            -1.5
+          ],
+          "to": [
+            -4,
+            15,
+            1.5
+          ],
+          "size": [
+            2,
+            5,
+            3.0
+          ],
+          "pivot": [
+            -5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "HP_R",
+          "label_ja": "手の箱R",
+          "from": [
+            -6,
+            8,
+            -1
+          ],
+          "to": [
+            -4,
+            11,
+            1
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "pivot": [
+            -5,
+            10.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TH_R",
+          "label_ja": "親指R",
+          "from": [
+            -5,
+            9,
+            -1.5
+          ],
+          "to": [
+            -4,
+            11,
+            -0.5
+          ],
+          "size": [
+            1,
+            2,
+            1.0
+          ],
+          "pivot": [
+            -4.5,
+            10.5,
+            -0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TG_R",
+          "label_ja": "大腿R",
+          "from": [
+            -3.5,
+            6.5,
+            -1.5
+          ],
+          "to": [
+            -0.5,
+            13.5,
+            2.5
+          ],
+          "size": [
+            3.0,
+            7.0,
+            4.0
+          ],
+          "pivot": [
+            -2,
+            12.5,
+            0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "SH_R",
+          "label_ja": "下腿R",
+          "from": [
+            -3.5,
+            1.5,
+            -1.5
+          ],
+          "to": [
+            -0.5,
+            7.5,
+            1.5
+          ],
+          "size": [
+            3.0,
+            6.0,
+            3.0
+          ],
+          "pivot": [
+            -2,
+            7,
+            0.0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "FT_R",
+          "label_ja": "足R",
+          "from": [
+            -3.5,
+            0,
+            -3
+          ],
+          "to": [
+            -0.5,
+            2,
+            2
+          ],
+          "size": [
+            3.0,
+            2,
+            5
+          ],
+          "pivot": [
+            -2,
+            1.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        }
+      ]
+    },
+    {
+      "id": "F1",
+      "sex": "女性",
+      "title": "腰を見せ、低い骨盤へつなぐ",
+      "accent": "#A76676",
+      "difference": "F2より腰幅を1u絞り、骨盤上端を1u低くする。正面の腰の段、側面の胸郭と骨盤の前後差を見る。",
+      "status": "unadopted_candidate",
+      "height_u": 28,
+      "parts": [
+        {
+          "id": "HD",
+          "label_ja": "頭",
+          "from": [
+            -3,
+            22,
+            -3
+          ],
+          "to": [
+            3,
+            28,
+            3
+          ],
+          "size": [
+            6,
+            6,
+            6
+          ],
+          "pivot": [
+            0,
+            22,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "head",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "NK",
+          "label_ja": "首",
+          "from": [
+            -1,
+            20,
+            -1
+          ],
+          "to": [
+            1,
+            23,
+            1
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "pivot": [
+            0,
+            21,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "neck",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "RC",
+          "label_ja": "胸郭・胸",
+          "from": [
+            -3.5,
+            16,
+            -1.5
+          ],
+          "to": [
+            3.5,
+            21,
+            1.5
+          ],
+          "size": [
+            7.0,
+            5,
+            3.0
+          ],
+          "pivot": [
+            0,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "AB",
+          "label_ja": "胴下部（腹・腰）",
+          "from": [
+            -2.5,
+            14,
+            -1.5
+          ],
+          "to": [
+            2.5,
+            17,
+            1.5
+          ],
+          "size": [
+            5.0,
+            3,
+            3.0
+          ],
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "PV",
+          "label_ja": "骨盤",
+          "from": [
+            -3.5,
+            12,
+            -1.5
+          ],
+          "to": [
+            3.5,
+            15,
+            2.5
+          ],
+          "size": [
+            7.0,
+            3,
+            4.0
+          ],
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "UA_L",
+          "label_ja": "上腕L",
+          "from": [
+            3.5,
+            15,
+            -1.5
+          ],
+          "to": [
+            5.5,
+            21,
+            1.5
+          ],
+          "size": [
+            2.0,
+            6,
+            3.0
+          ],
+          "pivot": [
+            4.5,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "EC_L",
+          "label_ja": "肘内芯L",
+          "from": [
+            4.0,
+            14,
+            -0.5
+          ],
+          "to": [
+            5.0,
+            16,
+            0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            4.5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": true
+        },
+        {
+          "id": "FA_L",
+          "label_ja": "前腕L",
+          "from": [
+            3.5,
+            10,
+            -1.5
+          ],
+          "to": [
+            5.5,
+            15,
+            1.5
+          ],
+          "size": [
+            2.0,
+            5,
+            3.0
+          ],
+          "pivot": [
+            4.5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "HP_L",
+          "label_ja": "手の箱L",
+          "from": [
+            3.5,
+            8,
+            -1
+          ],
+          "to": [
+            5.5,
+            11,
+            1
+          ],
+          "size": [
+            2.0,
+            3,
+            2
+          ],
+          "pivot": [
+            4.5,
+            10.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TH_L",
+          "label_ja": "親指L",
+          "from": [
+            3.5,
+            9,
+            -1.5
+          ],
+          "to": [
+            4.5,
+            11,
+            -0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            4.0,
+            10.5,
+            -0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TG_L",
+          "label_ja": "大腿L",
+          "from": [
+            0.5,
+            6.5,
+            -1.5
+          ],
+          "to": [
+            3.5,
+            13.5,
+            2.5
+          ],
+          "size": [
+            3.0,
+            7.0,
+            4.0
+          ],
+          "pivot": [
+            2,
+            12.5,
+            0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "SH_L",
+          "label_ja": "下腿L",
+          "from": [
+            0.5,
+            1.5,
+            -1
+          ],
+          "to": [
+            3.5,
+            7.5,
+            2
+          ],
+          "size": [
+            3.0,
+            6.0,
+            3
+          ],
+          "pivot": [
+            2,
+            7,
+            0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "FT_L",
+          "label_ja": "足L",
+          "from": [
+            0.5,
+            0,
+            -3
+          ],
+          "to": [
+            3.5,
+            2,
+            2
+          ],
+          "size": [
+            3.0,
+            2,
+            5
+          ],
+          "pivot": [
+            2,
+            1.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "BR_L",
+          "label_ja": "胸の量感L",
+          "from": [
+            0,
+            17,
+            -2.5
+          ],
+          "to": [
+            3,
+            20,
+            -0.5
+          ],
+          "size": [
+            3,
+            3,
+            2.0
+          ],
+          "pivot": [
+            1.5,
+            20,
+            -0.5
+          ],
+          "rotation_deg": [
+            8,
+            0,
+            0
+          ],
+          "group": "chest",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "UA_R",
+          "label_ja": "上腕R",
+          "from": [
+            -5.5,
+            15,
+            -1.5
+          ],
+          "to": [
+            -3.5,
+            21,
+            1.5
+          ],
+          "size": [
+            2.0,
+            6,
+            3.0
+          ],
+          "pivot": [
+            -4.5,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "EC_R",
+          "label_ja": "肘内芯R",
+          "from": [
+            -5.0,
+            14,
+            -0.5
+          ],
+          "to": [
+            -4.0,
+            16,
+            0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            -4.5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": true
+        },
+        {
+          "id": "FA_R",
+          "label_ja": "前腕R",
+          "from": [
+            -5.5,
+            10,
+            -1.5
+          ],
+          "to": [
+            -3.5,
+            15,
+            1.5
+          ],
+          "size": [
+            2.0,
+            5,
+            3.0
+          ],
+          "pivot": [
+            -4.5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "HP_R",
+          "label_ja": "手の箱R",
+          "from": [
+            -5.5,
+            8,
+            -1
+          ],
+          "to": [
+            -3.5,
+            11,
+            1
+          ],
+          "size": [
+            2.0,
+            3,
+            2
+          ],
+          "pivot": [
+            -4.5,
+            10.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TH_R",
+          "label_ja": "親指R",
+          "from": [
+            -4.5,
+            9,
+            -1.5
+          ],
+          "to": [
+            -3.5,
+            11,
+            -0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            -4.0,
+            10.5,
+            -0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TG_R",
+          "label_ja": "大腿R",
+          "from": [
+            -3.5,
+            6.5,
+            -1.5
+          ],
+          "to": [
+            -0.5,
+            13.5,
+            2.5
+          ],
+          "size": [
+            3.0,
+            7.0,
+            4.0
+          ],
+          "pivot": [
+            -2,
+            12.5,
+            0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "SH_R",
+          "label_ja": "下腿R",
+          "from": [
+            -3.5,
+            1.5,
+            -1
+          ],
+          "to": [
+            -0.5,
+            7.5,
+            2
+          ],
+          "size": [
+            3.0,
+            6.0,
+            3
+          ],
+          "pivot": [
+            -2,
+            7,
+            0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "FT_R",
+          "label_ja": "足R",
+          "from": [
+            -3.5,
+            0,
+            -3
+          ],
+          "to": [
+            -0.5,
+            2,
+            2
+          ],
+          "size": [
+            3.0,
+            2,
+            5
+          ],
+          "pivot": [
+            -2,
+            1.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "BR_R",
+          "label_ja": "胸の量感R",
+          "from": [
+            -3,
+            17,
+            -2.5
+          ],
+          "to": [
+            0,
+            20,
+            -0.5
+          ],
+          "size": [
+            3,
+            3,
+            2.0
+          ],
+          "pivot": [
+            -1.5,
+            20,
+            -0.5
+          ],
+          "rotation_deg": [
+            8,
+            0,
+            0
+          ],
+          "group": "chest",
+          "hidden_at_rest": false
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "sex": "女性",
+      "title": "骨盤を高く、胴から脚へつなぐ",
+      "accent": "#9A7550",
+      "difference": "F1と胸箱・肩幅・四肢寸法は共通。胸郭を1u短く・深く、骨盤を1u高く・深くし、大腿を後方へ0.5u移す。",
+      "status": "unadopted_candidate",
+      "height_u": 28,
+      "parts": [
+        {
+          "id": "HD",
+          "label_ja": "頭",
+          "from": [
+            -3,
+            22,
+            -3
+          ],
+          "to": [
+            3,
+            28,
+            3
+          ],
+          "size": [
+            6,
+            6,
+            6
+          ],
+          "pivot": [
+            0,
+            22,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "head",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "NK",
+          "label_ja": "首",
+          "from": [
+            -1,
+            20,
+            -1
+          ],
+          "to": [
+            1,
+            23,
+            1
+          ],
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "pivot": [
+            0,
+            21,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "neck",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "RC",
+          "label_ja": "胸郭・胸",
+          "from": [
+            -3.5,
+            17,
+            -2
+          ],
+          "to": [
+            3.5,
+            21,
+            2
+          ],
+          "size": [
+            7.0,
+            4,
+            4
+          ],
+          "pivot": [
+            0,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "AB",
+          "label_ja": "胴下部（腹・腰）",
+          "from": [
+            -3,
+            14,
+            -1
+          ],
+          "to": [
+            3,
+            18,
+            2
+          ],
+          "size": [
+            6,
+            4,
+            3
+          ],
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "PV",
+          "label_ja": "骨盤",
+          "from": [
+            -3.5,
+            12,
+            -2
+          ],
+          "to": [
+            3.5,
+            16,
+            3
+          ],
+          "size": [
+            7.0,
+            4,
+            5
+          ],
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "torso",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "UA_L",
+          "label_ja": "上腕L",
+          "from": [
+            3.5,
+            15,
+            -1.5
+          ],
+          "to": [
+            5.5,
+            21,
+            1.5
+          ],
+          "size": [
+            2.0,
+            6,
+            3.0
+          ],
+          "pivot": [
+            4.5,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "EC_L",
+          "label_ja": "肘内芯L",
+          "from": [
+            4.0,
+            14,
+            -0.5
+          ],
+          "to": [
+            5.0,
+            16,
+            0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            4.5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": true
+        },
+        {
+          "id": "FA_L",
+          "label_ja": "前腕L",
+          "from": [
+            3.5,
+            10,
+            -1.5
+          ],
+          "to": [
+            5.5,
+            15,
+            1.5
+          ],
+          "size": [
+            2.0,
+            5,
+            3.0
+          ],
+          "pivot": [
+            4.5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "HP_L",
+          "label_ja": "手の箱L",
+          "from": [
+            3.5,
+            8,
+            -1
+          ],
+          "to": [
+            5.5,
+            11,
+            1
+          ],
+          "size": [
+            2.0,
+            3,
+            2
+          ],
+          "pivot": [
+            4.5,
+            10.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TH_L",
+          "label_ja": "親指L",
+          "from": [
+            3.5,
+            9,
+            -1.5
+          ],
+          "to": [
+            4.5,
+            11,
+            -0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            4.0,
+            10.5,
+            -0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TG_L",
+          "label_ja": "大腿L",
+          "from": [
+            0.5,
+            6.5,
+            -1
+          ],
+          "to": [
+            3.5,
+            13.5,
+            3
+          ],
+          "size": [
+            3.0,
+            7.0,
+            4
+          ],
+          "pivot": [
+            2,
+            12.5,
+            1.0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "SH_L",
+          "label_ja": "下腿L",
+          "from": [
+            0.5,
+            1.5,
+            -1
+          ],
+          "to": [
+            3.5,
+            7.5,
+            2
+          ],
+          "size": [
+            3.0,
+            6.0,
+            3
+          ],
+          "pivot": [
+            2,
+            7,
+            0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "FT_L",
+          "label_ja": "足L",
+          "from": [
+            0.5,
+            0,
+            -3
+          ],
+          "to": [
+            3.5,
+            2,
+            2
+          ],
+          "size": [
+            3.0,
+            2,
+            5
+          ],
+          "pivot": [
+            2,
+            1.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "BR_L",
+          "label_ja": "胸の量感L",
+          "from": [
+            0,
+            17,
+            -3
+          ],
+          "to": [
+            3,
+            20,
+            -1
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "pivot": [
+            1.5,
+            20,
+            -1
+          ],
+          "rotation_deg": [
+            8,
+            0,
+            0
+          ],
+          "group": "chest",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "UA_R",
+          "label_ja": "上腕R",
+          "from": [
+            -5.5,
+            15,
+            -1.5
+          ],
+          "to": [
+            -3.5,
+            21,
+            1.5
+          ],
+          "size": [
+            2.0,
+            6,
+            3.0
+          ],
+          "pivot": [
+            -4.5,
+            20,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "EC_R",
+          "label_ja": "肘内芯R",
+          "from": [
+            -5.0,
+            14,
+            -0.5
+          ],
+          "to": [
+            -4.0,
+            16,
+            0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            -4.5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": true
+        },
+        {
+          "id": "FA_R",
+          "label_ja": "前腕R",
+          "from": [
+            -5.5,
+            10,
+            -1.5
+          ],
+          "to": [
+            -3.5,
+            15,
+            1.5
+          ],
+          "size": [
+            2.0,
+            5,
+            3.0
+          ],
+          "pivot": [
+            -4.5,
+            15,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "arm",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "HP_R",
+          "label_ja": "手の箱R",
+          "from": [
+            -5.5,
+            8,
+            -1
+          ],
+          "to": [
+            -3.5,
+            11,
+            1
+          ],
+          "size": [
+            2.0,
+            3,
+            2
+          ],
+          "pivot": [
+            -4.5,
+            10.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TH_R",
+          "label_ja": "親指R",
+          "from": [
+            -4.5,
+            9,
+            -1.5
+          ],
+          "to": [
+            -3.5,
+            11,
+            -0.5
+          ],
+          "size": [
+            1.0,
+            2,
+            1.0
+          ],
+          "pivot": [
+            -4.0,
+            10.5,
+            -0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "hand",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "TG_R",
+          "label_ja": "大腿R",
+          "from": [
+            -3.5,
+            6.5,
+            -1
+          ],
+          "to": [
+            -0.5,
+            13.5,
+            3
+          ],
+          "size": [
+            3.0,
+            7.0,
+            4
+          ],
+          "pivot": [
+            -2,
+            12.5,
+            1.0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "SH_R",
+          "label_ja": "下腿R",
+          "from": [
+            -3.5,
+            1.5,
+            -1
+          ],
+          "to": [
+            -0.5,
+            7.5,
+            2
+          ],
+          "size": [
+            3.0,
+            6.0,
+            3
+          ],
+          "pivot": [
+            -2,
+            7,
+            0.5
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "FT_R",
+          "label_ja": "足R",
+          "from": [
+            -3.5,
+            0,
+            -3
+          ],
+          "to": [
+            -0.5,
+            2,
+            2
+          ],
+          "size": [
+            3.0,
+            2,
+            5
+          ],
+          "pivot": [
+            -2,
+            1.5,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0
+          ],
+          "group": "leg",
+          "hidden_at_rest": false
+        },
+        {
+          "id": "BR_R",
+          "label_ja": "胸の量感R",
+          "from": [
+            -3,
+            17,
+            -3
+          ],
+          "to": [
+            0,
+            20,
+            -1
+          ],
+          "size": [
+            3,
+            3,
+            2
+          ],
+          "pivot": [
+            -1.5,
+            20,
+            -1
+          ],
+          "rotation_deg": [
+            8,
+            0,
+            0
+          ],
+          "group": "chest",
+          "hidden_at_rest": false
+        }
+      ]
+    }
+  ]
+}

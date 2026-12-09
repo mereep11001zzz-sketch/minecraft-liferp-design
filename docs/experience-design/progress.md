@@ -1,10 +1,10 @@
 # LifeRP｜設計26フェーズの進捗
 
-設計の採否、PDFの刊行、実機検証は別管理。2026-12-10 JST更新。01-01は今回の刊行状態、その他の行は移行時点の状態を保持し、旧資料の完成率を流用しない。[フェーズ順と範囲](phase-sequence.md) ／ [更新ルール](phase-publication.md)
+設計の採否、PDFの刊行、実機検証は別管理。2026-12-10 JST更新。01-01は今回の候補設定画の状態、その他の行は移行時点の状態を保持し、旧資料の完成率を流用しない。[フェーズ順と範囲](phase-sequence.md) ／ [更新ルール](phase-publication.md)
 
-| 番号 | 設計フェーズ | 現在地 | PDF |
+| 番号 | 設計フェーズ | 現在地 | PDF・画像 |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01成人15案：全頁検版済み・採用未判定](design-person/01-01/README.md)。固定版再取得・30編集原本の開き直し済み。レビュー待ち。01-02以降は未変更 | [30頁 P01-01-R1](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 P01-01-S2：成人男性2案・女性2案の標準素体候補](design-person/01-01/standard-cuboid-s2/README.md)。三面図・構造メモを比較し、男女の基準案を選ぶ段階。4案とも未採用、Blockbench再現は選定後。01-02以降は未変更 | [S2比較画像](design-person/01-01/standard-cuboid-s2/images/00-comparison.png) ／ [R1・30頁は比較履歴](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -31,4 +31,6 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** けーくんが01-01の1→4→5-6→25-27頁で、案・部位・寸法の採否をレビューする。GitHub固定版からPDF30頁・編集モデル30点を開き直し、330ファイルを照合済み。[再取得記録](design-person/01-01/proof/publication-verification.json) ／ [刊行監査](design-person/01-01/publication-audit.md)。設計採用・Blockbench・実装・実機は未確認。01-01成人比較の刊行と、新01全体の完了は別。
+**次：** けーくんが[4案の比較画像](design-person/01-01/standard-cuboid-s2/images/00-comparison.png)から各案の三面図・接続・胸の支点を確認し、男性・女性の基準候補をそれぞれ選ぶ。その後にBlockbenchで再現する。[構造メモ](design-person/01-01/standard-cuboid-s2/structure.md) ／ [今回の確認範囲と検証記録](design-person/01-01/standard-cuboid-s2/verification.md)。4案の採用確定、本番3D制作、リグ、MOD実装、Codex起動は未実施。新01全体の完了を示さない。
+
+R1のPDF30頁・編集原本30点と、固定コミットからの[再取得記録](design-person/01-01/proof/publication-verification.json)・[刊行監査](design-person/01-01/publication-audit.md)は比較履歴として保持。前の2Dラフの不採用と、R1資料の保存・検版済みという事実を混同しない。
