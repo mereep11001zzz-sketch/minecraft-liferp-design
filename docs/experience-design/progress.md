@@ -8,11 +8,11 @@
 
 1m＝16u・1u＝1px。Box配置の面別UVと64×64pxの無地・1pxチェック画像を原本に内蔵。形状・姿勢の原本4点（男女×2姿勢）を表示違いで保存した計8ファイル、比較図8枚、全56箱・重複を除く336面の台帳を回収した。指・首の短辺1u未満は128面として記録し、丸めや局所的な高解像度化は行わない。[設計書](design-person/01-01/roughs/b-m2-b-f2/v13/design.md) ／ [編集原本一覧](design-person/01-01/roughs/b-m2-b-f2/v13/models/README.md) ／ [UV図](design-person/01-01/roughs/b-m2-b-f2/v13/uv/README.md) ／ [全336面CSV](design-person/01-01/roughs/b-m2-b-f2/v13/uv-faces.csv)。
 
-設計時の修正元はGitHub `68b182958adf3c4fba3b974786761c19cfea1fc6` のv12原本4点。[修正元](design-person/01-01/roughs/b-m2-b-f2/v13/source-register.md)。今回は前作業環境の検版済み23頁版を再生成せず回収し、**GitHub保存準備完了・固定コミット再取得待ち**。保存対象PDFはSHA-256 `e30dd52a…`、元の目視検版PDF `1a00f52b…` と全23頁の描画・テキストが一致する既存の可逆圧縮版。[回収記録](design-person/01-01/roughs/b-m2-b-f2/v13/recovery-checkpoint.md) ／ [刊行・検版記録](design-person/01-01/roughs/b-m2-b-f2/v13/publication-audit.md)。形状保持・実UV・内蔵画像も再確認済み。採用はレビュー待ち。
+設計時の修正元はGitHub `68b182958adf3c4fba3b974786761c19cfea1fc6` のv12原本4点。[修正元](design-person/01-01/roughs/b-m2-b-f2/v13/source-register.md)。今回は前作業環境の検版済み23頁版を再生成せず回収し、**GitHub保存・固定コミット再取得確認済み（資料保存点 `4753a39`）**。保存対象PDFはSHA-256 `e30dd52a…`、元の目視検版PDF `1a00f52b…` と全23頁の描画・テキストが一致する既存の可逆圧縮版。[回収記録](design-person/01-01/roughs/b-m2-b-f2/v13/recovery-checkpoint.md) ／ [刊行・検版記録](design-person/01-01/roughs/b-m2-b-f2/v13/publication-audit.md)。形状保持・実UV・内蔵画像も再確認済み。採用はレビュー待ち。
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v13採用前比較](design-person/01-01/roughs/b-m2-b-f2/README.md)。v12から胴幅だけ5.3u/5.1uへ。腰・太もも・胸・腕・手を保持。全336面の1u=1pxと内蔵画像を再確認。23頁PDF・原本4点／表示8ファイル・図版8枚を回収し、GitHub保存準備完了・固定コミット再取得待ち。01-02以降は未変更 | [比較23頁 v13](design-person/01-01/roughs/b-m2-b-f2/v13/review.pdf) ／ [v12履歴](design-person/01-01/roughs/b-m2-b-f2/v12/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v13採用前比較](design-person/01-01/roughs/b-m2-b-f2/README.md)。v12から胴幅だけ5.3u/5.1uへ。腰・太もも・胸・腕・手を保持。全336面の1u=1pxと内蔵画像を再確認。23頁PDF・原本4点／表示8ファイル・図版8枚を回収し、GitHub保存・固定コミット再取得確認済み（資料保存点 `4753a39`）。01-02以降は未変更 | [比較23頁 v13](design-person/01-01/roughs/b-m2-b-f2/v13/review.pdf) ／ [v12履歴](design-person/01-01/roughs/b-m2-b-f2/v12/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
