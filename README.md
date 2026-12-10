@@ -10,7 +10,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 [版別索引・4編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [v09設計書](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v09/design.md) ／ [修正元](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v09/source-register.md)。**48：52は試作比率であり、採用値ではない。**
 
-原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。GitHub固定版の再取得は保存後に実施する。[刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)で確認状態を個別に管理する。Blockbench実開きは未確認。形・比率の採用は未確定。
+原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。回収保存点 `69cbfc7` の全39ファイルをGitHubから再取得し、バイト一致を確認。原本4点の読込とPDF全10頁の再描画も確認済み。[刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)で確認状態を個別に管理する。Blockbench実開きは未確認。形・比率の採用は未確定。
 
 [v08の原本・11頁PDF・確認記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)とv07以前、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。v08 Bの指定は今回の修正元に関するもので、A/Bの選び直しやv08の作り直しは行わない。
 

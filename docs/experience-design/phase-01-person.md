@@ -28,7 +28,7 @@
 
 修正元はv08 B。肩の付け根を+0.6u、腕軸長を+0.4uとし、上腕＜前腕へ配分する。腰・足・全高を固定し、膝を男性+1.192u・女性+1.132u上げて太もも＜すねとする。女性胸は同じ2.4u立方体2箱を同じ付け根でX-20°→-35°へ回す。v08の手の形・5指・親指支点と男女の体格は保持する。48：52は採用値ではない。
 
-全身は同じ腕下ろし姿勢の正面・真横・斜め、縮尺・床線・照明でv08 Bと並べ、黒輪郭も比較する。[v09設計書・4編集原本](design-person/01-01/roughs/b-m2-b-f2/v09/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v09/numeric-audit.json) ／ [他設計の扱い](design-person/01-01/roughs/b-m2-b-f2/v09/phase-impact.md)。原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。GitHub固定版の再取得は保存後に実施する。[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)で確認状態を個別に管理する。Blockbench実開きは未確認。形・比率の採用は未確定。
+全身は同じ腕下ろし姿勢の正面・真横・斜め、縮尺・床線・照明でv08 Bと並べ、黒輪郭も比較する。[v09設計書・4編集原本](design-person/01-01/roughs/b-m2-b-f2/v09/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v09/numeric-audit.json) ／ [他設計の扱い](design-person/01-01/roughs/b-m2-b-f2/v09/phase-impact.md)。原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。回収保存点 `69cbfc7` の全39ファイルをGitHubから再取得し、バイト一致を確認。原本4点の読込とPDF全10頁の再描画も確認済み。[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)で確認状態を個別に管理する。Blockbench実開きは未確認。形・比率の採用は未確定。
 
 [v08の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)とv07以前、既存の[成人15案・30頁PDF](design-person/01-01/review.pdf)は比較履歴として保持する。v08 Bの指定を修正元に反映し、A/Bの選び直しや旧版の作り直しは行わない。
 

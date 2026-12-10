@@ -6,7 +6,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v09採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。v08 Bの手・腰・足・全高を保持し、肩+0.6u、腕+0.4u、腕・脚48：52、女性胸X-35°を試作。全身3方向と黒輪郭で比較。原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。GitHub固定版の再取得は保存後に実施する。Blockbench実開き未確認。採用未確定。v08以前を保持、01-02以降は未変更 | [比較10頁 v09](design-person/01-01/roughs/b-m2-b-f2/v09/review.pdf) ／ [v08](design-person/01-01/roughs/b-m2-b-f2/v08/review.pdf) ／ [v07](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v09採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。v08 Bの手・腰・足・全高を保持し、肩+0.6u、腕+0.4u、腕・脚48：52、女性胸X-35°を試作。全身3方向と黒輪郭で比較。原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。回収保存点 `69cbfc7` の全39ファイルをGitHubから再取得し、バイト一致を確認。原本4点の読込とPDF全10頁の再描画も確認済み。Blockbench実開き未確認。採用未確定。v08以前を保持、01-02以降は未変更 | [比較10頁 v09](design-person/01-01/roughs/b-m2-b-f2/v09/review.pdf) ／ [v08](design-person/01-01/roughs/b-m2-b-f2/v08/review.pdf) ／ [v07](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
