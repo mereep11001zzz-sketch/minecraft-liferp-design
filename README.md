@@ -4,17 +4,15 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**01-01：B-M2・B-F2の手を、採用前ラフv07で比較する。** v06の前腕・全身の比率を保ち、掌と5指だけを見直す。基準は等長の扇状の開き手。親指を手首寄りから別方向へ開き、同じ箱構成の自然な手を静止姿勢で並べる。
+**01-01：採用前ラフv08のA「手だけ」とB「A＋膝の位置」を比較する。** v07の等長案を土台に、Aは掌の幅・厚みを手首断面へ合わせ、掌を短くして4指へ長さを配分する。BはAと同じ手に膝+0.5uの試案を加える。箱数・角のある造形・男女の体格を保つ。
 
-[v07比較PDF（A3縦12頁）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf)は **2頁（男性右手）→4頁（女性右手）**から。3・5頁は左手、6・7頁は腕を下ろした左右の自然手、8頁は全身、9頁は寸法、10頁は確認範囲と出典、11・12頁は等長案と長さ差案の追加比較。
+[v08比較PDF（A3縦11頁）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は膝と脚、6・7頁は開き手、8・9頁は自然手、10頁は寸法と手首先端の測定、11頁は原本と確認範囲。 全身はv07／A／Bを同じ腕下ろし姿勢・縮尺・床線・照明で判断し、Tポーズは手の構造確認に使う。
 
-[版別索引・8編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [v07設計書](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)。
+[版別索引・8編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [v08設計書](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/design.md) ／ [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)。
 
-**手の形・角度・寸法の採用は未確定。** 原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット `002fc712` からの再取得・読込：確認済み。[再取得記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/proof/fixed-commit-reopen.json)。 Blockbench実開き未確認。リグ・アニメーション・MOD実装は今回の対象外。
+**A・Bとも手の形・寸法・膝位置の採用は未確定。** 原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。リグ・アニメーション・MOD実装は今回の対象外。
 
-[v06の原本・PDF・確認記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v06/publication-audit.md)、v05以前、[v04の指順不一致](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。
-
-[成果固定版の版別索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/002fc712048fc54db1d732f6c8ddf4e009fe6804/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [成果固定版の12頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/002fc712048fc54db1d732f6c8ddf4e009fe6804/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf)。この保存点から原本8点とPDFを開き直している。
+[v07の原本・PDF・確認記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)、v06以前、[v04の指順不一致](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。v07の長さ差追加案は未採用で、v08は等長4指を基準とする。
 
 ## 資料
 

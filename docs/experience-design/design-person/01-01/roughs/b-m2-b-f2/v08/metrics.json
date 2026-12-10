@@ -1,0 +1,336 @@
+{
+  "edition": "LifeRP 01-01 v08 pre-adoption A and B silhouette comparisons",
+  "source_commit": "1aade4550ca83f81d56c8ecdaf8acc9f3c0bff47",
+  "units": "16u=1m; 1 Minecraft block=1m",
+  "parameters": {
+    "B-M2": {
+      "palm_length": 1.25,
+      "palm_width": 1.8,
+      "palm_depth": 1.7,
+      "finger_length": 2.25,
+      "thumb_length": 1.6,
+      "thumb_proximal_offset": 0.28,
+      "thumb_embed": 0.15
+    },
+    "B-F2": {
+      "palm_length": 1.15,
+      "palm_width": 1.55,
+      "palm_depth": 1.45,
+      "finger_length": 2.15,
+      "thumb_length": 1.5,
+      "thumb_proximal_offset": 0.26,
+      "thumb_embed": 0.14
+    }
+  },
+  "palm_to_four_finger_transfer_u": 0.85,
+  "four_finger_root_embedding_u": 0.14,
+  "knee_rise_u": 0.5,
+  "open_fan_degrees": {
+    "index": 10,
+    "middle": 3,
+    "ring": -3,
+    "little": -10
+  },
+  "relaxed_fan_degrees": {
+    "index": 3,
+    "middle": 1,
+    "ring": -1,
+    "little": -3
+  },
+  "relaxed_curl_degrees": {
+    "index": 15,
+    "middle": 20,
+    "ring": 23,
+    "little": 26
+  },
+  "thumb_angles": {
+    "open_fan": 55,
+    "open_curl": 0,
+    "relaxed_fan": 31,
+    "relaxed_curl": 18
+  },
+  "thumb_relaxed_correction": "The longer thumb intersects the index finger at the old 20-degree fan. Use 31 degrees for clearance; retain its 18-degree inward curl.",
+  "down_pose": "Same v07 pose: Q=Rz(-80*side) @ Rx(-90), about v07 upper-arm origin. Side +1 is body right.",
+  "open_hand_reach_measurements": {
+    "B-M2": {
+      "v07_open": {
+        "R": {
+          "wrist_to_farthest_distal_face_center_u": 3.4941773610231333,
+          "maximum_distal_center_x_reach_u": 3.3580813486564036,
+          "maximum_box_vertex_x_reach_u": 3.3717240079738087
+        },
+        "L": {
+          "wrist_to_farthest_distal_face_center_u": 3.4941773610231333,
+          "maximum_distal_center_x_reach_u": 3.3580813486564036,
+          "maximum_box_vertex_x_reach_u": 3.3717240079738087
+        }
+      },
+      "A_open": {
+        "R": {
+          "wrist_to_farthest_distal_face_center_u": 3.4923911673750525,
+          "maximum_distal_center_x_reach_u": 3.3569164531977904,
+          "maximum_box_vertex_x_reach_u": 3.36686028488395
+        },
+        "L": {
+          "wrist_to_farthest_distal_face_center_u": 3.4923911673750525,
+          "maximum_distal_center_x_reach_u": 3.3569164531977904,
+          "maximum_box_vertex_x_reach_u": 3.36686028488395
+        }
+      }
+    },
+    "B-F2": {
+      "v07_open": {
+        "R": {
+          "wrist_to_farthest_distal_face_center_u": 3.2828349720715924,
+          "maximum_distal_center_x_reach_u": 3.1582183951809455,
+          "maximum_box_vertex_x_reach_u": 3.1715067508959187
+        },
+        "L": {
+          "wrist_to_farthest_distal_face_center_u": 3.2828349720715924,
+          "maximum_distal_center_x_reach_u": 3.1582183951809455,
+          "maximum_box_vertex_x_reach_u": 3.1715067508959187
+        }
+      },
+      "A_open": {
+        "R": {
+          "wrist_to_farthest_distal_face_center_u": 3.2697834099353296,
+          "maximum_distal_center_x_reach_u": 3.157053499722334,
+          "maximum_box_vertex_x_reach_u": 3.166473971846063
+        },
+        "L": {
+          "wrist_to_farthest_distal_face_center_u": 3.2697834099353296,
+          "maximum_distal_center_x_reach_u": 3.157053499722334,
+          "maximum_box_vertex_x_reach_u": 3.166473971846063
+        }
+      }
+    }
+  },
+  "models": [
+    {
+      "code": "B-M2",
+      "candidate": "A",
+      "pose": "open",
+      "variant": "A_open",
+      "path": "v08/models/LifeRP_B-M2_A_open_v08.bbmodel",
+      "sha256": "042124832525ed89d74d25488b30fffe1694ac13120d144b6f3643a83da1b693",
+      "source_path": "v07/models/LifeRP_B-M2_open_v07.bbmodel",
+      "source_sha256": "9a6af1953c1dd2d90d9686ab4beffaeeeb5840655f2f8c45b69ad06be85f9dac",
+      "comparison_source_path": "v07/models/LifeRP_B-M2_open_v07.bbmodel",
+      "element_count": 27,
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ]
+    },
+    {
+      "code": "B-M2",
+      "candidate": "A",
+      "pose": "relaxed_down",
+      "variant": "A_relaxed_down",
+      "path": "v08/models/LifeRP_B-M2_A_relaxed_down_v08.bbmodel",
+      "sha256": "087a0699ad5c556e82cb9a3b240693f06a6f78d5bddec3d071e9adac3bb190f6",
+      "source_path": "v07/models/LifeRP_B-M2_open_v07.bbmodel",
+      "source_sha256": "9a6af1953c1dd2d90d9686ab4beffaeeeb5840655f2f8c45b69ad06be85f9dac",
+      "comparison_source_path": "v07/models/LifeRP_B-M2_relaxed_down_v07.bbmodel",
+      "element_count": 27,
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ]
+    },
+    {
+      "code": "B-M2",
+      "candidate": "B",
+      "pose": "open",
+      "variant": "B_open",
+      "path": "v08/models/LifeRP_B-M2_B_open_v08.bbmodel",
+      "sha256": "1a97db75b18fd82d1c672c89932c55fbcd82f826b219c103fe15185d44ec6963",
+      "source_path": "v07/models/LifeRP_B-M2_open_v07.bbmodel",
+      "source_sha256": "9a6af1953c1dd2d90d9686ab4beffaeeeb5840655f2f8c45b69ad06be85f9dac",
+      "comparison_source_path": "v07/models/LifeRP_B-M2_open_v07.bbmodel",
+      "element_count": 27,
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_L_thigh",
+        "leg_L_shin"
+      ]
+    },
+    {
+      "code": "B-M2",
+      "candidate": "B",
+      "pose": "relaxed_down",
+      "variant": "B_relaxed_down",
+      "path": "v08/models/LifeRP_B-M2_B_relaxed_down_v08.bbmodel",
+      "sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+      "source_path": "v07/models/LifeRP_B-M2_open_v07.bbmodel",
+      "source_sha256": "9a6af1953c1dd2d90d9686ab4beffaeeeb5840655f2f8c45b69ad06be85f9dac",
+      "comparison_source_path": "v07/models/LifeRP_B-M2_relaxed_down_v07.bbmodel",
+      "element_count": 27,
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_L_thigh",
+        "leg_L_shin"
+      ]
+    },
+    {
+      "code": "B-F2",
+      "candidate": "A",
+      "pose": "open",
+      "variant": "A_open",
+      "path": "v08/models/LifeRP_B-F2_A_open_v08.bbmodel",
+      "sha256": "fd99bd43f139f431ef5163f1bde72762713f8cb7eeb2e883bae0c528a1d738f2",
+      "source_path": "v07/models/LifeRP_B-F2_open_v07.bbmodel",
+      "source_sha256": "b98ba7072355caab3a3266e9f103cd8c4f82f5eec81d40044ce708063125fdd9",
+      "comparison_source_path": "v07/models/LifeRP_B-F2_open_v07.bbmodel",
+      "element_count": 29,
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ]
+    },
+    {
+      "code": "B-F2",
+      "candidate": "A",
+      "pose": "relaxed_down",
+      "variant": "A_relaxed_down",
+      "path": "v08/models/LifeRP_B-F2_A_relaxed_down_v08.bbmodel",
+      "sha256": "5a0ddc6c396f964a58ff6df638f20f4d133fd9340e672802ca465e70e98e50b7",
+      "source_path": "v07/models/LifeRP_B-F2_open_v07.bbmodel",
+      "source_sha256": "b98ba7072355caab3a3266e9f103cd8c4f82f5eec81d40044ce708063125fdd9",
+      "comparison_source_path": "v07/models/LifeRP_B-F2_relaxed_down_v07.bbmodel",
+      "element_count": 29,
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ]
+    },
+    {
+      "code": "B-F2",
+      "candidate": "B",
+      "pose": "open",
+      "variant": "B_open",
+      "path": "v08/models/LifeRP_B-F2_B_open_v08.bbmodel",
+      "sha256": "ae5a2466fbce844875c2b6efdb04d8c193ee56bfaf5f9ba9f3e6b4bbaf99d425",
+      "source_path": "v07/models/LifeRP_B-F2_open_v07.bbmodel",
+      "source_sha256": "b98ba7072355caab3a3266e9f103cd8c4f82f5eec81d40044ce708063125fdd9",
+      "comparison_source_path": "v07/models/LifeRP_B-F2_open_v07.bbmodel",
+      "element_count": 29,
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_L_thigh",
+        "leg_L_shin"
+      ]
+    },
+    {
+      "code": "B-F2",
+      "candidate": "B",
+      "pose": "relaxed_down",
+      "variant": "B_relaxed_down",
+      "path": "v08/models/LifeRP_B-F2_B_relaxed_down_v08.bbmodel",
+      "sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+      "source_path": "v07/models/LifeRP_B-F2_open_v07.bbmodel",
+      "source_sha256": "b98ba7072355caab3a3266e9f103cd8c4f82f5eec81d40044ce708063125fdd9",
+      "comparison_source_path": "v07/models/LifeRP_B-F2_relaxed_down_v07.bbmodel",
+      "element_count": 29,
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_L_thigh",
+        "leg_L_shin"
+      ]
+    }
+  ],
+  "adoption": "pending",
+  "rig_or_animation": false
+}

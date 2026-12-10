@@ -1,0 +1,117 @@
+{
+  "artifact": "v08/review.pdf",
+  "status": "visual_review_completed",
+  "pdf_sha256": "72ac672507d054615304168c7e471bf361b0f6a499f0a687fb8b04e6399a0901",
+  "pdf_size_bytes": 9463905,
+  "page_count": 11,
+  "reviewer_role": "figure_and_pdf_composition_agent",
+  "method": "初回 PDF 全11頁を 1.25x のページ画像で個別目視。自然手の親指方向についての注記のみを訂正し、最終 PDF の8・9頁を個別に再確認。その他の図版と PDF 本文・配置は保持。",
+  "final_change": "自然手図の親指方向維持という誤った共通文を、開き20°→31°、曲がり18°と4指方向維持へ修正。斜め前で指の分離を見る旨を明記。",
+  "all_pages_reviewed": true,
+  "reviewed_pages": [
+    {
+      "page": 1,
+      "render": "page-01.png",
+      "render_sha256": "58499b19481867cb384e015f5c71ff7551ad5f39c94bb3cb08df8bf26fc8c68d",
+      "finding": "男女の腕を下ろした全身を v07/A/B の順に掲載。全身ページへの案内と採用未確定の表示を確認。"
+    },
+    {
+      "page": 2,
+      "render": "page-02.png",
+      "render_sha256": "12cdb0270fb98c53578e18adccc2d0ff69891da909840e8336a5726ba9d8cb33",
+      "finding": "男性全身。正面・斜め前、同じ大きさと立ち姿、A/B 同一の手、Y=0 基準線と膝位置差を確認。"
+    },
+    {
+      "page": 3,
+      "render": "page-03.png",
+      "render_sha256": "90bd4b6f2959c3bef1bfa21a2340dc7e68a416fa2137e80539109db05da30997",
+      "finding": "女性全身。男性と共通のカメラ尺度、正面・斜め前、A/B 同一の手、全高と足裏位置の比較を確認。"
+    },
+    {
+      "page": 4,
+      "render": "page-04.png",
+      "render_sha256": "9770e26211c987d7c54b7b4aa560b4924468a80bdd2810e6ad79f708244e9a59",
+      "finding": "男性膝。v07/A/B の接合位置と数値表を照合。B の 0.5u 上昇が見え、図・表・注記は重ならない。"
+    },
+    {
+      "page": 5,
+      "render": "page-05.png",
+      "render_sha256": "ca622e2f499df434b2f78e6db9c02554d0faf7ceb3f81e537e4f1ff92fe24520",
+      "finding": "女性膝。v07/A/B の接合位置と数値表を照合。B の 0.5u 上昇が見え、図・表・注記は重ならない。"
+    },
+    {
+      "page": 6,
+      "render": "page-06.png",
+      "render_sha256": "1caa1e4edce4cea7eaafa86ee4f1f8e9c89b4ccc6722c22938ebaef7a0dd8881",
+      "finding": "男性開き手。左右の正面・斜め前、v07 と A/B 共通の比較、手首面と掌先端面の余白寸法線を確認。輪郭への書き込みはない。"
+    },
+    {
+      "page": 7,
+      "render": "page-07.png",
+      "render_sha256": "f5c98264cc65f6835ed6978d172be098acebf27658a089bd5da1b83a8e493f14",
+      "finding": "女性開き手。左右の正面・斜め前、v07 と A/B 共通の比較、掌 2.00u→1.15u と 4指各 1.30u→2.15u の注記を確認。"
+    },
+    {
+      "page": 8,
+      "render": "page-08.png",
+      "render_sha256": "c08dc0fafb1670665714099f0d0021e678851ad22229ca6cb33c27196e1abf84",
+      "finding": "男性自然手。身体正面は投影で 4指が重なり、斜め前では 4指と親指を別に読める。最終注記の自然親指 20°→31°、曲がり 18°を再確認。"
+    },
+    {
+      "page": 9,
+      "render": "page-09.png",
+      "render_sha256": "7a8e0f78aa4485ceff114aecfda15a7f0b11d57a76439a382b11b41843e1bab4",
+      "finding": "女性自然手。身体正面は投影で 4指が重なり、斜め前では細い指根元の隙間と別々の先端が見える。最終注記の自然親指 20°→31°、曲がり 18°を再確認。"
+    },
+    {
+      "page": 10,
+      "render": "page-10.png",
+      "render_sha256": "e7843025b89c4a9bfbd2a1db5515bd50c6ed2a9f9036b1f3a883899bfa5dece8",
+      "finding": "保存原本からの手寸法・手全長指標と A/B 差分表を確認。手首境界消失、自然手正面の重なり、等長指の反復感を記載。表と説明の衝突なし。"
+    },
+    {
+      "page": 11,
+      "render": "page-11.png",
+      "render_sha256": "0c088de03975ee9882e54c3938bc49003ffe1bb12294fcb26450b8c52bd14ccc",
+      "finding": "8原本のファイル名、再現元の固定コミット、数値・目視・実アプリ・固定版再取得・採用の区別を確認。未実施項目を完了と表記していない。"
+    }
+  ],
+  "layout_findings": {
+    "missing_figures": false,
+    "unexpected_text_clipping": false,
+    "text_image_collisions": false,
+    "sex_or_side_mislabel_observed": false,
+    "standalone_final_japanese_punctuation_observed": false
+  },
+  "source_consistency": {
+    "numeric_audit_checks": 1256,
+    "numeric_audit_sha256": "b1ca9603ed3a9a2ffd89e54e962a14c969f1766c6927d2fc341abef99a205f2f",
+    "render_manifest_sha256": "5c73b57a3d2120816743c9f95c03fe4b7dfc67b5bbd72e9743282e6b0b6319ea",
+    "figure_sha256": {
+      "v08-overview.png": "757f4cabc10e5c4c22d52da17367d33426067bf00bf9dd146140ca301419ab9f",
+      "B-M2-full-body-comparison.png": "afef62260faf6485bd842ad7d1f3fec89a8d096c7baba7a5f32ab8a2c0c5b73b",
+      "B-F2-full-body-comparison.png": "b65e167276f2fce80e2d23c53c35ab5578f853d0d594c76bd58fbb86584b44c0",
+      "B-M2-knees-comparison.png": "4be48bf60923c5941e2463a0a08674bb23ea6fb33058be047b65b28131e70dbb",
+      "B-F2-knees-comparison.png": "cf7e1866f551058aa2c8fd88da831289dd954410a6859071eb08e4df5e20a72a",
+      "B-M2-open-hands.png": "220449ba3ac0898c1b09498308c94f58e8d6f68736c73fcef72f3f90189ec608",
+      "B-F2-open-hands.png": "5a6e3324057631bca5fc9cb6f6c3312fb15c117d2489224a10bb164960b792bd",
+      "B-M2-relaxed-hands.png": "950ebbef95cd33dca4e42371b75542046d78748221ac207fc1be64735b26e93d",
+      "B-F2-relaxed-hands.png": "fda76100eaad720d5ce7df804ac5f0cd5d90bb47eab07b9d0acc9e36a1077146"
+    }
+  },
+  "visual_qualifications": [
+    "同断面・同色の掌と手首の境界は画像上で消える。掌の長さは開き手正面の余白寸法線で補足する。",
+    "自然手の身体正面では4指が投影で重なるため、分離の判断は斜め前と組み合わせる。",
+    "等長の長い箱が並ぶ先端の反復感は残る。これは採用判断の留保であり、数値合格を美的採用と同一視しない。",
+    "下ろした手の斜め前では4指と親指を別に読め、全身は常時開き手の姿勢ではない。"
+  ],
+  "not_performed_by_this_review": [
+    "Blockbenchアプリの実開き",
+    "固定コミットからの公開後再取得",
+    "採用確定",
+    "リグ",
+    "アニメーション",
+    "MOD実装"
+  ],
+  "fixed_commit_retrieval_record": "刊行担当が別記する"
+}

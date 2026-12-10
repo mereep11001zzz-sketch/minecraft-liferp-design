@@ -1,12 +1,14 @@
 # LifeRP 01-01｜B-M2・B-F2 無地素体ラフ
 
-**現在の比較：採用前ラフ v07。** v06から掌と5指だけを見直す。等長の開き手を基準に、同じ箱の自然な手を並べる。前腕・全身の寸法はv06を保持する。
+**現在の比較：採用前ラフ v08。** v07等長案を土台に、A「手だけ」とB「A＋膝の位置」を並べる。掌の幅・厚みを手首に合わせ、掌を短くして4指へ配分。Bは同じ手に膝+0.5uの試案を加える。
 
-[v07比較PDF（A3縦12頁）](v07/review.pdf)は **2頁（男性右手）→4頁（女性右手）**から。3・5頁は左手、6・7頁は腕を下ろした左右の自然手、8頁は全身、9頁は寸法、10頁は確認範囲と出典、11・12頁は等長案と長さ差案の追加比較。
+[v08比較PDF（A3縦11頁）](v08/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は膝と脚、6・7頁は開き手、8・9頁は自然手、10頁は寸法と手首先端の測定、11頁は原本と確認範囲。 全身は腕を下ろした同じ姿勢で比較する。
 
 | 版／区分 | 内容 | 入口 |
 |---|---|---|
-| v07 現在の採用前ラフ | 等長の扇状開き手、掌幅、親指の開き、同じ箱構成の自然な静止手 | [設計書](v07/design.md)、[PDF](v07/review.pdf)、[8編集原本](v07/models/)、[刊行監査](v07/publication-audit.md) |
+| v08 現在の採用前ラフ | Aは手首と掌の断面・掌指長、BはAと同じ手＋膝0.5u上げ | [設計書](v08/design.md)、[PDF](v08/review.pdf)、[8編集原本](v08/models/)、[刊行監査](v08/publication-audit.md) |
+| v08 原本由来画像9枚 | 男女の全身v07／A／B、膝、開き手、自然手、概要 | [男性全身](v08/figures/B-M2-full-body-comparison.png)、[女性全身](v08/figures/B-F2-full-body-comparison.png)、[男性膝](v08/figures/B-M2-knees-comparison.png)、[女性膝](v08/figures/B-F2-knees-comparison.png)、[男性開き手](v08/figures/B-M2-open-hands.png)、[女性開き手](v08/figures/B-F2-open-hands.png)、[男性自然手](v08/figures/B-M2-relaxed-hands.png)、[女性自然手](v08/figures/B-F2-relaxed-hands.png)、[概要](v08/figures/v08-overview.png) |
+| v07 比較履歴・採用前ラフ | 等長の扇状開き手、掌幅、親指の開き、同じ箱構成の自然な静止手 | [設計書](v07/design.md)、[PDF](v07/review.pdf)、[8編集原本](v07/models/)、[刊行監査](v07/publication-audit.md) |
 | v07 原本由来画像10枚 | 男女左右4手のv06／開き手／自然手、下ろした手、全身、等長／長さ差 | [男性右](v07/figures/B-M2-hand-R-comparison.png)、[男性左](v07/figures/B-M2-hand-L-comparison.png)、[女性右](v07/figures/B-F2-hand-R-comparison.png)、[女性左](v07/figures/B-F2-hand-L-comparison.png)、[男性下ろし](v07/figures/B-M2-relaxed-down.png)、[女性下ろし](v07/figures/B-F2-relaxed-down.png)、[全身](v07/figures/full-body-comparison.png)、[概要](v07/figures/v07-overview.png)、[男性長さ差](v07/figures/B-M2-length-trial.png)、[女性長さ差](v07/figures/B-F2-length-trial.png) |
 | v06 比較履歴・採用前ラフ | 腰1.5u、上端+0.4u、太ももの接合と前後面一致、女性胸の付け根固定回転 | [設計書](v06/design.md)、[PDF](v06/review.pdf)、[男性モデル](v06/models/LifeRP_B-M2_plain_base_v06.bbmodel)、[女性モデル](v06/models/LifeRP_B-F2_plain_base_v06.bbmodel) |
 | v06 原本由来画像7枚 | 同縮尺の全身前後、腰と脚、腰腿の前後面、女性胸、指順維持 | [男性](v06/figures/B-M2-before-after.png)、[女性](v06/figures/B-F2-before-after.png)、[腰脚](v06/figures/pelvis-legs-before-after.png)、[奥行き](v06/figures/pelvis-thigh-depth-before-after.png)、[女性胸](v06/figures/B-F2-chest-before-after.png)、[4手](v06/figures/hands-preserved.png)、[全体](v06/figures/v06-overview.png) |
@@ -21,7 +23,20 @@
 | 元B案／参照資料 | 輪郭参考で、今回の編集原本や採用図ではない | [元B案台帳](references/source-register.md)、[男性](references/B-M2-original.png)、[女性](references/B-F2-original.png)、[v05修正元の区別](v05/source-register.md)、[v04の出典履歴](v04/source-register.md) |
 | 従来の成人15案 | 既存30頁版と旧編集原本を維持した比較履歴 | [01-01索引](../../README.md)、[既存30頁PDF](../../review.pdf) |
 
-## v07の編集原本と確認範囲
+## v08の編集原本と確認範囲
+
+| 案・姿勢 | 男性 B-M2 | 女性 B-F2 |
+|---|---|---|
+| A・開き手Tポーズ | [A open](v08/models/LifeRP_B-M2_A_open_v08.bbmodel) | [A open](v08/models/LifeRP_B-F2_A_open_v08.bbmodel) |
+| A・腕を下ろした自然手 | [A relaxed down](v08/models/LifeRP_B-M2_A_relaxed_down_v08.bbmodel) | [A relaxed down](v08/models/LifeRP_B-F2_A_relaxed_down_v08.bbmodel) |
+| B・開き手Tポーズ | [B open](v08/models/LifeRP_B-M2_B_open_v08.bbmodel) | [B open](v08/models/LifeRP_B-F2_B_open_v08.bbmodel) |
+| B・腕を下ろした自然手 | [B relaxed down](v08/models/LifeRP_B-M2_B_relaxed_down_v08.bbmodel) | [B relaxed down](v08/models/LifeRP_B-F2_B_relaxed_down_v08.bbmodel) |
+
+男性27箱・女性29箱、掌1箱・各指1箱、片脚3箱を保持する。A・Bの手は同じ。v07の長さ差追加案は未採用で引き継がず、4指は等長。寸法、自然手の親指の干渉回避、手首先端の測定方法は[v08設計書](v08/design.md)へ記録する。
+
+[数値監査](v08/numeric-audit.json) ／ [描画台帳](v08/render-manifest.json) ／ [保持監査](v08/preservation-audit.json) ／ [刊行監査](v08/publication-audit.md) ／ [修正元](v08/source-register.md) ／ [他設計の扱い](v08/phase-impact.md)。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** A・Bとも採用はレビュー待ち。v07全配下とそれ以前は保持する。
+
+## v07の編集原本と確認範囲（比較履歴）
 
 成果保存点は [`002fc712`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/002fc712048fc54db1d732f6c8ddf4e009fe6804/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md)。[固定版PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/002fc712048fc54db1d732f6c8ddf4e009fe6804/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf)と原本8点を含む42ファイルを再取得し、同一性と読込を確認した。[再取得記録](v07/proof/fixed-commit-reopen.json)。
 

@@ -1,6 +1,19 @@
 # 新01-01｜素体と体格差
 
-## 現在の比較｜B-M2・B-F2 開き手と自然な手 v07
+## 現在の比較｜B-M2・B-F2 手の比率と膝位置 v08
+
+**v07の等長案から、A「手だけ」とB「A＋膝位置」を比較する採用前ラフ。** Aは前腕を保ち、掌幅・厚みを手首断面へ合わせ、掌の長さを0.85u短くして等長4指へ配分する。BはAと同じ手のまま、膝を0.5u上げて太もも・すねの長さを調整する。
+
+- [v08比較PDF（A3縦11頁）](roughs/b-m2-b-f2/v08/review.pdf)：**2頁（男性全身）→3頁（女性全身）**から。4・5頁は膝と脚、6・7頁は開き手、8・9頁は自然手、10頁は寸法と手首先端の測定、11頁は原本と確認範囲。
+- [版別索引・編集原本8点](roughs/b-m2-b-f2/README.md) ／ [設計書](roughs/b-m2-b-f2/v08/design.md) ／ [修正元](roughs/b-m2-b-f2/v08/source-register.md)。
+- [男性全身](roughs/b-m2-b-f2/v08/figures/B-M2-full-body-comparison.png) ／ [女性全身](roughs/b-m2-b-f2/v08/figures/B-F2-full-body-comparison.png) ／ [男性膝](roughs/b-m2-b-f2/v08/figures/B-M2-knees-comparison.png) ／ [女性膝](roughs/b-m2-b-f2/v08/figures/B-F2-knees-comparison.png)。
+- [男性開き手](roughs/b-m2-b-f2/v08/figures/B-M2-open-hands.png) ／ [女性開き手](roughs/b-m2-b-f2/v08/figures/B-F2-open-hands.png) ／ [男性自然手](roughs/b-m2-b-f2/v08/figures/B-M2-relaxed-hands.png) ／ [女性自然手](roughs/b-m2-b-f2/v08/figures/B-F2-relaxed-hands.png)。
+
+全身のv07／A／Bは同じ腕下ろし姿勢の正面・斜め前、縮尺・床線・照明で比較する。Tポーズは手の構造確認に使う。箱数と角のある造形、男女の体格、Bの腰・足裏・全高・脚幅と奥行きを保持する。手首先端の長さはv07と同程度であるか実測し、厳密な不変とは区別する。
+
+[数値監査](roughs/b-m2-b-f2/v08/numeric-audit.json) ／ [描画台帳](roughs/b-m2-b-f2/v08/render-manifest.json) ／ [保持監査](roughs/b-m2-b-f2/v08/preservation-audit.json) ／ [刊行監査](roughs/b-m2-b-f2/v08/publication-audit.md) ／ [他設計の扱い](roughs/b-m2-b-f2/v08/phase-impact.md)。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。v07全配下とそれ以前を保持する。
+
+## 比較履歴｜B-M2・B-F2 開き手と自然な手 v07
 
 **v06から手だけを見直す採用前ラフ。等長の開き手を基準に、同じ箱構成の自然な手を比較する。** 前腕・全身の寸法は保持。掌を手首よりわずかに広げ、4指を根元から扇状に開く。親指は手首寄りから上へ開き、男女左右とも正しい指順を保つ。
 
@@ -142,6 +155,6 @@ Blockbenchでの実開き・編集・再保存、MOD実機、関節可動域、�
 ## 次のチャットで再開するとき
 
 1. 新リポジトリ `main` の先頭とこの索引を確認する。新側の後続成果を優先し、旧側へ書き込まない。
-2. 現在のB案ラフは[版別索引](roughs/b-m2-b-f2/README.md)、[v07設計書](roughs/b-m2-b-f2/v07/design.md)、[独立数値監査](roughs/b-m2-b-f2/v07/numeric-audit.json)、[刊行監査](roughs/b-m2-b-f2/v07/publication-audit.md)を照合する。手の形・寸法・素体は未採用。v06の全身比率とv05の指順修正、v04の不合格履歴、保存済みの原本・図版・PDFを保持し、追加指示がなければ再生成しない。
+2. 現在のB案ラフは[版別索引](roughs/b-m2-b-f2/README.md)、[v08設計書](roughs/b-m2-b-f2/v08/design.md)、[独立数値監査](roughs/b-m2-b-f2/v08/numeric-audit.json)、[刊行監査](roughs/b-m2-b-f2/v08/publication-audit.md)を照合する。A・Bの手・膝位置・素体は未採用。v07全配下とそれ以前の原本・図版・PDFを保持し、追加指示がなければ再生成しない。
 3. 固定コミットの再取得記録があれば読み、完了済み工程を繰り返さず、けーくんの採否または不足する工程から続ける。GitHub取得とBlockbenchアプリ実開きは別の状態として引き継ぐ。
 4. 従来30頁版を扱う場合だけ、その版の[刊行監査](publication-audit.md)・[頁索引](page-map.json)・案IDを参照する。現在のB案ラフと旧成人15案を混同しない。
