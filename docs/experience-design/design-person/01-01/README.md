@@ -1,8 +1,21 @@
 # 新01-01｜素体と体格差
 
+## 現在の比較｜B-M2・B-F2 無地素体 v02
+
+**胴延長・腰縮小・腕55:45の採用前ラフを追加。修正方針は反映、比率・寸法と素体の採用はレビュー待ち。**
+
+- [新しい別冊8頁PDF](roughs/b-m2-b-f2/v02/review.pdf)：**2頁（男性）→3頁（女性）**。腕の支点は4頁、親指は5頁、胴・腰は6頁、確定方針とレビュー待ちは7頁。
+- [版別索引](roughs/b-m2-b-f2/README.md) ／ [v02設計書](roughs/b-m2-b-f2/v02/design.md) ／ [男性編集モデル](roughs/b-m2-b-f2/v02/models/LifeRP_B-M2_plain_base_v02.bbmodel) ／ [女性編集モデル](roughs/b-m2-b-f2/v02/models/LifeRP_B-F2_plain_base_v02.bbmodel)。
+- [男性前後画像](roughs/b-m2-b-f2/v02/figures/B-M2-before-after.png) ／ [女性前後画像](roughs/b-m2-b-f2/v02/figures/B-F2-before-after.png) ／ [数値検査](roughs/b-m2-b-f2/v02/numeric-audit.json) ／ [刊行監査](roughs/b-m2-b-f2/v02/publication-audit.md)。
+- [修正前v01の原本と画像](roughs/b-m2-b-f2/v01/README.md)を履歴として保存。[元B案の男女画像](roughs/b-m2-b-f2/references/source-register.md)は輪郭参考として区別。
+
+胸と脚の構成・脚の寸法、男女それぞれの肩幅・腕の太さ、女性胸の回転立方体、すでに接続していた親指は維持。55:45は動画実測ではなく比較試案。既存30頁PDF・旧原本は上書きしない。Blockbenchアプリ実開きは未確認、GitHub取得・数値検査・PDF検版とは別項目。
+
+## 既存の成人15案・30頁版（比較履歴）
+
 **成人15案・30頁の比較PDFを全頁検版済み。採用未判定。** 正本は `mereep11001zzz-sketch/minecraft-liferp-design` の `main`。新01の中の01-01成人比較だけを扱う。
 
-## 最初に開くもの
+## 既存30頁版の入口
 
 - [30頁比較PDF](review.pdf)：1頁の一覧 → 4頁の輪郭 → 5-6頁の無地／テクスチャ → 25-27頁の共用寸法。
 - [設計と判定条件](design.md) ／ [頁と案ID・図・形状SHAの対応](page-map.json)。
@@ -45,7 +58,7 @@ HTMLをローカルで開く場合は `figures/` を含むこのディレクト�
 
 旧R79の3原本は `references/r79/` に比較用として保持。旧資料の「adopted」は旧V2の履歴で、新LifeRPの採用済み素体・人物IDの対応を示さない。旧側には書き込んでいない。
 
-## 現在地と次の作業
+## 既存30頁版の保存履歴とレビュー
 
 保存したPDFの全30頁を開き直し、画像178配置の画素一致、寸法450表示値、横並び、文字の収まりを検版した。GitHub固定コミット `801b8eff162439015776843d5a23d41cf5c1c14b` を別の取得先へ取り直し、PDF30頁・編集モデル30点・全330ファイルの同一性を確認した。[再取得記録](proof/publication-verification.json)。次はけーくんが上記の頁からレビューし、案・部位・角度・条件ごとに採否を記録する。
 

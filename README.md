@@ -4,11 +4,11 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**01-01「素体と体格差」：成人15案の30頁比較PDFを全頁検版済み。** [比較PDF](docs/experience-design/design-person/01-01/review.pdf)を1頁から開き、輪郭は4頁、無地とテクスチャは5-6頁、椅子・取っ手は25-27頁で判断できる。
+**01-01：B-M2・B-F2の無地素体 v02 を採用前ラフとして追加。** 胴を伸ばし、腰立方体を縮小し、肩→手首の全長を保った腕55:45を比較する。[別冊8頁PDF](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf)は **2頁（男性）→3頁（女性）** から。腕の支点測定は4頁、親指接合は5頁、胴・腰は6頁。
 
-数値原本、編集モデル30点、テクスチャ、比較画像201点、組版元、検版記録を保存。[01-01の索引](docs/experience-design/design-person/01-01/README.md) ／ [刊行監査](docs/experience-design/design-person/01-01/publication-audit.md)。旧保存点 `5e27f26` の原本と、前の作業環境の比較原稿を回収し、必要な組版修正と目線追記を行った。
+[v02の設計・編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md)に、確定した修正方針とレビュー待ちの寸法を分けて記録。修正前v01も版別に保存し、元B案の男女2枚は参照資料として区別する。既存の[成人15案・30頁比較PDF](docs/experience-design/design-person/01-01/review.pdf)と30編集原本は変更せず保持。
 
-**GitHub固定版からPDFと編集原本を再取得して一致を確認済み。次：けーくんが1→4→5-6→25-27頁を見て、案・部位・条件ごとにレビューする。** [再取得の証拠](docs/experience-design/design-person/01-01/proof/publication-verification.json)。 設計は候補。Blockbench・MOD・実機は未確認。成人の試験値を本編標準にせず、年齢差と01-02以降は今回の比較に含めない。
+**次：けーくんが胴の長さ・腰の大きさ・腕55:45の見え方をレビューする。採用は未確定。** 数値162項目・モデル由来6図版・別冊8頁を検版済み。[01-01索引](docs/experience-design/design-person/01-01/README.md) ／ [v02刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/publication-audit.md)。Blockbenchアプリ実開きは未確認で、GitHubからの取得確認とは分ける。新01全体・他フェーズ・MOD実装の完了を示さない。
 
 ## 資料
 

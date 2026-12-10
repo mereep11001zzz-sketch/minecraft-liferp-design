@@ -1,0 +1,176 @@
+{
+  "edition": "B-base v02",
+  "status": "pre-adoption rough; review pending",
+  "paths_relative_to": "roughs/b-m2-b-f2",
+  "scope": "4 editable models, 10 PNGs including source references and v01 history, 1 PDF, 5 reproduction scripts, 3 audit/metrics JSONs",
+  "excludes": "Mutable entry documentation, this manifest, publication audit, and later remote verification records",
+  "files": [
+    {
+      "path": "references/B-F2-original.png",
+      "bytes": 1330403,
+      "sha256": "62cbc620b8bd20ea8af464fec8b6dc45608f4f02e7a1f847fb1cb9aec35a62e5",
+      "kind": "png",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "references/B-M2-original.png",
+      "bytes": 1573310,
+      "sha256": "1751d7959c278d2b01d4eb157836ebf0c3bb8cf1f85eff2d14be23a17e6bb5c1",
+      "kind": "png",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "tools/build_review.py",
+      "bytes": 19420,
+      "sha256": "3b93429e0c851fd79801120b98dabdb0298e1e2fcc5ab8bc974a8e10f24ceda7",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "tools/compose_figures.py",
+      "bytes": 16211,
+      "sha256": "08a913d86f12a4effb43644f76aff4b391fb216abec446aa39b4ae8c2368dc88",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "tools/render_revision.py",
+      "bytes": 8075,
+      "sha256": "66e9f896d071b431d1f2eda3a99465382ac9a5fda7aa2dc531780b6fd54872a3",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "tools/revise_models.py",
+      "bytes": 5741,
+      "sha256": "51b61e07870fe9b1ab26358fe8e41acc8630c527e5d22aec2123cfd3eee0c8fb",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "tools/verify_models.py",
+      "bytes": 18823,
+      "sha256": "93466895596d6138f62e85cc6f6c4ccadd65ede168a03a751e00562305fe29ab",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "v01/figures/LifeRP_B-F2_plain_base_review.png",
+      "bytes": 1323788,
+      "sha256": "3c725891c8cb6e8852089b6860367294ffc3f0ac09812e28da608591444b9549",
+      "kind": "png",
+      "width": 3200,
+      "height": 2510
+    },
+    {
+      "path": "v01/figures/LifeRP_B-M2_plain_base_review.png",
+      "bytes": 1403682,
+      "sha256": "1b541922361958fe4e8f298b4bc94b6853934530d8e112e3d90957a22fa6d46b",
+      "kind": "png",
+      "width": 3200,
+      "height": 2510
+    },
+    {
+      "path": "v01/models/LifeRP_B-F2_plain_base.bbmodel",
+      "bytes": 46394,
+      "sha256": "6ce716d609ca81f9c472c4bd53f808923cdbff81383ef109424240f14ac09d54",
+      "kind": "editable_blockbench_json",
+      "elements": 29,
+      "format": "free"
+    },
+    {
+      "path": "v01/models/LifeRP_B-M2_plain_base.bbmodel",
+      "bytes": 43281,
+      "sha256": "da014cfbaaeb6dbd791b8d4e50afc43cfe2663d0b1d4090a84f77ee70bb1a283",
+      "kind": "editable_blockbench_json",
+      "elements": 27,
+      "format": "free"
+    },
+    {
+      "path": "v02/figures/B-F2-before-after.png",
+      "bytes": 1024223,
+      "sha256": "a7f4c53d3d74a11829482408b58daed0d1ea2780037506d5a4084a1ed203a7e5",
+      "kind": "png",
+      "width": 3200,
+      "height": 2100
+    },
+    {
+      "path": "v02/figures/B-M2-before-after.png",
+      "bytes": 1067801,
+      "sha256": "9b5ab9875ea3ce634f288fea112d94d92f02591cf2655131631fda8d595c8ae0",
+      "kind": "png",
+      "width": 3200,
+      "height": 2100
+    },
+    {
+      "path": "v02/figures/arms-before-after.png",
+      "bytes": 740602,
+      "sha256": "d2e8a8604dacfa14e0b25c77360fee667810e91c87d21c93789c00ccf314bfa2",
+      "kind": "png",
+      "width": 3200,
+      "height": 2000
+    },
+    {
+      "path": "v02/figures/hand-attachments.png",
+      "bytes": 903382,
+      "sha256": "c152136fcdf8e3a2e3878bbaabdfd208b8e927d2852fdf9922544d95240363b8",
+      "kind": "png",
+      "width": 3200,
+      "height": 1800
+    },
+    {
+      "path": "v02/figures/torso-before-after.png",
+      "bytes": 883051,
+      "sha256": "9a36de8733c7c7f9818c73954d10bd0d6e2637b403066f9be2a51e8a34adcb79",
+      "kind": "png",
+      "width": 3200,
+      "height": 1900
+    },
+    {
+      "path": "v02/figures/v02-overview.png",
+      "bytes": 766651,
+      "sha256": "b187a2fce45396a230e4920c8f04a573beaeb9b7fd8ff92c5968293222c72d7b",
+      "kind": "png",
+      "width": 2400,
+      "height": 1700
+    },
+    {
+      "path": "v02/metrics.json",
+      "bytes": 10836,
+      "sha256": "ddd8b86b8b650fe3bbf07447a9fbf82f124eb458323668a9ab4a7981af021fe9",
+      "kind": "model_or_render_audit"
+    },
+    {
+      "path": "v02/models/LifeRP_B-F2_plain_base_v02.bbmodel",
+      "bytes": 46398,
+      "sha256": "3f094b02e6a3ee33ec19d519a48112f7b7bab40715072d7327031e62b1051d23",
+      "kind": "editable_blockbench_json",
+      "elements": 29,
+      "format": "free"
+    },
+    {
+      "path": "v02/models/LifeRP_B-M2_plain_base_v02.bbmodel",
+      "bytes": 43299,
+      "sha256": "095db74a8eb48e1d58a308aa2f18a7d704a096f7b78345664956e79ec826c419",
+      "kind": "editable_blockbench_json",
+      "elements": 27,
+      "format": "free"
+    },
+    {
+      "path": "v02/numeric-audit.json",
+      "bytes": 63286,
+      "sha256": "557338c25350c8d8f2bfe4d1729366b2a64973f2d00dc73d35c924d68ff7ea52",
+      "kind": "model_or_render_audit"
+    },
+    {
+      "path": "v02/render-manifest.json",
+      "bytes": 24449,
+      "sha256": "bd5534ea8978a870aeabf8449432d638db371b8824d75f5daa075a97295d7ca4",
+      "kind": "model_or_render_audit"
+    },
+    {
+      "path": "v02/review.pdf",
+      "bytes": 8602008,
+      "sha256": "6e96eaf17eca08eecbe7d633f30b2ee6863728a16bddcd1fffd38b56f1bcc0f5",
+      "kind": "pdf",
+      "pages": 8
+    }
+  ]
+}
