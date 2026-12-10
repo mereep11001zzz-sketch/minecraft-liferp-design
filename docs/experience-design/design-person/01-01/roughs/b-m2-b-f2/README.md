@@ -42,7 +42,7 @@
 
 女性胸は2.1u立方体・X=-35°を維持し、箱と支点をZ方向へ+0.8u移動する。胸郭からの前への出幅は1.622475→0.822475u。女性胴幅5.0uと胸郭を保持し、胴をさらに絞らない。肩、腕脚比率、指、男女の上腕と男性前腕はv09・v10の反映を維持。[設計書](v11/design.md) ／ [全変更箱CSV](v11/changed-boxes.csv)。
 
-v11は原本4点・図版11枚・PDF14頁。独立数値確認468項目・失敗0、図版11枚とPDF全14頁の目視検版を完了。GitHub固定コミットの再取得は資料保存後に確認する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](v11/numeric-audit.json) ／ [描画台帳](v11/render-manifest.json) ／ [刊行監査](v11/publication-audit.md) ／ [他設計の扱い](v11/phase-impact.md)。
+v11は原本4点・図版11枚・PDF14頁。独立数値確認468項目・失敗0、図版11枚とPDF全14頁の目視検版を完了。資料保存点 `1dde281` の全41ファイルをGitHubから独立取得し、全バイトとPDF全14頁の再描画結果が一致。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](v11/numeric-audit.json) ／ [描画台帳](v11/render-manifest.json) ／ [刊行監査](v11/publication-audit.md) ／ [他設計の扱い](v11/phase-impact.md)。
 
 ## v10の編集原本と確認範囲（比較履歴）
 

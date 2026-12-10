@@ -27,8 +27,8 @@ PDF SHA-256：`c13a58729e6873600dc34096521ab1c952452b66f95ed5b101be2d2c42403f44`
 | PDF全14頁 | 全頁を画像化して目視。図抜け・文字切れ・図と寸法の不一致なし。[全頁検版記録](proof/pdf-visual-review.json) |
 | PDFの独立照合 | 原本寸法・差分・比率・頁番号・目次・リンクなど49項目で失敗0。8・10・11・12・13・14頁を別担当でも目視 |
 | 7頁の表の追加確認 | 指長と指断面の数字を3倍に拡大して確認。文字範囲の間に107.657ptの余白があり、重なりなし。PDFの再生成は不要 |
-| 旧版保持 | 入口5文書以外の既存ファイルを基準コミットと照合。[保持照合](preservation-audit.json) |
-| GitHub固定版の再取得 | 資料保存後に独立取得して確認する。現時点では未確認 |
+| 旧版保持 | 基準617ファイルのうち入口5文書以外の612ファイルがバイト一致。固定コミットの全旧版ツリーも一致。[保持照合](preservation-audit.json) |
+| GitHub固定版の再取得 | 資料保存点 `1dde281166e7c8d19a17de320b2a771f898b412f` の全41ファイルを独立取得。4原本・11図版・PDF14頁を再読込し、全バイトと全14頁の再描画結果が一致。[再取得記録](proof/fixed-commit-reopen.json) |
 | Blockbenchアプリ | 実開き未確認。保存JSONの解析と実箱の描画は確認済み |
 | 採用・可動・実機・MOD | 未実施。具体寸法・48：52・形の採用はレビュー待ち |
 
@@ -36,6 +36,10 @@ PDF SHA-256：`c13a58729e6873600dc34096521ab1c952452b66f95ed5b101be2d2c42403f44`
 
 ## 固定版からの開き直し
 
-資料保存後、ローカルのGitオブジェクトを共有しない空の取得先へGitHubから固定コミットを取得する。PDF・4原本・11図版と関連文書のSHA-256を比較し、JSON・PNG・PDFの再読込と全14頁の再描画を行う。結果は保存後にこの節と入口5文書へ追記する。
+資料保存点 `1dde281166e7c8d19a17de320b2a771f898b412f` を、ローカルのGitオブジェクトを共有しない空のGitリポジトリへGitHubから取得した。PDF・4原本・11図版・関連文書と入口5文書の全41ファイルが、保存前のSHA-256と一致した。JSON・PNG・PDFを再読込し、全14頁を再描画したRGB画素も目視検版済みの頁画像と全件一致。既存612ファイルのGitツリー一致も再確認した。
+
+この再取得結果を、PDF・図版・原本のバイト列を変えずに刊行記録と入口5文書へ追記する。新しい再取得記録1件を加え、採用前の状態を維持する。
 
 [資料ハッシュ一覧](artifact-manifest.json) ／ [生成記録](proof/pdf-generation.json) ／ [図版組版記録](proof/figure-composition.json) ／ [描画台帳](render-manifest.json) ／ [他設計の扱い](phase-impact.md)。
+
+[固定コミットの比較PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1dde281166e7c8d19a17de320b2a771f898b412f/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/review.pdf) ／ [同じ保存点の4編集原本](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/tree/1dde281166e7c8d19a17de320b2a771f898b412f/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/models)。

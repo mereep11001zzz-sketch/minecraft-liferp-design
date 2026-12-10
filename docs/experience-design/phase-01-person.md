@@ -30,7 +30,7 @@
 
 [設計書・編集原本](design-person/01-01/roughs/b-m2-b-f2/v11/design.md) ／ [変更寸法CSV](design-person/01-01/roughs/b-m2-b-f2/v11/changed-boxes.csv) ／ [統合指示](design-person/01-01/roughs/b-m2-b-f2/v11/request.md) ／ [修正元](design-person/01-01/roughs/b-m2-b-f2/v11/source-register.md) ／ [影響整理](design-person/01-01/roughs/b-m2-b-f2/v11/phase-impact.md)。
 
-v11は原本4点・図版11枚・PDF14頁。独立数値確認468項目・失敗0、図版11枚とPDF全14頁の目視検版を完了。GitHub固定コミットの再取得は資料保存後に確認する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](design-person/01-01/roughs/b-m2-b-f2/v11/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md)。
+v11は原本4点・図版11枚・PDF14頁。独立数値確認468項目・失敗0、図版11枚とPDF全14頁の目視検版を完了。資料保存点 `1dde281` の全41ファイルをGitHubから独立取得し、全バイトとPDF全14頁の再描画結果が一致。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](design-person/01-01/roughs/b-m2-b-f2/v11/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md)。
 
 ### 比較履歴
 

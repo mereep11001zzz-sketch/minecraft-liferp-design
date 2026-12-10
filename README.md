@@ -10,7 +10,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 全身は腕を下ろした正面・真横・斜め前のv10/v11を、同じ縮尺・床線・照明で比較する。男性の腰は5.9×1.5×2.8→5.5×1.5×2.4u、女性は5.7×1.5×2.6→5.3×1.5×2.2u。太ももはv10の全要素を固定し、腰との段差を残す。女性胸は2.1u立方体とX=-35°を保ち、箱と支点をZ方向に+0.8u移動して胸郭への納まりを調整する。[設計書・変更寸法](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/design.md) ／ [版別索引・4編集原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [統合指示](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/request.md)。
 
-v11は原本4点・図版11枚・PDF14頁。独立数値確認468項目・失敗0、図版11枚とPDF全14頁の目視検版を完了。GitHub固定コミットの再取得は資料保存後に確認する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md)。
+v11は原本4点・図版11枚・PDF14頁。独立数値確認468項目・失敗0、図版11枚とPDF全14頁の目視検版を完了。資料保存点 `1dde281` の全41ファイルをGitHubから独立取得し、全バイトとPDF全14頁の再描画結果が一致。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md)。
 
 作業開始時のGitHub `main` は `61f2b4157f65b115e97ca88641de1cfca6c350f1`。直接のv10原本は資料保存点 `5ef55fee2f1766735a35f7d668ff71ba01552270` と同一。v08 Bからの後続修正を引き継ぎ、二重に適用しない。[修正元と照合記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/source-register.md)。
 
