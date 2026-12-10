@@ -6,7 +6,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v07採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。等長の扇状開き手、掌幅、親指の開き、同じ箱の自然な静止手。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。v06以前を保持、01-02以降は未変更 | [比較12頁 v07](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf) ／ [v06](design-person/01-01/roughs/b-m2-b-f2/v06/review.pdf) ／ [v05](design-person/01-01/roughs/b-m2-b-f2/v05/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v07採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。等長の扇状開き手、掌幅、親指の開き、同じ箱の自然な静止手。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット `002fc712` からの再取得・読込：確認済み。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v07/proof/fixed-commit-reopen.json)。 Blockbench実開き未確認。v06以前を保持、01-02以降は未変更 | [比較12頁 v07](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf) ／ [v06](design-person/01-01/roughs/b-m2-b-f2/v06/review.pdf) ／ [v05](design-person/01-01/roughs/b-m2-b-f2/v05/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -33,7 +33,7 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** v07 PDFの**2頁（男性右手）→4頁（女性右手）**から。3・5頁は左手、6・7頁は腕を下ろした左右の自然手、8頁は全身、9頁は寸法、10頁は確認範囲と出典、11・12頁は等長案と長さ差案の追加比較。 [8編集原本と姿勢の区別](design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v07/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。
+**次：** v07 PDFの**2頁（男性右手）→4頁（女性右手）**から。3・5頁は左手、6・7頁は腕を下ろした左右の自然手、8頁は全身、9頁は寸法、10頁は確認範囲と出典、11・12頁は等長案と長さ差案の追加比較。 [8編集原本と姿勢の区別](design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v07/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット `002fc712` からの再取得・読込：確認済み。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v07/proof/fixed-commit-reopen.json)。 Blockbench実開き未確認。
 
 v06配下の原本・画像・PDF・確認記録を変更せず保持する。
 

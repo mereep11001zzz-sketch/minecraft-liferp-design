@@ -11,7 +11,7 @@
 
 開き手と同じ向きで自然手の形を比較する`relaxed_local`と、腕を下ろした静止姿勢の`relaxed_down`を区別する。掌と指の箱数・指の長さを保ち、リグやアニメーションは作成しない。等長案の先行目視で櫛状の印象が残ったため、[男性](roughs/b-m2-b-f2/v07/figures/B-M2-length-trial.png)・[女性](roughs/b-m2-b-f2/v07/figures/B-F2-length-trial.png)の長さ差案を追加比較する。等長が基準で、長さ差は未採用。
 
-[独立数値監査](roughs/b-m2-b-f2/v07/numeric-audit.json) ／ [描画台帳](roughs/b-m2-b-f2/v07/render-manifest.json) ／ [刊行監査](roughs/b-m2-b-f2/v07/publication-audit.md) ／ [保持照合](roughs/b-m2-b-f2/v07/preservation-audit.json) ／ [他設計の扱い](roughs/b-m2-b-f2/v07/phase-impact.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。v06以前の原本・画像・PDFは変更しない。
+[独立数値監査](roughs/b-m2-b-f2/v07/numeric-audit.json) ／ [描画台帳](roughs/b-m2-b-f2/v07/render-manifest.json) ／ [刊行監査](roughs/b-m2-b-f2/v07/publication-audit.md) ／ [保持照合](roughs/b-m2-b-f2/v07/preservation-audit.json) ／ [他設計の扱い](roughs/b-m2-b-f2/v07/phase-impact.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット `002fc712` からの再取得・読込：確認済み。[再取得記録](roughs/b-m2-b-f2/v07/proof/fixed-commit-reopen.json)。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。v06以前の原本・画像・PDFは変更しない。
 
 ## 比較履歴｜B-M2・B-F2 無地素体 v06
 

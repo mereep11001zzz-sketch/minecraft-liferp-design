@@ -28,7 +28,7 @@
 
 v06の前腕・全身の比率を保持し、掌と5指だけを見直す。等長の4指を扇状に開き、親指は手首寄りから上へ開く。男女左右とも親指→人差し指→中指→薬指→小指の順。自然な手は同じ箱構成で指を掌側へ軽く向け、腕を下ろした静止姿勢でも確認する。箱の追加分割、リグ、アニメーションを作成しない。
 
-[v07設計書・8編集原本](design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v07/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。[他設計の扱い](design-person/01-01/roughs/b-m2-b-f2/v07/phase-impact.md)は他冊の未照合を残す。
+[v07設計書・8編集原本](design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v07/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット `002fc712` からの再取得・読込：確認済み。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v07/proof/fixed-commit-reopen.json)。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。[他設計の扱い](design-person/01-01/roughs/b-m2-b-f2/v07/phase-impact.md)は他冊の未照合を残す。
 
 [v06の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v06/publication-audit.md)、[v05の確認記録](design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)、[v04の指順不一致履歴](design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、v03以前と既存の[成人15案・30頁PDF](design-person/01-01/review.pdf)は保持する。v04の指順不一致は当時の不合格として継承する。
 

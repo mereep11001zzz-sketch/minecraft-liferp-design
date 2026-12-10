@@ -100,7 +100,7 @@ Tポーズで掌を正面（-Z）へ向ける。手首につながる掌は角�
 
 原本8点の独立検査は**644項目合格・失敗0**。保存JSONを独立に読み、手以外の保持、箱数・名前・UUID、指の長さ、根元と掌の接続、左右鏡像、指順、自然手の剛体配置、長さ差案の限定した変更を確認した。[数値監査](numeric-audit.json) ／ [独立検査器](tools/verify_hands.py)。
 
-比較図10枚とPDF全12頁を目視検版した。編集原本の形、手首を含む共通倍率の正面・斜め前、頁の対応を確認。[描画台帳](render-manifest.json) ／ [図版組版記録](proof/figure-composition.json) ／ [PDF検版記録](proof/pdf-visual-review.json)。基準版472ファイルのうち入口5文書だけを更新し、他467ファイルとv06配下全26ファイルはバイト一致で保持する。[保持照合](preservation-audit.json)。GitHub固定版の再取得は未実施。Blockbench実開き・採用・リグ・アニメーション・MOD実装とは別の確認。
+比較図10枚とPDF全12頁を目視検版した。編集原本の形、手首を含む共通倍率の正面・斜め前、頁の対応を確認。[描画台帳](render-manifest.json) ／ [図版組版記録](proof/figure-composition.json) ／ [PDF検版記録](proof/pdf-visual-review.json)。基準版472ファイルのうち入口5文書だけを更新し、他467ファイルとv06配下全26ファイルはバイト一致で保持する。[保持照合](preservation-audit.json)。GitHub固定コミット `002fc712` から42ファイルを再取得し、同一性・原本8点の読込・PDF12頁の再描画を確認済み。[再取得記録](proof/fixed-commit-reopen.json)。Blockbench実開き・採用・リグ・アニメーション・MOD実装とは別の確認。
 
 ### 再現手順
 

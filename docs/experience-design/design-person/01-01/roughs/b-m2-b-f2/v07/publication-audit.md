@@ -10,11 +10,19 @@
 | モデル由来の比較画像10枚 | 全10枚を目視確認済み | 男女左右4手の手首を含む正面・斜め前を共通倍率で比較。v06／開き手／自然手、実際に腕を下ろした姿勢、等長／長さ差を区別。[描画台帳](render-manifest.json)、[組版記録](proof/figure-composition.json) |
 | PDF | A3縦12頁、全12頁を描画して目視検版済み | 図抜け・文字切れ・原本との対応・頁案内を確認。[PDF検版記録](proof/pdf-visual-review.json) |
 | v06以前の保持 | 既存467ファイル・v06配下全26ファイルがバイト一致 | 基準版の472ファイルのうち変更した既存ファイルは入口5文書だけ。[保持照合](preservation-audit.json) |
-| GitHub固定コミットから再取得 | 未実施 | 公開後の固定版を取得してPDF・編集原本とリンクを開き直す。ローカル確認を公開後の再取得済みとは扱わない |
+| GitHub固定コミットから再取得 | `002fc712` の42ファイルを再取得・読込確認済み | 全バイトとGit blob SHAが一致。8編集原本のJSONを解析し、PDF12頁を再描画。GitHubの再帰treeでも既存467ファイルとv06全26ファイルの保持を照合。[再取得記録](proof/fixed-commit-reopen.json) |
 | Blockbench実開き | 未確認 | JSON解析・モデル描画・GitHub取得とは別の確認 |
 | 採用・リグ・アニメーション・MOD実装 | 未確定／未実施 | 今回は見た目を比較する静止ラフ。刊行の検査合格は手の採用確定を意味しない |
 
 刊行するPDFのSHA-256：`d8a51a67fa711d1e8f1f0f588235933680a4240a56f101a3e563f59034cfc89e`。サイズ：6,951,786 bytes。全12頁の検版記録と同じファイルであることを照合した。
+
+## 成果固定版からの再取得
+
+成果保存点は **`002fc712048fc54db1d732f6c8ddf4e009fe6804`**、treeは`10635f39d495489a3ac79234b6d2da78e9e58ee4`。[固定版の版別索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/002fc712048fc54db1d732f6c8ddf4e009fe6804/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [固定版の12頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/002fc712048fc54db1d732f6c8ddf4e009fe6804/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf)。
+
+このコミットのraw URLから42ファイルを新しく取得した。全ファイルのバイト内容とGit blob SHAが保存した成果と一致し、8点のbbmodelをJSONとして解析、PDF12頁を再描画した。再帰treeの照合では、v06以前の既存467ファイルとv06配下全26ファイルを保持し、既存の変更が入口5文書だけであることも確認した。根拠は[固定版再取得記録](proof/fixed-commit-reopen.json)。
+
+この文書と入口の取得状態は、成果固定版を検証した後の追記である。PDF・図版・モデルは上記の成果保存点のまま。PDF内の刊行前の確認文言と生成記録は、その作成時点の履歴として保持する。取得確認の追記自体のコミットは、成果保存点と区別する。
 
 ## 原本で確認した範囲
 

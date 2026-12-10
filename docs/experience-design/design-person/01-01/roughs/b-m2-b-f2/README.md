@@ -23,6 +23,8 @@
 
 ## v07の編集原本と確認範囲
 
+成果保存点は [`002fc712`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/002fc712048fc54db1d732f6c8ddf4e009fe6804/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md)。[固定版PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/002fc712048fc54db1d732f6c8ddf4e009fe6804/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf)と原本8点を含む42ファイルを再取得し、同一性と読込を確認した。[再取得記録](v07/proof/fixed-commit-reopen.json)。
+
 | 役割 | 男性 B-M2 | 女性 B-F2 |
 |---|---|---|
 | 基準の開き手・Tポーズ | [open](v07/models/LifeRP_B-M2_open_v07.bbmodel) | [open](v07/models/LifeRP_B-F2_open_v07.bbmodel) |
@@ -32,7 +34,7 @@
 
 掌1箱＋5指各1箱のまま、根元を掌につなぎ、指名・UUID・左右の鏡像を保持する。基準は等長。等長案の先行目視で櫛状の印象が残ったため、中指をわずかに長く・小指を少し短くした比較専用案を追加した。長さ差は未採用。寸法と角度、補助姿勢の定義は[v07設計書](v07/design.md)を参照する。
 
-[数値監査](v07/numeric-audit.json) ／ [描画台帳](v07/render-manifest.json) ／ [刊行監査](v07/publication-audit.md) ／ [修正元](v07/source-register.md) ／ [保持照合](v07/preservation-audit.json) ／ [他設計の扱い](v07/phase-impact.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用はレビュー待ち。v06以前はそのまま保持する。
+[数値監査](v07/numeric-audit.json) ／ [描画台帳](v07/render-manifest.json) ／ [刊行監査](v07/publication-audit.md) ／ [修正元](v07/source-register.md) ／ [保持照合](v07/preservation-audit.json) ／ [他設計の扱い](v07/phase-impact.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット `002fc712` からの再取得・読込：確認済み。[再取得記録](v07/proof/fixed-commit-reopen.json)。 **Blockbench実開き未確認。** 採用はレビュー待ち。v06以前はそのまま保持する。
 
 ## v06で変更したこと（比較履歴）
 
