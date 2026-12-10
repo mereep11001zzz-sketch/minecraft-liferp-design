@@ -9,7 +9,7 @@
 - [男性前後画像](roughs/b-m2-b-f2/v02/figures/B-M2-before-after.png) ／ [女性前後画像](roughs/b-m2-b-f2/v02/figures/B-F2-before-after.png) ／ [数値検査](roughs/b-m2-b-f2/v02/numeric-audit.json) ／ [刊行監査](roughs/b-m2-b-f2/v02/publication-audit.md)。
 - [修正前v01の原本と画像](roughs/b-m2-b-f2/v01/README.md)を履歴として保存。[元B案の男女画像](roughs/b-m2-b-f2/references/source-register.md)は輪郭参考として区別。
 
-胸と脚の構成・脚の寸法、男女それぞれの肩幅・腕の太さ、女性胸の回転立方体、すでに接続していた親指は維持。55:45は動画実測ではなく比較試案。既存30頁PDF・旧原本は上書きしない。Blockbenchアプリ実開きは未確認、GitHub取得・数値検査・PDF検版とは別項目。
+胸と脚の構成・脚の寸法、男女それぞれの肩幅・腕の太さ、女性胸の回転立方体、すでに接続していた親指は維持。55:45は動画実測ではなく比較試案。既存30頁PDF・旧原本は上書きしていない。別冊8頁の全頁検版と固定コミットからの37ファイル再取得・SHA一致を確認済み。[再取得記録](roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)。Blockbenchアプリ実開きは未確認、GitHub取得・数値検査・PDF検版とは別項目。
 
 ## 既存の成人15案・30頁版（比較履歴）
 

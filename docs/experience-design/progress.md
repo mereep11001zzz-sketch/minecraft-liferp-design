@@ -4,7 +4,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v02採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。胴延長・腰縮小・腕55:45を比較。v01履歴と元B参照を版別保存。寸法・採用はレビュー待ち。Blockbench実開き未確認。既存成人15案は履歴保持、01-02以降は未変更 | [新別冊8頁 v02](design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf) ／ [従来30頁 P01-01-R1](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v02採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。胴延長・腰縮小・腕55:45を比較。v01履歴と元B参照を版別保存。別冊全8頁検版・固定版再取得一致済み。寸法・採用はレビュー待ち。Blockbench実開き未確認。既存成人15案は履歴保持、01-02以降は未変更 | [新別冊8頁 v02](design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf) ／ [従来30頁 P01-01-R1](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -31,4 +31,4 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** けーくんが新別冊の2→3頁で男女の前後、4頁で腕、5頁で親指、6頁で胴・腰をレビューする。55:45と新寸法は未採用。[v02刊行監査](design-person/01-01/roughs/b-m2-b-f2/v02/publication-audit.md)。既存30頁版の固定版再取得記録は[履歴](design-person/01-01/proof/publication-verification.json)として保持。Blockbenchアプリ実開き・MOD実装・実機は未確認。今回別冊の刊行と新01全体の完了は別。
+**次：** けーくんが新別冊の2→3頁で男女の前後、4頁で腕、5頁で親指、6頁で胴・腰をレビューする。55:45と新寸法は未採用。[固定版37ファイルの再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json) ／ [v02刊行監査](design-person/01-01/roughs/b-m2-b-f2/v02/publication-audit.md)。既存30頁版の固定版再取得記録は[履歴](design-person/01-01/proof/publication-verification.json)として保持。Blockbenchアプリ実開き・MOD実装・実機は未確認。今回別冊の刊行と新01全体の完了は別。

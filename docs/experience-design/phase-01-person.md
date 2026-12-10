@@ -26,6 +26,8 @@
 
 [01-01の索引](design-person/01-01/README.md)。現在の追加比較は[B-M2・B-F2の無地素体v02](design-person/01-01/roughs/b-m2-b-f2/README.md)。胴延長・腰縮小・肩→手首全長を維持した腕55:45を採用前ラフとして比較する。[別冊8頁](design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf)の2頁（男性）→3頁（女性）が入口、4頁で腕、5頁で親指、6頁で胴・腰を確認する。方針とレビュー待ちの寸法を[設計書](design-person/01-01/roughs/b-m2-b-f2/v02/design.md)で区別する。
 
+別冊全8頁の検版と、固定コミットからのPDF・画像・編集原本の再取得・SHA一致を確認した。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)。
+
 既存の[成人15案・30頁版](design-person/01-01/review.pdf)と30編集原本は変更せず比較履歴として保持。今回のv02刊行は、新01全体の完了や標準素体の採用を示さない。Blockbenchアプリ実開きは未確認で、JSON・画像・PDFの確認やGitHubからの取得と区別する。
 
 [既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv02は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。

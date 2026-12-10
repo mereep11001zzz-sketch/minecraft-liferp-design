@@ -8,7 +8,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 [v02の設計・編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md)に、確定した修正方針とレビュー待ちの寸法を分けて記録。修正前v01も版別に保存し、元B案の男女2枚は参照資料として区別する。既存の[成人15案・30頁比較PDF](docs/experience-design/design-person/01-01/review.pdf)と30編集原本は変更せず保持。
 
-**次：けーくんが胴の長さ・腰の大きさ・腕55:45の見え方をレビューする。採用は未確定。** 数値162項目・モデル由来6図版・別冊8頁を検版済み。[01-01索引](docs/experience-design/design-person/01-01/README.md) ／ [v02刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/publication-audit.md)。Blockbenchアプリ実開きは未確認で、GitHubからの取得確認とは分ける。新01全体・他フェーズ・MOD実装の完了を示さない。
+**次：けーくんが胴の長さ・腰の大きさ・腕55:45の見え方をレビューする。採用は未確定。** 数値162項目・モデル由来6図版・別冊8頁を検版済み。PDF・画像・編集原本を含む37ファイルの固定版再取得も一致確認済み。[再取得記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)。[01-01索引](docs/experience-design/design-person/01-01/README.md) ／ [v02刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/publication-audit.md)。Blockbenchアプリ実開きは未確認で、GitHubからの取得確認とは分ける。新01全体・他フェーズ・MOD実装の完了を示さない。
 
 ## 資料
 

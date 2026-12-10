@@ -51,7 +51,9 @@ SHA-256：`6e96eaf17eca08eecbe7d633f30b2ee6863728a16bddcd1fffd38b56f1bcc0f5`。
 
 ## GitHub取得とBlockbenchの区別
 
-この刊行コミットの時点では、GitHubへ公開後の固定コミットURLからの取得は未実施。公開後、PDF・PNG・男女の編集原本を新しい取得先へダウンロードし、SHAと内容の読込を確認して別の取得記録を追加する。結果が得られる前に取得済みとは記録しない。
+公開コミット [`c0eefd1`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/c0eefd1dc97e15705d649320defd09d2acbe544b) の固定URLから、追加・更新36ファイルと既存30頁PDFの計37ファイルを新しい取得先へ再ダウンロードした。全件HTTP 200、SHA-256一致。男女v01/v02の編集原本4点をJSONとして読込み、PNG10点を画像として開き、新別冊8頁・既存PDF30頁をPDFとして読込んだ。新PDFの2・3頁も再描画し、検版した表示と一致することを確認。[固定URL・SHA・読込結果の全件記録](proof/fixed-commit-reopen.json)。
+
+成果物と入口文書は上記の同一コミットで公開済み。この追記は実際の再取得結果を保存する記録更新で、原本・画像・PDFの内容は公開コミットから変えていない。
 
 **Blockbenchアプリ実開きは未確認。** 確認環境のWeb版でWebGL初期化エラーが発生した。アプリ内での開く・編集・再保存は検証しておらず、JSON解析・Blender描画・GitHubファイル取得の成功をアプリ実開きの代用にしない。
 
