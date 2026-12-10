@@ -1,0 +1,6090 @@
+{
+  "edition": "LifeRP 01-01 v10 independent saved-model numeric audit",
+  "source_commit": "02b3a24b02d5978a0372fe6106a66d7391708e2e",
+  "source_candidate": "v09",
+  "units": "16u = 1m; 1 Minecraft block = 1m",
+  "tolerance_u": 2e-07,
+  "method": "Direct saved JSON; no generator, metrics or changed-boxes table used as evidence. RzRyRx cuboid transforms, oriented-box separating-axis tests, convex intersection volumes, and frontal visibility samples. Geometric helper formulas carried forward from the independent v09 checker.",
+  "ratio_definition": "Arm axes: shoulder to elbow and elbow to wrist. Arm boxes retain proximal 0.3u cap. Leg ratio: thigh and shin lengths excluding feet.",
+  "male_edge_step_limit_u": 0.1,
+  "edge_step_limit_note": "A local trial criterion for centered adjacent rectangular sections; visual shoulder/elbow bulk is reviewed independently.",
+  "finger_gap_note": "Positive SAT gap proves spatial separation, not a universal screen-pixel gap. Female natural hand minimum is small; enlarged figure review remains necessary.",
+  "scope": "Static geometry only. Rendered appearance, PDF proofing, actual Blockbench application opening, adoption, animation and MOD behavior are separate.",
+  "models": [
+    {
+      "code": "B-M2",
+      "pose": "open",
+      "source_path": "v09/models/LifeRP_B-M2_open_v09.bbmodel",
+      "source_sha256": "7b23ad4cc0ea3016ce46f0f9e6d136e2551f53eec6374545bdb162bfc536afad",
+      "model_path": "v10/models/LifeRP_B-M2_open_v10.bbmodel",
+      "model_sha256": "78cd76a4171333f1063610685b58e6dee146950a29d3ccb0db4265c215c93889",
+      "changed_elements": [
+        "pelvis",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_L_thigh"
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "hand_R_palm",
+        "hand_L_palm",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "widths_u": {
+        "chest": 7.2,
+        "abdomen": 5.4,
+        "pelvis": 5.9
+      },
+      "before_widths_u": {
+        "chest": 7.2,
+        "abdomen": 5.4,
+        "pelvis": 6.4
+      },
+      "width_contrasts_u": {
+        "chest_to_abdomen": 1.7999999999999998,
+        "pelvis_to_abdomen": 0.5
+      },
+      "before_width_contrasts_u": {
+        "chest_to_abdomen": 1.7999999999999998,
+        "pelvis_to_abdomen": 1.0
+      },
+      "limbs": {
+        "R": {
+          "shoulder_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "elbow_u": [
+            7.88,
+            22.2,
+            0.0
+          ],
+          "wrist_u": [
+            12.3,
+            22.2,
+            0.0
+          ],
+          "upper_axis_u": 4.08,
+          "forearm_axis_u": 4.420000000000001,
+          "upper_box_u": 4.379999999999999,
+          "forearm_box_u": 4.419999999999998,
+          "thigh_u": 5.808000000000001,
+          "shin_u": 6.292,
+          "knee_Y_u": 7.492,
+          "upper_cross_section_u": [
+            2.0999999999999996,
+            2.1
+          ],
+          "forearm_cross_section_u": [
+            2.000000000000001,
+            1.9
+          ],
+          "elbow_edge_steps_u": [
+            0.04999999999999938,
+            0.10000000000000009
+          ],
+          "wrist_edge_steps_u": [
+            0.10000000000000009,
+            0.09999999999999998
+          ],
+          "neck_gap_SAT_u": 2.349999999999999
+        },
+        "L": {
+          "shoulder_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "elbow_u": [
+            -7.88,
+            22.2,
+            0.0
+          ],
+          "wrist_u": [
+            -12.3,
+            22.2,
+            0.0
+          ],
+          "upper_axis_u": 4.08,
+          "forearm_axis_u": 4.420000000000001,
+          "upper_box_u": 4.379999999999999,
+          "forearm_box_u": 4.419999999999998,
+          "thigh_u": 5.808000000000001,
+          "shin_u": 6.292,
+          "knee_Y_u": 7.492,
+          "upper_cross_section_u": [
+            2.0999999999999996,
+            2.1
+          ],
+          "forearm_cross_section_u": [
+            2.000000000000001,
+            1.9
+          ],
+          "elbow_edge_steps_u": [
+            0.04999999999999938,
+            0.10000000000000009
+          ],
+          "wrist_edge_steps_u": [
+            0.10000000000000009,
+            0.09999999999999998
+          ],
+          "neck_gap_SAT_u": 2.349999999999999
+        }
+      },
+      "hands": {
+        "R": {
+          "fingers": {
+            "index": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.4200000000000017,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.17646611731005635
+            },
+            "middle": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.4200000000000017,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.1509905508110183
+            },
+            "ring": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999815,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.1509905508110183
+            },
+            "little": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999815,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.17646611731005635
+            },
+            "thumb": {
+              "length_u": 1.5999999999999996,
+              "cross_section_u": [
+                0.490000000000002,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.29052622690601027
+            }
+          },
+          "all_pair_gaps": [
+            {
+              "fingers": [
+                "index",
+                "middle"
+              ],
+              "signed_SAT_gap_u": 0.030948598794875437
+            },
+            {
+              "fingers": [
+                "index",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.4841488676742145
+            },
+            {
+              "fingers": [
+                "index",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.9221550162014402
+            },
+            {
+              "fingers": [
+                "index",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.3294220054370145
+            },
+            {
+              "fingers": [
+                "middle",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.030533692612220165
+            },
+            {
+              "fingers": [
+                "middle",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.4841488676742145
+            },
+            {
+              "fingers": [
+                "middle",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.6067349160257702
+            },
+            {
+              "fingers": [
+                "ring",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.030948598794882543
+            },
+            {
+              "fingers": [
+                "ring",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.8828501767131582
+            },
+            {
+              "fingers": [
+                "little",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 1.163492783594556
+            }
+          ],
+          "minimum_finger_gap_SAT_u": 0.030533692612220165,
+          "thumb_palm_intersection_u3": 0.053836159387025545
+        },
+        "L": {
+          "fingers": {
+            "index": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.4200000000000017,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.17646611731005635
+            },
+            "middle": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.4200000000000017,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.1509905508110183
+            },
+            "ring": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999815,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.1509905508110183
+            },
+            "little": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999815,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.17646611731005635
+            },
+            "thumb": {
+              "length_u": 1.5999999999999996,
+              "cross_section_u": [
+                0.490000000000002,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.29052622690601027
+            }
+          },
+          "all_pair_gaps": [
+            {
+              "fingers": [
+                "index",
+                "middle"
+              ],
+              "signed_SAT_gap_u": 0.030948598794875437
+            },
+            {
+              "fingers": [
+                "index",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.4841488676742145
+            },
+            {
+              "fingers": [
+                "index",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.9221550162014402
+            },
+            {
+              "fingers": [
+                "index",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.3294220054370145
+            },
+            {
+              "fingers": [
+                "middle",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.030533692612220165
+            },
+            {
+              "fingers": [
+                "middle",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.4841488676742145
+            },
+            {
+              "fingers": [
+                "middle",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.6067349160257702
+            },
+            {
+              "fingers": [
+                "ring",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.030948598794882543
+            },
+            {
+              "fingers": [
+                "ring",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.8828501767131582
+            },
+            {
+              "fingers": [
+                "little",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 1.163492783594556
+            }
+          ],
+          "minimum_finger_gap_SAT_u": 0.030533692612220165,
+          "thumb_palm_intersection_u3": 0.053836159387025885
+        }
+      },
+      "breasts": {},
+      "mirror_max_error_u": 0.0,
+      "total_checks": 117,
+      "passed": 117,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "cuboid_identity_and_order",
+          "passed": true
+        },
+        {
+          "name": "only_authorized_elements_changed",
+          "passed": true
+        },
+        {
+          "name": "all_unmodified_elements_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "model_structure_materials_and_animation_state_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_element_metadata_field_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_origin_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_rotation_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "all_boxes_have_positive_dimensions",
+          "passed": true
+        },
+        {
+          "name": "pelvis_width",
+          "passed": true,
+          "observed": 5.9,
+          "expected": 5.9
+        },
+        {
+          "name": "pelvis_only_X_boundaries_changed",
+          "passed": true,
+          "observed": [
+            [
+              13.3,
+              -1.4
+            ],
+            [
+              14.8,
+              1.4
+            ]
+          ],
+          "expected": [
+            [
+              13.3,
+              -1.4
+            ],
+            [
+              14.8,
+              1.4
+            ]
+          ]
+        },
+        {
+          "name": "pelvis_X_center_preserved",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/thigh_outer_X_matches_pelvis",
+          "passed": true,
+          "observed": 2.95,
+          "expected": 2.95
+        },
+        {
+          "name": "R/thigh_inner_X_preserved",
+          "passed": true,
+          "observed": 0.2,
+          "expected": 0.2
+        },
+        {
+          "name": "R/thigh_Y_Z_preserved",
+          "passed": true,
+          "observed": [
+            [
+              7.492,
+              -1.4
+            ],
+            [
+              13.3,
+              1.4
+            ]
+          ],
+          "expected": [
+            [
+              7.492,
+              -1.4
+            ],
+            [
+              13.3,
+              1.4
+            ]
+          ]
+        },
+        {
+          "name": "R/thigh_root_fully_under_pelvis",
+          "passed": true
+        },
+        {
+          "name": "R/pelvis_thigh_boundary_no_vertical_gap",
+          "passed": true,
+          "observed": 13.3,
+          "expected": 13.3
+        },
+        {
+          "name": "R/pelvis_thigh_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/thigh_shin_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/shin_foot_actual_contact",
+          "passed": true,
+          "observed": 2.220446049250313e-16,
+          "expected": 0
+        },
+        {
+          "name": "R/leg_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/leg_lengths_preserved_and_shin_longer",
+          "passed": true
+        },
+        {
+          "name": "R/arm_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "R/upper_cross_section",
+          "passed": true,
+          "observed": [
+            2.0999999999999996,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "R/upper_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            18.12,
+            22.5
+          ],
+          "expected": [
+            18.12,
+            22.5
+          ]
+        },
+        {
+          "name": "R/upper_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            3.8,
+            0.0
+          ],
+          "expected": [
+            3.8,
+            0.0
+          ]
+        },
+        {
+          "name": "R/lower_cross_section",
+          "passed": true,
+          "observed": [
+            2.000000000000001,
+            1.9
+          ],
+          "expected": [
+            2.0,
+            1.9
+          ]
+        },
+        {
+          "name": "R/lower_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            17.78,
+            22.2
+          ],
+          "expected": [
+            17.78,
+            22.2
+          ]
+        },
+        {
+          "name": "R/lower_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            7.880000000000001,
+            0.0
+          ],
+          "expected": [
+            7.88,
+            0.0
+          ]
+        },
+        {
+          "name": "R/upper_distal_face_center_at_elbow",
+          "passed": true,
+          "observed": [
+            7.879999999999998,
+            22.2,
+            0.0
+          ],
+          "expected": [
+            7.88,
+            22.2,
+            0.0
+          ]
+        },
+        {
+          "name": "R/forearm_distal_face_center_at_wrist",
+          "passed": true,
+          "observed": [
+            12.299999999999997,
+            22.2,
+            0.0
+          ],
+          "expected": [
+            12.3,
+            22.2,
+            0.0
+          ]
+        },
+        {
+          "name": "R/upper_forearm_collinear",
+          "passed": true,
+          "observed": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "R/elbow_boxes_actual_contact",
+          "passed": true,
+          "observed": 8.881784197001252e-16,
+          "expected": 0
+        },
+        {
+          "name": "R/wrist_boxes_actual_contact",
+          "passed": true,
+          "observed": 3.552713678800501e-15,
+          "expected": 0
+        },
+        {
+          "name": "R/shoulder_still_contacts_chest",
+          "passed": true,
+          "observed": -0.10000000000000098
+        },
+        {
+          "name": "R/upper_arm_clear_of_neck",
+          "passed": true,
+          "observed": 2.349999999999999
+        },
+        {
+          "name": "R/male_elbow_centered_edge_step_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.04999999999999938,
+            0.10000000000000009
+          ]
+        },
+        {
+          "name": "R/male_wrist_centered_edge_step_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.10000000000000009,
+            0.09999999999999998
+          ]
+        },
+        {
+          "name": "R/male_forearm_cross_section_not_larger_than_upper",
+          "passed": true
+        },
+        {
+          "name": "R/one_palm_and_five_distinct_fingers",
+          "passed": true
+        },
+        {
+          "name": "R/index_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            13.41,
+            15.66
+          ],
+          "expected": [
+            13.41,
+            15.66
+          ]
+        },
+        {
+          "name": "R/index_cross_section",
+          "passed": true,
+          "observed": [
+            0.4200000000000017,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/index_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            22.875,
+            0.0
+          ],
+          "expected": [
+            22.875,
+            0.0
+          ]
+        },
+        {
+          "name": "R/index_root_contacts_palm",
+          "passed": true,
+          "observed": -0.17646611731005635
+        },
+        {
+          "name": "R/middle_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            13.41,
+            15.66
+          ],
+          "expected": [
+            13.41,
+            15.66
+          ]
+        },
+        {
+          "name": "R/middle_cross_section",
+          "passed": true,
+          "observed": [
+            0.4200000000000017,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/middle_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            22.425,
+            0.0
+          ],
+          "expected": [
+            22.424999999999997,
+            0.0
+          ]
+        },
+        {
+          "name": "R/middle_root_contacts_palm",
+          "passed": true,
+          "observed": -0.1509905508110183
+        },
+        {
+          "name": "R/ring_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            13.41,
+            15.66
+          ],
+          "expected": [
+            13.41,
+            15.66
+          ]
+        },
+        {
+          "name": "R/ring_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999815,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/ring_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.975,
+            0.0
+          ],
+          "expected": [
+            21.975,
+            0.0
+          ]
+        },
+        {
+          "name": "R/ring_root_contacts_palm",
+          "passed": true,
+          "observed": -0.1509905508110183
+        },
+        {
+          "name": "R/little_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            13.41,
+            15.66
+          ],
+          "expected": [
+            13.41,
+            15.66
+          ]
+        },
+        {
+          "name": "R/little_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999815,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/little_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.525,
+            0.0
+          ],
+          "expected": [
+            21.525,
+            0.0
+          ]
+        },
+        {
+          "name": "R/little_root_contacts_palm",
+          "passed": true,
+          "observed": -0.17646611731005635
+        },
+        {
+          "name": "R/thumb_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            12.58,
+            14.18
+          ],
+          "expected": [
+            12.58,
+            14.18
+          ]
+        },
+        {
+          "name": "R/thumb_cross_section",
+          "passed": true,
+          "observed": [
+            0.490000000000002,
+            0.6
+          ],
+          "expected": [
+            0.49,
+            0.6
+          ]
+        },
+        {
+          "name": "R/thumb_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            22.95,
+            0.0
+          ],
+          "expected": [
+            22.95,
+            0.0
+          ]
+        },
+        {
+          "name": "R/thumb_root_contacts_palm",
+          "passed": true,
+          "observed": -0.29052622690601027
+        },
+        {
+          "name": "R/all_ten_finger_pairs_have_positive_clearance",
+          "passed": true,
+          "observed": 0.030533692612220165
+        },
+        {
+          "name": "R/thumb_palm_contact_has_positive_volume",
+          "passed": true,
+          "observed": 0.053836159387025545
+        },
+        {
+          "name": "R/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07930774914919958
+        },
+        {
+          "name": "L/thigh_outer_X_matches_pelvis",
+          "passed": true,
+          "observed": -2.95,
+          "expected": -2.95
+        },
+        {
+          "name": "L/thigh_inner_X_preserved",
+          "passed": true,
+          "observed": -0.2,
+          "expected": -0.2
+        },
+        {
+          "name": "L/thigh_Y_Z_preserved",
+          "passed": true,
+          "observed": [
+            [
+              7.492,
+              -1.4
+            ],
+            [
+              13.3,
+              1.4
+            ]
+          ],
+          "expected": [
+            [
+              7.492,
+              -1.4
+            ],
+            [
+              13.3,
+              1.4
+            ]
+          ]
+        },
+        {
+          "name": "L/thigh_root_fully_under_pelvis",
+          "passed": true
+        },
+        {
+          "name": "L/pelvis_thigh_boundary_no_vertical_gap",
+          "passed": true,
+          "observed": 13.3,
+          "expected": 13.3
+        },
+        {
+          "name": "L/pelvis_thigh_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/thigh_shin_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/shin_foot_actual_contact",
+          "passed": true,
+          "observed": 2.220446049250313e-16,
+          "expected": 0
+        },
+        {
+          "name": "L/leg_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/leg_lengths_preserved_and_shin_longer",
+          "passed": true
+        },
+        {
+          "name": "L/arm_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "L/upper_cross_section",
+          "passed": true,
+          "observed": [
+            2.0999999999999996,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "L/upper_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            18.12,
+            22.5
+          ],
+          "expected": [
+            18.12,
+            22.5
+          ]
+        },
+        {
+          "name": "L/upper_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            -3.8,
+            0.0
+          ],
+          "expected": [
+            -3.8,
+            0.0
+          ]
+        },
+        {
+          "name": "L/lower_cross_section",
+          "passed": true,
+          "observed": [
+            2.000000000000001,
+            1.9
+          ],
+          "expected": [
+            2.0,
+            1.9
+          ]
+        },
+        {
+          "name": "L/lower_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            17.78,
+            22.2
+          ],
+          "expected": [
+            17.78,
+            22.2
+          ]
+        },
+        {
+          "name": "L/lower_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            -7.880000000000001,
+            0.0
+          ],
+          "expected": [
+            -7.88,
+            0.0
+          ]
+        },
+        {
+          "name": "L/upper_distal_face_center_at_elbow",
+          "passed": true,
+          "observed": [
+            -7.879999999999998,
+            22.2,
+            0.0
+          ],
+          "expected": [
+            -7.88,
+            22.2,
+            0.0
+          ]
+        },
+        {
+          "name": "L/forearm_distal_face_center_at_wrist",
+          "passed": true,
+          "observed": [
+            -12.299999999999997,
+            22.2,
+            0.0
+          ],
+          "expected": [
+            -12.3,
+            22.2,
+            0.0
+          ]
+        },
+        {
+          "name": "L/upper_forearm_collinear",
+          "passed": true,
+          "observed": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "L/elbow_boxes_actual_contact",
+          "passed": true,
+          "observed": 8.881784197001252e-16,
+          "expected": 0
+        },
+        {
+          "name": "L/wrist_boxes_actual_contact",
+          "passed": true,
+          "observed": 3.552713678800501e-15,
+          "expected": 0
+        },
+        {
+          "name": "L/shoulder_still_contacts_chest",
+          "passed": true,
+          "observed": -0.10000000000000098
+        },
+        {
+          "name": "L/upper_arm_clear_of_neck",
+          "passed": true,
+          "observed": 2.349999999999999
+        },
+        {
+          "name": "L/male_elbow_centered_edge_step_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.04999999999999938,
+            0.10000000000000009
+          ]
+        },
+        {
+          "name": "L/male_wrist_centered_edge_step_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.10000000000000009,
+            0.09999999999999998
+          ]
+        },
+        {
+          "name": "L/male_forearm_cross_section_not_larger_than_upper",
+          "passed": true
+        },
+        {
+          "name": "L/one_palm_and_five_distinct_fingers",
+          "passed": true
+        },
+        {
+          "name": "L/index_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -15.66,
+            -13.41
+          ],
+          "expected": [
+            -15.66,
+            -13.41
+          ]
+        },
+        {
+          "name": "L/index_cross_section",
+          "passed": true,
+          "observed": [
+            0.4200000000000017,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/index_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            22.875,
+            0.0
+          ],
+          "expected": [
+            22.875,
+            0.0
+          ]
+        },
+        {
+          "name": "L/index_root_contacts_palm",
+          "passed": true,
+          "observed": -0.17646611731005635
+        },
+        {
+          "name": "L/middle_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -15.66,
+            -13.41
+          ],
+          "expected": [
+            -15.66,
+            -13.41
+          ]
+        },
+        {
+          "name": "L/middle_cross_section",
+          "passed": true,
+          "observed": [
+            0.4200000000000017,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/middle_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            22.425,
+            0.0
+          ],
+          "expected": [
+            22.424999999999997,
+            0.0
+          ]
+        },
+        {
+          "name": "L/middle_root_contacts_palm",
+          "passed": true,
+          "observed": -0.1509905508110183
+        },
+        {
+          "name": "L/ring_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -15.66,
+            -13.41
+          ],
+          "expected": [
+            -15.66,
+            -13.41
+          ]
+        },
+        {
+          "name": "L/ring_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999815,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/ring_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.975,
+            0.0
+          ],
+          "expected": [
+            21.975,
+            0.0
+          ]
+        },
+        {
+          "name": "L/ring_root_contacts_palm",
+          "passed": true,
+          "observed": -0.1509905508110183
+        },
+        {
+          "name": "L/little_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -15.66,
+            -13.41
+          ],
+          "expected": [
+            -15.66,
+            -13.41
+          ]
+        },
+        {
+          "name": "L/little_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999815,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/little_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.525,
+            0.0
+          ],
+          "expected": [
+            21.525,
+            0.0
+          ]
+        },
+        {
+          "name": "L/little_root_contacts_palm",
+          "passed": true,
+          "observed": -0.17646611731005635
+        },
+        {
+          "name": "L/thumb_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -14.18,
+            -12.58
+          ],
+          "expected": [
+            -14.18,
+            -12.58
+          ]
+        },
+        {
+          "name": "L/thumb_cross_section",
+          "passed": true,
+          "observed": [
+            0.490000000000002,
+            0.6
+          ],
+          "expected": [
+            0.49,
+            0.6
+          ]
+        },
+        {
+          "name": "L/thumb_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            22.95,
+            0.0
+          ],
+          "expected": [
+            22.95,
+            0.0
+          ]
+        },
+        {
+          "name": "L/thumb_root_contacts_palm",
+          "passed": true,
+          "observed": -0.29052622690601027
+        },
+        {
+          "name": "L/all_ten_finger_pairs_have_positive_clearance",
+          "passed": true,
+          "observed": 0.030533692612220165
+        },
+        {
+          "name": "L/thumb_palm_contact_has_positive_volume",
+          "passed": true,
+          "observed": 0.053836159387025885
+        },
+        {
+          "name": "L/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07930774914919958
+        },
+        {
+          "name": "all_left_right_boxes_geometrically_mirrored",
+          "passed": true,
+          "observed": 0.0
+        },
+        {
+          "name": "floor_and_full_height_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            29.6
+          ],
+          "expected": [
+            0,
+            29.6
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "source_path": "v09/models/LifeRP_B-M2_relaxed_down_v09.bbmodel",
+      "source_sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+      "model_path": "v10/models/LifeRP_B-M2_relaxed_down_v10.bbmodel",
+      "model_sha256": "4b28caa0326bd34cb04c5737cc2c17cad9fd79e3e0b1f0aa052faa24ee04d956",
+      "changed_elements": [
+        "pelvis",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_L_thigh"
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "hand_R_palm",
+        "hand_L_palm",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "widths_u": {
+        "chest": 7.2,
+        "abdomen": 5.4,
+        "pelvis": 5.9
+      },
+      "before_widths_u": {
+        "chest": 7.2,
+        "abdomen": 5.4,
+        "pelvis": 6.4
+      },
+      "width_contrasts_u": {
+        "chest_to_abdomen": 1.7999999999999998,
+        "pelvis_to_abdomen": 0.5
+      },
+      "before_width_contrasts_u": {
+        "chest_to_abdomen": 1.7999999999999998,
+        "pelvis_to_abdomen": 1.0
+      },
+      "limbs": {
+        "R": {
+          "shoulder_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "elbow_u": [
+            4.5084845649,
+            18.1819843677,
+            0.0
+          ],
+          "wrist_u": [
+            5.2760095102,
+            13.8291340994,
+            0.0
+          ],
+          "upper_axis_u": 4.080000000013322,
+          "forearm_axis_u": 4.419999999988367,
+          "upper_box_u": 4.379999999999999,
+          "forearm_box_u": 4.42,
+          "thigh_u": 5.808000000000001,
+          "shin_u": 6.292,
+          "knee_Y_u": 7.492,
+          "upper_cross_section_u": [
+            2.0999999999999996,
+            2.1
+          ],
+          "forearm_cross_section_u": [
+            2.0,
+            1.9
+          ],
+          "elbow_edge_steps_u": [
+            0.04999999999999982,
+            0.10000000000000009
+          ],
+          "wrist_edge_steps_u": [
+            0.10000000000000053,
+            0.09999999999999998
+          ],
+          "neck_gap_SAT_u": 1.5638574060371022
+        },
+        "L": {
+          "shoulder_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "elbow_u": [
+            -4.5084845649,
+            18.1819843677,
+            0.0
+          ],
+          "wrist_u": [
+            -5.2760095102,
+            13.8291340994,
+            0.0
+          ],
+          "upper_axis_u": 4.080000000013322,
+          "forearm_axis_u": 4.419999999988367,
+          "upper_box_u": 4.379999999999999,
+          "forearm_box_u": 4.42,
+          "thigh_u": 5.808000000000001,
+          "shin_u": 6.292,
+          "knee_Y_u": 7.492,
+          "upper_cross_section_u": [
+            2.0999999999999996,
+            2.1
+          ],
+          "forearm_cross_section_u": [
+            2.0,
+            1.9
+          ],
+          "elbow_edge_steps_u": [
+            0.04999999999999982,
+            0.10000000000000009
+          ],
+          "wrist_edge_steps_u": [
+            0.10000000000000053,
+            0.09999999999999998
+          ],
+          "neck_gap_SAT_u": 1.5638574060371022
+        }
+      },
+      "hands": {
+        "R": {
+          "fingers": {
+            "index": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999993,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.22852985363464207
+            },
+            "middle": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999993,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.24625542099681041
+            },
+            "ring": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999993,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.260866490870292
+            },
+            "little": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999993,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.28232166316595375
+            },
+            "thumb": {
+              "length_u": 1.5999999999999996,
+              "cross_section_u": [
+                0.4900000000000002,
+                0.6000000000000001
+              ],
+              "palm_contact_SAT_u": -0.4077526440411089
+            }
+          },
+          "all_pair_gaps": [
+            {
+              "fingers": [
+                "index",
+                "middle"
+              ],
+              "signed_SAT_gap_u": 0.02734959282320837
+            },
+            {
+              "fingers": [
+                "index",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.47495818390908473
+            },
+            {
+              "fingers": [
+                "index",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.9212654599402732
+            },
+            {
+              "fingers": [
+                "index",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.024897700755804664
+            },
+            {
+              "fingers": [
+                "middle",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.02647848988708648
+            },
+            {
+              "fingers": [
+                "middle",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.47228406316690597
+            },
+            {
+              "fingers": [
+                "middle",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.39932607875364834
+            },
+            {
+              "fingers": [
+                "ring",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.025509016568031173
+            },
+            {
+              "fingers": [
+                "ring",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.7780128345337607
+            },
+            {
+              "fingers": [
+                "little",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 1.1563069051313475
+            }
+          ],
+          "minimum_finger_gap_SAT_u": 0.024897700755804664,
+          "thumb_palm_intersection_u3": 0.09314690511827246
+        },
+        "L": {
+          "fingers": {
+            "index": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999993,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.22852985363464207
+            },
+            "middle": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999993,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.24625542099681041
+            },
+            "ring": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999993,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.260866490870292
+            },
+            "little": {
+              "length_u": 2.25,
+              "cross_section_u": [
+                0.41999999999999993,
+                0.6
+              ],
+              "palm_contact_SAT_u": -0.28232166316595375
+            },
+            "thumb": {
+              "length_u": 1.5999999999999996,
+              "cross_section_u": [
+                0.4900000000000002,
+                0.6000000000000001
+              ],
+              "palm_contact_SAT_u": -0.4077526440411089
+            }
+          },
+          "all_pair_gaps": [
+            {
+              "fingers": [
+                "index",
+                "middle"
+              ],
+              "signed_SAT_gap_u": 0.02734959282320837
+            },
+            {
+              "fingers": [
+                "index",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.47495818390908473
+            },
+            {
+              "fingers": [
+                "index",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.9212654599402732
+            },
+            {
+              "fingers": [
+                "index",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.024897700755804664
+            },
+            {
+              "fingers": [
+                "middle",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.02647848988708648
+            },
+            {
+              "fingers": [
+                "middle",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.47228406316690597
+            },
+            {
+              "fingers": [
+                "middle",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.39932607875364834
+            },
+            {
+              "fingers": [
+                "ring",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.025509016568031173
+            },
+            {
+              "fingers": [
+                "ring",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.7780128345337607
+            },
+            {
+              "fingers": [
+                "little",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 1.1563069051313475
+            }
+          ],
+          "minimum_finger_gap_SAT_u": 0.024897700755804664,
+          "thumb_palm_intersection_u3": 0.09314690511827246
+        }
+      },
+      "breasts": {},
+      "mirror_max_error_u": 0.0,
+      "total_checks": 119,
+      "passed": 119,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "cuboid_identity_and_order",
+          "passed": true
+        },
+        {
+          "name": "only_authorized_elements_changed",
+          "passed": true
+        },
+        {
+          "name": "all_unmodified_elements_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "model_structure_materials_and_animation_state_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_element_metadata_field_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_origin_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_rotation_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "all_boxes_have_positive_dimensions",
+          "passed": true
+        },
+        {
+          "name": "pelvis_width",
+          "passed": true,
+          "observed": 5.9,
+          "expected": 5.9
+        },
+        {
+          "name": "pelvis_only_X_boundaries_changed",
+          "passed": true,
+          "observed": [
+            [
+              13.3,
+              -1.4
+            ],
+            [
+              14.8,
+              1.4
+            ]
+          ],
+          "expected": [
+            [
+              13.3,
+              -1.4
+            ],
+            [
+              14.8,
+              1.4
+            ]
+          ]
+        },
+        {
+          "name": "pelvis_X_center_preserved",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/thigh_outer_X_matches_pelvis",
+          "passed": true,
+          "observed": 2.95,
+          "expected": 2.95
+        },
+        {
+          "name": "R/thigh_inner_X_preserved",
+          "passed": true,
+          "observed": 0.2,
+          "expected": 0.2
+        },
+        {
+          "name": "R/thigh_Y_Z_preserved",
+          "passed": true,
+          "observed": [
+            [
+              7.492,
+              -1.4
+            ],
+            [
+              13.3,
+              1.4
+            ]
+          ],
+          "expected": [
+            [
+              7.492,
+              -1.4
+            ],
+            [
+              13.3,
+              1.4
+            ]
+          ]
+        },
+        {
+          "name": "R/thigh_root_fully_under_pelvis",
+          "passed": true
+        },
+        {
+          "name": "R/pelvis_thigh_boundary_no_vertical_gap",
+          "passed": true,
+          "observed": 13.3,
+          "expected": 13.3
+        },
+        {
+          "name": "R/pelvis_thigh_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/thigh_shin_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/shin_foot_actual_contact",
+          "passed": true,
+          "observed": 2.220446049250313e-16,
+          "expected": 0
+        },
+        {
+          "name": "R/leg_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/leg_lengths_preserved_and_shin_longer",
+          "passed": true
+        },
+        {
+          "name": "R/arm_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48000000000147197,
+          "expected": 0.48
+        },
+        {
+          "name": "R/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "R/upper_cross_section",
+          "passed": true,
+          "observed": [
+            2.0999999999999996,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "R/upper_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            18.12,
+            22.5
+          ],
+          "expected": [
+            18.12,
+            22.5
+          ]
+        },
+        {
+          "name": "R/upper_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            3.8,
+            0.0
+          ],
+          "expected": [
+            3.8,
+            0.0
+          ]
+        },
+        {
+          "name": "R/lower_cross_section",
+          "passed": true,
+          "observed": [
+            2.0,
+            1.9
+          ],
+          "expected": [
+            2.0,
+            1.9
+          ]
+        },
+        {
+          "name": "R/lower_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            13.7619843677,
+            18.1819843677
+          ],
+          "expected": [
+            13.7619843677,
+            18.1819843677
+          ]
+        },
+        {
+          "name": "R/lower_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            4.5084845649,
+            0.0
+          ],
+          "expected": [
+            4.5084845649,
+            0.0
+          ]
+        },
+        {
+          "name": "R/upper_distal_face_center_at_elbow",
+          "passed": true,
+          "observed": [
+            4.508484564881075,
+            18.181984367710193,
+            4.338216773134572e-17
+          ],
+          "expected": [
+            4.5084845649,
+            18.1819843677,
+            0.0
+          ]
+        },
+        {
+          "name": "R/forearm_distal_face_center_at_wrist",
+          "passed": true,
+          "observed": [
+            5.276009510187832,
+            13.82913409938604,
+            4.6997348375624545e-17
+          ],
+          "expected": [
+            5.2760095102,
+            13.8291340994,
+            0.0
+          ]
+        },
+        {
+          "name": "R/upper_forearm_collinear",
+          "passed": true,
+          "observed": [
+            0.17364817767100163,
+            -0.9848077530114902,
+            0.0
+          ],
+          "expected": [
+            0.1736481776701403,
+            -0.984807753011642,
+            0.0
+          ]
+        },
+        {
+          "name": "R/elbow_boxes_actual_contact",
+          "passed": true,
+          "observed": 1.3322676295501878e-11,
+          "expected": 0
+        },
+        {
+          "name": "R/wrist_boxes_actual_contact",
+          "passed": true,
+          "observed": -1.163513729807164e-11,
+          "expected": 0
+        },
+        {
+          "name": "R/shoulder_still_contacts_chest",
+          "passed": true,
+          "observed": -0.886142593962898
+        },
+        {
+          "name": "R/upper_arm_clear_of_neck",
+          "passed": true,
+          "observed": 1.5638574060371022
+        },
+        {
+          "name": "R/upper_arm_below_neck_bottom",
+          "passed": true,
+          "observed": 22.67777291245394
+        },
+        {
+          "name": "R/male_elbow_centered_edge_step_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.04999999999999982,
+            0.10000000000000009
+          ]
+        },
+        {
+          "name": "R/male_wrist_centered_edge_step_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.10000000000000053,
+            0.09999999999999998
+          ]
+        },
+        {
+          "name": "R/male_forearm_cross_section_not_larger_than_upper",
+          "passed": true
+        },
+        {
+          "name": "R/one_palm_and_five_distinct_fingers",
+          "passed": true
+        },
+        {
+          "name": "R/index_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            5.4687589874,
+            7.7187589874
+          ],
+          "expected": [
+            5.4687589874,
+            7.7187589874
+          ]
+        },
+        {
+          "name": "R/index_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/index_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.7359974936,
+            -0.675
+          ],
+          "expected": [
+            12.7359974936,
+            -0.675
+          ]
+        },
+        {
+          "name": "R/index_root_contacts_palm",
+          "passed": true,
+          "observed": -0.22852985363464207
+        },
+        {
+          "name": "R/middle_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            5.4687589874,
+            7.7187589874
+          ],
+          "expected": [
+            5.4687589874,
+            7.7187589874
+          ]
+        },
+        {
+          "name": "R/middle_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/middle_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.7359974936,
+            -0.225
+          ],
+          "expected": [
+            12.7359974936,
+            -0.225
+          ]
+        },
+        {
+          "name": "R/middle_root_contacts_palm",
+          "passed": true,
+          "observed": -0.24625542099681041
+        },
+        {
+          "name": "R/ring_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            5.4687589874,
+            7.7187589874
+          ],
+          "expected": [
+            5.4687589874,
+            7.7187589874
+          ]
+        },
+        {
+          "name": "R/ring_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/ring_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.7359974936,
+            0.225
+          ],
+          "expected": [
+            12.7359974936,
+            0.225
+          ]
+        },
+        {
+          "name": "R/ring_root_contacts_palm",
+          "passed": true,
+          "observed": -0.260866490870292
+        },
+        {
+          "name": "R/little_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            5.4687589874,
+            7.7187589874
+          ],
+          "expected": [
+            5.4687589874,
+            7.7187589874
+          ]
+        },
+        {
+          "name": "R/little_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/little_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.7359974936,
+            0.675
+          ],
+          "expected": [
+            12.7359974936,
+            0.675
+          ]
+        },
+        {
+          "name": "R/little_root_contacts_palm",
+          "passed": true,
+          "observed": -0.28232166316595375
+        },
+        {
+          "name": "R/thumb_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            5.3246309999,
+            6.9246309999
+          ],
+          "expected": [
+            5.3246309999,
+            6.9246309999
+          ]
+        },
+        {
+          "name": "R/thumb_cross_section",
+          "passed": true,
+          "observed": [
+            0.4900000000000002,
+            0.6000000000000001
+          ],
+          "expected": [
+            0.49,
+            0.6
+          ]
+        },
+        {
+          "name": "R/thumb_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            13.5533879286,
+            -0.75
+          ],
+          "expected": [
+            13.5533879286,
+            -0.75
+          ]
+        },
+        {
+          "name": "R/thumb_root_contacts_palm",
+          "passed": true,
+          "observed": -0.4077526440411089
+        },
+        {
+          "name": "R/all_ten_finger_pairs_have_positive_clearance",
+          "passed": true,
+          "observed": 0.024897700755804664
+        },
+        {
+          "name": "R/thumb_palm_contact_has_positive_volume",
+          "passed": true,
+          "observed": 0.09314690511827246
+        },
+        {
+          "name": "R/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07435189270285925
+        },
+        {
+          "name": "L/thigh_outer_X_matches_pelvis",
+          "passed": true,
+          "observed": -2.95,
+          "expected": -2.95
+        },
+        {
+          "name": "L/thigh_inner_X_preserved",
+          "passed": true,
+          "observed": -0.2,
+          "expected": -0.2
+        },
+        {
+          "name": "L/thigh_Y_Z_preserved",
+          "passed": true,
+          "observed": [
+            [
+              7.492,
+              -1.4
+            ],
+            [
+              13.3,
+              1.4
+            ]
+          ],
+          "expected": [
+            [
+              7.492,
+              -1.4
+            ],
+            [
+              13.3,
+              1.4
+            ]
+          ]
+        },
+        {
+          "name": "L/thigh_root_fully_under_pelvis",
+          "passed": true
+        },
+        {
+          "name": "L/pelvis_thigh_boundary_no_vertical_gap",
+          "passed": true,
+          "observed": 13.3,
+          "expected": 13.3
+        },
+        {
+          "name": "L/pelvis_thigh_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/thigh_shin_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/shin_foot_actual_contact",
+          "passed": true,
+          "observed": 2.220446049250313e-16,
+          "expected": 0
+        },
+        {
+          "name": "L/leg_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/leg_lengths_preserved_and_shin_longer",
+          "passed": true
+        },
+        {
+          "name": "L/arm_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48000000000147197,
+          "expected": 0.48
+        },
+        {
+          "name": "L/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "L/upper_cross_section",
+          "passed": true,
+          "observed": [
+            2.0999999999999996,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "L/upper_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            18.12,
+            22.5
+          ],
+          "expected": [
+            18.12,
+            22.5
+          ]
+        },
+        {
+          "name": "L/upper_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            -3.8,
+            0.0
+          ],
+          "expected": [
+            -3.8,
+            0.0
+          ]
+        },
+        {
+          "name": "L/lower_cross_section",
+          "passed": true,
+          "observed": [
+            2.0,
+            1.9
+          ],
+          "expected": [
+            2.0,
+            1.9
+          ]
+        },
+        {
+          "name": "L/lower_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            13.7619843677,
+            18.1819843677
+          ],
+          "expected": [
+            13.7619843677,
+            18.1819843677
+          ]
+        },
+        {
+          "name": "L/lower_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            -4.5084845649,
+            0.0
+          ],
+          "expected": [
+            -4.5084845649,
+            0.0
+          ]
+        },
+        {
+          "name": "L/upper_distal_face_center_at_elbow",
+          "passed": true,
+          "observed": [
+            -4.508484564881075,
+            18.181984367710193,
+            4.338216773134572e-17
+          ],
+          "expected": [
+            -4.5084845649,
+            18.1819843677,
+            0.0
+          ]
+        },
+        {
+          "name": "L/forearm_distal_face_center_at_wrist",
+          "passed": true,
+          "observed": [
+            -5.276009510187832,
+            13.82913409938604,
+            4.6997348375624545e-17
+          ],
+          "expected": [
+            -5.2760095102,
+            13.8291340994,
+            0.0
+          ]
+        },
+        {
+          "name": "L/upper_forearm_collinear",
+          "passed": true,
+          "observed": [
+            -0.17364817767100163,
+            -0.9848077530114902,
+            0.0
+          ],
+          "expected": [
+            -0.1736481776701403,
+            -0.984807753011642,
+            0.0
+          ]
+        },
+        {
+          "name": "L/elbow_boxes_actual_contact",
+          "passed": true,
+          "observed": 1.3322676295501878e-11,
+          "expected": 0
+        },
+        {
+          "name": "L/wrist_boxes_actual_contact",
+          "passed": true,
+          "observed": -1.163513729807164e-11,
+          "expected": 0
+        },
+        {
+          "name": "L/shoulder_still_contacts_chest",
+          "passed": true,
+          "observed": -0.886142593962898
+        },
+        {
+          "name": "L/upper_arm_clear_of_neck",
+          "passed": true,
+          "observed": 1.5638574060371022
+        },
+        {
+          "name": "L/upper_arm_below_neck_bottom",
+          "passed": true,
+          "observed": 22.67777291245394
+        },
+        {
+          "name": "L/male_elbow_centered_edge_step_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.04999999999999982,
+            0.10000000000000009
+          ]
+        },
+        {
+          "name": "L/male_wrist_centered_edge_step_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.10000000000000053,
+            0.09999999999999998
+          ]
+        },
+        {
+          "name": "L/male_forearm_cross_section_not_larger_than_upper",
+          "passed": true
+        },
+        {
+          "name": "L/one_palm_and_five_distinct_fingers",
+          "passed": true
+        },
+        {
+          "name": "L/index_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -7.7187589874,
+            -5.4687589874
+          ],
+          "expected": [
+            -7.7187589874,
+            -5.4687589874
+          ]
+        },
+        {
+          "name": "L/index_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/index_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.7359974936,
+            -0.675
+          ],
+          "expected": [
+            12.7359974936,
+            -0.675
+          ]
+        },
+        {
+          "name": "L/index_root_contacts_palm",
+          "passed": true,
+          "observed": -0.22852985363464207
+        },
+        {
+          "name": "L/middle_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -7.7187589874,
+            -5.4687589874
+          ],
+          "expected": [
+            -7.7187589874,
+            -5.4687589874
+          ]
+        },
+        {
+          "name": "L/middle_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/middle_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.7359974936,
+            -0.225
+          ],
+          "expected": [
+            12.7359974936,
+            -0.225
+          ]
+        },
+        {
+          "name": "L/middle_root_contacts_palm",
+          "passed": true,
+          "observed": -0.24625542099681041
+        },
+        {
+          "name": "L/ring_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -7.7187589874,
+            -5.4687589874
+          ],
+          "expected": [
+            -7.7187589874,
+            -5.4687589874
+          ]
+        },
+        {
+          "name": "L/ring_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/ring_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.7359974936,
+            0.225
+          ],
+          "expected": [
+            12.7359974936,
+            0.225
+          ]
+        },
+        {
+          "name": "L/ring_root_contacts_palm",
+          "passed": true,
+          "observed": -0.260866490870292
+        },
+        {
+          "name": "L/little_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -7.7187589874,
+            -5.4687589874
+          ],
+          "expected": [
+            -7.7187589874,
+            -5.4687589874
+          ]
+        },
+        {
+          "name": "L/little_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/little_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.7359974936,
+            0.675
+          ],
+          "expected": [
+            12.7359974936,
+            0.675
+          ]
+        },
+        {
+          "name": "L/little_root_contacts_palm",
+          "passed": true,
+          "observed": -0.28232166316595375
+        },
+        {
+          "name": "L/thumb_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -6.9246309999,
+            -5.3246309999
+          ],
+          "expected": [
+            -6.9246309999,
+            -5.3246309999
+          ]
+        },
+        {
+          "name": "L/thumb_cross_section",
+          "passed": true,
+          "observed": [
+            0.4900000000000002,
+            0.6000000000000001
+          ],
+          "expected": [
+            0.49,
+            0.6
+          ]
+        },
+        {
+          "name": "L/thumb_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            13.5533879286,
+            -0.75
+          ],
+          "expected": [
+            13.5533879286,
+            -0.75
+          ]
+        },
+        {
+          "name": "L/thumb_root_contacts_palm",
+          "passed": true,
+          "observed": -0.4077526440411089
+        },
+        {
+          "name": "L/all_ten_finger_pairs_have_positive_clearance",
+          "passed": true,
+          "observed": 0.024897700755804664
+        },
+        {
+          "name": "L/thumb_palm_contact_has_positive_volume",
+          "passed": true,
+          "observed": 0.09314690511827246
+        },
+        {
+          "name": "L/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07435189270285925
+        },
+        {
+          "name": "all_left_right_boxes_geometrically_mirrored",
+          "passed": true,
+          "observed": 0.0
+        },
+        {
+          "name": "floor_and_full_height_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            29.6
+          ],
+          "expected": [
+            0,
+            29.6
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "open",
+      "source_path": "v09/models/LifeRP_B-F2_open_v09.bbmodel",
+      "source_sha256": "96053a01de3a32c8915d553c7e0947bd1c035ff80e6cf9ebd57a2f947e275238",
+      "model_path": "v10/models/LifeRP_B-F2_open_v10.bbmodel",
+      "model_sha256": "3f3431344941b7c05ae01d6f839fda6fce4c417e7ed9a10670718b12279eab64",
+      "changed_elements": [
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_L_thigh"
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "arm_R_lower",
+        "hand_R_palm",
+        "arm_L_lower",
+        "hand_L_palm",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "widths_u": {
+        "chest": 6.4,
+        "abdomen": 5.0,
+        "pelvis": 5.7
+      },
+      "before_widths_u": {
+        "chest": 6.4,
+        "abdomen": 4.6,
+        "pelvis": 6.2
+      },
+      "width_contrasts_u": {
+        "chest_to_abdomen": 1.4000000000000004,
+        "pelvis_to_abdomen": 0.7000000000000002
+      },
+      "before_width_contrasts_u": {
+        "chest_to_abdomen": 1.8000000000000007,
+        "pelvis_to_abdomen": 1.6000000000000005
+      },
+      "limbs": {
+        "R": {
+          "shoulder_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "elbow_u": [
+            7.24,
+            21.3,
+            0.0
+          ],
+          "wrist_u": [
+            11.4,
+            21.3,
+            0.0
+          ],
+          "upper_axis_u": 3.8400000000000003,
+          "forearm_axis_u": 4.16,
+          "upper_box_u": 4.140000000000001,
+          "forearm_box_u": 4.16,
+          "thigh_u": 5.568,
+          "shin_u": 6.032,
+          "knee_Y_u": 7.132,
+          "upper_cross_section_u": [
+            2.0000000000000004,
+            2.0
+          ],
+          "forearm_cross_section_u": [
+            1.5500000000000007,
+            1.45
+          ],
+          "elbow_edge_steps_u": [
+            0.22499999999999987,
+            0.275
+          ],
+          "wrist_edge_steps_u": [
+            0.0,
+            0.0
+          ],
+          "neck_gap_SAT_u": 1.9499999999999993
+        },
+        "L": {
+          "shoulder_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "elbow_u": [
+            -7.24,
+            21.3,
+            0.0
+          ],
+          "wrist_u": [
+            -11.4,
+            21.3,
+            0.0
+          ],
+          "upper_axis_u": 3.8400000000000003,
+          "forearm_axis_u": 4.16,
+          "upper_box_u": 4.140000000000001,
+          "forearm_box_u": 4.16,
+          "thigh_u": 5.568,
+          "shin_u": 6.032,
+          "knee_Y_u": 7.132,
+          "upper_cross_section_u": [
+            2.0000000000000004,
+            2.0
+          ],
+          "forearm_cross_section_u": [
+            1.5500000000000007,
+            1.45
+          ],
+          "elbow_edge_steps_u": [
+            0.22499999999999987,
+            0.275
+          ],
+          "wrist_edge_steps_u": [
+            0.0,
+            0.0
+          ],
+          "neck_gap_SAT_u": 1.9499999999999993
+        }
+      },
+      "hands": {
+        "R": {
+          "fingers": {
+            "index": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.379999999999999,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.17151741984467606
+            },
+            "middle": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.379999999999999,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.14994383168616032
+            },
+            "ring": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.379999999999999,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.14994383168616032
+            },
+            "little": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.38000000000000256,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.17151741984467783
+            },
+            "thumb": {
+              "length_u": 1.5,
+              "cross_section_u": [
+                0.4499999999999993,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.26905469817898364
+            }
+          },
+          "all_pair_gaps": [
+            {
+              "fingers": [
+                "index",
+                "middle"
+              ],
+              "signed_SAT_gap_u": 0.008385175905544884
+            },
+            {
+              "fingers": [
+                "index",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.39880757712559856
+            },
+            {
+              "fingers": [
+                "index",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.7762974149273703
+            },
+            {
+              "fingers": [
+                "index",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.28584347824517176
+            },
+            {
+              "fingers": [
+                "middle",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.008009784597419412
+            },
+            {
+              "fingers": [
+                "middle",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.39880757712559856
+            },
+            {
+              "fingers": [
+                "middle",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.5254789554447687
+            },
+            {
+              "fingers": [
+                "ring",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.008385175905544884
+            },
+            {
+              "fingers": [
+                "ring",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.7640308446383655
+            },
+            {
+              "fingers": [
+                "little",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 1.0066789041979736
+            }
+          ],
+          "minimum_finger_gap_SAT_u": 0.008009784597419412,
+          "thumb_palm_intersection_u3": 0.04229983950652739
+        },
+        "L": {
+          "fingers": {
+            "index": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.379999999999999,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.17151741984467606
+            },
+            "middle": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.379999999999999,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.14994383168616032
+            },
+            "ring": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.379999999999999,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.14994383168616032
+            },
+            "little": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.38000000000000256,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.17151741984467783
+            },
+            "thumb": {
+              "length_u": 1.5,
+              "cross_section_u": [
+                0.4499999999999993,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.26905469817898364
+            }
+          },
+          "all_pair_gaps": [
+            {
+              "fingers": [
+                "index",
+                "middle"
+              ],
+              "signed_SAT_gap_u": 0.008385175905544884
+            },
+            {
+              "fingers": [
+                "index",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.39880757712559856
+            },
+            {
+              "fingers": [
+                "index",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.7762974149273703
+            },
+            {
+              "fingers": [
+                "index",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.28584347824517176
+            },
+            {
+              "fingers": [
+                "middle",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.008009784597419412
+            },
+            {
+              "fingers": [
+                "middle",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.39880757712559856
+            },
+            {
+              "fingers": [
+                "middle",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.5254789554447687
+            },
+            {
+              "fingers": [
+                "ring",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.008385175905544884
+            },
+            {
+              "fingers": [
+                "ring",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.7640308446383655
+            },
+            {
+              "fingers": [
+                "little",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 1.0066789041979736
+            }
+          ],
+          "minimum_finger_gap_SAT_u": 0.008009784597419412,
+          "thumb_palm_intersection_u3": 0.04229983950652713
+        }
+      },
+      "breasts": {
+        "R": {
+          "dimensions_u": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "attachment_u": [
+            1.4,
+            20.318801985,
+            -0.9
+          ],
+          "rotation": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "chest_overlap_u3": 3.7685311560899444,
+          "front_normal": [
+            0.0,
+            -0.573576436351046,
+            -0.8191520442889918
+          ],
+          "top_normal": [
+            0.0,
+            0.8191520442889918,
+            -0.573576436351046
+          ],
+          "visible_samples": [
+            true,
+            true,
+            true
+          ]
+        },
+        "L": {
+          "dimensions_u": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "attachment_u": [
+            -1.4,
+            20.318801985,
+            -0.9
+          ],
+          "rotation": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "chest_overlap_u3": 3.7685311560899444,
+          "front_normal": [
+            0.0,
+            -0.573576436351046,
+            -0.8191520442889918
+          ],
+          "top_normal": [
+            0.0,
+            0.8191520442889918,
+            -0.573576436351046
+          ],
+          "visible_samples": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "mirror_max_error_u": 0.0,
+      "total_checks": 128,
+      "passed": 128,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "cuboid_identity_and_order",
+          "passed": true
+        },
+        {
+          "name": "only_authorized_elements_changed",
+          "passed": true
+        },
+        {
+          "name": "all_unmodified_elements_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "model_structure_materials_and_animation_state_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_element_metadata_field_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_origin_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_rotation_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "all_boxes_have_positive_dimensions",
+          "passed": true
+        },
+        {
+          "name": "pelvis_width",
+          "passed": true,
+          "observed": 5.7,
+          "expected": 5.7
+        },
+        {
+          "name": "pelvis_only_X_boundaries_changed",
+          "passed": true,
+          "observed": [
+            [
+              12.7,
+              -1.3
+            ],
+            [
+              14.2,
+              1.3
+            ]
+          ],
+          "expected": [
+            [
+              12.7,
+              -1.3
+            ],
+            [
+              14.2,
+              1.3
+            ]
+          ]
+        },
+        {
+          "name": "pelvis_X_center_preserved",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "female_abdomen_width",
+          "passed": true,
+          "observed": 5.0,
+          "expected": 5.0
+        },
+        {
+          "name": "female_abdomen_only_X_boundaries_changed",
+          "passed": true,
+          "observed": [
+            [
+              14.2,
+              -1.05
+            ],
+            [
+              18.2,
+              1.05
+            ]
+          ],
+          "expected": [
+            [
+              14.2,
+              -1.05
+            ],
+            [
+              18.2,
+              1.05
+            ]
+          ]
+        },
+        {
+          "name": "female_abdomen_X_center_preserved",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "female_chest_to_abdomen_width_contrast_reduced",
+          "passed": true,
+          "observed": 1.4000000000000004,
+          "expected": 1.8000000000000007
+        },
+        {
+          "name": "female_pelvis_to_abdomen_width_contrast_reduced",
+          "passed": true,
+          "observed": 0.7000000000000002,
+          "expected": 1.6000000000000005
+        },
+        {
+          "name": "R/thigh_outer_X_matches_pelvis",
+          "passed": true,
+          "observed": 2.85,
+          "expected": 2.85
+        },
+        {
+          "name": "R/thigh_inner_X_preserved",
+          "passed": true,
+          "observed": 0.2,
+          "expected": 0.2
+        },
+        {
+          "name": "R/thigh_Y_Z_preserved",
+          "passed": true,
+          "observed": [
+            [
+              7.132,
+              -1.3
+            ],
+            [
+              12.7,
+              1.3
+            ]
+          ],
+          "expected": [
+            [
+              7.132,
+              -1.3
+            ],
+            [
+              12.7,
+              1.3
+            ]
+          ]
+        },
+        {
+          "name": "R/thigh_root_fully_under_pelvis",
+          "passed": true
+        },
+        {
+          "name": "R/pelvis_thigh_boundary_no_vertical_gap",
+          "passed": true,
+          "observed": 12.7,
+          "expected": 12.7
+        },
+        {
+          "name": "R/pelvis_thigh_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/thigh_shin_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/shin_foot_actual_contact",
+          "passed": true,
+          "observed": -4.440892098500626e-16,
+          "expected": 0
+        },
+        {
+          "name": "R/leg_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/leg_lengths_preserved_and_shin_longer",
+          "passed": true
+        },
+        {
+          "name": "R/arm_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48000000000000004,
+          "expected": 0.48
+        },
+        {
+          "name": "R/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "R/upper_cross_section",
+          "passed": true,
+          "observed": [
+            2.0000000000000004,
+            2.0
+          ],
+          "expected": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "name": "R/upper_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            17.46,
+            21.6
+          ],
+          "expected": [
+            17.46,
+            21.6
+          ]
+        },
+        {
+          "name": "R/upper_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            3.4000000000000004,
+            0.0
+          ],
+          "expected": [
+            3.4,
+            0.0
+          ]
+        },
+        {
+          "name": "R/lower_cross_section",
+          "passed": true,
+          "observed": [
+            1.5500000000000007,
+            1.45
+          ],
+          "expected": [
+            1.55,
+            1.45
+          ]
+        },
+        {
+          "name": "R/lower_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            17.14,
+            21.3
+          ],
+          "expected": [
+            17.14,
+            21.3
+          ]
+        },
+        {
+          "name": "R/lower_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            7.24,
+            0.0
+          ],
+          "expected": [
+            7.24,
+            0.0
+          ]
+        },
+        {
+          "name": "R/upper_distal_face_center_at_elbow",
+          "passed": true,
+          "observed": [
+            7.24,
+            21.3,
+            0.0
+          ],
+          "expected": [
+            7.24,
+            21.3,
+            0.0
+          ]
+        },
+        {
+          "name": "R/forearm_distal_face_center_at_wrist",
+          "passed": true,
+          "observed": [
+            11.4,
+            21.3,
+            0.0
+          ],
+          "expected": [
+            11.4,
+            21.3,
+            0.0
+          ]
+        },
+        {
+          "name": "R/upper_forearm_collinear",
+          "passed": true,
+          "observed": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "R/elbow_boxes_actual_contact",
+          "passed": true,
+          "observed": -8.881784197001252e-16,
+          "expected": 0
+        },
+        {
+          "name": "R/wrist_boxes_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/shoulder_still_contacts_chest",
+          "passed": true,
+          "observed": -0.10000000000000098
+        },
+        {
+          "name": "R/upper_arm_clear_of_neck",
+          "passed": true,
+          "observed": 1.9499999999999993
+        },
+        {
+          "name": "R/one_palm_and_five_distinct_fingers",
+          "passed": true
+        },
+        {
+          "name": "R/index_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            12.41,
+            14.56
+          ],
+          "expected": [
+            12.41,
+            14.56
+          ]
+        },
+        {
+          "name": "R/index_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/index_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.88125,
+            0.0
+          ],
+          "expected": [
+            21.88125,
+            0.0
+          ]
+        },
+        {
+          "name": "R/index_root_contacts_palm",
+          "passed": true,
+          "observed": -0.17151741984467606
+        },
+        {
+          "name": "R/middle_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            12.41,
+            14.56
+          ],
+          "expected": [
+            12.41,
+            14.56
+          ]
+        },
+        {
+          "name": "R/middle_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/middle_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.49375,
+            0.0
+          ],
+          "expected": [
+            21.49375,
+            0.0
+          ]
+        },
+        {
+          "name": "R/middle_root_contacts_palm",
+          "passed": true,
+          "observed": -0.14994383168616032
+        },
+        {
+          "name": "R/ring_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            12.41,
+            14.56
+          ],
+          "expected": [
+            12.41,
+            14.56
+          ]
+        },
+        {
+          "name": "R/ring_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/ring_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.106250000000003,
+            0.0
+          ],
+          "expected": [
+            21.10625,
+            0.0
+          ]
+        },
+        {
+          "name": "R/ring_root_contacts_palm",
+          "passed": true,
+          "observed": -0.14994383168616032
+        },
+        {
+          "name": "R/little_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            12.41,
+            14.56
+          ],
+          "expected": [
+            12.41,
+            14.56
+          ]
+        },
+        {
+          "name": "R/little_cross_section",
+          "passed": true,
+          "observed": [
+            0.38000000000000256,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/little_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            20.71875,
+            0.0
+          ],
+          "expected": [
+            20.71875,
+            0.0
+          ]
+        },
+        {
+          "name": "R/little_root_contacts_palm",
+          "passed": true,
+          "observed": -0.17151741984467783
+        },
+        {
+          "name": "R/thumb_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            11.66,
+            13.16
+          ],
+          "expected": [
+            11.66,
+            13.16
+          ]
+        },
+        {
+          "name": "R/thumb_cross_section",
+          "passed": true,
+          "observed": [
+            0.4499999999999993,
+            0.55
+          ],
+          "expected": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "R/thumb_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.935000000000002,
+            0.0
+          ],
+          "expected": [
+            21.935000000000002,
+            0.0
+          ]
+        },
+        {
+          "name": "R/thumb_root_contacts_palm",
+          "passed": true,
+          "observed": -0.26905469817898364
+        },
+        {
+          "name": "R/all_ten_finger_pairs_have_positive_clearance",
+          "passed": true,
+          "observed": 0.008009784597419412
+        },
+        {
+          "name": "R/thumb_palm_contact_has_positive_volume",
+          "passed": true,
+          "observed": 0.04229983950652739
+        },
+        {
+          "name": "R/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07569079003497592
+        },
+        {
+          "name": "R/breast_cube_size",
+          "passed": true,
+          "observed": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "R/breast_attachment_is_preserved_back_face_center",
+          "passed": true,
+          "observed": [
+            1.4000000000000001,
+            20.318801985,
+            -0.9
+          ],
+          "expected": [
+            1.4,
+            20.318801985,
+            -0.9
+          ]
+        },
+        {
+          "name": "R/breast_downward_rotation_preserved",
+          "passed": true,
+          "observed": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -35,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "R/breast_positive_chest_overlap",
+          "passed": true,
+          "observed": 3.7685311560899444
+        },
+        {
+          "name": "R/breast_front_downward_and_two_front_facing_planes",
+          "passed": true,
+          "observed": {
+            "front": [
+              0.0,
+              -0.573576436351046,
+              -0.8191520442889918
+            ],
+            "top": [
+              0.0,
+              0.8191520442889918,
+              -0.573576436351046
+            ]
+          }
+        },
+        {
+          "name": "R/breast_front_top_and_shared_edge_samples_visible",
+          "passed": true,
+          "observed": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "name": "L/thigh_outer_X_matches_pelvis",
+          "passed": true,
+          "observed": -2.85,
+          "expected": -2.85
+        },
+        {
+          "name": "L/thigh_inner_X_preserved",
+          "passed": true,
+          "observed": -0.2,
+          "expected": -0.2
+        },
+        {
+          "name": "L/thigh_Y_Z_preserved",
+          "passed": true,
+          "observed": [
+            [
+              7.132,
+              -1.3
+            ],
+            [
+              12.7,
+              1.3
+            ]
+          ],
+          "expected": [
+            [
+              7.132,
+              -1.3
+            ],
+            [
+              12.7,
+              1.3
+            ]
+          ]
+        },
+        {
+          "name": "L/thigh_root_fully_under_pelvis",
+          "passed": true
+        },
+        {
+          "name": "L/pelvis_thigh_boundary_no_vertical_gap",
+          "passed": true,
+          "observed": 12.7,
+          "expected": 12.7
+        },
+        {
+          "name": "L/pelvis_thigh_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/thigh_shin_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/shin_foot_actual_contact",
+          "passed": true,
+          "observed": -4.440892098500626e-16,
+          "expected": 0
+        },
+        {
+          "name": "L/leg_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/leg_lengths_preserved_and_shin_longer",
+          "passed": true
+        },
+        {
+          "name": "L/arm_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48000000000000004,
+          "expected": 0.48
+        },
+        {
+          "name": "L/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "L/upper_cross_section",
+          "passed": true,
+          "observed": [
+            2.0000000000000004,
+            2.0
+          ],
+          "expected": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "name": "L/upper_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            17.46,
+            21.6
+          ],
+          "expected": [
+            17.46,
+            21.6
+          ]
+        },
+        {
+          "name": "L/upper_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            -3.4000000000000004,
+            0.0
+          ],
+          "expected": [
+            -3.4,
+            0.0
+          ]
+        },
+        {
+          "name": "L/lower_cross_section",
+          "passed": true,
+          "observed": [
+            1.5500000000000007,
+            1.45
+          ],
+          "expected": [
+            1.55,
+            1.45
+          ]
+        },
+        {
+          "name": "L/lower_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            17.14,
+            21.3
+          ],
+          "expected": [
+            17.14,
+            21.3
+          ]
+        },
+        {
+          "name": "L/lower_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            -7.24,
+            0.0
+          ],
+          "expected": [
+            -7.24,
+            0.0
+          ]
+        },
+        {
+          "name": "L/upper_distal_face_center_at_elbow",
+          "passed": true,
+          "observed": [
+            -7.24,
+            21.3,
+            0.0
+          ],
+          "expected": [
+            -7.24,
+            21.3,
+            0.0
+          ]
+        },
+        {
+          "name": "L/forearm_distal_face_center_at_wrist",
+          "passed": true,
+          "observed": [
+            -11.4,
+            21.3,
+            0.0
+          ],
+          "expected": [
+            -11.4,
+            21.3,
+            0.0
+          ]
+        },
+        {
+          "name": "L/upper_forearm_collinear",
+          "passed": true,
+          "observed": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "L/elbow_boxes_actual_contact",
+          "passed": true,
+          "observed": -8.881784197001252e-16,
+          "expected": 0
+        },
+        {
+          "name": "L/wrist_boxes_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/shoulder_still_contacts_chest",
+          "passed": true,
+          "observed": -0.10000000000000098
+        },
+        {
+          "name": "L/upper_arm_clear_of_neck",
+          "passed": true,
+          "observed": 1.9499999999999993
+        },
+        {
+          "name": "L/one_palm_and_five_distinct_fingers",
+          "passed": true
+        },
+        {
+          "name": "L/index_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -14.56,
+            -12.41
+          ],
+          "expected": [
+            -14.56,
+            -12.41
+          ]
+        },
+        {
+          "name": "L/index_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/index_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.88125,
+            0.0
+          ],
+          "expected": [
+            21.88125,
+            0.0
+          ]
+        },
+        {
+          "name": "L/index_root_contacts_palm",
+          "passed": true,
+          "observed": -0.17151741984467606
+        },
+        {
+          "name": "L/middle_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -14.56,
+            -12.41
+          ],
+          "expected": [
+            -14.56,
+            -12.41
+          ]
+        },
+        {
+          "name": "L/middle_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/middle_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.49375,
+            0.0
+          ],
+          "expected": [
+            21.49375,
+            0.0
+          ]
+        },
+        {
+          "name": "L/middle_root_contacts_palm",
+          "passed": true,
+          "observed": -0.14994383168616032
+        },
+        {
+          "name": "L/ring_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -14.56,
+            -12.41
+          ],
+          "expected": [
+            -14.56,
+            -12.41
+          ]
+        },
+        {
+          "name": "L/ring_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/ring_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.106250000000003,
+            0.0
+          ],
+          "expected": [
+            21.10625,
+            0.0
+          ]
+        },
+        {
+          "name": "L/ring_root_contacts_palm",
+          "passed": true,
+          "observed": -0.14994383168616032
+        },
+        {
+          "name": "L/little_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -14.56,
+            -12.41
+          ],
+          "expected": [
+            -14.56,
+            -12.41
+          ]
+        },
+        {
+          "name": "L/little_cross_section",
+          "passed": true,
+          "observed": [
+            0.38000000000000256,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/little_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            20.71875,
+            0.0
+          ],
+          "expected": [
+            20.71875,
+            0.0
+          ]
+        },
+        {
+          "name": "L/little_root_contacts_palm",
+          "passed": true,
+          "observed": -0.17151741984467783
+        },
+        {
+          "name": "L/thumb_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -13.16,
+            -11.66
+          ],
+          "expected": [
+            -13.16,
+            -11.66
+          ]
+        },
+        {
+          "name": "L/thumb_cross_section",
+          "passed": true,
+          "observed": [
+            0.4499999999999993,
+            0.55
+          ],
+          "expected": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "L/thumb_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            21.935000000000002,
+            0.0
+          ],
+          "expected": [
+            21.935000000000002,
+            0.0
+          ]
+        },
+        {
+          "name": "L/thumb_root_contacts_palm",
+          "passed": true,
+          "observed": -0.26905469817898364
+        },
+        {
+          "name": "L/all_ten_finger_pairs_have_positive_clearance",
+          "passed": true,
+          "observed": 0.008009784597419412
+        },
+        {
+          "name": "L/thumb_palm_contact_has_positive_volume",
+          "passed": true,
+          "observed": 0.04229983950652713
+        },
+        {
+          "name": "L/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07569079003497592
+        },
+        {
+          "name": "L/breast_cube_size",
+          "passed": true,
+          "observed": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "L/breast_attachment_is_preserved_back_face_center",
+          "passed": true,
+          "observed": [
+            -1.4000000000000001,
+            20.318801985,
+            -0.9
+          ],
+          "expected": [
+            -1.4,
+            20.318801985,
+            -0.9
+          ]
+        },
+        {
+          "name": "L/breast_downward_rotation_preserved",
+          "passed": true,
+          "observed": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -35,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "L/breast_positive_chest_overlap",
+          "passed": true,
+          "observed": 3.7685311560899444
+        },
+        {
+          "name": "L/breast_front_downward_and_two_front_facing_planes",
+          "passed": true,
+          "observed": {
+            "front": [
+              0.0,
+              -0.573576436351046,
+              -0.8191520442889918
+            ],
+            "top": [
+              0.0,
+              0.8191520442889918,
+              -0.573576436351046
+            ]
+          }
+        },
+        {
+          "name": "L/breast_front_top_and_shared_edge_samples_visible",
+          "passed": true,
+          "observed": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "name": "all_left_right_boxes_geometrically_mirrored",
+          "passed": true,
+          "observed": 0.0
+        },
+        {
+          "name": "floor_and_full_height_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            28.4
+          ],
+          "expected": [
+            0,
+            28.4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "source_path": "v09/models/LifeRP_B-F2_relaxed_down_v09.bbmodel",
+      "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+      "model_path": "v10/models/LifeRP_B-F2_relaxed_down_v10.bbmodel",
+      "model_sha256": "d59ab1e0d05c2ed0501d8159f5f092aeaa8936747559913e6d66cf402a1bcbbc",
+      "changed_elements": [
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_L_thigh"
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "arm_R_lower",
+        "hand_R_palm",
+        "arm_L_lower",
+        "hand_L_palm",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "widths_u": {
+        "chest": 6.4,
+        "abdomen": 5.0,
+        "pelvis": 5.7
+      },
+      "before_widths_u": {
+        "chest": 6.4,
+        "abdomen": 4.6,
+        "pelvis": 6.2
+      },
+      "width_contrasts_u": {
+        "chest_to_abdomen": 1.4000000000000004,
+        "pelvis_to_abdomen": 0.7000000000000002
+      },
+      "before_width_contrasts_u": {
+        "chest_to_abdomen": 1.8000000000000007,
+        "pelvis_to_abdomen": 1.6000000000000005
+      },
+      "limbs": {
+        "R": {
+          "shoulder_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "elbow_u": [
+            4.0668090022,
+            17.5183382284,
+            0.0
+          ],
+          "wrist_u": [
+            4.7891854213,
+            13.4215379759,
+            0.0
+          ],
+          "upper_axis_u": 3.840000000025496,
+          "forearm_axis_u": 4.15999999997065,
+          "upper_box_u": 4.140000000000001,
+          "forearm_box_u": 4.160000000000002,
+          "thigh_u": 5.568,
+          "shin_u": 6.032,
+          "knee_Y_u": 7.132,
+          "upper_cross_section_u": [
+            2.0000000000000004,
+            2.0
+          ],
+          "forearm_cross_section_u": [
+            1.5499999999999998,
+            1.45
+          ],
+          "elbow_edge_steps_u": [
+            0.2250000000000003,
+            0.275
+          ],
+          "wrist_edge_steps_u": [
+            4.440892098500626e-16,
+            0.0
+          ],
+          "neck_gap_SAT_u": 1.2130977936877128
+        },
+        "L": {
+          "shoulder_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "elbow_u": [
+            -4.0668090022,
+            17.5183382284,
+            0.0
+          ],
+          "wrist_u": [
+            -4.7891854213,
+            13.4215379759,
+            0.0
+          ],
+          "upper_axis_u": 3.840000000025496,
+          "forearm_axis_u": 4.15999999997065,
+          "upper_box_u": 4.140000000000001,
+          "forearm_box_u": 4.160000000000002,
+          "thigh_u": 5.568,
+          "shin_u": 6.032,
+          "knee_Y_u": 7.132,
+          "upper_cross_section_u": [
+            2.0000000000000004,
+            2.0
+          ],
+          "forearm_cross_section_u": [
+            1.5499999999999998,
+            1.45
+          ],
+          "elbow_edge_steps_u": [
+            0.2250000000000003,
+            0.275
+          ],
+          "wrist_edge_steps_u": [
+            4.440892098500626e-16,
+            0.0
+          ],
+          "neck_gap_SAT_u": 1.2130977936877128
+        }
+      },
+      "hands": {
+        "R": {
+          "fingers": {
+            "index": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.3800000000000008,
+                0.5499999999999999
+              ],
+              "palm_contact_SAT_u": -0.22102152594945323
+            },
+            "middle": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.3800000000000008,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.23735717157262215
+            },
+            "ring": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.3800000000000008,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.25075065228998206
+            },
+            "little": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.3800000000000008,
+                0.5499999999999999
+              ],
+              "palm_contact_SAT_u": -0.27033068468649013
+            },
+            "thumb": {
+              "length_u": 1.5,
+              "cross_section_u": [
+                0.4499999999999993,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.37663041007964265
+            }
+          },
+          "all_pair_gaps": [
+            {
+              "fingers": [
+                "index",
+                "middle"
+              ],
+              "signed_SAT_gap_u": 0.00507274477657782
+            },
+            {
+              "fingers": [
+                "index",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.3903798606178237
+            },
+            {
+              "fingers": [
+                "index",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.7745647206980331
+            },
+            {
+              "fingers": [
+                "index",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.006176505982157465
+            },
+            {
+              "fingers": [
+                "middle",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.004274233751799916
+            },
+            {
+              "fingers": [
+                "middle",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.38797673877208017
+            },
+            {
+              "fingers": [
+                "middle",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.3279310311566075
+            },
+            {
+              "fingers": [
+                "ring",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.0034105557081182125
+            },
+            {
+              "fingers": [
+                "ring",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.6535864315017523
+            },
+            {
+              "fingers": [
+                "little",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.9788792873896481
+            }
+          ],
+          "minimum_finger_gap_SAT_u": 0.0034105557081182125,
+          "thumb_palm_intersection_u3": 0.0729872929068965
+        },
+        "L": {
+          "fingers": {
+            "index": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.3800000000000008,
+                0.5499999999999999
+              ],
+              "palm_contact_SAT_u": -0.22102152594945323
+            },
+            "middle": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.3800000000000008,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.23735717157262215
+            },
+            "ring": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.3800000000000008,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.25075065228998206
+            },
+            "little": {
+              "length_u": 2.1500000000000004,
+              "cross_section_u": [
+                0.3800000000000008,
+                0.5499999999999999
+              ],
+              "palm_contact_SAT_u": -0.27033068468649013
+            },
+            "thumb": {
+              "length_u": 1.5,
+              "cross_section_u": [
+                0.4499999999999993,
+                0.55
+              ],
+              "palm_contact_SAT_u": -0.37663041007964265
+            }
+          },
+          "all_pair_gaps": [
+            {
+              "fingers": [
+                "index",
+                "middle"
+              ],
+              "signed_SAT_gap_u": 0.00507274477657782
+            },
+            {
+              "fingers": [
+                "index",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.3903798606178237
+            },
+            {
+              "fingers": [
+                "index",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.7745647206980331
+            },
+            {
+              "fingers": [
+                "index",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.006176505982157465
+            },
+            {
+              "fingers": [
+                "middle",
+                "ring"
+              ],
+              "signed_SAT_gap_u": 0.004274233751799916
+            },
+            {
+              "fingers": [
+                "middle",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.38797673877208017
+            },
+            {
+              "fingers": [
+                "middle",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.3279310311566075
+            },
+            {
+              "fingers": [
+                "ring",
+                "little"
+              ],
+              "signed_SAT_gap_u": 0.0034105557081182125
+            },
+            {
+              "fingers": [
+                "ring",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.6535864315017523
+            },
+            {
+              "fingers": [
+                "little",
+                "thumb"
+              ],
+              "signed_SAT_gap_u": 0.9788792873896481
+            }
+          ],
+          "minimum_finger_gap_SAT_u": 0.0034105557081182125,
+          "thumb_palm_intersection_u3": 0.0729872929068965
+        }
+      },
+      "breasts": {
+        "R": {
+          "dimensions_u": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "attachment_u": [
+            1.4,
+            20.318801985,
+            -0.9
+          ],
+          "rotation": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "chest_overlap_u3": 3.7685311560899444,
+          "front_normal": [
+            0.0,
+            -0.573576436351046,
+            -0.8191520442889918
+          ],
+          "top_normal": [
+            0.0,
+            0.8191520442889918,
+            -0.573576436351046
+          ],
+          "visible_samples": [
+            true,
+            true,
+            true
+          ]
+        },
+        "L": {
+          "dimensions_u": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "attachment_u": [
+            -1.4,
+            20.318801985,
+            -0.9
+          ],
+          "rotation": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "chest_overlap_u3": 3.7685311560899444,
+          "front_normal": [
+            0.0,
+            -0.573576436351046,
+            -0.8191520442889918
+          ],
+          "top_normal": [
+            0.0,
+            0.8191520442889918,
+            -0.573576436351046
+          ],
+          "visible_samples": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "mirror_max_error_u": 0.0,
+      "total_checks": 130,
+      "passed": 130,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "cuboid_identity_and_order",
+          "passed": true
+        },
+        {
+          "name": "only_authorized_elements_changed",
+          "passed": true
+        },
+        {
+          "name": "all_unmodified_elements_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "model_structure_materials_and_animation_state_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_element_metadata_field_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_origin_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_rotation_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "all_boxes_have_positive_dimensions",
+          "passed": true
+        },
+        {
+          "name": "pelvis_width",
+          "passed": true,
+          "observed": 5.7,
+          "expected": 5.7
+        },
+        {
+          "name": "pelvis_only_X_boundaries_changed",
+          "passed": true,
+          "observed": [
+            [
+              12.7,
+              -1.3
+            ],
+            [
+              14.2,
+              1.3
+            ]
+          ],
+          "expected": [
+            [
+              12.7,
+              -1.3
+            ],
+            [
+              14.2,
+              1.3
+            ]
+          ]
+        },
+        {
+          "name": "pelvis_X_center_preserved",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "female_abdomen_width",
+          "passed": true,
+          "observed": 5.0,
+          "expected": 5.0
+        },
+        {
+          "name": "female_abdomen_only_X_boundaries_changed",
+          "passed": true,
+          "observed": [
+            [
+              14.2,
+              -1.05
+            ],
+            [
+              18.2,
+              1.05
+            ]
+          ],
+          "expected": [
+            [
+              14.2,
+              -1.05
+            ],
+            [
+              18.2,
+              1.05
+            ]
+          ]
+        },
+        {
+          "name": "female_abdomen_X_center_preserved",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "female_chest_to_abdomen_width_contrast_reduced",
+          "passed": true,
+          "observed": 1.4000000000000004,
+          "expected": 1.8000000000000007
+        },
+        {
+          "name": "female_pelvis_to_abdomen_width_contrast_reduced",
+          "passed": true,
+          "observed": 0.7000000000000002,
+          "expected": 1.6000000000000005
+        },
+        {
+          "name": "R/thigh_outer_X_matches_pelvis",
+          "passed": true,
+          "observed": 2.85,
+          "expected": 2.85
+        },
+        {
+          "name": "R/thigh_inner_X_preserved",
+          "passed": true,
+          "observed": 0.2,
+          "expected": 0.2
+        },
+        {
+          "name": "R/thigh_Y_Z_preserved",
+          "passed": true,
+          "observed": [
+            [
+              7.132,
+              -1.3
+            ],
+            [
+              12.7,
+              1.3
+            ]
+          ],
+          "expected": [
+            [
+              7.132,
+              -1.3
+            ],
+            [
+              12.7,
+              1.3
+            ]
+          ]
+        },
+        {
+          "name": "R/thigh_root_fully_under_pelvis",
+          "passed": true
+        },
+        {
+          "name": "R/pelvis_thigh_boundary_no_vertical_gap",
+          "passed": true,
+          "observed": 12.7,
+          "expected": 12.7
+        },
+        {
+          "name": "R/pelvis_thigh_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/thigh_shin_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "R/shin_foot_actual_contact",
+          "passed": true,
+          "observed": -4.440892098500626e-16,
+          "expected": 0
+        },
+        {
+          "name": "R/leg_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/leg_lengths_preserved_and_shin_longer",
+          "passed": true
+        },
+        {
+          "name": "R/arm_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.4800000000034182,
+          "expected": 0.48
+        },
+        {
+          "name": "R/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "R/upper_cross_section",
+          "passed": true,
+          "observed": [
+            2.0000000000000004,
+            2.0
+          ],
+          "expected": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "name": "R/upper_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            17.46,
+            21.6
+          ],
+          "expected": [
+            17.46,
+            21.6
+          ]
+        },
+        {
+          "name": "R/upper_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            3.4000000000000004,
+            0.0
+          ],
+          "expected": [
+            3.4,
+            0.0
+          ]
+        },
+        {
+          "name": "R/lower_cross_section",
+          "passed": true,
+          "observed": [
+            1.5499999999999998,
+            1.45
+          ],
+          "expected": [
+            1.55,
+            1.45
+          ]
+        },
+        {
+          "name": "R/lower_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            13.3583382284,
+            17.5183382284
+          ],
+          "expected": [
+            13.3583382284,
+            17.5183382284
+          ]
+        },
+        {
+          "name": "R/lower_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            4.066809002199999,
+            0.0
+          ],
+          "expected": [
+            4.066809002199999,
+            0.0
+          ]
+        },
+        {
+          "name": "R/upper_distal_face_center_at_elbow",
+          "passed": true,
+          "observed": [
+            4.066809002241012,
+            17.518338228433123,
+            -4.032589343382078e-16
+          ],
+          "expected": [
+            4.0668090022,
+            17.5183382284,
+            0.0
+          ]
+        },
+        {
+          "name": "R/forearm_distal_face_center_at_wrist",
+          "passed": true,
+          "observed": [
+            4.789185421294431,
+            13.421537975869214,
+            9.324112181713014e-16
+          ],
+          "expected": [
+            4.7891854213,
+            13.4215379759,
+            0.0
+          ]
+        },
+        {
+          "name": "R/upper_forearm_collinear",
+          "passed": true,
+          "observed": [
+            0.17364817765509716,
+            -0.9848077530142946,
+            0.0
+          ],
+          "expected": [
+            0.17364817766949428,
+            -0.984807753011756,
+            0.0
+          ]
+        },
+        {
+          "name": "R/elbow_boxes_actual_contact",
+          "passed": true,
+          "observed": 2.5494273359072395e-11,
+          "expected": 0
+        },
+        {
+          "name": "R/wrist_boxes_actual_contact",
+          "passed": true,
+          "observed": -2.935252041424974e-11,
+          "expected": 0
+        },
+        {
+          "name": "R/shoulder_still_contacts_chest",
+          "passed": true,
+          "observed": -0.8369022063122875
+        },
+        {
+          "name": "R/upper_arm_clear_of_neck",
+          "passed": true,
+          "observed": 1.2130977936877128
+        },
+        {
+          "name": "R/upper_arm_below_neck_bottom",
+          "passed": true,
+          "observed": 21.769090503570595
+        },
+        {
+          "name": "R/one_palm_and_five_distinct_fingers",
+          "passed": true
+        },
+        {
+          "name": "R/index_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            4.9645700807,
+            7.1145700807
+          ],
+          "expected": [
+            4.9645700807,
+            7.1145700807
+          ]
+        },
+        {
+          "name": "R/index_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.5499999999999999
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/index_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.4268821454,
+            -0.58125
+          ],
+          "expected": [
+            12.4268821454,
+            -0.58125
+          ]
+        },
+        {
+          "name": "R/index_root_contacts_palm",
+          "passed": true,
+          "observed": -0.22102152594945323
+        },
+        {
+          "name": "R/middle_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            4.9645700807,
+            7.1145700807
+          ],
+          "expected": [
+            4.9645700807,
+            7.1145700807
+          ]
+        },
+        {
+          "name": "R/middle_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/middle_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.4268821454,
+            -0.19375
+          ],
+          "expected": [
+            12.4268821454,
+            -0.19374999999999998
+          ]
+        },
+        {
+          "name": "R/middle_root_contacts_palm",
+          "passed": true,
+          "observed": -0.23735717157262215
+        },
+        {
+          "name": "R/ring_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            4.9645700807,
+            7.1145700807
+          ],
+          "expected": [
+            4.9645700807,
+            7.1145700807
+          ]
+        },
+        {
+          "name": "R/ring_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/ring_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.4268821454,
+            0.19375
+          ],
+          "expected": [
+            12.4268821454,
+            0.19374999999999998
+          ]
+        },
+        {
+          "name": "R/ring_root_contacts_palm",
+          "passed": true,
+          "observed": -0.25075065228998206
+        },
+        {
+          "name": "R/little_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            4.9645700807,
+            7.1145700807
+          ],
+          "expected": [
+            4.9645700807,
+            7.1145700807
+          ]
+        },
+        {
+          "name": "R/little_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.5499999999999999
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/little_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.4268821454,
+            0.58125
+          ],
+          "expected": [
+            12.4268821454,
+            0.58125
+          ]
+        },
+        {
+          "name": "R/little_root_contacts_palm",
+          "passed": true,
+          "observed": -0.27033068468649013
+        },
+        {
+          "name": "R/thumb_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            4.8343339475,
+            6.3343339475
+          ],
+          "expected": [
+            4.8343339475,
+            6.3343339475
+          ]
+        },
+        {
+          "name": "R/thumb_cross_section",
+          "passed": true,
+          "observed": [
+            0.4499999999999993,
+            0.55
+          ],
+          "expected": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "R/thumb_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            13.1654879601,
+            -0.635
+          ],
+          "expected": [
+            13.1654879601,
+            -0.635
+          ]
+        },
+        {
+          "name": "R/thumb_root_contacts_palm",
+          "passed": true,
+          "observed": -0.37663041007964265
+        },
+        {
+          "name": "R/all_ten_finger_pairs_have_positive_clearance",
+          "passed": true,
+          "observed": 0.0034105557081182125
+        },
+        {
+          "name": "R/thumb_palm_contact_has_positive_volume",
+          "passed": true,
+          "observed": 0.0729872929068965
+        },
+        {
+          "name": "R/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07127463582540905
+        },
+        {
+          "name": "R/breast_cube_size",
+          "passed": true,
+          "observed": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "R/breast_attachment_is_preserved_back_face_center",
+          "passed": true,
+          "observed": [
+            1.4000000000000001,
+            20.318801985,
+            -0.9
+          ],
+          "expected": [
+            1.4,
+            20.318801985,
+            -0.9
+          ]
+        },
+        {
+          "name": "R/breast_downward_rotation_preserved",
+          "passed": true,
+          "observed": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -35,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "R/breast_positive_chest_overlap",
+          "passed": true,
+          "observed": 3.7685311560899444
+        },
+        {
+          "name": "R/breast_front_downward_and_two_front_facing_planes",
+          "passed": true,
+          "observed": {
+            "front": [
+              0.0,
+              -0.573576436351046,
+              -0.8191520442889918
+            ],
+            "top": [
+              0.0,
+              0.8191520442889918,
+              -0.573576436351046
+            ]
+          }
+        },
+        {
+          "name": "R/breast_front_top_and_shared_edge_samples_visible",
+          "passed": true,
+          "observed": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "name": "L/thigh_outer_X_matches_pelvis",
+          "passed": true,
+          "observed": -2.85,
+          "expected": -2.85
+        },
+        {
+          "name": "L/thigh_inner_X_preserved",
+          "passed": true,
+          "observed": -0.2,
+          "expected": -0.2
+        },
+        {
+          "name": "L/thigh_Y_Z_preserved",
+          "passed": true,
+          "observed": [
+            [
+              7.132,
+              -1.3
+            ],
+            [
+              12.7,
+              1.3
+            ]
+          ],
+          "expected": [
+            [
+              7.132,
+              -1.3
+            ],
+            [
+              12.7,
+              1.3
+            ]
+          ]
+        },
+        {
+          "name": "L/thigh_root_fully_under_pelvis",
+          "passed": true
+        },
+        {
+          "name": "L/pelvis_thigh_boundary_no_vertical_gap",
+          "passed": true,
+          "observed": 12.7,
+          "expected": 12.7
+        },
+        {
+          "name": "L/pelvis_thigh_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/thigh_shin_actual_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0
+        },
+        {
+          "name": "L/shin_foot_actual_contact",
+          "passed": true,
+          "observed": -4.440892098500626e-16,
+          "expected": 0
+        },
+        {
+          "name": "L/leg_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/leg_lengths_preserved_and_shin_longer",
+          "passed": true
+        },
+        {
+          "name": "L/arm_ratio_48_52_preserved",
+          "passed": true,
+          "observed": 0.4800000000034182,
+          "expected": 0.48
+        },
+        {
+          "name": "L/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "L/upper_cross_section",
+          "passed": true,
+          "observed": [
+            2.0000000000000004,
+            2.0
+          ],
+          "expected": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "name": "L/upper_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            17.46,
+            21.6
+          ],
+          "expected": [
+            17.46,
+            21.6
+          ]
+        },
+        {
+          "name": "L/upper_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            -3.4000000000000004,
+            0.0
+          ],
+          "expected": [
+            -3.4,
+            0.0
+          ]
+        },
+        {
+          "name": "L/lower_cross_section",
+          "passed": true,
+          "observed": [
+            1.5499999999999998,
+            1.45
+          ],
+          "expected": [
+            1.55,
+            1.45
+          ]
+        },
+        {
+          "name": "L/lower_length_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            13.3583382284,
+            17.5183382284
+          ],
+          "expected": [
+            13.3583382284,
+            17.5183382284
+          ]
+        },
+        {
+          "name": "L/lower_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            -4.066809002199999,
+            0.0
+          ],
+          "expected": [
+            -4.066809002199999,
+            0.0
+          ]
+        },
+        {
+          "name": "L/upper_distal_face_center_at_elbow",
+          "passed": true,
+          "observed": [
+            -4.066809002241012,
+            17.518338228433123,
+            -4.032589343382078e-16
+          ],
+          "expected": [
+            -4.0668090022,
+            17.5183382284,
+            0.0
+          ]
+        },
+        {
+          "name": "L/forearm_distal_face_center_at_wrist",
+          "passed": true,
+          "observed": [
+            -4.789185421294431,
+            13.421537975869214,
+            9.324112181713014e-16
+          ],
+          "expected": [
+            -4.7891854213,
+            13.4215379759,
+            0.0
+          ]
+        },
+        {
+          "name": "L/upper_forearm_collinear",
+          "passed": true,
+          "observed": [
+            -0.17364817765509716,
+            -0.9848077530142946,
+            0.0
+          ],
+          "expected": [
+            -0.17364817766949428,
+            -0.984807753011756,
+            0.0
+          ]
+        },
+        {
+          "name": "L/elbow_boxes_actual_contact",
+          "passed": true,
+          "observed": 2.5494273359072395e-11,
+          "expected": 0
+        },
+        {
+          "name": "L/wrist_boxes_actual_contact",
+          "passed": true,
+          "observed": -2.935252041424974e-11,
+          "expected": 0
+        },
+        {
+          "name": "L/shoulder_still_contacts_chest",
+          "passed": true,
+          "observed": -0.8369022063122875
+        },
+        {
+          "name": "L/upper_arm_clear_of_neck",
+          "passed": true,
+          "observed": 1.2130977936877128
+        },
+        {
+          "name": "L/upper_arm_below_neck_bottom",
+          "passed": true,
+          "observed": 21.769090503570595
+        },
+        {
+          "name": "L/one_palm_and_five_distinct_fingers",
+          "passed": true
+        },
+        {
+          "name": "L/index_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -7.1145700807,
+            -4.9645700807
+          ],
+          "expected": [
+            -7.1145700807,
+            -4.9645700807
+          ]
+        },
+        {
+          "name": "L/index_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.5499999999999999
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/index_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.4268821454,
+            -0.58125
+          ],
+          "expected": [
+            12.4268821454,
+            -0.58125
+          ]
+        },
+        {
+          "name": "L/index_root_contacts_palm",
+          "passed": true,
+          "observed": -0.22102152594945323
+        },
+        {
+          "name": "L/middle_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -7.1145700807,
+            -4.9645700807
+          ],
+          "expected": [
+            -7.1145700807,
+            -4.9645700807
+          ]
+        },
+        {
+          "name": "L/middle_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/middle_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.4268821454,
+            -0.19375
+          ],
+          "expected": [
+            12.4268821454,
+            -0.19374999999999998
+          ]
+        },
+        {
+          "name": "L/middle_root_contacts_palm",
+          "passed": true,
+          "observed": -0.23735717157262215
+        },
+        {
+          "name": "L/ring_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -7.1145700807,
+            -4.9645700807
+          ],
+          "expected": [
+            -7.1145700807,
+            -4.9645700807
+          ]
+        },
+        {
+          "name": "L/ring_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/ring_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.4268821454,
+            0.19375
+          ],
+          "expected": [
+            12.4268821454,
+            0.19374999999999998
+          ]
+        },
+        {
+          "name": "L/ring_root_contacts_palm",
+          "passed": true,
+          "observed": -0.25075065228998206
+        },
+        {
+          "name": "L/little_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -7.1145700807,
+            -4.9645700807
+          ],
+          "expected": [
+            -7.1145700807,
+            -4.9645700807
+          ]
+        },
+        {
+          "name": "L/little_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.5499999999999999
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/little_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            12.4268821454,
+            0.58125
+          ],
+          "expected": [
+            12.4268821454,
+            0.58125
+          ]
+        },
+        {
+          "name": "L/little_root_contacts_palm",
+          "passed": true,
+          "observed": -0.27033068468649013
+        },
+        {
+          "name": "L/thumb_long_axis_boundaries_preserved",
+          "passed": true,
+          "observed": [
+            -6.3343339475,
+            -4.8343339475
+          ],
+          "expected": [
+            -6.3343339475,
+            -4.8343339475
+          ]
+        },
+        {
+          "name": "L/thumb_cross_section",
+          "passed": true,
+          "observed": [
+            0.4499999999999993,
+            0.55
+          ],
+          "expected": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "L/thumb_cross_section_center_preserved",
+          "passed": true,
+          "observed": [
+            13.1654879601,
+            -0.635
+          ],
+          "expected": [
+            13.1654879601,
+            -0.635
+          ]
+        },
+        {
+          "name": "L/thumb_root_contacts_palm",
+          "passed": true,
+          "observed": -0.37663041007964265
+        },
+        {
+          "name": "L/all_ten_finger_pairs_have_positive_clearance",
+          "passed": true,
+          "observed": 0.0034105557081182125
+        },
+        {
+          "name": "L/thumb_palm_contact_has_positive_volume",
+          "passed": true,
+          "observed": 0.0729872929068965
+        },
+        {
+          "name": "L/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07127463582540905
+        },
+        {
+          "name": "L/breast_cube_size",
+          "passed": true,
+          "observed": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "L/breast_attachment_is_preserved_back_face_center",
+          "passed": true,
+          "observed": [
+            -1.4000000000000001,
+            20.318801985,
+            -0.9
+          ],
+          "expected": [
+            -1.4,
+            20.318801985,
+            -0.9
+          ]
+        },
+        {
+          "name": "L/breast_downward_rotation_preserved",
+          "passed": true,
+          "observed": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -35,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "L/breast_positive_chest_overlap",
+          "passed": true,
+          "observed": 3.7685311560899444
+        },
+        {
+          "name": "L/breast_front_downward_and_two_front_facing_planes",
+          "passed": true,
+          "observed": {
+            "front": [
+              0.0,
+              -0.573576436351046,
+              -0.8191520442889918
+            ],
+            "top": [
+              0.0,
+              0.8191520442889918,
+              -0.573576436351046
+            ]
+          }
+        },
+        {
+          "name": "L/breast_front_top_and_shared_edge_samples_visible",
+          "passed": true,
+          "observed": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "name": "all_left_right_boxes_geometrically_mirrored",
+          "passed": true,
+          "observed": 0.0
+        },
+        {
+          "name": "floor_and_full_height_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            28.4
+          ],
+          "expected": [
+            0,
+            28.4
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_pose_checks": [
+    {
+      "name": "B-M2/same_box_dimensions_in_both_poses",
+      "passed": true,
+      "failing_boxes": []
+    },
+    {
+      "name": "B-F2/same_box_dimensions_in_both_poses",
+      "passed": true,
+      "failing_boxes": []
+    }
+  ],
+  "total_checks": 496,
+  "passed": 496,
+  "failed": 0,
+  "pass": true,
+  "total_failures": 0
+}

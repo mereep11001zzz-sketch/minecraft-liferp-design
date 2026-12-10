@@ -2,11 +2,11 @@
 
 設計の採否、PDFの刊行、実機検証は別管理。2026-12-11 JST更新。01-01は今回の刊行状態、その他の行は移行時点の状態を保持し、旧資料の完成率を流用しない。[フェーズ順と範囲](phase-sequence.md) ／ [更新ルール](phase-publication.md)
 
-**現在：01-01 v09「肩・腕・脚の配分と女性胸」の採用前ラフ。修正元はv08 B。** 肩を上げ、腕を少し伸ばし、腕・脚の長短関係を調整する。女性胸は付け根固定で下へ回す。48：52は採用値ではない。[v09設計書](design-person/01-01/roughs/b-m2-b-f2/v09/design.md) ／ [v08の確認記録](design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)。
+**現在：01-01 v10「腰・指・腕と女性の胸・くびれ」の採用前比較。直接の修正元はv09。** 肩位置と腕脚の48：52を維持し、断面を調整する。[v10設計書](design-person/01-01/roughs/b-m2-b-f2/v10/design.md) ／ [確認記録](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)。
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v09採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。v08 Bの手・腰・足・全高を保持し、肩+0.6u、腕+0.4u、腕・脚48：52、女性胸X-35°を試作。全身3方向と黒輪郭で比較。原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。回収保存点 `69cbfc7` の全39ファイルをGitHubから再取得し、バイト一致を確認。原本4点の読込とPDF全10頁の再描画も確認済み。Blockbench実開き未確認。採用未確定。v08以前を保持、01-02以降は未変更 | [比較10頁 v09](design-person/01-01/roughs/b-m2-b-f2/v09/review.pdf) ／ [v08](design-person/01-01/roughs/b-m2-b-f2/v08/review.pdf) ／ [v07](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v10採用前比較](design-person/01-01/roughs/b-m2-b-f2/README.md)。直前のv09原本から腰・指・腕、女性胸と胴幅を調整。全身3方向・黒輪郭・左右の開き手拡大で比較。原本4点・図版10枚・PDF13頁。独立数値確認496項目・失敗0。全頁検版と固定版再取得は[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)に記録。採用・可動・実装未確定。v09以前を保持、01-02以降は未変更 | [比較13頁 v10](design-person/01-01/roughs/b-m2-b-f2/v10/review.pdf) ／ [v09](design-person/01-01/roughs/b-m2-b-f2/v09/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |

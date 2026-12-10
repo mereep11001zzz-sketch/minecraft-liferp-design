@@ -1,14 +1,16 @@
 # LifeRP 01-01｜B-M2・B-F2 無地素体ラフ
 
-**現在の比較：採用前ラフ v09。修正元はv08のB。** 肩の付け根、腕・脚の配分、女性胸の向きを調整し、v08の手と男女の体格を引き継ぐ。48：52は試作の目安で、採用値ではない。
+**現在の比較：採用前ラフv10。直接の修正元は直前のレビュー版v09。** 男女の腰・指の断面、女性の胸・胴・上腕、男性の上腕・前腕を調整する。肩位置と腕・脚の48：52、全支点・回転を保持。
 
-[v09比較PDF（A3縦10頁）](v09/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6頁は肩・腕、7頁は腰・脚、8頁は女性胸、9頁は実測値、10頁は編集原本と確認範囲。 全身は腕を下ろした正面・真横・斜めを、v08 Bと同じ縮尺・床線・照明で比較する。
+[v10比較PDF（A3縦13頁）](v10/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6・7頁は左右の開き手、8頁は女性の胸・胴・腰、9頁は男性の腕、10頁は腰と太ももの接合、11・12頁は寸法、13頁は原本と確認範囲。
 
 | 版／区分 | 内容 | 入口 |
 |---|---|---|
-| v09 現在の採用前ラフ | v08 Bから肩+0.6u、腕+0.4u、腕・脚48：52、女性胸X-35° | [設計書](v09/design.md)、[PDF](v09/review.pdf)、[4編集原本](v09/models/)、[刊行監査](v09/publication-audit.md) |
+| v10 現在の採用前ラフ | v09から腰・指・腕、女性胸とくびれを調整 | [設計書](v10/design.md)、[PDF](v10/review.pdf)、[4編集原本](v10/models/)、[全変更箱CSV](v10/changed-boxes.csv)、[刊行監査](v10/publication-audit.md) |
+| v10 原本由来画像10枚 | 全身3方向・黒輪郭、男女左右の開き手、女性胴体、男性腕、腰接合、概要 | [男性全身](v10/figures/B-M2-full-body-comparison.png)、[女性全身](v10/figures/B-F2-full-body-comparison.png)、[黒輪郭男性](v10/figures/B-M2-silhouette-comparison.png)、[女性](v10/figures/B-F2-silhouette-comparison.png)、[男性の両手](v10/figures/B-M2-open-hands-comparison.png)、[女性の両手](v10/figures/B-F2-open-hands-comparison.png)、[女性胴体](v10/figures/B-F2-torso-comparison.png)、[男性腕](v10/figures/B-M2-arms-comparison.png)、[腰接合](v10/figures/pelvis-roots-comparison.png)、[概要](v10/figures/v10-overview.png) |
+| v09 比較履歴・今回の直接修正元 | v08 Bから肩+0.6u、腕+0.4u、腕・脚48：52、女性胸X-35° | [設計書](v09/design.md)、[PDF](v09/review.pdf)、[4編集原本](v09/models/)、[刊行監査](v09/publication-audit.md) |
 | v09 原本由来画像8枚 | 男女の全身3方向と黒輪郭、肩腕・腰脚・女性胸・概要 | [男性全身](v09/figures/B-M2-full-body-comparison.png)、[女性全身](v09/figures/B-F2-full-body-comparison.png)、[男性黒輪郭](v09/figures/B-M2-silhouette-comparison.png)、[女性黒輪郭](v09/figures/B-F2-silhouette-comparison.png)、[肩腕](v09/figures/shoulders-arms-comparison.png)、[腰脚](v09/figures/pelvis-legs-comparison.png)、[女性胸](v09/figures/B-F2-chest-comparison.png)、[概要](v09/figures/v09-overview.png) |
-| v08 比較履歴・今回のB修正元 | Aは手首と掌の断面・掌指長、BはAと同じ手＋膝0.5u上げ | [設計書](v08/design.md)、[PDF](v08/review.pdf)、[8編集原本](v08/models/)、[刊行監査](v08/publication-audit.md) |
+| v08 比較履歴・v09のB修正元 | Aは手首と掌の断面・掌指長、BはAと同じ手＋膝0.5u上げ | [設計書](v08/design.md)、[PDF](v08/review.pdf)、[8編集原本](v08/models/)、[刊行監査](v08/publication-audit.md) |
 | v08 原本由来画像9枚 | 男女の全身v07／A／B、膝、開き手、自然手、概要 | [男性全身](v08/figures/B-M2-full-body-comparison.png)、[女性全身](v08/figures/B-F2-full-body-comparison.png)、[男性膝](v08/figures/B-M2-knees-comparison.png)、[女性膝](v08/figures/B-F2-knees-comparison.png)、[男性開き手](v08/figures/B-M2-open-hands.png)、[女性開き手](v08/figures/B-F2-open-hands.png)、[男性自然手](v08/figures/B-M2-relaxed-hands.png)、[女性自然手](v08/figures/B-F2-relaxed-hands.png)、[概要](v08/figures/v08-overview.png) |
 | v07 比較履歴・採用前ラフ | 等長の扇状開き手、掌幅、親指の開き、同じ箱構成の自然な静止手 | [設計書](v07/design.md)、[PDF](v07/review.pdf)、[8編集原本](v07/models/)、[刊行監査](v07/publication-audit.md) |
 | v07 原本由来画像10枚 | 男女左右4手のv06／開き手／自然手、下ろした手、全身、等長／長さ差 | [男性右](v07/figures/B-M2-hand-R-comparison.png)、[男性左](v07/figures/B-M2-hand-L-comparison.png)、[女性右](v07/figures/B-F2-hand-R-comparison.png)、[女性左](v07/figures/B-F2-hand-L-comparison.png)、[男性下ろし](v07/figures/B-M2-relaxed-down.png)、[女性下ろし](v07/figures/B-F2-relaxed-down.png)、[全身](v07/figures/full-body-comparison.png)、[概要](v07/figures/v07-overview.png)、[男性長さ差](v07/figures/B-M2-length-trial.png)、[女性長さ差](v07/figures/B-F2-length-trial.png) |
@@ -25,7 +27,20 @@
 | 元B案／参照資料 | 輪郭参考で、今回の編集原本や採用図ではない | [元B案台帳](references/source-register.md)、[男性](references/B-M2-original.png)、[女性](references/B-F2-original.png)、[v05修正元の区別](v05/source-register.md)、[v04の出典履歴](v04/source-register.md) |
 | 従来の成人15案 | 既存30頁版と旧編集原本を維持した比較履歴 | [01-01索引](../../README.md)、[既存30頁PDF](../../review.pdf) |
 
-## v09の編集原本と確認範囲
+## v10の編集原本と確認範囲
+
+直接の修正元はGitHub `main` の `02b3a24b02d5978a0372fe6106a66d7391708e2e` にあるv09の4原本。[修正元とハッシュ](v10/source-register.md)。
+
+| 姿勢・用途 | 男性 B-M2 | 女性 B-F2 |
+|---|---|---|
+| 開き手・Tポーズ | [open](v10/models/LifeRP_B-M2_open_v10.bbmodel) | [open](v10/models/LifeRP_B-F2_open_v10.bbmodel) |
+| 腕を下ろした自然手 | [relaxed_down](v10/models/LifeRP_B-M2_relaxed_down_v10.bbmodel) | [relaxed_down](v10/models/LifeRP_B-F2_relaxed_down_v10.bbmodel) |
+
+男性27箱・女性29箱の構成を維持。腰幅は男性6.4→5.9u、女性6.2→5.7u。太ももは外側面だけ連動する。女性は胸2.4→2.1u、胴幅4.6→5.0u。腕と指の全変更寸法は[設計書](v10/design.md)・[70行のCSV](v10/changed-boxes.csv)へ記録。全要素の支点・回転と腕脚の長さを保持する。
+
+原本4点の独立数値確認496項目・失敗0。図版10枚・比較PDF13頁。確認状態の詳細は刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](v10/numeric-audit.json) ／ [描画台帳](v10/render-manifest.json) ／ [刊行監査](v10/publication-audit.md) ／ [他設計の扱い](v10/phase-impact.md)。
+
+## v09の編集原本と確認範囲（比較履歴）
 
 修正元は固定コミット `06d856dacf779cb2b1ab2909248f477d5ad7f274` のv08 B。男女それぞれの開き手と自然手から直接修正する。[修正元とハッシュ](v09/source-register.md)。
 

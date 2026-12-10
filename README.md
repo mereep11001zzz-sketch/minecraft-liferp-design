@@ -4,15 +4,15 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**01-01：v08 Bを修正元とする採用前ラフv09。** 肩の付け根を0.6u上げ、腕を0.4u延長して上腕＜前腕へ配分。腰・足・全高を固定して太もも＜すねとし、女性胸は同じ付け根で下へ回す。v08 Bの手と男女の体格を引き継ぐ。
+**01-01：v09を直接修正元とする採用前ラフv10。** 腰と指の断面、男性の上腕・前腕、女性の胸・胴・上腕を調整した。肩位置と腕・脚の48：52、各箱の支点・回転を維持する。
 
-[v09比較PDF（A3縦10頁）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v09/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6頁は肩・腕、7頁は腰・脚、8頁は女性胸、9頁は実測値、10頁は編集原本と確認範囲。 全身は腕を下ろした正面・真横・斜めでv08 Bと並べ、同じ縮尺・床線・照明と黒輪郭で判断する。
+[v10比較PDF（A3縦13頁）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6・7頁は左右の開き手、8頁は女性の胸・胴・腰、9頁は男性の腕、10頁は腰と太ももの接合、11・12頁は寸法、13頁は原本と確認範囲。
 
-[版別索引・4編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [v09設計書](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v09/design.md) ／ [修正元](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v09/source-register.md)。**48：52は試作比率であり、採用値ではない。**
+全身は腕を下ろした正面・真横・斜め前のv09/v10を同じ縮尺・床線・照明で比較する。腰を絞った接続に合わせ、太ももの外側面だけを調整。女性は胴幅を少し広げ、くびれを弱める。[設計書・変更寸法](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/design.md) ／ [版別索引・4編集原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [全変更箱CSV](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/changed-boxes.csv)。
 
-原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。回収保存点 `69cbfc7` の全39ファイルをGitHubから再取得し、バイト一致を確認。原本4点の読込とPDF全10頁の再描画も確認済み。[刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)で確認状態を個別に管理する。Blockbench実開きは未確認。形・比率の採用は未確定。
+原本4点の独立数値確認496項目・失敗0。図版10枚・比較PDF13頁。確認状態の詳細は刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)。次は2・3頁の全身と4・5頁の輪郭をレビューする。
 
-[v08の原本・11頁PDF・確認記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)とv07以前、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。v08 Bの指定は今回の修正元に関するもので、A/Bの選び直しやv08の作り直しは行わない。
+作業開始時のGitHub `main` は `02b3a24b02d5978a0372fe6106a66d7391708e2e`。直前のv09編集原本から差分を作り、v09以前の原本・図・PDFと[従来の成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。[修正元と照合記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/source-register.md)。
 
 ## 資料
 
