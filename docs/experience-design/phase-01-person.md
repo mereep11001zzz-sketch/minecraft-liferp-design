@@ -24,20 +24,22 @@
 
 ## 01-01の入口
 
-[01-01索引](design-person/01-01/README.md)。現在は[B-M2・B-F2 v12](design-person/01-01/roughs/b-m2-b-f2/README.md)の採用前統合比較。[比較PDF15頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v12/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6・7頁は男女の胴・腰・太もも、8頁は女性胸、9・10頁は男女の腕、11・12頁は左右の開き手、13・14頁は実寸法、15頁は原本と確認範囲。
+[01-01索引](design-person/01-01/README.md)。
 
-男女とも胴を下から1.0u短くし、腰を1.0u上げ、太ももを付け根側へ1.0u伸ばす。膝・すね・足裏・全高は保持。胴と腰の幅・奥行きに段差を付け、女性胸は胸郭幅6.4uの半分に当たる各3.2u立方体へ。腕は肩・手首を保持した関節間50：50とし、男女別の太さと太化済みの手を引き継ぐ。
+**01-01 v13：v12から胴の横幅とUVだけを更新した採用前比較。** 男性の胴5.9→5.3u／腰5.5u、女性の胴5.7→5.1u／腰5.3u。腰より左右各0.1u細くする。胴の高さ・奥行き、腰・太もも・女性胸・腕・手はv12を保持。
 
-直接の修正元はGitHub `a975d880d90d763bf01179d1d96b00afae0843ad` のv11原本4点（資料保存点 `1dde281` と同一）。反映済みの腰の縮小と指の太化を二重にかけず、v08 Bへ戻らない。腕の標準比率は関節間距離で定義し、肩側0.3uを含む箱の実長比も別記する。
+[比較PDF（A3縦23頁）](design-person/01-01/roughs/b-m2-b-f2/v13/review.pdf)は **2頁（男性の胴幅）→3頁（女性の胴幅）**から。4・5頁は全身の無地/1pxチェック、6・7頁は腰、8・9頁は左右の手、10頁はピクセルの端数、11〜14頁はUV展開、15〜22頁は全336面の寸法・画素数・UV範囲、23頁は出典・原本。
 
-[設計書・編集原本](design-person/01-01/roughs/b-m2-b-f2/v12/design.md) ／ [変更寸法CSV](design-person/01-01/roughs/b-m2-b-f2/v12/changed-boxes.csv) ／ [統合指示](design-person/01-01/roughs/b-m2-b-f2/v12/request.md) ／ [修正元](design-person/01-01/roughs/b-m2-b-f2/v12/source-register.md) ／ [影響整理](design-person/01-01/roughs/b-m2-b-f2/v12/phase-impact.md)。
+1m＝16u・1u＝1px。Box配置の面別UVと64×64pxの無地・1pxチェック画像を原本に内蔵。形状・姿勢の原本4点（男女×2姿勢）を表示違いで保存した計8ファイル、比較図8枚、全56箱・重複を除く336面の台帳を回収した。指・首の短辺1u未満は128面として記録し、丸めや局所的な高解像度化は行わない。[設計書](design-person/01-01/roughs/b-m2-b-f2/v13/design.md) ／ [編集原本一覧](design-person/01-01/roughs/b-m2-b-f2/v13/models/README.md) ／ [UV図](design-person/01-01/roughs/b-m2-b-f2/v13/uv/README.md) ／ [全336面CSV](design-person/01-01/roughs/b-m2-b-f2/v13/uv-faces.csv)。
 
-v12は編集原本4点・図版12枚・比較PDF15頁。4原本の静止形状・保持条件を独立確認し、図版12枚とPDF全15頁の目視検版を完了した。資料保存点 `4fa7ea3` の全47ファイルをGitHubから独立取得し、保存前とのハッシュ一致、4原本・12図版の読込、PDF全15頁の再描画一致を確認した。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](design-person/01-01/roughs/b-m2-b-f2/v12/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v12/publication-audit.md)。
+設計時の修正元はGitHub `68b182958adf3c4fba3b974786761c19cfea1fc6` のv12原本4点。[修正元](design-person/01-01/roughs/b-m2-b-f2/v13/source-register.md)。今回は前作業環境の検版済み23頁版を再生成せず回収し、**GitHub保存準備完了・固定コミット再取得待ち**。保存対象PDFはSHA-256 `e30dd52a…`、元の目視検版PDF `1a00f52b…` と全23頁の描画・テキストが一致する既存の可逆圧縮版。[回収記録](design-person/01-01/roughs/b-m2-b-f2/v13/recovery-checkpoint.md) ／ [刊行・検版記録](design-person/01-01/roughs/b-m2-b-f2/v13/publication-audit.md)。形状保持・実UV・内蔵画像も再確認済み。採用はレビュー待ち。
 
 ### 比較履歴
+
+[v12の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v12/publication-audit.md)は直接の修正元として保持。v12で済んだ胴短縮・太もも延長・女性胸立方体・腕比率・手はv13で再変更していない。
 
 [v11の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md)は比較履歴として保持する。v11当時は原本4点・図版11枚・PDF14頁、独立数値確認468項目・失敗0、保存点 `1dde281` の41ファイル再取得を確認した。腰の小型化を引き継ぎ、胸2.1u・腕脚48：52・太もも全要素固定の旧条件は最新の統合指示で差し替える。
 
 [v10の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)では原本4点・図版10枚・PDF13頁、独立数値確認496項目・失敗0、保存点 `5ef55fe` の39ファイル再取得を確認した。v10当時の太もも外面を腰に合わせる変更は今回の条件とは区別する。[v09の記録](design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)と以前の版、[成人15案・30頁PDF](design-person/01-01/review.pdf)も比較履歴として保持する。
 
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv12は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv13は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。

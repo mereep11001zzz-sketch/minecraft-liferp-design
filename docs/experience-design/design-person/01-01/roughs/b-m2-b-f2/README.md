@@ -1,14 +1,19 @@
 # LifeRP 01-01｜B-M2・B-F2 無地素体ラフ
 
-**現在の比較：採用前の最終レビュー反映版v12。直接の修正元は直前のレビュー版v11。** 男女とも胴を下から1.0u短くし、腰を1.0u上げ、太ももを付け根側へ1.0u伸ばす。膝・すね・足裏・全高は保持。胴と腰の幅・奥行きに段差を付け、女性胸は胸郭幅6.4uの半分に当たる各3.2u立方体へ。腕は肩・手首を保持した関節間50：50とし、男女別の太さと太化済みの手を引き継ぐ。
+**01-01 v13：v12から胴の横幅とUVだけを更新した採用前比較。** 男性の胴5.9→5.3u／腰5.5u、女性の胴5.7→5.1u／腰5.3u。腰より左右各0.1u細くする。胴の高さ・奥行き、腰・太もも・女性胸・腕・手はv12を保持。
 
-[v12比較PDF（A3縦15頁）](v12/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6・7頁は男女の胴・腰・太もも、8頁は女性胸、9・10頁は男女の腕、11・12頁は左右の開き手、13・14頁は実寸法、15頁は原本と確認範囲。
+[比較PDF（A3縦23頁）](v13/review.pdf)は **2頁（男性の胴幅）→3頁（女性の胴幅）**から。4・5頁は全身の無地/1pxチェック、6・7頁は腰、8・9頁は左右の手、10頁はピクセルの端数、11〜14頁はUV展開、15〜22頁は全336面の寸法・画素数・UV範囲、23頁は出典・原本。
+
+1m＝16u・1u＝1px。Box配置の面別UVと64×64pxの無地・1pxチェック画像を原本に内蔵。形状・姿勢の原本4点（男女×2姿勢）を表示違いで保存した計8ファイル、比較図8枚、全56箱・重複を除く336面の台帳を回収した。指・首の短辺1u未満は128面として記録し、丸めや局所的な高解像度化は行わない。[設計書](v13/design.md) ／ [編集原本一覧](v13/models/README.md) ／ [UV図](v13/uv/README.md) ／ [全336面CSV](v13/uv-faces.csv)。
+
+設計時の修正元はGitHub `68b182958adf3c4fba3b974786761c19cfea1fc6` のv12原本4点。[修正元](v13/source-register.md)。今回は前作業環境の検版済み23頁版を再生成せず回収し、**GitHub保存準備完了・固定コミット再取得待ち**。保存対象PDFはSHA-256 `e30dd52a…`、元の目視検版PDF `1a00f52b…` と全23頁の描画・テキストが一致する既存の可逆圧縮版。[回収記録](v13/recovery-checkpoint.md) ／ [刊行・検版記録](v13/publication-audit.md)。形状保持・実UV・内蔵画像も再確認済み。採用はレビュー待ち。
 
 | 版／区分 | 内容 | 入口 |
 |---|---|---|
-| v12 現在の採用前ラフ | v11から胴の短縮と太ももの同量延長、胴・腰の段差、女性胸各3.2u、腕関節間50：50 | [設計書](v12/design.md)、[PDF](v12/review.pdf)、[4編集原本](v12/models/)、[全変更箱CSV](v12/changed-boxes.csv)、[刊行監査](v12/publication-audit.md) |
+| v13 現在の採用前比較 | v12から胴X幅だけ縮小。全336面を1u=1pxのBox配置へ。小数の面・腰1.5u・指の制約を明記 | [PDF23頁](v13/review.pdf)、[設計書](v13/design.md)、[4原本・8表示ファイル](v13/models/README.md)、[8比較図](v13/figures/)、[UV展開](v13/uv/README.md)、[全336面CSV](v13/uv-faces.csv)、[刊行監査](v13/publication-audit.md) |
+| v12 比較履歴・v13の直接修正元 | v11から胴の短縮と太ももの同量延長、胴・腰の段差、女性胸各3.2u、腕関節間50：50 | [設計書](v12/design.md)、[PDF](v12/review.pdf)、[4編集原本](v12/models/)、[全変更箱CSV](v12/changed-boxes.csv)、[刊行監査](v12/publication-audit.md) |
 | v12 原本由来画像12枚 | 全身3方向・黒輪郭、胴腰と太ももの延長、女性胸、男女の腕、左右の開き手、概要 | [男性全身](v12/figures/B-M2-full-body-comparison.png)、[女性全身](v12/figures/B-F2-full-body-comparison.png)、[男性黒輪郭](v12/figures/B-M2-silhouette-comparison.png)、[女性黒輪郭](v12/figures/B-F2-silhouette-comparison.png)、[男性胴腰腿](v12/figures/B-M2-pelvis-comparison.png)、[女性胴腰腿](v12/figures/B-F2-pelvis-comparison.png)、[女性胸](v12/figures/B-F2-torso-comparison.png)、[男性腕](v12/figures/B-M2-arms-comparison.png)、[女性腕](v12/figures/B-F2-arms-comparison.png)、[男性両手](v12/figures/B-M2-open-hands-comparison.png)、[女性両手](v12/figures/B-F2-open-hands-comparison.png)、[概要](v12/figures/v12-overview.png) |
-| v11 比較履歴・今回の直接修正元 | v10から腰だけの縮小と女性胸の出幅を調整。反映済みの肩・腕脚・指は維持 | [設計書](v11/design.md)、[PDF](v11/review.pdf)、[4編集原本](v11/models/)、[全変更箱CSV](v11/changed-boxes.csv)、[刊行監査](v11/publication-audit.md) |
+| v11 比較履歴・v12の直接修正元 | v10から腰だけの縮小と女性胸の出幅を調整。反映済みの肩・腕脚・指は維持 | [設計書](v11/design.md)、[PDF](v11/review.pdf)、[4編集原本](v11/models/)、[全変更箱CSV](v11/changed-boxes.csv)、[刊行監査](v11/publication-audit.md) |
 | v11 原本由来画像11枚 | 全身3方向・黒輪郭、開き手と男性腕の保持、女性胴体、男女別の腰接合、概要 | [男性全身](v11/figures/B-M2-full-body-comparison.png)、[女性全身](v11/figures/B-F2-full-body-comparison.png)、[男性黒輪郭](v11/figures/B-M2-silhouette-comparison.png)、[女性黒輪郭](v11/figures/B-F2-silhouette-comparison.png)、[男性の両手](v11/figures/B-M2-open-hands-comparison.png)、[女性の両手](v11/figures/B-F2-open-hands-comparison.png)、[女性胴体](v11/figures/B-F2-torso-comparison.png)、[男性腕](v11/figures/B-M2-arms-comparison.png)、[男性腰接合](v11/figures/B-M2-pelvis-comparison.png)、[女性腰接合](v11/figures/B-F2-pelvis-comparison.png)、[概要](v11/figures/v11-overview.png) |
 | v10 比較履歴・v11の直接修正元 | v09から腰・指・腕、女性胸とくびれを調整 | [設計書](v10/design.md)、[PDF](v10/review.pdf)、[4編集原本](v10/models/)、[全変更箱CSV](v10/changed-boxes.csv)、[刊行監査](v10/publication-audit.md) |
 | v10 原本由来画像10枚 | 全身3方向・黒輪郭、男女左右の開き手、女性胴体、男性腕、腰接合、概要 | [男性全身](v10/figures/B-M2-full-body-comparison.png)、[女性全身](v10/figures/B-F2-full-body-comparison.png)、[黒輪郭男性](v10/figures/B-M2-silhouette-comparison.png)、[女性](v10/figures/B-F2-silhouette-comparison.png)、[男性の両手](v10/figures/B-M2-open-hands-comparison.png)、[女性の両手](v10/figures/B-F2-open-hands-comparison.png)、[女性胴体](v10/figures/B-F2-torso-comparison.png)、[男性腕](v10/figures/B-M2-arms-comparison.png)、[腰接合](v10/figures/pelvis-roots-comparison.png)、[概要](v10/figures/v10-overview.png) |
@@ -31,9 +36,11 @@
 | 元B案／参照資料 | 輪郭参考で、今回の編集原本や採用図ではない | [元B案台帳](references/source-register.md)、[男性](references/B-M2-original.png)、[女性](references/B-F2-original.png)、[v05修正元の区別](v05/source-register.md)、[v04の出典履歴](v04/source-register.md) |
 | 従来の成人15案 | 既存30頁版と旧編集原本を維持した比較履歴 | [01-01索引](../../README.md)、[既存30頁PDF](../../review.pdf) |
 
-## v12の編集原本と確認範囲
+## v12の編集原本と確認範囲（比較履歴）
 
-直接の修正元はGitHub `main` の `a975d880d90d763bf01179d1d96b00afae0843ad` にあるv11の4原本。資料保存点 `1dde281166e7c8d19a17de320b2a771f898b412f` と同じバイト列の原本を引き継ぐ。[修正元とハッシュ](v12/source-register.md) ／ [最新の統合指示](v12/request.md)。
+以下はv12当時の記録。現行v13は冒頭の原本一覧・UV図を参照する。
+
+直接の修正元はGitHub `main` の `a975d880d90d763bf01179d1d96b00afae0843ad` にあるv11の4原本。資料保存点 `1dde281166e7c8d19a17de320b2a771f898b412f` と同じバイト列の原本を引き継ぐ。[修正元とハッシュ](v12/source-register.md) ／ [v12当時の統合指示](v12/request.md)。
 
 | 姿勢・用途 | 男性 B-M2 | 女性 B-F2 |
 |---|---|---|
