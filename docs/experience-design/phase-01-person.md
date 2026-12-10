@@ -28,7 +28,7 @@
 
 直接の修正元はGitHub `02b3a24` のv09原本。男女の腰幅と指断面、女性の胸・胴・上腕、男性の上腕・前腕を調整する。腰に合わせる太もも外側面の連動修正も記録。全支点・回転と腕脚の長さ、v09の肩位置・腕脚48：52を保持する。
 
-[設計書・編集原本](design-person/01-01/roughs/b-m2-b-f2/v10/design.md) ／ [変更寸法CSV](design-person/01-01/roughs/b-m2-b-f2/v10/changed-boxes.csv) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v10/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md) ／ [影響整理](design-person/01-01/roughs/b-m2-b-f2/v10/phase-impact.md)。原本4点の独立数値確認496項目・失敗0。図版10枚・比較PDF13頁。確認状態の詳細は刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。
+[設計書・編集原本](design-person/01-01/roughs/b-m2-b-f2/v10/design.md) ／ [変更寸法CSV](design-person/01-01/roughs/b-m2-b-f2/v10/changed-boxes.csv) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v10/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md) ／ [影響整理](design-person/01-01/roughs/b-m2-b-f2/v10/phase-impact.md)。原本4点の独立数値確認496項目・失敗0。図版10枚・PDF全13頁の目視検版を完了。資料保存点 `5ef55fe` の全39ファイルをGitHubから独立取得し、原本・図版・PDFのバイト一致と全13頁の再描画を確認済み。Blockbenchアプリ実開き・可動確認・採用確定は未実施。
 
 [v09の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)と以前の版、[成人15案・30頁PDF](design-person/01-01/review.pdf)は比較履歴として保持する。
 

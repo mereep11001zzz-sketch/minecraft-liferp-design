@@ -8,7 +8,7 @@
 - [設計書](roughs/b-m2-b-f2/v10/design.md) ／ [版別索引・編集原本4点](roughs/b-m2-b-f2/README.md) ／ [全変更箱CSV](roughs/b-m2-b-f2/v10/changed-boxes.csv) ／ [修正元](roughs/b-m2-b-f2/v10/source-register.md)。
 - [男性全身](roughs/b-m2-b-f2/v10/figures/B-M2-full-body-comparison.png) ／ [女性全身](roughs/b-m2-b-f2/v10/figures/B-F2-full-body-comparison.png) ／ [男性の開き手](roughs/b-m2-b-f2/v10/figures/B-M2-open-hands-comparison.png) ／ [女性の開き手](roughs/b-m2-b-f2/v10/figures/B-F2-open-hands-comparison.png)。
 
-腰を狭めた分は太ももの外側面だけ連動し、付け根の張り出しと隙間を防ぐ。全要素の支点・回転と腕脚の長さを保持。全身3方向・黒輪郭・開き手拡大を同じ原本から描画した。原本4点の独立数値確認496項目・失敗0。図版10枚・比較PDF13頁。確認状態の詳細は刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](roughs/b-m2-b-f2/v10/publication-audit.md)。
+腰を狭めた分は太ももの外側面だけ連動し、付け根の張り出しと隙間を防ぐ。全要素の支点・回転と腕脚の長さを保持。全身3方向・黒輪郭・開き手拡大を同じ原本から描画した。原本4点の独立数値確認496項目・失敗0。図版10枚・PDF全13頁の目視検版を完了。資料保存点 `5ef55fe` の全39ファイルをGitHubから独立取得し、原本・図版・PDFのバイト一致と全13頁の再描画を確認済み。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](roughs/b-m2-b-f2/v10/publication-audit.md)。
 
 ## 比較履歴｜B-M2・B-F2 肩・腕・脚と女性胸 v09
 

@@ -38,7 +38,7 @@
 
 男性27箱・女性29箱の構成を維持。腰幅は男性6.4→5.9u、女性6.2→5.7u。太ももは外側面だけ連動する。女性は胸2.4→2.1u、胴幅4.6→5.0u。腕と指の全変更寸法は[設計書](v10/design.md)・[70行のCSV](v10/changed-boxes.csv)へ記録。全要素の支点・回転と腕脚の長さを保持する。
 
-原本4点の独立数値確認496項目・失敗0。図版10枚・比較PDF13頁。確認状態の詳細は刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](v10/numeric-audit.json) ／ [描画台帳](v10/render-manifest.json) ／ [刊行監査](v10/publication-audit.md) ／ [他設計の扱い](v10/phase-impact.md)。
+原本4点の独立数値確認496項目・失敗0。図版10枚・PDF全13頁の目視検版を完了。資料保存点 `5ef55fe` の全39ファイルをGitHubから独立取得し、原本・図版・PDFのバイト一致と全13頁の再描画を確認済み。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](v10/numeric-audit.json) ／ [描画台帳](v10/render-manifest.json) ／ [刊行監査](v10/publication-audit.md) ／ [他設計の扱い](v10/phase-impact.md)。
 
 ## v09の編集原本と確認範囲（比較履歴）
 

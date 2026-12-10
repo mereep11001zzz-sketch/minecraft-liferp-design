@@ -6,7 +6,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v10採用前比較](design-person/01-01/roughs/b-m2-b-f2/README.md)。直前のv09原本から腰・指・腕、女性胸と胴幅を調整。全身3方向・黒輪郭・左右の開き手拡大で比較。原本4点・図版10枚・PDF13頁。独立数値確認496項目・失敗0。全頁検版と固定版再取得は[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)に記録。採用・可動・実装未確定。v09以前を保持、01-02以降は未変更 | [比較13頁 v10](design-person/01-01/roughs/b-m2-b-f2/v10/review.pdf) ／ [v09](design-person/01-01/roughs/b-m2-b-f2/v09/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v10採用前比較](design-person/01-01/roughs/b-m2-b-f2/README.md)。直前のv09原本から腰・指・腕、女性胸と胴幅を調整。全身3方向・黒輪郭・左右の開き手拡大で比較。原本4点・図版10枚・PDF13頁。独立数値確認496項目・失敗0。全13頁検版・固定版39ファイル再取得済み。[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)に記録。採用・可動・実装未確定。v09以前を保持、01-02以降は未変更 | [比較13頁 v10](design-person/01-01/roughs/b-m2-b-f2/v10/review.pdf) ／ [v09](design-person/01-01/roughs/b-m2-b-f2/v09/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |

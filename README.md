@@ -10,7 +10,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 全身は腕を下ろした正面・真横・斜め前のv09/v10を同じ縮尺・床線・照明で比較する。腰を絞った接続に合わせ、太ももの外側面だけを調整。女性は胴幅を少し広げ、くびれを弱める。[設計書・変更寸法](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/design.md) ／ [版別索引・4編集原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [全変更箱CSV](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/changed-boxes.csv)。
 
-原本4点の独立数値確認496項目・失敗0。図版10枚・比較PDF13頁。確認状態の詳細は刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)。次は2・3頁の全身と4・5頁の輪郭をレビューする。
+原本4点の独立数値確認496項目・失敗0。図版10枚・PDF全13頁の目視検版を完了。資料保存点 `5ef55fe` の全39ファイルをGitHubから独立取得し、原本・図版・PDFのバイト一致と全13頁の再描画を確認済み。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)。次は2・3頁の全身と4・5頁の輪郭をレビューする。
 
 作業開始時のGitHub `main` は `02b3a24b02d5978a0372fe6106a66d7391708e2e`。直前のv09編集原本から差分を作り、v09以前の原本・図・PDFと[従来の成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。[修正元と照合記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/source-register.md)。
 
