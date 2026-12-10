@@ -1,0 +1,1028 @@
+{
+  "edition": "LifeRP 01-01 v09 pre-adoption",
+  "source_commit": "06d856dacf779cb2b1ab2909248f477d5ad7f274",
+  "units": "16u = 1m; 1 Minecraft block = 1m",
+  "parameters": {
+    "shoulder_rise_u": 0.6,
+    "arm_axis_extension_u": 0.4,
+    "upper_arm_axis_fraction": 0.48,
+    "thigh_fraction_without_foot": 0.48,
+    "female_breast_rotation_x_degrees": -35.0
+  },
+  "arm_ratio_definition": "Euclidean shoulder pivot to elbow pivot versus elbow pivot to wrist pivot. Proximal upper-arm cap is separately included in box length.",
+  "leg_ratio_definition": "Thigh cuboid height versus shin cuboid height, excluding the foot cuboid.",
+  "hand_preservation": "Same-pose v08 B original, one translation shared by palm and five fingers on each side; rotations and all hand-relative geometry are unchanged.",
+  "pose": "Every saved element rotation retained except the female breast X rotation. No pose substitution.",
+  "adoption": "pending",
+  "rig_or_animation": false,
+  "models": [
+    {
+      "code": "B-M2",
+      "pose": "open",
+      "model": "v09/models/LifeRP_B-M2_open_v09.bbmodel",
+      "sha256": "7b23ad4cc0ea3016ce46f0f9e6d136e2551f53eec6374545bdb162bfc536afad",
+      "source_model": "v08/models/LifeRP_B-M2_B_open_v08.bbmodel",
+      "source_sha256": "1a97db75b18fd82d1c672c89932c55fbcd82f826b219c103fe15185d44ec6963",
+      "changed_elements": [
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_L_thigh",
+        "leg_L_shin"
+      ],
+      "before": {
+        "element_count": 27,
+        "bounds_u": [
+          [
+            -15.2668602849,
+            0.0,
+            -3.0
+          ],
+          [
+            15.2668602849,
+            29.6,
+            3.0
+          ]
+        ],
+        "height_u": 29.6,
+        "arms": {
+          "R": {
+            "shoulder_u": [
+              3.8,
+              21.6,
+              0.0
+            ],
+            "elbow_u": [
+              8.255,
+              21.6,
+              0.0
+            ],
+            "wrist_u": [
+              11.9,
+              21.6,
+              0.0
+            ],
+            "upper_axis_u": 4.455,
+            "forearm_axis_u": 3.645,
+            "axis_total_u": 8.1,
+            "upper_axis_fraction": 0.55,
+            "upper_box_length_u": 4.755,
+            "forearm_box_length_u": 3.645,
+            "upper_box_top_world_y_u": 22.8
+          },
+          "L": {
+            "shoulder_u": [
+              -3.8,
+              21.6,
+              0.0
+            ],
+            "elbow_u": [
+              -8.255,
+              21.6,
+              0.0
+            ],
+            "wrist_u": [
+              -11.9,
+              21.6,
+              0.0
+            ],
+            "upper_axis_u": 4.455,
+            "forearm_axis_u": 3.645,
+            "axis_total_u": 8.1,
+            "upper_axis_fraction": 0.55,
+            "upper_box_length_u": 4.755,
+            "forearm_box_length_u": 3.645,
+            "upper_box_top_world_y_u": 22.8
+          }
+        },
+        "legs": {
+          "R": {
+            "thigh_u": 7.0,
+            "shin_u": 5.1,
+            "thigh_fraction": 0.5785123967,
+            "knee_y_u": 6.3,
+            "thigh_top_y_u": 13.3,
+            "shin_bottom_y_u": 1.2,
+            "sole_y_u": 0.0
+          },
+          "L": {
+            "thigh_u": 7.0,
+            "shin_u": 5.1,
+            "thigh_fraction": 0.5785123967,
+            "knee_y_u": 6.3,
+            "thigh_top_y_u": 13.3,
+            "shin_bottom_y_u": 1.2,
+            "sole_y_u": 0.0
+          }
+        },
+        "breasts": []
+      },
+      "after": {
+        "element_count": 27,
+        "bounds_u": [
+          [
+            -15.6668602849,
+            0.0,
+            -3.0
+          ],
+          [
+            15.6668602849,
+            29.6,
+            3.0
+          ]
+        ],
+        "height_u": 29.6,
+        "arms": {
+          "R": {
+            "shoulder_u": [
+              3.8,
+              22.2,
+              0.0
+            ],
+            "elbow_u": [
+              7.88,
+              22.2,
+              0.0
+            ],
+            "wrist_u": [
+              12.3,
+              22.2,
+              0.0
+            ],
+            "upper_axis_u": 4.08,
+            "forearm_axis_u": 4.42,
+            "axis_total_u": 8.5,
+            "upper_axis_fraction": 0.48,
+            "upper_box_length_u": 4.38,
+            "forearm_box_length_u": 4.42,
+            "upper_box_top_world_y_u": 23.4
+          },
+          "L": {
+            "shoulder_u": [
+              -3.8,
+              22.2,
+              0.0
+            ],
+            "elbow_u": [
+              -7.88,
+              22.2,
+              0.0
+            ],
+            "wrist_u": [
+              -12.3,
+              22.2,
+              0.0
+            ],
+            "upper_axis_u": 4.08,
+            "forearm_axis_u": 4.42,
+            "axis_total_u": 8.5,
+            "upper_axis_fraction": 0.48,
+            "upper_box_length_u": 4.38,
+            "forearm_box_length_u": 4.42,
+            "upper_box_top_world_y_u": 23.4
+          }
+        },
+        "legs": {
+          "R": {
+            "thigh_u": 5.808,
+            "shin_u": 6.292,
+            "thigh_fraction": 0.48,
+            "knee_y_u": 7.492,
+            "thigh_top_y_u": 13.3,
+            "shin_bottom_y_u": 1.2,
+            "sole_y_u": 0.0
+          },
+          "L": {
+            "thigh_u": 5.808,
+            "shin_u": 6.292,
+            "thigh_fraction": 0.48,
+            "knee_y_u": 7.492,
+            "thigh_top_y_u": 13.3,
+            "shin_bottom_y_u": 1.2,
+            "sole_y_u": 0.0
+          }
+        },
+        "breasts": []
+      }
+    },
+    {
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "model": "v09/models/LifeRP_B-M2_relaxed_down_v09.bbmodel",
+      "sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+      "source_model": "v08/models/LifeRP_B-M2_B_relaxed_down_v08.bbmodel",
+      "source_sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+      "changed_elements": [
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_L_thigh",
+        "leg_L_shin"
+      ],
+      "before": {
+        "element_count": 27,
+        "bounds_u": [
+          [
+            -6.2606970512,
+            0.0,
+            -3.0
+          ],
+          [
+            6.2606970512,
+            29.6,
+            3.0
+          ]
+        ],
+        "height_u": 29.6,
+        "arms": {
+          "R": {
+            "shoulder_u": [
+              3.8,
+              21.6,
+              0.0
+            ],
+            "elbow_u": [
+              4.5736026315,
+              17.2126814603,
+              0.0
+            ],
+            "wrist_u": [
+              5.2065502391,
+              13.6230572006,
+              0.0
+            ],
+            "upper_axis_u": 4.455,
+            "forearm_axis_u": 3.645,
+            "axis_total_u": 8.1,
+            "upper_axis_fraction": 0.55,
+            "upper_box_length_u": 4.755,
+            "forearm_box_length_u": 3.645,
+            "upper_box_top_world_y_u": 22.1038201391
+          },
+          "L": {
+            "shoulder_u": [
+              -3.8,
+              21.6,
+              0.0
+            ],
+            "elbow_u": [
+              -4.5736026315,
+              17.2126814603,
+              0.0
+            ],
+            "wrist_u": [
+              -5.2065502391,
+              13.6230572006,
+              0.0
+            ],
+            "upper_axis_u": 4.455,
+            "forearm_axis_u": 3.645,
+            "axis_total_u": 8.1,
+            "upper_axis_fraction": 0.55,
+            "upper_box_length_u": 4.755,
+            "forearm_box_length_u": 3.645,
+            "upper_box_top_world_y_u": 22.1038201391
+          }
+        },
+        "legs": {
+          "R": {
+            "thigh_u": 7.0,
+            "shin_u": 5.1,
+            "thigh_fraction": 0.5785123967,
+            "knee_y_u": 6.3,
+            "thigh_top_y_u": 13.3,
+            "shin_bottom_y_u": 1.2,
+            "sole_y_u": 0.0
+          },
+          "L": {
+            "thigh_u": 7.0,
+            "shin_u": 5.1,
+            "thigh_fraction": 0.5785123967,
+            "knee_y_u": 6.3,
+            "thigh_top_y_u": 13.3,
+            "shin_bottom_y_u": 1.2,
+            "sole_y_u": 0.0
+          }
+        },
+        "breasts": []
+      },
+      "after": {
+        "element_count": 27,
+        "bounds_u": [
+          [
+            -6.3301563223,
+            0.0,
+            -3.0
+          ],
+          [
+            6.3301563223,
+            29.6,
+            3.0
+          ]
+        ],
+        "height_u": 29.6,
+        "arms": {
+          "R": {
+            "shoulder_u": [
+              3.8,
+              22.2,
+              0.0
+            ],
+            "elbow_u": [
+              4.5084845649,
+              18.1819843677,
+              0.0
+            ],
+            "wrist_u": [
+              5.2760095102,
+              13.8291340994,
+              0.0
+            ],
+            "upper_axis_u": 4.08,
+            "forearm_axis_u": 4.42,
+            "axis_total_u": 8.5,
+            "upper_axis_fraction": 0.48,
+            "upper_box_length_u": 4.38,
+            "forearm_box_length_u": 4.42,
+            "upper_box_top_world_y_u": 22.7038201391
+          },
+          "L": {
+            "shoulder_u": [
+              -3.8,
+              22.2,
+              0.0
+            ],
+            "elbow_u": [
+              -4.5084845649,
+              18.1819843677,
+              0.0
+            ],
+            "wrist_u": [
+              -5.2760095102,
+              13.8291340994,
+              0.0
+            ],
+            "upper_axis_u": 4.08,
+            "forearm_axis_u": 4.42,
+            "axis_total_u": 8.5,
+            "upper_axis_fraction": 0.48,
+            "upper_box_length_u": 4.38,
+            "forearm_box_length_u": 4.42,
+            "upper_box_top_world_y_u": 22.7038201391
+          }
+        },
+        "legs": {
+          "R": {
+            "thigh_u": 5.808,
+            "shin_u": 6.292,
+            "thigh_fraction": 0.48,
+            "knee_y_u": 7.492,
+            "thigh_top_y_u": 13.3,
+            "shin_bottom_y_u": 1.2,
+            "sole_y_u": 0.0
+          },
+          "L": {
+            "thigh_u": 5.808,
+            "shin_u": 6.292,
+            "thigh_fraction": 0.48,
+            "knee_y_u": 7.492,
+            "thigh_top_y_u": 13.3,
+            "shin_bottom_y_u": 1.2,
+            "sole_y_u": 0.0
+          }
+        },
+        "breasts": []
+      }
+    },
+    {
+      "code": "B-F2",
+      "pose": "open",
+      "model": "v09/models/LifeRP_B-F2_open_v09.bbmodel",
+      "sha256": "96053a01de3a32c8915d553c7e0947bd1c035ff80e6cf9ebd57a2f947e275238",
+      "source_model": "v08/models/LifeRP_B-F2_B_open_v08.bbmodel",
+      "source_sha256": "ae5a2466fbce844875c2b6efdb04d8c193ee56bfaf5f9ba9f3e6b4bbaf99d425",
+      "changed_elements": [
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_L_thigh",
+        "leg_L_shin"
+      ],
+      "before": {
+        "element_count": 29,
+        "bounds_u": [
+          [
+            -14.1664739718,
+            0.0,
+            -3.5656864619
+          ],
+          [
+            14.1664739718,
+            28.4,
+            2.9
+          ]
+        ],
+        "height_u": 28.4,
+        "arms": {
+          "R": {
+            "shoulder_u": [
+              3.4,
+              20.7,
+              0.0
+            ],
+            "elbow_u": [
+              7.58,
+              20.700000001,
+              0.0
+            ],
+            "wrist_u": [
+              11.0,
+              20.7,
+              0.0
+            ],
+            "upper_axis_u": 4.18,
+            "forearm_axis_u": 3.42,
+            "axis_total_u": 7.6,
+            "upper_axis_fraction": 0.55,
+            "upper_box_length_u": 4.48,
+            "forearm_box_length_u": 3.42,
+            "upper_box_top_world_y_u": 21.8
+          },
+          "L": {
+            "shoulder_u": [
+              -3.4,
+              20.7,
+              0.0
+            ],
+            "elbow_u": [
+              -7.58,
+              20.700000001,
+              0.0
+            ],
+            "wrist_u": [
+              -11.0,
+              20.7,
+              0.0
+            ],
+            "upper_axis_u": 4.18,
+            "forearm_axis_u": 3.42,
+            "axis_total_u": 7.6,
+            "upper_axis_fraction": 0.55,
+            "upper_box_length_u": 4.48,
+            "forearm_box_length_u": 3.42,
+            "upper_box_top_world_y_u": 21.8
+          }
+        },
+        "legs": {
+          "R": {
+            "thigh_u": 6.7,
+            "shin_u": 4.9,
+            "thigh_fraction": 0.5775862069,
+            "knee_y_u": 6.0,
+            "thigh_top_y_u": 12.7,
+            "shin_bottom_y_u": 1.1,
+            "sole_y_u": 0.0
+          },
+          "L": {
+            "thigh_u": 6.7,
+            "shin_u": 4.9,
+            "thigh_fraction": 0.5775862069,
+            "knee_y_u": 6.0,
+            "thigh_top_y_u": 12.7,
+            "shin_bottom_y_u": 1.1,
+            "sole_y_u": 0.0
+          }
+        },
+        "breasts": [
+          {
+            "name": "breast_R",
+            "from": [
+              0.2,
+              19.118801985,
+              -3.3
+            ],
+            "to": [
+              2.6,
+              21.518801985,
+              -0.9
+            ],
+            "origin": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation": [
+              -20.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "name": "breast_L",
+            "from": [
+              -2.6,
+              19.118801985,
+              -3.3
+            ],
+            "to": [
+              -0.2,
+              21.518801985,
+              -0.9
+            ],
+            "origin": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation": [
+              -20.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "after": {
+        "element_count": 29,
+        "bounds_u": [
+          [
+            -14.5664739718,
+            0.0,
+            -3.5542566299
+          ],
+          [
+            14.5664739718,
+            28.4,
+            2.9
+          ]
+        ],
+        "height_u": 28.4,
+        "arms": {
+          "R": {
+            "shoulder_u": [
+              3.4,
+              21.3,
+              0.0
+            ],
+            "elbow_u": [
+              7.24,
+              21.3,
+              0.0
+            ],
+            "wrist_u": [
+              11.4,
+              21.3,
+              0.0
+            ],
+            "upper_axis_u": 3.84,
+            "forearm_axis_u": 4.16,
+            "axis_total_u": 8.0,
+            "upper_axis_fraction": 0.48,
+            "upper_box_length_u": 4.14,
+            "forearm_box_length_u": 4.16,
+            "upper_box_top_world_y_u": 22.4
+          },
+          "L": {
+            "shoulder_u": [
+              -3.4,
+              21.3,
+              0.0
+            ],
+            "elbow_u": [
+              -7.24,
+              21.3,
+              0.0
+            ],
+            "wrist_u": [
+              -11.4,
+              21.3,
+              0.0
+            ],
+            "upper_axis_u": 3.84,
+            "forearm_axis_u": 4.16,
+            "axis_total_u": 8.0,
+            "upper_axis_fraction": 0.48,
+            "upper_box_length_u": 4.14,
+            "forearm_box_length_u": 4.16,
+            "upper_box_top_world_y_u": 22.4
+          }
+        },
+        "legs": {
+          "R": {
+            "thigh_u": 5.568,
+            "shin_u": 6.032,
+            "thigh_fraction": 0.48,
+            "knee_y_u": 7.132,
+            "thigh_top_y_u": 12.7,
+            "shin_bottom_y_u": 1.1,
+            "sole_y_u": 0.0
+          },
+          "L": {
+            "thigh_u": 5.568,
+            "shin_u": 6.032,
+            "thigh_fraction": 0.48,
+            "knee_y_u": 7.132,
+            "thigh_top_y_u": 12.7,
+            "shin_bottom_y_u": 1.1,
+            "sole_y_u": 0.0
+          }
+        },
+        "breasts": [
+          {
+            "name": "breast_R",
+            "from": [
+              0.2,
+              19.118801985,
+              -3.3
+            ],
+            "to": [
+              2.6,
+              21.518801985,
+              -0.9
+            ],
+            "origin": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation": [
+              -35.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "name": "breast_L",
+            "from": [
+              -2.6,
+              19.118801985,
+              -3.3
+            ],
+            "to": [
+              -0.2,
+              21.518801985,
+              -0.9
+            ],
+            "origin": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation": [
+              -35.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "model": "v09/models/LifeRP_B-F2_relaxed_down_v09.bbmodel",
+      "sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+      "source_model": "v08/models/LifeRP_B-F2_B_relaxed_down_v08.bbmodel",
+      "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+      "changed_elements": [
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_L_thigh",
+        "leg_L_shin"
+      ],
+      "before": {
+        "element_count": 29,
+        "bounds_u": [
+          [
+            -5.6334071756,
+            0.0,
+            -3.5656864619
+          ],
+          [
+            5.6334071756,
+            28.4,
+            2.9
+          ]
+        ],
+        "height_u": 28.4,
+        "arms": {
+          "R": {
+            "shoulder_u": [
+              3.4,
+              20.7,
+              0.0
+            ],
+            "elbow_u": [
+              4.1258493826,
+              16.5835035924,
+              -1e-09
+            ],
+            "wrist_u": [
+              4.7197261503,
+              13.2154610771,
+              0.0
+            ],
+            "upper_axis_u": 4.18,
+            "forearm_axis_u": 3.42,
+            "axis_total_u": 7.6,
+            "upper_axis_fraction": 0.55,
+            "upper_box_length_u": 4.48,
+            "forearm_box_length_u": 3.42,
+            "upper_box_top_world_y_u": 21.1864553213
+          },
+          "L": {
+            "shoulder_u": [
+              -3.4,
+              20.7,
+              0.0
+            ],
+            "elbow_u": [
+              -4.1258493826,
+              16.5835035924,
+              -1e-09
+            ],
+            "wrist_u": [
+              -4.7197261503,
+              13.2154610771,
+              0.0
+            ],
+            "upper_axis_u": 4.18,
+            "forearm_axis_u": 3.42,
+            "axis_total_u": 7.6,
+            "upper_axis_fraction": 0.55,
+            "upper_box_length_u": 4.48,
+            "forearm_box_length_u": 3.42,
+            "upper_box_top_world_y_u": 21.1864553213
+          }
+        },
+        "legs": {
+          "R": {
+            "thigh_u": 6.7,
+            "shin_u": 4.9,
+            "thigh_fraction": 0.5775862069,
+            "knee_y_u": 6.0,
+            "thigh_top_y_u": 12.7,
+            "shin_bottom_y_u": 1.1,
+            "sole_y_u": 0.0
+          },
+          "L": {
+            "thigh_u": 6.7,
+            "shin_u": 4.9,
+            "thigh_fraction": 0.5775862069,
+            "knee_y_u": 6.0,
+            "thigh_top_y_u": 12.7,
+            "shin_bottom_y_u": 1.1,
+            "sole_y_u": 0.0
+          }
+        },
+        "breasts": [
+          {
+            "name": "breast_R",
+            "from": [
+              0.2,
+              19.118801985,
+              -3.3
+            ],
+            "to": [
+              2.6,
+              21.518801985,
+              -0.9
+            ],
+            "origin": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation": [
+              -20.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "name": "breast_L",
+            "from": [
+              -2.6,
+              19.118801985,
+              -3.3
+            ],
+            "to": [
+              -0.2,
+              21.518801985,
+              -0.9
+            ],
+            "origin": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation": [
+              -20.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "after": {
+        "element_count": 29,
+        "bounds_u": [
+          [
+            -5.7028664466,
+            0.0,
+            -3.5542566299
+          ],
+          [
+            5.7028664466,
+            28.4,
+            2.9
+          ]
+        ],
+        "height_u": 28.4,
+        "arms": {
+          "R": {
+            "shoulder_u": [
+              3.4,
+              21.3,
+              0.0
+            ],
+            "elbow_u": [
+              4.0668090022,
+              17.5183382284,
+              0.0
+            ],
+            "wrist_u": [
+              4.7891854213,
+              13.4215379759,
+              0.0
+            ],
+            "upper_axis_u": 3.84,
+            "forearm_axis_u": 4.16,
+            "axis_total_u": 8.0,
+            "upper_axis_fraction": 0.48,
+            "upper_box_length_u": 4.14,
+            "forearm_box_length_u": 4.16,
+            "upper_box_top_world_y_u": 21.7864553213
+          },
+          "L": {
+            "shoulder_u": [
+              -3.4,
+              21.3,
+              0.0
+            ],
+            "elbow_u": [
+              -4.0668090022,
+              17.5183382284,
+              0.0
+            ],
+            "wrist_u": [
+              -4.7891854213,
+              13.4215379759,
+              0.0
+            ],
+            "upper_axis_u": 3.84,
+            "forearm_axis_u": 4.16,
+            "axis_total_u": 8.0,
+            "upper_axis_fraction": 0.48,
+            "upper_box_length_u": 4.14,
+            "forearm_box_length_u": 4.16,
+            "upper_box_top_world_y_u": 21.7864553213
+          }
+        },
+        "legs": {
+          "R": {
+            "thigh_u": 5.568,
+            "shin_u": 6.032,
+            "thigh_fraction": 0.48,
+            "knee_y_u": 7.132,
+            "thigh_top_y_u": 12.7,
+            "shin_bottom_y_u": 1.1,
+            "sole_y_u": 0.0
+          },
+          "L": {
+            "thigh_u": 5.568,
+            "shin_u": 6.032,
+            "thigh_fraction": 0.48,
+            "knee_y_u": 7.132,
+            "thigh_top_y_u": 12.7,
+            "shin_bottom_y_u": 1.1,
+            "sole_y_u": 0.0
+          }
+        },
+        "breasts": [
+          {
+            "name": "breast_R",
+            "from": [
+              0.2,
+              19.118801985,
+              -3.3
+            ],
+            "to": [
+              2.6,
+              21.518801985,
+              -0.9
+            ],
+            "origin": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation": [
+              -35.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "name": "breast_L",
+            "from": [
+              -2.6,
+              19.118801985,
+              -3.3
+            ],
+            "to": [
+              -0.2,
+              21.518801985,
+              -0.9
+            ],
+            "origin": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation": [
+              -35.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

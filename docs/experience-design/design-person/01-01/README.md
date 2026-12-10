@@ -1,6 +1,19 @@
 # 新01-01｜素体と体格差
 
-## 現在の比較｜B-M2・B-F2 手の比率と膝位置 v08
+## 現在の比較｜B-M2・B-F2 肩・腕・脚と女性胸 v09
+
+**v08 Bを修正元とする採用前ラフ。** 肩の付け根を胸箱の上端側へ上げ、腕を少し延長して上腕＜前腕とする。腰・足・全高を固定したまま太もも＜すねへ配分し、女性胸は寸法・付け根を変えず下へ回す。v08の手の形・5指・親指支点を保持する。
+
+- [v09比較PDF（A3縦10頁）](roughs/b-m2-b-f2/v09/review.pdf)：**2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6頁は肩・腕、7頁は腰・脚、8頁は女性胸、9頁は実測値、10頁は編集原本と確認範囲。
+- [版別索引・編集原本4点](roughs/b-m2-b-f2/README.md) ／ [設計書と実測の定義](roughs/b-m2-b-f2/v09/design.md) ／ [修正元](roughs/b-m2-b-f2/v09/source-register.md)。
+- [男性全身](roughs/b-m2-b-f2/v09/figures/B-M2-full-body-comparison.png) ／ [女性全身](roughs/b-m2-b-f2/v09/figures/B-F2-full-body-comparison.png) ／ [男性黒輪郭](roughs/b-m2-b-f2/v09/figures/B-M2-silhouette-comparison.png) ／ [女性黒輪郭](roughs/b-m2-b-f2/v09/figures/B-F2-silhouette-comparison.png)。
+- [肩・腕](roughs/b-m2-b-f2/v09/figures/shoulders-arms-comparison.png) ／ [腰・脚](roughs/b-m2-b-f2/v09/figures/pelvis-legs-comparison.png) ／ [女性胸](roughs/b-m2-b-f2/v09/figures/B-F2-chest-comparison.png) ／ [概要](roughs/b-m2-b-f2/v09/figures/v09-overview.png)。
+
+全身は腕を下ろした正面・真横・斜めを、v08 Bと同じ縮尺・床線・照明で比較する。黒輪郭も同じ原本・投影を使う。肩は男女とも+0.6u、腕軸長は+0.4u、腕・脚は48：52、女性胸X回転は-35°の試作。**48：52を含む具体値と素体の採用は未確定。**
+
+原本4点の独立数値検査は2,382項目合格・失敗0。図版8枚・PDF全10頁の目視検版を完了。前チャットの最終成果を回収し、同じPDF全10頁を再検版済み。GitHub固定版の再取得は保存後に実施する。[刊行監査](roughs/b-m2-b-f2/v09/publication-audit.md)で確認状態を個別に管理する。Blockbench実開きは未確認。形・比率の採用は未確定。
+
+## 比較履歴｜B-M2・B-F2 手の比率と膝位置 v08
 
 **v07の等長案から、A「手だけ」とB「A＋膝位置」を比較する採用前ラフ。** Aは前腕を保ち、掌幅・厚みを手首断面へ合わせ、掌の長さを0.85u短くして等長4指へ配分する。BはAと同じ手のまま、膝を0.5u上げて太もも・すねの長さを調整する。
 

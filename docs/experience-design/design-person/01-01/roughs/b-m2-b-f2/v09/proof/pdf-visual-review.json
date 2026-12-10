@@ -1,0 +1,145 @@
+{
+  "edition": "v09 pre-adoption",
+  "reviewed_at": "2026-12-11T03:44:30.912200+09:00",
+  "pdf": "v09/review.pdf",
+  "pdf_sha256": "a68935afcd117cf361d1d74155cf429cbd6ba132e00a34a6296dfd3eeb5e625f",
+  "page_count": 10,
+  "status": "pass",
+  "reviewer": "publication_design",
+  "method": "PDF全10頁を描画して目視済み。保存制約に合わせPDF内の拡大図だけ最大300dpiへ縮小し、全頁を再描画。変化した6-8頁は再目視し、他7頁は縮小前の目視済みPNGとのSHA-256一致を確認。外部の元図版8PNG、原本、描画元は変更していない。",
+  "layout_checks": {
+    "missing_figures": 0,
+    "text_clipping": 0,
+    "unintended_overlap": 0,
+    "garbled_japanese": 0,
+    "full_body_clipping": 0,
+    "page_numbering_consistent": true,
+    "comparison_labels_consistent": true
+  },
+  "figure_count": 8,
+  "first_review_pages": [
+    2,
+    3
+  ],
+  "page_reviews": [
+    {
+      "page": 1,
+      "proof_sha256": "e15a65d2eb389e9520cb7f8a11c1f9e822936957197d167cc1009f0268a77e60",
+      "unchanged_from_first_visual_review": true,
+      "result": "pass",
+      "notes": "導入・見る順・4体概要に欠けなし。試作値と採用未確定を明記。",
+      "unchanged_from_before_pdf_resampling": true
+    },
+    {
+      "page": 2,
+      "proof_sha256": "814d8e2028ec1fef6286afd4bb293d220759f4e82c94f8192ccf0680c13ad4bd",
+      "unchanged_from_first_visual_review": true,
+      "result": "pass",
+      "notes": "男性v08 B/v09の正面・真横・斜め前。縮尺と床線、頭から足裏までの表示を確認。",
+      "unchanged_from_before_pdf_resampling": true
+    },
+    {
+      "page": 3,
+      "proof_sha256": "7f4e958df3efd46885174fffd380ecc8dac63a877414db0017453294e43f3995",
+      "unchanged_from_first_visual_review": true,
+      "result": "pass",
+      "notes": "女性の同じ3方向。胸の回転差と肩・膝の位置差を確認。",
+      "unchanged_from_before_pdf_resampling": true
+    },
+    {
+      "page": 4,
+      "proof_sha256": "d67de23994e7c8f6c703b86c7055fc14101b4fd8657cc62bdc6e2d686052a2f9",
+      "unchanged_from_first_visual_review": true,
+      "result": "pass",
+      "notes": "男性黒輪郭。正面で首の高さと腕胴間の隙間、斜めで腰付近の抜けを確認。真横は腕と胴が投影上重なる。",
+      "unchanged_from_before_pdf_resampling": true
+    },
+    {
+      "page": 5,
+      "proof_sha256": "515bf0722e22be6337ee2f6adfe810538cb7492abf2ced6d93501799b635d8d7",
+      "unchanged_from_first_visual_review": true,
+      "result": "pass",
+      "notes": "女性黒輪郭。正面と斜めの抜け、真横で胸の下向きの差を確認。真横の腕と胴は投影上重なる。",
+      "unchanged_from_before_pdf_resampling": true
+    },
+    {
+      "page": 6,
+      "proof_sha256": "a23acd71a1fa476e73d7c965c14fc5826758ed25d86ef69557c3e654f6da4a13",
+      "unchanged_from_first_visual_review": false,
+      "result": "pass",
+      "notes": "男女肩腕拡大と関節間の実測表。ラベルの大きさと行間を修正後に再検版。 PDF内の最大300dpiへの縮小後に再目視し、可読性・輪郭・位置の維持を確認。",
+      "unchanged_from_before_pdf_resampling": false
+    },
+    {
+      "page": 7,
+      "proof_sha256": "7140259ecab0853bc70c3eca2ebf997a98c3f0c196a5f22dfa9e324929b5b6a2",
+      "unchanged_from_first_visual_review": false,
+      "result": "pass",
+      "notes": "男女の腰脚正面・真横、太もも/すね/膝Yの数値を確認。ラベルと数値の不適切な改行を修正後に再検版。 PDF内の最大300dpiへの縮小後に再目視し、可読性・輪郭・位置の維持を確認。",
+      "unchanged_from_before_pdf_resampling": false
+    },
+    {
+      "page": 8,
+      "proof_sha256": "2dcbac132485384bf8983cac329a574d4839fb34c3588771cdc8ad4d74d6c213",
+      "unchanged_from_first_visual_review": false,
+      "result": "pass",
+      "notes": "女性胸の正面で手前の辺を境に上面・前面が見える。真横で前面が下向き、斜めで胸郭との接合を確認。 PDF内の最大300dpiへの縮小後に再目視し、可読性・輪郭・位置の維持を確認。",
+      "unchanged_from_before_pdf_resampling": false
+    },
+    {
+      "page": 9,
+      "proof_sha256": "e4ccad48e9f99c6bd4a12b91b10b170381b385d6dde3438b0fe470c13adbae79",
+      "unchanged_from_first_visual_review": true,
+      "result": "pass",
+      "notes": "腕の軸長と箱全長、脚の足を除く長さを区別。固定部位と48:52の試作扱い、数値検査結果を確認。",
+      "unchanged_from_before_pdf_resampling": true
+    },
+    {
+      "page": 10,
+      "proof_sha256": "3664f5793ad22c7ff702a23c627be68ee0f594ee465c3afeb430aa20c82b7f09",
+      "unchanged_from_first_visual_review": true,
+      "result": "pass",
+      "notes": "4編集原本のファイル名、修正元06d856d、確認範囲とアプリ実開き未確認の区別を確認。",
+      "unchanged_from_before_pdf_resampling": true
+    }
+  ],
+  "visual_findings": {
+    "neck": "男女とも首の箱0.8uを保持し、正面で首の高さを読める。",
+    "arm_torso_separation": "正面は腕と胴の隙間、斜めも腰付近の隙間が見える。真横はv08と同じ姿勢で腕と胴が投影上重なるため、全方向で分離とは断定しない。",
+    "legs": "腰と足裏の位置は同じ。膝の境界が上がり、すねが太ももより長い配分を読める。腰幅の既存の特徴は保持。",
+    "female_chest": "正面で手前の横辺を境に上面と前面、真横で下向き、斜めで胸郭との接合を確認。",
+    "hands": "相対形状は数値監査で維持を確認。正面の自然手で指が重なる既存の特徴は変えていない。"
+  },
+  "not_asserted": [
+    "美的な採用確定",
+    "全方向の投影で腕と胴の非重複",
+    "Blockbenchアプリでの実開き",
+    "可動リグやアニメーション",
+    "MOD実装"
+  ],
+  "figure_sha256": {
+    "B-F2-chest-comparison.png": "e57af5f16b2f4a54206b27688654f7b707cc79caeb17250eefe7713724343152",
+    "B-M2-full-body-comparison.png": "b3596b5a4e5c124e7f5bee8e491621cd523fc8e2c03daffc5c4d9db3d1c17476",
+    "pelvis-legs-comparison.png": "c613f7f39fa2c4eaeb1703c48c873ccf4129f9a7cd45e1b33df764c0af8ef0ee",
+    "shoulders-arms-comparison.png": "de3cd0e0a2ed87b5ff529e951b13036354ed4f5ccc6c47675ab73a5b11198490",
+    "v09-overview.png": "729542c1aa99866eb0cb8bc4a1c967fb9aa48fb0f496ea442a28e0a01341e9b6",
+    "B-F2-silhouette-comparison.png": "11206f6b504a86b4564b5093b0ba5251f46f6ac4af9c42ce39c1a330fc354e1a",
+    "B-M2-silhouette-comparison.png": "f02abed457b5b6081997e05783bd2b96d65c49eb07e0e374cb9c6f11ab5c3f2d",
+    "B-F2-full-body-comparison.png": "6894ac3c798987aedbda1dca125567b925c54fdb3df4219b21522a2bc1616b09"
+  },
+  "pdf_embedding_adjustment": {
+    "previous_pdf_sha256": "3de9af7c5721114330ea7567825b0b044ec5e1f29527670bc2b55d53a37a5361",
+    "previous_size_bytes": 13003930,
+    "current_size_bytes": 11739618,
+    "maximum_dpi": 300,
+    "affected_pages": [
+      6,
+      7,
+      8
+    ],
+    "original_figure_hashes_unchanged": true,
+    "layout_and_physical_image_scale_unchanged": true,
+    "embedding_metadata_record": "pdf-generation.json",
+    "reason": "GitHub connector blob request size limit; only the embedded PDF copy was downsampled."
+  }
+}

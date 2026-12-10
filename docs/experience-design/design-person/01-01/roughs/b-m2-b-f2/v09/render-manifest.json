@@ -1,0 +1,1905 @@
+{
+  "edition": "v09 pre-adoption, using v08 B as the sole baseline",
+  "source_commit": "06d856dacf779cb2b1ab2909248f477d5ad7f274",
+  "coordinate_system": {
+    "up": "+Y",
+    "front": "-Z",
+    "body_right": "+X",
+    "euler_order": "Rz @ Ry @ Rx"
+  },
+  "geometry": "Exact saved cuboid vertices; no remeshing, bevels, added joints, poses or substitutions.",
+  "full_scale": {
+    "vertical_span_u": 33.5,
+    "image_width": 800,
+    "image_height": 1100,
+    "pixels_per_u": 32.83582089552239
+  },
+  "renderer": {
+    "application": "Blender",
+    "version": "4.3.2",
+    "engine": "Cycles CPU",
+    "samples": 16
+  },
+  "lighting": {
+    "world_strength": 0.25,
+    "key": {
+      "location": [
+        -35,
+        58,
+        -45
+      ],
+      "power": 22000,
+      "size": 30
+    },
+    "fill": {
+      "location": [
+        45,
+        26,
+        -15
+      ],
+      "power": 1800,
+      "size": 32
+    },
+    "rim": {
+      "location": [
+        10,
+        45,
+        42
+      ],
+      "power": 6500,
+      "size": 28
+    },
+    "view_transform": "Standard"
+  },
+  "floor_reference": "Y=0u, projected from the common camera. Figure composition adds the same reference line for each comparison pair.",
+  "silhouettes": "Derived from the same full-body rendered alpha masks and filled with pure black; no contour reshaping.",
+  "pose": "Unchanged saved v08 B arms-down rotations. Only geometry and attachment positions differ in v09.",
+  "models": [
+    {
+      "code": "B-F2",
+      "candidate": "v08B",
+      "variant": "v08B_relaxed_down",
+      "pose": "relaxed_down",
+      "model": "v08/models/LifeRP_B-F2_B_relaxed_down_v08.bbmodel",
+      "sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+      "views": {
+        "full_front": {
+          "image": "B-F2_v08B_full_front.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1035.970155516667,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "eba455b3709a15adf9742045d7984f2056de908def573296e50a71d68e80ab89",
+          "reused_immutable_v08_render": true
+        },
+        "full_side": {
+          "image": "B-F2_v08B_full_side.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1035.970155516667,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "40030c5d27b01e6f99d0b9113d7b2c2134644eca386909b8aef74c5f872b160b"
+        },
+        "full_oblique": {
+          "image": "B-F2_v08B_full_oblique.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 1033.5289570822645,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "3553551f4320d92727bbd843c6b6d8ead7727d7eccb53b3fd73757b1b242cedf",
+          "reused_immutable_v08_render": true
+        },
+        "shoulder_front": {
+          "image": "B-F2_v08B_shoulder_front.png",
+          "width": 1200,
+          "height": 1000,
+          "span": 18,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1500.0,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "a41a3724ed2a3904198fdfb2843c1fc52914540f5bd790c1232471dacf7fa118"
+        },
+        "shoulder_oblique": {
+          "image": "B-F2_v08B_shoulder_oblique.png",
+          "width": 1200,
+          "height": 1000,
+          "span": 18,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            18,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 1494.9766794840493,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "b386bb0c514d74cbc828026077d1127bb5d4915257c3b32c19321b976b8a0834"
+        },
+        "legs_front": {
+          "image": "B-F2_v08B_legs_front.png",
+          "width": 900,
+          "height": 1000,
+          "span": 16.8,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            7.8,
+            0
+          ],
+          "selected_names": [
+            "pelvis",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 964.28572563898,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "01cf9484b5a94ba60f07c602efa68645479be4d4a3c6eeb5e3f47d2aafb15cf2"
+        },
+        "legs_side": {
+          "image": "B-F2_v08B_legs_side.png",
+          "width": 900,
+          "height": 1000,
+          "span": 16.8,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            7.8,
+            0
+          ],
+          "selected_names": [
+            "pelvis",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 964.28572563898,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "49fd60851a630afc4808a7184218d7e7ae85c9b07b6a93095542983a9954a310"
+        },
+        "chest_front": {
+          "image": "B-F2_v08B_chest_front.png",
+          "width": 1100,
+          "height": 850,
+          "span": 7,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            20,
+            -1
+          ],
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "breast_R",
+            "breast_L"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 2853.5714285714284,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "39d22dc658dde196eb45745cd34f294a21b21714454748fa7737ca1ff42a2f24"
+        },
+        "chest_side": {
+          "image": "B-F2_v08B_chest_side.png",
+          "width": 1100,
+          "height": 850,
+          "span": 7,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            20,
+            -1
+          ],
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "breast_R",
+            "breast_L"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 2853.5714285714284,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "cfd96c34355243a982eec8db706db6022c84e13f4c921b5245ab7bdb61e83e05"
+        },
+        "chest_oblique": {
+          "image": "B-F2_v08B_chest_oblique.png",
+          "width": 1100,
+          "height": 850,
+          "span": 7,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            20,
+            -1
+          ],
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "breast_R",
+            "breast_L"
+          ],
+          "source_sha256": "893d9292710963975b4c6b34cc02264e5feeecf6d9ac6c20998178a8b8295784",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 2831.1797041978157,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "5002753030be5684af902340d5b9c28bafa8989f8b78da0d789dc477013114d1"
+        }
+      }
+    },
+    {
+      "code": "B-F2",
+      "candidate": "v09",
+      "variant": "v09_relaxed_down",
+      "pose": "relaxed_down",
+      "model": "v09/models/LifeRP_B-F2_relaxed_down_v09.bbmodel",
+      "sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+      "views": {
+        "full_front": {
+          "image": "B-F2_v09_full_front.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1035.970155516667,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "f7cb020589734506302067487ba82c89b6d08875f6229002911b06c10939337a"
+        },
+        "full_side": {
+          "image": "B-F2_v09_full_side.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1035.970155516667,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "02d72f8af675ea6821a3bb766e14748446c329f86a9942248e53c0c1bdcaee29"
+        },
+        "full_oblique": {
+          "image": "B-F2_v09_full_oblique.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 1033.5289570822645,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "1b8a6e85e03cec78fccda1209c8e3dd6196c4720de421a971b15f4644ee8df9e"
+        },
+        "chest_front": {
+          "image": "B-F2_v09_chest_front.png",
+          "width": 1100,
+          "height": 850,
+          "span": 7,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            20,
+            -1
+          ],
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "breast_R",
+            "breast_L"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 2853.5714285714284,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "85a63e1b52354369b26d6415569157d059abd91d30cf040bbcfa32ca17d9f595"
+        },
+        "chest_side": {
+          "image": "B-F2_v09_chest_side.png",
+          "width": 1100,
+          "height": 850,
+          "span": 7,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            20,
+            -1
+          ],
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "breast_R",
+            "breast_L"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 2853.5714285714284,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "3c060c9edeec3935316e46b7c3ac0c4c18568ae47b47eaba75b41cfe508deb68"
+        },
+        "chest_oblique": {
+          "image": "B-F2_v09_chest_oblique.png",
+          "width": 1100,
+          "height": 850,
+          "span": 7,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            20,
+            -1
+          ],
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "breast_R",
+            "breast_L"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 2831.1797041978157,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "ffcac119f44a8bb1ff5c478048180db38e0429d8bdc4c594b1e9ea08d7b81e17"
+        },
+        "shoulder_front": {
+          "image": "B-F2_v09_shoulder_front.png",
+          "width": 1200,
+          "height": 1000,
+          "span": 18,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1500.0,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "05f6be001d8b5e043798b4d9abb1f006edfe6abf3c125d9bad30fcf0160e7c3d"
+        },
+        "shoulder_oblique": {
+          "image": "B-F2_v09_shoulder_oblique.png",
+          "width": 1200,
+          "height": 1000,
+          "span": 18,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            18,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 1494.9766794840493,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "4deca0c9ebbf11adf930294edf2031a3f165e6f57b36970dbb28d928d1af0789"
+        },
+        "legs_front": {
+          "image": "B-F2_v09_legs_front.png",
+          "width": 900,
+          "height": 1000,
+          "span": 16.8,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            7.8,
+            0
+          ],
+          "selected_names": [
+            "pelvis",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 964.28572563898,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "afe78a80f8ee3b65019da8f147052e8e3cbd40969e44e408bb313abbdac95f6e"
+        },
+        "legs_side": {
+          "image": "B-F2_v09_legs_side.png",
+          "width": 900,
+          "height": 1000,
+          "span": 16.8,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            7.8,
+            0
+          ],
+          "selected_names": [
+            "pelvis",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "266676e68ca2ab0a624c4b6ee02f1a55b9e3a3b8dbaf3a608b3095e2589982ad",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 964.28572563898,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "046e8a691a4600a8e964d8f4bdeca14ce768f96867fa13ec1c70f11d0993281a"
+        }
+      }
+    },
+    {
+      "code": "B-M2",
+      "candidate": "v08B",
+      "variant": "v08B_relaxed_down",
+      "pose": "relaxed_down",
+      "model": "v08/models/LifeRP_B-M2_B_relaxed_down_v08.bbmodel",
+      "sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+      "views": {
+        "full_front": {
+          "image": "B-M2_v08B_full_front.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1035.970155516667,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "a0267755369891124bfb6664ce44e4b1d236e01b24eec5b3f231a41fe40684ac",
+          "reused_immutable_v08_render": true
+        },
+        "full_side": {
+          "image": "B-M2_v08B_full_side.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1035.970155516667,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "f727b47c8850ae83160ba77cc97f03feeda6d3526bc44a084c49f7a248d3e790"
+        },
+        "full_oblique": {
+          "image": "B-M2_v08B_full_oblique.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 1033.5289570822645,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "bf8ded693caf7708cffbd5ac9207dff78fcb55c255aae201b414d1ca117ad478",
+          "reused_immutable_v08_render": true
+        },
+        "shoulder_front": {
+          "image": "B-M2_v08B_shoulder_front.png",
+          "width": 1200,
+          "height": 1000,
+          "span": 18,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1500.0,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "1b93c9a7645178f40c44f3cf1f23f7929effc9c64e5e44fc7b8d4ac270981e68"
+        },
+        "shoulder_oblique": {
+          "image": "B-M2_v08B_shoulder_oblique.png",
+          "width": 1200,
+          "height": 1000,
+          "span": 18,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            18,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 1494.9766794840493,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "5cbf594759477695d67c678744c833d6216e81ee410543721068e027993c6bb7"
+        },
+        "legs_front": {
+          "image": "B-M2_v08B_legs_front.png",
+          "width": 900,
+          "height": 1000,
+          "span": 16.8,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            7.8,
+            0
+          ],
+          "selected_names": [
+            "pelvis",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 964.28572563898,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "3d1279f0f1a5a8152ee56ed8be9d733eb46d1ad73789a46980fdd6cd68b7de3e"
+        },
+        "legs_side": {
+          "image": "B-M2_v08B_legs_side.png",
+          "width": 900,
+          "height": 1000,
+          "span": 16.8,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            7.8,
+            0
+          ],
+          "selected_names": [
+            "pelvis",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "d6d395104a3b543b3ad977d3a8c992523fd95f872c1f1c4a952de2ef044fe012",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 964.28572563898,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "aa4f33af595a5094d5295de69cad0651db81a40397922f66474ee1db21cc03de"
+        }
+      }
+    },
+    {
+      "code": "B-M2",
+      "candidate": "v09",
+      "variant": "v09_relaxed_down",
+      "pose": "relaxed_down",
+      "model": "v09/models/LifeRP_B-M2_relaxed_down_v09.bbmodel",
+      "sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+      "views": {
+        "full_front": {
+          "image": "B-M2_v09_full_front.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1035.970155516667,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "82165c4ad5b4e8c9d565dd7f92a643d2357e489ff7206f96d3c44fbd1d0c92c8"
+        },
+        "full_side": {
+          "image": "B-M2_v09_full_side.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1035.970155516667,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "828f525466155988f8f37bc70c952a6c01e59f0c9f3b469cc33d71d02079748e"
+        },
+        "full_oblique": {
+          "image": "B-M2_v09_full_oblique.png",
+          "width": 800,
+          "height": 1100,
+          "span": 33.5,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            14.8,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 1033.5289570822645,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "8f086964858112a948e208cc727ebca742bde6ff127d96fd166e8e56089953b7"
+        },
+        "shoulder_front": {
+          "image": "B-M2_v09_shoulder_front.png",
+          "width": 1200,
+          "height": 1000,
+          "span": 18,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 1500.0,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "651230f4a0de98b5a278366e88ba25473db59de275eb1675e9279cac2815b72f"
+        },
+        "shoulder_oblique": {
+          "image": "B-M2_v09_shoulder_oblique.png",
+          "width": 1200,
+          "height": 1000,
+          "span": 18,
+          "direction": [
+            0.65,
+            0.12,
+            -1
+          ],
+          "center": [
+            0,
+            18,
+            0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+          "samples": 16,
+          "right": [
+            -0.8384436368942261,
+            0.0,
+            -0.5449883341789246
+          ],
+          "up": [
+            -0.05455758795142174,
+            0.9949766397476196,
+            0.08393475413322449
+          ],
+          "floor_line_y_px": 1494.9766794840493,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "12e79c05a5e450f0e7abcb915d8961cd4f3f144c61516cf4378ee0efcd491d13"
+        },
+        "legs_front": {
+          "image": "B-M2_v09_legs_front.png",
+          "width": 900,
+          "height": 1000,
+          "span": 16.8,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            7.8,
+            0
+          ],
+          "selected_names": [
+            "pelvis",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+          "samples": 16,
+          "right": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 964.28572563898,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "d9e8bae122acce27d54b21d6d38bac4d25c09cbb01492fe6cccd28b0392e6071"
+        },
+        "legs_side": {
+          "image": "B-M2_v09_legs_side.png",
+          "width": 900,
+          "height": 1000,
+          "span": 16.8,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            7.8,
+            0
+          ],
+          "selected_names": [
+            "pelvis",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "source_sha256": "06cd18adb97d5ae7e2603fa48829ca4a7f01a277095d6f003c9f0717d69cb125",
+          "samples": 16,
+          "right": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "floor_line_y_px": 964.28572563898,
+          "geometry_transform": "identity; exact submitted model",
+          "material_mode": "submitted_uniform",
+          "image_sha256": "d59175c073b666b4e9fb2899540dcedafeb4ccc6f2940f2754b76b326d0e58fd"
+        }
+      }
+    }
+  ]
+}
