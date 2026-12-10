@@ -11,7 +11,7 @@
 
 全身のv07／A／Bは同じ腕下ろし姿勢の正面・斜め前、縮尺・床線・照明で比較する。Tポーズは手の構造確認に使う。箱数と角のある造形、男女の体格、Bの腰・足裏・全高・脚幅と奥行きを保持する。手首先端の長さはv07と同程度であるか実測し、厳密な不変とは区別する。
 
-[数値監査](roughs/b-m2-b-f2/v08/numeric-audit.json) ／ [描画台帳](roughs/b-m2-b-f2/v08/render-manifest.json) ／ [保持監査](roughs/b-m2-b-f2/v08/preservation-audit.json) ／ [刊行監査](roughs/b-m2-b-f2/v08/publication-audit.md) ／ [他設計の扱い](roughs/b-m2-b-f2/v08/phase-impact.md)。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。v07全配下とそれ以前を保持する。
+[数値監査](roughs/b-m2-b-f2/v08/numeric-audit.json) ／ [描画台帳](roughs/b-m2-b-f2/v08/render-manifest.json) ／ [保持監査](roughs/b-m2-b-f2/v08/preservation-audit.json) ／ [刊行監査](roughs/b-m2-b-f2/v08/publication-audit.md) ／ [他設計の扱い](roughs/b-m2-b-f2/v08/phase-impact.md)。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット `51076f1` の41ファイルを再取得し、同一性と読込を確認済み。[再取得記録](roughs/b-m2-b-f2/v08/proof/fixed-commit-reopen.json)。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。v07全配下とそれ以前を保持する。
 
 ## 比較履歴｜B-M2・B-F2 開き手と自然な手 v07
 

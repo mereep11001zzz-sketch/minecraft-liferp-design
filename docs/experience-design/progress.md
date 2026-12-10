@@ -6,7 +6,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v08採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。Aは掌と手首断面・掌指長、Bは同じ手＋膝0.5u上げ。全身は同じ腕下ろし姿勢でv07／A／Bを比較。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。v07以前を保持、01-02以降は未変更 | [比較11頁 v08](design-person/01-01/roughs/b-m2-b-f2/v08/review.pdf) ／ [v07](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf) ／ [v06](design-person/01-01/roughs/b-m2-b-f2/v06/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v08採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。Aは掌と手首断面・掌指長、Bは同じ手＋膝0.5u上げ。全身は同じ腕下ろし姿勢でv07／A／Bを比較。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット `51076f1` の41ファイルを再取得し、同一性と読込を確認済み。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v08/proof/fixed-commit-reopen.json)。 Blockbench実開き未確認。v07以前を保持、01-02以降は未変更 | [比較11頁 v08](design-person/01-01/roughs/b-m2-b-f2/v08/review.pdf) ／ [v07](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf) ／ [v06](design-person/01-01/roughs/b-m2-b-f2/v06/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -33,7 +33,7 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** v08 PDFの**2頁（男性全身）→3頁（女性全身）**から。4・5頁は膝と脚、6・7頁は開き手、8・9頁は自然手、10頁は寸法と手首先端の測定、11頁は原本と確認範囲。 [8編集原本とA・Bの区別](design-person/01-01/roughs/b-m2-b-f2/v08/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v08/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。
+**次：** v08 PDFの**2頁（男性全身）→3頁（女性全身）**から。4・5頁は膝と脚、6・7頁は開き手、8・9頁は自然手、10頁は寸法と手首先端の測定、11頁は原本と確認範囲。 [8編集原本とA・Bの区別](design-person/01-01/roughs/b-m2-b-f2/v08/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v08/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット `51076f1` の41ファイルを再取得し、同一性と読込を確認済み。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v08/proof/fixed-commit-reopen.json)。 Blockbench実開き未確認。
 
 基準版の既存510ファイルのうち入口5文書のみを変更し、他505ファイルの保持を照合した。v07全38ファイルも一致し、等長の基準案と未採用の長さ差案、刊行・再取得の記録を上書きしていない。[保持監査](design-person/01-01/roughs/b-m2-b-f2/v08/preservation-audit.json)。
 

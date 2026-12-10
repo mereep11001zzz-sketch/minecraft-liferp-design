@@ -28,7 +28,7 @@
 
 v07等長案を土台に、Aは前腕を保って掌幅・厚みを手首断面に合わせ、掌から4指へ長さを配分する。BはAと同じ手のまま膝を0.5u上げ、太ももの下端とすねの上端を同量調整する。箱数・角のある造形・男女の体格、腰・足裏・全高・脚幅と奥行きを保持する。
 
-全身はv07／A／Bを同じ腕下ろしの正面・斜め前、縮尺・床線・照明で並べて判断する。Tポーズは手の接合と5指の構造確認に使う。[v08設計書・8編集原本](design-person/01-01/roughs/b-m2-b-f2/v08/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v08/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。[他設計の扱い](design-person/01-01/roughs/b-m2-b-f2/v08/phase-impact.md)は他冊の未照合を残す。
+全身はv07／A／Bを同じ腕下ろしの正面・斜め前、縮尺・床線・照明で並べて判断する。Tポーズは手の接合と5指の構造確認に使う。[v08設計書・8編集原本](design-person/01-01/roughs/b-m2-b-f2/v08/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v08/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)。原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット `51076f1` の41ファイルを再取得し、同一性と読込を確認済み。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v08/proof/fixed-commit-reopen.json)。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。[他設計の扱い](design-person/01-01/roughs/b-m2-b-f2/v08/phase-impact.md)は他冊の未照合を残す。
 
 [v07の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)、v06以前、[v04の指順不一致履歴](design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、既存の[成人15案・30頁PDF](design-person/01-01/review.pdf)は保持する。v07の長さ差案は今回の基準へ引き継がない。
 

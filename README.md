@@ -10,9 +10,11 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 [版別索引・8編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [v08設計書](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/design.md) ／ [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/publication-audit.md)。
 
-**A・Bとも手の形・寸法・膝位置の採用は未確定。** 原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。リグ・アニメーション・MOD実装は今回の対象外。
+**A・Bとも手の形・寸法・膝位置の採用は未確定。** 原本8点の独立検査1,256項目合格・失敗0。図版9枚・PDF全11頁の目視検版：確認済み。固定コミット `51076f1` の41ファイルを再取得し、同一性と読込を確認済み。[再取得記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/proof/fixed-commit-reopen.json)。 Blockbench実開き未確認。リグ・アニメーション・MOD実装は今回の対象外。
 
 [v07の原本・PDF・確認記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)、v06以前、[v04の指順不一致](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。v07の長さ差追加案は未採用で、v08は等長4指を基準とする。
+
+[成果固定版の版別索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/51076f11d6cacfdebd928c0f8fbeff8d58a6840a/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [成果固定版の11頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/51076f11d6cacfdebd928c0f8fbeff8d58a6840a/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v08/review.pdf)。
 
 ## 資料
 
