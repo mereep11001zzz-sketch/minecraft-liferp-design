@@ -8,7 +8,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 [v03の設計・編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md)に、今回の修正方針とレビュー待ちの寸法を分けて記録。v02とv03を共通のTポーズ・縮尺・床線・カメラで比較する。v02原本は変更せず、比較時だけ腕と手を剛体配置した。[v02の比較履歴](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/design.md)、v01、元B案、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)と旧原本は保持する。
 
-**次：けーくんが正面の腰幅と量感、真横の厚み差、末端の太さ、親指の近位移動をレビューする。採用は未確定。** 独立数値検査197項目は合格。図版・PDFの検版とGitHub固定版の再取得は、[v03刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)で分けて管理する。[01-01索引](docs/experience-design/design-person/01-01/README.md)。Blockbenchアプリ実開きは未確認。新01全体・他フェーズ・MOD実装の完了を示さない。
+**次：けーくんが正面の腰幅と量感、真横の厚み差、末端の太さ、親指の近位移動をレビューする。採用は未確定。** 独立数値検査197項目は合格。図版6点・PDF全8頁の検版と、固定版33ファイルの取得・SHA一致を確認済み。[再取得記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)。結果は、[v03刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)で分けて管理する。[01-01索引](docs/experience-design/design-person/01-01/README.md)。Blockbenchアプリ実開きは未確認。新01全体・他フェーズ・MOD実装の完了を示さない。
 
 ## 資料
 

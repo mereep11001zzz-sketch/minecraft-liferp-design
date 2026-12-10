@@ -26,7 +26,7 @@
 
 [01-01の索引](design-person/01-01/README.md)。現在の比較は[B-M2・B-F2の無地素体v03](design-person/01-01/roughs/b-m2-b-f2/README.md)。胸・上腕・太ももの量感を保ち、胴と腰の幅・高さ・奥行き、前腕とすね・足の太さ、親指の掌に対する位置を見直した採用前ラフ。[別冊8頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v03/review.pdf)の2頁（男性）→3頁（女性）が入口、4頁は胸・胴・腰、5頁は腕・脚、6頁は親指。修正方針とレビュー待ちの寸法は[v03設計書](design-person/01-01/roughs/b-m2-b-f2/v03/design.md)で区別する。
 
-v02とv03の正面・真横・斜め前を共通のTポーズ、縮尺、床線、カメラで比較する。v02原本は変更せず、腕手の比較姿勢だけを剛体配置する。v03モデルは静止Tポーズで保存。独立数値検査197項目合格。図版・PDFの検版と保存後の固定URL再取得の状態は[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)で管理する。
+v02とv03の正面・真横・斜め前を共通のTポーズ、縮尺、床線、カメラで比較する。v02原本は変更せず、腕手の比較姿勢だけを剛体配置する。v03モデルは静止Tポーズで保存。独立数値検査197項目合格。6図版・PDF全8頁を検版し、固定版33ファイルを再取得してSHA一致を確認済み。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)。結果は[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)で管理する。
 
 直前の[v02別冊・原本](design-person/01-01/roughs/b-m2-b-f2/v02/design.md)、v01、既存の[成人15案・30頁版](design-person/01-01/review.pdf)と旧原本は保持。今回のv03は新01全体の完了や標準素体の採用を示さない。Blockbenchアプリ実開きは未確認で、JSON・画像・PDFの確認やGitHubからの取得と区別する。
 

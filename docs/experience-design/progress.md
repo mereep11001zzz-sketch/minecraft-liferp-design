@@ -4,7 +4,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v03採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。胸・上腕・太ももの量感を保持し、胴腰・末端の厚み差と親指近位0.25u移動をTポーズで比較。数値197項目合格。寸法・55:45・採用はレビュー待ち。検版／固定版再取得／アプリ実開きは別管理。v02と旧資料は履歴保持、01-02以降は未変更 | [新別冊8頁 v03](design-person/01-01/roughs/b-m2-b-f2/v03/review.pdf) ／ [v02別冊](design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v03採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。胸・上腕・太ももの量感を保持し、胴腰・末端の厚み差と親指近位0.25u移動をTポーズで比較。数値197項目合格。寸法・55:45・採用はレビュー待ち。全8頁検版・固定版再取得一致済み。アプリ実開きは未確認。v02と旧資料は履歴保持、01-02以降は未変更 | [新別冊8頁 v03](design-person/01-01/roughs/b-m2-b-f2/v03/review.pdf) ／ [v02別冊](design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -31,4 +31,4 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** けーくんがv03別冊の2→3頁で男女のTポーズ前後、4頁で胸・胴・腰、5頁で腕・脚、6頁で親指の掌基準の移動をレビューする。55:45と新寸法は未採用。[v03刊行監査](design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)。保存後の固定版再取得は刊行監査へ記録し、実施前に完了とは扱わない。[v02の再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)と[従来30頁版の記録](design-person/01-01/proof/publication-verification.json)は各版の履歴として保持。Blockbenchアプリ実開き・MOD実装・実機は未確認。今回別冊の刊行と新01全体の完了は別。
+**次：** けーくんがv03別冊の2→3頁で男女のTポーズ前後、4頁で胸・胴・腰、5頁で腕・脚、6頁で親指の掌基準の移動をレビューする。55:45と新寸法は未採用。[v03刊行監査](design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)。[固定版33ファイルの再取得・SHA一致を確認済み](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)。[v02の再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)と[従来30頁版の記録](design-person/01-01/proof/publication-verification.json)は各版の履歴として保持。Blockbenchアプリ実開き・MOD実装・実機は未確認。今回別冊の刊行と新01全体の完了は別。
