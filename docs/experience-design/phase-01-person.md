@@ -32,7 +32,7 @@
 
 [設計書・編集原本](design-person/01-01/roughs/b-m2-b-f2/v12/design.md) ／ [変更寸法CSV](design-person/01-01/roughs/b-m2-b-f2/v12/changed-boxes.csv) ／ [統合指示](design-person/01-01/roughs/b-m2-b-f2/v12/request.md) ／ [修正元](design-person/01-01/roughs/b-m2-b-f2/v12/source-register.md) ／ [影響整理](design-person/01-01/roughs/b-m2-b-f2/v12/phase-impact.md)。
 
-v12は編集原本4点・図版12枚・比較PDF15頁。4原本の静止形状・保持条件を独立確認し、図版12枚とPDF全15頁の目視検版を完了した。GitHub固定コミットからの再取得は保存後に実施し、結果を刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](design-person/01-01/roughs/b-m2-b-f2/v12/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v12/publication-audit.md)。
+v12は編集原本4点・図版12枚・比較PDF15頁。4原本の静止形状・保持条件を独立確認し、図版12枚とPDF全15頁の目視検版を完了した。資料保存点 `4fa7ea3` の全47ファイルをGitHubから独立取得し、保存前とのハッシュ一致、4原本・12図版の読込、PDF全15頁の再描画一致を確認した。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](design-person/01-01/roughs/b-m2-b-f2/v12/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v12/publication-audit.md)。
 
 ### 比較履歴
 

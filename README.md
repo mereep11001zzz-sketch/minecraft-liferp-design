@@ -10,7 +10,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 [設計書・変更寸法](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v12/design.md) ／ [版別索引・4編集原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [今回の統合指示](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v12/request.md)。旧指示の脚48：52、胸の小型化、腰と太ももの奥行き一致はv12に適用しない。
 
-v12は編集原本4点・図版12枚・比較PDF15頁。4原本の静止形状・保持条件を独立確認し、図版12枚とPDF全15頁の目視検版を完了した。GitHub固定コミットからの再取得は保存後に実施し、結果を刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v12/publication-audit.md)。
+v12は編集原本4点・図版12枚・比較PDF15頁。4原本の静止形状・保持条件を独立確認し、図版12枚とPDF全15頁の目視検版を完了した。資料保存点 `4fa7ea3` の全47ファイルをGitHubから独立取得し、保存前とのハッシュ一致、4原本・12図版の読込、PDF全15頁の再描画一致を確認した。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v12/publication-audit.md)。
 
 修正元は作業開始時のGitHub `main`、`a975d880d90d763bf01179d1d96b00afae0843ad` のv11原本4点。資料保存点 `1dde281166e7c8d19a17de320b2a771f898b412f` と同じ原本である。[修正元と照合記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v12/source-register.md)。
 
