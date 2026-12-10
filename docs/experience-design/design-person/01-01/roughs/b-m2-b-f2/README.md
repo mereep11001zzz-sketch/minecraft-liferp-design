@@ -1,23 +1,49 @@
 # LifeRP 01-01｜B-M2・B-F2 無地素体ラフ
 
-> **v04の手は不合格（HAND FAIL）。** 男女の左右4手とも、上から親指→小指→薬指→中指→人差し指。要求する「親指の隣が人差し指」を満たしていない。回収原本・画像・PDFは変更せず、採用前ラフとして保存する。[回収と訂正](v04/recovery-review.md)。
+**現在の比較：採用前ラフ v05。** v04のシルエットを保ち、腰の厚み・女性の胸の高さと向き・名前を持つ4指の配置を修正。具体寸法・55:45・素体の採用はレビュー待ち。
 
-**現在の比較：採用前ラフ v04。v03の全身シルエットの方向性を保ち、腰の高さ・胴の長さ・開いた手を修正。具体寸法・55:45・素体の採用はレビュー待ち。**
-
-最初は[v04別冊PDF（A3縦8頁）](v04/review.pdf)の **2頁（男性）→3頁（女性）**。両手は **4頁（男性）→5頁（女性）**。6頁は腰・胴・太ももの接合、7頁は修正方針とレビュー待ち、8頁は出典と確認範囲。
+最初は[v05比較PDF（A3縦10頁）](v05/review.pdf)の **2頁（男性）→3頁（女性）**。4頁は腰と脚、5頁は女性の胸、6→7頁は男女の両手。8頁は寸法、9頁は修正範囲と採用前の確認、10頁は出典。
 
 | 版／区分 | 内容 | 入口 |
 |---|---|---|
-| v04 採用前ラフ・手は不合格 | 腰を0.8u上げ、胴を下から短縮。親指は上だが隣は小指で、指の並びが要求と不一致 | [回収と訂正](v04/recovery-review.md)、[設計書](v04/design.md)、[PDF](v04/review.pdf)、[男性モデル](v04/models/LifeRP_B-M2_plain_base_v04.bbmodel)、[女性モデル](v04/models/LifeRP_B-F2_plain_base_v04.bbmodel) |
-| v04 モデル由来画像 | 共通Tポーズの正面・真横、左右両手の正面・斜め、腰と胴・脚の接合 | [男性前後](v04/figures/B-M2-before-after.png)、[女性前後](v04/figures/B-F2-before-after.png)、[男性両手](v04/figures/B-M2-hands-before-after.png)、[女性両手](v04/figures/B-F2-hands-before-after.png)、[腰胴接合](v04/figures/torso-before-after.png)、[全体](v04/figures/v04-overview.png) |
-| v03 直接の修正元・比較履歴 | 胴腰と末端の厚み差、親指の近位移動を比較した前回ラフ。配下のファイルは変更しない | [設計書](v03/design.md)、[PDF](v03/review.pdf)、[男性モデル](v03/models/LifeRP_B-M2_plain_base_v03.bbmodel)、[女性モデル](v03/models/LifeRP_B-F2_plain_base_v03.bbmodel)、[刊行・再取得記録](v03/publication-audit.md) |
+| v05 現在の採用前ラフ | 腰の上端を固定して高さ−0.8u。女性の胸の実中心+0.4u、正面法線を下向き10°。名前・UUIDを保つ指の実箱移動で指順を修正 | [設計書](v05/design.md)、[PDF](v05/review.pdf)、[男性モデル](v05/models/LifeRP_B-M2_plain_base_v05.bbmodel)、[女性モデル](v05/models/LifeRP_B-F2_plain_base_v05.bbmodel) |
+| v05 モデル由来画像7枚 | 全身前後、腰と脚、女性の胸、左右の指名と実配置 | [男性前後](v05/figures/B-M2-before-after.png)、[女性前後](v05/figures/B-F2-before-after.png)、[腰脚](v05/figures/pelvis-legs-before-after.png)、[女性胸](v05/figures/B-F2-chest-before-after.png)、[男性両手](v05/figures/B-M2-hands-before-after.png)、[女性両手](v05/figures/B-F2-hands-before-after.png)、[全体](v05/figures/v05-overview.png) |
+| v04 比較履歴・指順不一致 | 腰を0.8u上げ、胴を下から短縮。親指は上だが隣は小指で、指の並びが要求と不一致 | [回収と訂正](v04/recovery-review.md)、[設計書](v04/design.md)、[PDF](v04/review.pdf)、[男性モデル](v04/models/LifeRP_B-M2_plain_base_v04.bbmodel)、[女性モデル](v04/models/LifeRP_B-F2_plain_base_v04.bbmodel) |
+| v04 モデル由来画像（履歴） | 共通Tポーズの正面・真横、左右両手の正面・斜め、腰と胴・脚の接合 | [男性前後](v04/figures/B-M2-before-after.png)、[女性前後](v04/figures/B-F2-before-after.png)、[男性両手](v04/figures/B-M2-hands-before-after.png)、[女性両手](v04/figures/B-F2-hands-before-after.png)、[腰胴接合](v04/figures/torso-before-after.png)、[全体](v04/figures/v04-overview.png) |
+| v03 比較履歴 | 胴腰と末端の厚み差、親指の近位移動を比較した前回ラフ。配下のファイルは変更しない | [設計書](v03/design.md)、[PDF](v03/review.pdf)、[男性モデル](v03/models/LifeRP_B-M2_plain_base_v03.bbmodel)、[女性モデル](v03/models/LifeRP_B-F2_plain_base_v03.bbmodel)、[刊行・再取得記録](v03/publication-audit.md) |
 | v03 モデル由来画像（履歴） | 共通Tポーズの正面・真横・斜め前、胴体、腕脚、手首と親指 | [男性前後](v03/figures/B-M2-before-after.png)、[女性前後](v03/figures/B-F2-before-after.png)、[胸胴腰](v03/figures/torso-before-after.png)、[腕脚](v03/figures/limbs-before-after.png)、[親指](v03/figures/hand-before-after.png)、[全体](v03/figures/v03-overview.png) |
 | v02 比較履歴 | 胴延長・立方体腰縮小・腕55:45のラフ。配下のファイルは変更しない | [設計書](v02/design.md)、[PDF](v02/review.pdf)、[男性モデル](v02/models/LifeRP_B-M2_plain_base_v02.bbmodel)、[女性モデル](v02/models/LifeRP_B-F2_plain_base_v02.bbmodel)、[刊行・再取得記録](v02/publication-audit.md) |
 | v01 初期履歴 | 前回提出の原本と確認画像を変更せず保持 | [v01記録](v01/README.md)、[男性モデル](v01/models/LifeRP_B-M2_plain_base.bbmodel)、[女性モデル](v01/models/LifeRP_B-F2_plain_base.bbmodel) |
-| 元B案／参照資料 | 輪郭参考で、今回の編集原本や採用図ではない | [元B案台帳](references/source-register.md)、[男性](references/B-M2-original.png)、[女性](references/B-F2-original.png)、[v04修正元の区別](v04/source-register.md) |
+| 元B案／参照資料 | 輪郭参考で、今回の編集原本や採用図ではない | [元B案台帳](references/source-register.md)、[男性](references/B-M2-original.png)、[女性](references/B-F2-original.png)、[v05修正元の区別](v05/source-register.md)、[v04の出典履歴](v04/source-register.md) |
 | 従来の成人15案 | 既存30頁版と旧編集原本を維持した比較履歴 | [01-01索引](../../README.md)、[既存30頁PDF](../../review.pdf) |
 
-## v04で変更すること
+## v05で変更したこと
+
+腰の上端・幅・奥行き・支点を固定し、下端だけを0.8u上げて高さを男性3.0→2.2u、女性2.8→2.0uにする。太ももの上端と付け根支点を同量延長し、腰との隙間は左右とも0u。胴の高さ4.6u／4.4u、膝と足裏、全高、片脚3箱構成はv04のまま。
+
+女性の胸の2.4u立方体は実中心Yを0.4u上げ、X回転+20°→−10°にして正面法線を下向き10°にする。背面支点X・Zと胸郭を固定。実中心の上げ幅と支点Yの移動約1.018802uは別値として記録する。胸郭との接続は回転箱の分離軸検査と実交差体積で確認した。男性胸郭は変更しない。
+
+手は親指・掌・前腕を維持し、各指の名前・UUIDを保って箱本体と支点を移動。男女左右とも上から **親指→人差し指→中指→薬指→小指** にする。指の等長・平行、左右鏡像を維持する。変更箱は男性11、女性13。追加のポーズ変形はしない。[詳細寸法と移動量](v05/design.md) ／ [修正元](v05/source-register.md)。
+
+## v05の確認範囲
+
+**独立数値検査324項目合格（男性152・女性172）。** 生成器・metricsを使わず保存JSONを再読込し、実箱頂点と支点、名前・UUID、厳密な変更対象、固定部位と接合を検査した。v04の逆順は不一致として検出し、v05の各指の実移動・正しい隣接順を確認する。[数値監査](v05/numeric-audit.json) ／ [独立検査器](v05/tools/verify_models.py) ／ [測定値](v05/metrics.json) ／ [描画記録](v05/render-manifest.json) ／ [刊行監査](v05/publication-audit.md) ／ [全26設計＋5実装の扱い](v05/phase-impact.md)。
+
+図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。**Blockbench実開き未確認。** 具体寸法・胸の向き・指の配置・素体の採用はレビュー待ち。数値合格、新01全体の完成、可動リグ・動作・MOD実装の成立を同一視しない。v04配下の原本・画像・PDFと不合格/検版/再取得記録、v03以前を保持する。
+
+## v05の再現
+
+このディレクトリで実行する。再生成はv05のファイルを更新するため別の作業コピーを使う。v04以前は入力・比較履歴として上書きしない。
+
+```sh
+python v05/tools/revise_models.py
+python v05/tools/verify_models.py
+blender -b --python v05/tools/render_revision.py -- --output /tmp/liferp-b-base-render-v05
+python v05/tools/compose_figures.py --input /tmp/liferp-b-base-render-v05
+python v05/tools/build_review.py --proof-dir /tmp/liferp-b-base-v05-pdf-proof
+```
+
+## v04で変更したこと（比較履歴・指順不一致）
 
 胸と肩の位置を維持し、腰の箱全体を0.8u上へ移す。腰の横幅・高さ・奥行きは変えず、胸と腰の間の胴の下端だけを0.8u上げる。胴の高さは男性5.4→4.6u、女性5.2→4.4u。太ももの上端と付け根支点だけを腰に合わせ、膝・足裏の高さと脚3箱構成を保つ。
 
@@ -25,7 +51,7 @@
 
 v03とv04は保存済みの同じTポーズで比較する。胸・女性胸下の回転2立方体・腕の55:45・男女それぞれの体格を維持し、変更要素は各モデルの腰・胴・左右太もも・左右親指の6箱に限定した。0.8uや短縮後の寸法、親指の配置は採用前の試案。
 
-## v04の確認範囲
+## v04の確認範囲（履歴）
 
 従来の数値検査は **390項目が当時の検査範囲内で合格**（男性190・女性200）。腰の寸法維持と上方移動、胴の下側からの短縮、膝と足裏の固定、掌上側の親指支点と接合、5指等長・平行、左右鏡像、全回転の維持を確認したが、指の隣接順序は検査していなかった。今回の原本再確認では男女左右4手の親指の隣が小指で、**要求全体は不合格**。[要求監査](v04/requirements-audit.json)と[検査スクリプト](v04/tools/audit_user_requirements.py)、[回収と訂正](v04/recovery-review.md)を参照する。同じモデルの箱と回転から図版を描画し、左右の手の拡大にも全身と同じ手・前腕端を使う。[従来の数値検査](v04/numeric-audit.json)、[寸法・掌相対座標](v04/metrics.json)、[レンダー記録](v04/render-manifest.json)、[刊行監査](v04/publication-audit.md)、[全26設計＋5実装の扱い](v04/phase-impact.md)。
 
@@ -33,7 +59,7 @@ v03とv04は保存済みの同じTポーズで比較する。胸・女性胸下�
 
 **Blockbenchアプリ実開きは未確認。** JSON解析・数値検査・画像描画・GitHub取得とは別の確認項目。リグ、アニメーション、MOD実装、実機、採用判断は今回の対象外。他フェーズの未照合を残し、全体の影響照合を完了とは扱わない。
 
-## v04の再現
+## v04の再現（履歴）
 
 このディレクトリで次の順に実行する。v04の生成ファイルを更新するため、寸法を試す場合は別の作業コピーを使う。v03以前と元B案を上書きしない。
 
