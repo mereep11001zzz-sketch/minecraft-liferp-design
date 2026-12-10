@@ -1,0 +1,618 @@
+{
+  "edition": "LifeRP 01-01 v11 pre-adoption integrated revision",
+  "source_commit": "61f2b4157f65b115e97ca88641de1cfca6c350f1",
+  "source_publication_commit": "5ef55fee2f1766735a35f7d668ff71ba01552270",
+  "origin": "v08 B -> v09 -> v10 -> v11",
+  "units": "16u = 1m; 1 Minecraft block = 1m",
+  "parameters": {
+    "B-M2": {
+      "pelvis_width_u": 5.5,
+      "pelvis_depth_u": 2.4
+    },
+    "B-F2": {
+      "pelvis_width_u": 5.3,
+      "pelvis_depth_u": 2.2,
+      "breast_translation_world_Z_u": 0.8
+    }
+  },
+  "models": [
+    {
+      "code": "B-M2",
+      "pose": "open",
+      "source_model": "v10/models/LifeRP_B-M2_open_v10.bbmodel",
+      "source_sha256": "78cd76a4171333f1063610685b58e6dee146950a29d3ccb0db4265c215c93889",
+      "model": "v11/models/LifeRP_B-M2_open_v11.bbmodel",
+      "sha256": "e8912eb5aab294cce486aa3ec29d233850338d2c280f346587de33ae080d096b",
+      "element_count": 27,
+      "changed_elements": [
+        {
+          "name": "pelvis",
+          "uuid": "a05dc794-5d1c-5c6a-8421-aeaaebb47579",
+          "before_size_u": [
+            5.9,
+            1.5,
+            2.8
+          ],
+          "after_size_u": [
+            5.5,
+            1.5,
+            2.4
+          ],
+          "before_from_u": [
+            -2.95,
+            13.3,
+            -1.4
+          ],
+          "before_to_u": [
+            2.95,
+            14.8,
+            1.4
+          ],
+          "after_from_u": [
+            -2.75,
+            13.3,
+            -1.2
+          ],
+          "after_to_u": [
+            2.75,
+            14.8,
+            1.2
+          ],
+          "before_origin_u": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to"
+          ]
+        }
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ]
+    },
+    {
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "source_model": "v10/models/LifeRP_B-M2_relaxed_down_v10.bbmodel",
+      "source_sha256": "4b28caa0326bd34cb04c5737cc2c17cad9fd79e3e0b1f0aa052faa24ee04d956",
+      "model": "v11/models/LifeRP_B-M2_relaxed_down_v11.bbmodel",
+      "sha256": "873dd2c89f0cf142e306bf17f933e46b08e5d9ee5d68ecc3852fb206efe9eaef",
+      "element_count": 27,
+      "changed_elements": [
+        {
+          "name": "pelvis",
+          "uuid": "a05dc794-5d1c-5c6a-8421-aeaaebb47579",
+          "before_size_u": [
+            5.9,
+            1.5,
+            2.8
+          ],
+          "after_size_u": [
+            5.5,
+            1.5,
+            2.4
+          ],
+          "before_from_u": [
+            -2.95,
+            13.3,
+            -1.4
+          ],
+          "before_to_u": [
+            2.95,
+            14.8,
+            1.4
+          ],
+          "after_from_u": [
+            -2.75,
+            13.3,
+            -1.2
+          ],
+          "after_to_u": [
+            2.75,
+            14.8,
+            1.2
+          ],
+          "before_origin_u": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to"
+          ]
+        }
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "open",
+      "source_model": "v10/models/LifeRP_B-F2_open_v10.bbmodel",
+      "source_sha256": "3f3431344941b7c05ae01d6f839fda6fce4c417e7ed9a10670718b12279eab64",
+      "model": "v11/models/LifeRP_B-F2_open_v11.bbmodel",
+      "sha256": "60f7f4392a3cc7d87e79f60a96aa135d76e5599c41580da79795581170732274",
+      "element_count": 29,
+      "changed_elements": [
+        {
+          "name": "pelvis",
+          "uuid": "0094b0f9-2d64-54d9-8809-fe189d77827c",
+          "before_size_u": [
+            5.7,
+            1.5,
+            2.6
+          ],
+          "after_size_u": [
+            5.3,
+            1.5,
+            2.2
+          ],
+          "before_from_u": [
+            -2.85,
+            12.7,
+            -1.3
+          ],
+          "before_to_u": [
+            2.85,
+            14.2,
+            1.3
+          ],
+          "after_from_u": [
+            -2.65,
+            12.7,
+            -1.1
+          ],
+          "after_to_u": [
+            2.65,
+            14.2,
+            1.1
+          ],
+          "before_origin_u": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to"
+          ]
+        },
+        {
+          "name": "breast_R",
+          "uuid": "98eb2c99-2e5e-567a-9019-2d73bb3e9777",
+          "before_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "after_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "before_from_u": [
+            0.35,
+            19.268801985,
+            -3.0
+          ],
+          "before_to_u": [
+            2.45,
+            21.368801985,
+            -0.9
+          ],
+          "after_from_u": [
+            0.35,
+            19.268801985,
+            -2.2
+          ],
+          "after_to_u": [
+            2.45,
+            21.368801985,
+            -0.1
+          ],
+          "before_origin_u": [
+            1.4,
+            20.318801985,
+            -0.9
+          ],
+          "after_origin_u": [
+            1.4,
+            20.318801985,
+            -0.1
+          ],
+          "rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "breast_L",
+          "uuid": "ec7aef9f-e364-5031-a2f9-fda72f13ceb0",
+          "before_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "after_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "before_from_u": [
+            -2.45,
+            19.268801985,
+            -3.0
+          ],
+          "before_to_u": [
+            -0.35,
+            21.368801985,
+            -0.9
+          ],
+          "after_from_u": [
+            -2.45,
+            19.268801985,
+            -2.2
+          ],
+          "after_to_u": [
+            -0.35,
+            21.368801985,
+            -0.1
+          ],
+          "before_origin_u": [
+            -1.4,
+            20.318801985,
+            -0.9
+          ],
+          "after_origin_u": [
+            -1.4,
+            20.318801985,
+            -0.1
+          ],
+          "rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        }
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "source_model": "v10/models/LifeRP_B-F2_relaxed_down_v10.bbmodel",
+      "source_sha256": "d59ab1e0d05c2ed0501d8159f5f092aeaa8936747559913e6d66cf402a1bcbbc",
+      "model": "v11/models/LifeRP_B-F2_relaxed_down_v11.bbmodel",
+      "sha256": "bdfb64c8fb0fdd5e251fddf9660133eecd089fa39dbf7ee538523630797f1a2d",
+      "element_count": 29,
+      "changed_elements": [
+        {
+          "name": "pelvis",
+          "uuid": "0094b0f9-2d64-54d9-8809-fe189d77827c",
+          "before_size_u": [
+            5.7,
+            1.5,
+            2.6
+          ],
+          "after_size_u": [
+            5.3,
+            1.5,
+            2.2
+          ],
+          "before_from_u": [
+            -2.85,
+            12.7,
+            -1.3
+          ],
+          "before_to_u": [
+            2.85,
+            14.2,
+            1.3
+          ],
+          "after_from_u": [
+            -2.65,
+            12.7,
+            -1.1
+          ],
+          "after_to_u": [
+            2.65,
+            14.2,
+            1.1
+          ],
+          "before_origin_u": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to"
+          ]
+        },
+        {
+          "name": "breast_R",
+          "uuid": "98eb2c99-2e5e-567a-9019-2d73bb3e9777",
+          "before_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "after_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "before_from_u": [
+            0.35,
+            19.268801985,
+            -3.0
+          ],
+          "before_to_u": [
+            2.45,
+            21.368801985,
+            -0.9
+          ],
+          "after_from_u": [
+            0.35,
+            19.268801985,
+            -2.2
+          ],
+          "after_to_u": [
+            2.45,
+            21.368801985,
+            -0.1
+          ],
+          "before_origin_u": [
+            1.4,
+            20.318801985,
+            -0.9
+          ],
+          "after_origin_u": [
+            1.4,
+            20.318801985,
+            -0.1
+          ],
+          "rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "breast_L",
+          "uuid": "ec7aef9f-e364-5031-a2f9-fda72f13ceb0",
+          "before_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "after_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "before_from_u": [
+            -2.45,
+            19.268801985,
+            -3.0
+          ],
+          "before_to_u": [
+            -0.35,
+            21.368801985,
+            -0.9
+          ],
+          "after_from_u": [
+            -2.45,
+            19.268801985,
+            -2.2
+          ],
+          "after_to_u": [
+            -0.35,
+            21.368801985,
+            -0.1
+          ],
+          "before_origin_u": [
+            -1.4,
+            20.318801985,
+            -0.9
+          ],
+          "after_origin_u": [
+            -1.4,
+            20.318801985,
+            -0.1
+          ],
+          "rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        }
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ]
+    }
+  ],
+  "inherited_without_reapplication": [
+    "shoulder location",
+    "longer forearms",
+    "arm joint-axis 48:52",
+    "leg 48:52 excluding foot",
+    "thinner upper arms",
+    "thicker male forearms",
+    "thicker finger sections",
+    "female 2.1u breast cubes at X=-35deg",
+    "female 5.0u abdomen width"
+  ],
+  "fixed": "All thighs, shins, feet, head, neck, chest, abdomen, arms, palms and fingers are identical to v10. Pelvis center/Y/origin stay fixed.",
+  "female_breast_change": "Rigid world-Z +0.8u of each cube and its pivot. Cube dimensions, rotation and all relative-to-pivot vertices stay fixed.",
+  "adoption": "pending"
+}

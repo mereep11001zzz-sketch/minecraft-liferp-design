@@ -1,0 +1,4505 @@
+{
+  "edition": "LifeRP 01-01 v11 independent saved-model numeric audit",
+  "source_commit": "61f2b4157f65b115e97ca88641de1cfca6c350f1",
+  "source_candidate": "v10",
+  "units": "16u = 1m; 1 Minecraft block = 1m",
+  "tolerance_u": 2e-07,
+  "method": "Direct model JSON comparison; ZYX free-format rotations; oriented box SAT; convex volume; chest-front section intersections; front-facing visibility ray samples. No generator or generated metric table is used as evidence.",
+  "rotation_sources": [
+    "https://github.com/JannisX11/blockbench/blob/master/js/io/format.ts",
+    "https://github.com/JannisX11/blockbench/blob/master/js/formats/generic.ts",
+    "https://github.com/JannisX11/blockbench/blob/master/js/outliner/types/cube.js"
+  ],
+  "ratio_definition": "Arm joint axes shoulder-to-elbow / elbow-to-wrist; 0.3u proximal upper-arm cap is not joint-axis length. Legs exclude feet.",
+  "scope": "Static numerical geometry only. Front visibility is sampled; figure and PDF visual review and actual Blockbench application opening are separate.",
+  "finger_gap_note": "SAT gap proves spatial clearance, not guaranteed visibility at every screen scale. Enlarged hands and their silhouettes require visual review.",
+  "male_elbow_note": "At-most-0.1u centered edge steps are a local trial criterion, not a universal adoption threshold.",
+  "models": [
+    {
+      "code": "B-M2",
+      "pose": "open",
+      "source_path": "v10/models/LifeRP_B-M2_open_v10.bbmodel",
+      "source_sha256": "78cd76a4171333f1063610685b58e6dee146950a29d3ccb0db4265c215c93889",
+      "model_path": "v11/models/LifeRP_B-M2_open_v11.bbmodel",
+      "model_sha256": "e8912eb5aab294cce486aa3ec29d233850338d2c280f346587de33ae080d096b",
+      "changed_elements": [
+        "pelvis"
+      ],
+      "widths_u": {
+        "chest": 7.2,
+        "abdomen": 5.4,
+        "pelvis": 5.5
+      },
+      "waist_contacts": {
+        "R": {
+          "contact_area_u2": 6.119999999999999,
+          "outer_step_u": 0.20000000000000018,
+          "front_step_u": 0.19999999999999996,
+          "back_step_u": 0.19999999999999996,
+          "thigh_dimensions_u": [
+            2.75,
+            5.808000000000001,
+            2.8
+          ]
+        },
+        "L": {
+          "contact_area_u2": 6.119999999999999,
+          "outer_step_u": 0.20000000000000018,
+          "front_step_u": 0.19999999999999996,
+          "back_step_u": 0.19999999999999996,
+          "thigh_dimensions_u": [
+            2.75,
+            5.808000000000001,
+            2.8
+          ]
+        }
+      },
+      "limbs": {
+        "R": {
+          "shoulder_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "elbow_u": [
+            7.88,
+            22.2,
+            0.0
+          ],
+          "wrist_u": [
+            12.3,
+            22.2,
+            0.0
+          ],
+          "upper_axis_u": 4.08,
+          "forearm_axis_u": 4.420000000000001,
+          "thigh_u": 5.808000000000001,
+          "shin_u": 6.292,
+          "knee_Y_u": 7.492,
+          "elbow_edge_steps_u": [
+            0.04999999999999938,
+            0.10000000000000009
+          ]
+        },
+        "L": {
+          "shoulder_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "elbow_u": [
+            -7.88,
+            22.2,
+            0.0
+          ],
+          "wrist_u": [
+            -12.3,
+            22.2,
+            0.0
+          ],
+          "upper_axis_u": 4.08,
+          "forearm_axis_u": 4.420000000000001,
+          "thigh_u": 5.808000000000001,
+          "shin_u": 6.292,
+          "knee_Y_u": 7.492,
+          "elbow_edge_steps_u": [
+            0.04999999999999938,
+            0.10000000000000009
+          ]
+        }
+      },
+      "hands": {
+        "R": {
+          "minimum_pair_SAT_gap_u": 0.030533692612220165,
+          "pair_SAT_gaps_u": {
+            "index-middle": 0.030948598794875437,
+            "index-ring": 0.4841488676742145,
+            "index-little": 0.9221550162014402,
+            "index-thumb": 0.3294220054370145,
+            "middle-ring": 0.030533692612220165,
+            "middle-little": 0.4841488676742145,
+            "middle-thumb": 0.6067349160257702,
+            "ring-little": 0.030948598794882543,
+            "ring-thumb": 0.8828501767131582,
+            "little-thumb": 1.163492783594556
+          },
+          "thumb_palm_volume_u3": 0.053836159387025545
+        },
+        "L": {
+          "minimum_pair_SAT_gap_u": 0.030533692612220165,
+          "pair_SAT_gaps_u": {
+            "index-middle": 0.030948598794875437,
+            "index-ring": 0.4841488676742145,
+            "index-little": 0.9221550162014402,
+            "index-thumb": 0.3294220054370145,
+            "middle-ring": 0.030533692612220165,
+            "middle-little": 0.4841488676742145,
+            "middle-thumb": 0.6067349160257702,
+            "ring-little": 0.030948598794882543,
+            "ring-thumb": 0.8828501767131582,
+            "little-thumb": 1.163492783594556
+          },
+          "thumb_palm_volume_u3": 0.053836159387025885
+        }
+      },
+      "breasts": {},
+      "total_checks": 101,
+      "passed": 101,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "exact_authorized_changed_elements",
+          "passed": true,
+          "observed": [
+            "pelvis"
+          ],
+          "expected": [
+            "pelvis"
+          ]
+        },
+        {
+          "name": "same_element_names_order_and_UUIDs",
+          "passed": true
+        },
+        {
+          "name": "cube_count_and_unique_UUIDs",
+          "passed": true
+        },
+        {
+          "name": "unchanged_elements_are_exact_JSON_matches",
+          "passed": true
+        },
+        {
+          "name": "all_top_level_structure_materials_animations_preserved",
+          "passed": true
+        },
+        {
+          "name": "no_parent_transforms_or_inflation",
+          "passed": true
+        },
+        {
+          "name": "every_rotation_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_unmodified_element_metadata_field_preserved",
+          "passed": true
+        },
+        {
+          "name": "all_box_dimensions_positive",
+          "passed": true
+        },
+        {
+          "name": "pelvis_dimensions",
+          "passed": true,
+          "observed": [
+            5.5,
+            1.5,
+            2.4
+          ],
+          "expected": [
+            5.5,
+            1.5,
+            2.4
+          ]
+        },
+        {
+          "name": "pelvis_center_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            14.05,
+            0.0
+          ]
+        },
+        {
+          "name": "pelvis_origin_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            14.05,
+            0.0
+          ]
+        },
+        {
+          "name": "pelvis_Y_bounds_preserved",
+          "passed": true,
+          "observed": [
+            13.3,
+            14.8
+          ],
+          "expected": [
+            13.3,
+            14.8
+          ]
+        },
+        {
+          "name": "pelvis_X_Z_dimensions_both_reduced",
+          "passed": true
+        },
+        {
+          "name": "abdomen_pelvis_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/all_three_leg_boxes_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "R/waist_thigh_Y_contact",
+          "passed": true,
+          "observed": 13.3,
+          "expected": 13.3
+        },
+        {
+          "name": "R/waist_thigh_SAT_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/waist_thigh_nonzero_contact_area",
+          "passed": true,
+          "observed": [
+            2.55,
+            2.4
+          ]
+        },
+        {
+          "name": "R/waist_thigh_outer_step",
+          "passed": true,
+          "observed": 0.20000000000000018,
+          "expected": 0.2
+        },
+        {
+          "name": "R/waist_thigh_depth_steps",
+          "passed": true,
+          "observed": [
+            0.19999999999999996,
+            0.19999999999999996
+          ],
+          "expected": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "name": "R/waist_and_thigh_depths_not_equal",
+          "passed": true
+        },
+        {
+          "name": "R/thigh_shin_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/shin_foot_contact",
+          "passed": true,
+          "observed": 2.220446049250313e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "R/leg_ratio_excluding_foot",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/shin_longer_than_thigh",
+          "passed": true
+        },
+        {
+          "name": "R/arm_joint_axis_ratio_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "R/upper_arm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0999999999999996,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "R/forearm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.000000000000001,
+            1.9
+          ],
+          "expected": [
+            2.0,
+            1.9
+          ]
+        },
+        {
+          "name": "R/upper_distal_face_at_elbow",
+          "passed": true,
+          "observed": [
+            7.879999999999998,
+            22.2,
+            0.0
+          ],
+          "expected": [
+            7.88,
+            22.2,
+            0.0
+          ]
+        },
+        {
+          "name": "R/lower_distal_face_at_wrist",
+          "passed": true,
+          "observed": [
+            12.299999999999997,
+            22.2,
+            0.0
+          ],
+          "expected": [
+            12.3,
+            22.2,
+            0.0
+          ]
+        },
+        {
+          "name": "R/elbow_contact",
+          "passed": true,
+          "observed": 8.881784197001252e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "R/wrist_contact",
+          "passed": true,
+          "observed": 3.552713678800501e-15,
+          "expected": 0.0
+        },
+        {
+          "name": "R/shoulder_contact_chest",
+          "passed": true,
+          "observed": -0.10000000000000098
+        },
+        {
+          "name": "R/neck_clearance",
+          "passed": true,
+          "observed": 2.349999999999999
+        },
+        {
+          "name": "R/male_elbow_edge_steps_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.04999999999999938,
+            0.10000000000000009
+          ]
+        },
+        {
+          "name": "R/male_forearm_not_bulging_beyond_upper_section",
+          "passed": true
+        },
+        {
+          "name": "R/index_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/index_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4200000000000017,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/index_palm_contact",
+          "passed": true,
+          "observed": -0.17646611731005635
+        },
+        {
+          "name": "R/middle_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/middle_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4200000000000017,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/middle_palm_contact",
+          "passed": true,
+          "observed": -0.1509905508110183
+        },
+        {
+          "name": "R/ring_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/ring_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999815,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/ring_palm_contact",
+          "passed": true,
+          "observed": -0.1509905508110183
+        },
+        {
+          "name": "R/little_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/little_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999815,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/little_palm_contact",
+          "passed": true,
+          "observed": -0.17646611731005635
+        },
+        {
+          "name": "R/thumb_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/thumb_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.490000000000002,
+            0.6
+          ],
+          "expected": [
+            0.49,
+            0.6
+          ]
+        },
+        {
+          "name": "R/thumb_palm_contact",
+          "passed": true,
+          "observed": -0.29052622690601027
+        },
+        {
+          "name": "R/all_finger_pairs_separate",
+          "passed": true,
+          "observed": 0.030533692612220165
+        },
+        {
+          "name": "R/thumb_root_has_positive_palm_overlap",
+          "passed": true,
+          "observed": 0.053836159387025545
+        },
+        {
+          "name": "R/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07930774914919958
+        },
+        {
+          "name": "R/thumb_pivot_on_upper_side_near_wrist",
+          "passed": true
+        },
+        {
+          "name": "L/all_three_leg_boxes_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "L/waist_thigh_Y_contact",
+          "passed": true,
+          "observed": 13.3,
+          "expected": 13.3
+        },
+        {
+          "name": "L/waist_thigh_SAT_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/waist_thigh_nonzero_contact_area",
+          "passed": true,
+          "observed": [
+            2.55,
+            2.4
+          ]
+        },
+        {
+          "name": "L/waist_thigh_outer_step",
+          "passed": true,
+          "observed": 0.20000000000000018,
+          "expected": 0.2
+        },
+        {
+          "name": "L/waist_thigh_depth_steps",
+          "passed": true,
+          "observed": [
+            0.19999999999999996,
+            0.19999999999999996
+          ],
+          "expected": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "name": "L/waist_and_thigh_depths_not_equal",
+          "passed": true
+        },
+        {
+          "name": "L/thigh_shin_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/shin_foot_contact",
+          "passed": true,
+          "observed": 2.220446049250313e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "L/leg_ratio_excluding_foot",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/shin_longer_than_thigh",
+          "passed": true
+        },
+        {
+          "name": "L/arm_joint_axis_ratio_preserved",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "L/upper_arm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0999999999999996,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "L/forearm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.000000000000001,
+            1.9
+          ],
+          "expected": [
+            2.0,
+            1.9
+          ]
+        },
+        {
+          "name": "L/upper_distal_face_at_elbow",
+          "passed": true,
+          "observed": [
+            -7.879999999999998,
+            22.2,
+            0.0
+          ],
+          "expected": [
+            -7.88,
+            22.2,
+            0.0
+          ]
+        },
+        {
+          "name": "L/lower_distal_face_at_wrist",
+          "passed": true,
+          "observed": [
+            -12.299999999999997,
+            22.2,
+            0.0
+          ],
+          "expected": [
+            -12.3,
+            22.2,
+            0.0
+          ]
+        },
+        {
+          "name": "L/elbow_contact",
+          "passed": true,
+          "observed": 8.881784197001252e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "L/wrist_contact",
+          "passed": true,
+          "observed": 3.552713678800501e-15,
+          "expected": 0.0
+        },
+        {
+          "name": "L/shoulder_contact_chest",
+          "passed": true,
+          "observed": -0.10000000000000098
+        },
+        {
+          "name": "L/neck_clearance",
+          "passed": true,
+          "observed": 2.349999999999999
+        },
+        {
+          "name": "L/male_elbow_edge_steps_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.04999999999999938,
+            0.10000000000000009
+          ]
+        },
+        {
+          "name": "L/male_forearm_not_bulging_beyond_upper_section",
+          "passed": true
+        },
+        {
+          "name": "L/index_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/index_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4200000000000017,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/index_palm_contact",
+          "passed": true,
+          "observed": -0.17646611731005635
+        },
+        {
+          "name": "L/middle_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/middle_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4200000000000017,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/middle_palm_contact",
+          "passed": true,
+          "observed": -0.1509905508110183
+        },
+        {
+          "name": "L/ring_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/ring_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999815,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/ring_palm_contact",
+          "passed": true,
+          "observed": -0.1509905508110183
+        },
+        {
+          "name": "L/little_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/little_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999815,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/little_palm_contact",
+          "passed": true,
+          "observed": -0.17646611731005635
+        },
+        {
+          "name": "L/thumb_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/thumb_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.490000000000002,
+            0.6
+          ],
+          "expected": [
+            0.49,
+            0.6
+          ]
+        },
+        {
+          "name": "L/thumb_palm_contact",
+          "passed": true,
+          "observed": -0.29052622690601027
+        },
+        {
+          "name": "L/all_finger_pairs_separate",
+          "passed": true,
+          "observed": 0.030533692612220165
+        },
+        {
+          "name": "L/thumb_root_has_positive_palm_overlap",
+          "passed": true,
+          "observed": 0.053836159387025885
+        },
+        {
+          "name": "L/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07930774914919958
+        },
+        {
+          "name": "L/thumb_pivot_on_upper_side_near_wrist",
+          "passed": true
+        },
+        {
+          "name": "all_left_right_cuboids_mirrored",
+          "passed": true,
+          "observed": 0.0
+        },
+        {
+          "name": "floor_and_full_height_fixed",
+          "passed": true,
+          "observed": [
+            0.0,
+            29.6
+          ],
+          "expected": [
+            0,
+            29.6
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "source_path": "v10/models/LifeRP_B-M2_relaxed_down_v10.bbmodel",
+      "source_sha256": "4b28caa0326bd34cb04c5737cc2c17cad9fd79e3e0b1f0aa052faa24ee04d956",
+      "model_path": "v11/models/LifeRP_B-M2_relaxed_down_v11.bbmodel",
+      "model_sha256": "873dd2c89f0cf142e306bf17f933e46b08e5d9ee5d68ecc3852fb206efe9eaef",
+      "changed_elements": [
+        "pelvis"
+      ],
+      "widths_u": {
+        "chest": 7.2,
+        "abdomen": 5.4,
+        "pelvis": 5.5
+      },
+      "waist_contacts": {
+        "R": {
+          "contact_area_u2": 6.119999999999999,
+          "outer_step_u": 0.20000000000000018,
+          "front_step_u": 0.19999999999999996,
+          "back_step_u": 0.19999999999999996,
+          "thigh_dimensions_u": [
+            2.75,
+            5.808000000000001,
+            2.8
+          ]
+        },
+        "L": {
+          "contact_area_u2": 6.119999999999999,
+          "outer_step_u": 0.20000000000000018,
+          "front_step_u": 0.19999999999999996,
+          "back_step_u": 0.19999999999999996,
+          "thigh_dimensions_u": [
+            2.75,
+            5.808000000000001,
+            2.8
+          ]
+        }
+      },
+      "limbs": {
+        "R": {
+          "shoulder_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "elbow_u": [
+            4.5084845649,
+            18.1819843677,
+            0.0
+          ],
+          "wrist_u": [
+            5.2760095102,
+            13.8291340994,
+            0.0
+          ],
+          "upper_axis_u": 4.080000000013322,
+          "forearm_axis_u": 4.419999999988367,
+          "thigh_u": 5.808000000000001,
+          "shin_u": 6.292,
+          "knee_Y_u": 7.492,
+          "elbow_edge_steps_u": [
+            0.04999999999999982,
+            0.10000000000000009
+          ]
+        },
+        "L": {
+          "shoulder_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "elbow_u": [
+            -4.5084845649,
+            18.1819843677,
+            0.0
+          ],
+          "wrist_u": [
+            -5.2760095102,
+            13.8291340994,
+            0.0
+          ],
+          "upper_axis_u": 4.080000000013322,
+          "forearm_axis_u": 4.419999999988367,
+          "thigh_u": 5.808000000000001,
+          "shin_u": 6.292,
+          "knee_Y_u": 7.492,
+          "elbow_edge_steps_u": [
+            0.04999999999999982,
+            0.10000000000000009
+          ]
+        }
+      },
+      "hands": {
+        "R": {
+          "minimum_pair_SAT_gap_u": 0.024897700755804664,
+          "pair_SAT_gaps_u": {
+            "index-middle": 0.02734959282320837,
+            "index-ring": 0.47495818390908473,
+            "index-little": 0.9212654599402732,
+            "index-thumb": 0.024897700755804664,
+            "middle-ring": 0.02647848988708648,
+            "middle-little": 0.47228406316690597,
+            "middle-thumb": 0.39932607875364834,
+            "ring-little": 0.025509016568031173,
+            "ring-thumb": 0.7780128345337607,
+            "little-thumb": 1.1563069051313475
+          },
+          "thumb_palm_volume_u3": 0.09314690511827246
+        },
+        "L": {
+          "minimum_pair_SAT_gap_u": 0.024897700755804664,
+          "pair_SAT_gaps_u": {
+            "index-middle": 0.02734959282320837,
+            "index-ring": 0.47495818390908473,
+            "index-little": 0.9212654599402732,
+            "index-thumb": 0.024897700755804664,
+            "middle-ring": 0.02647848988708648,
+            "middle-little": 0.47228406316690597,
+            "middle-thumb": 0.39932607875364834,
+            "ring-little": 0.025509016568031173,
+            "ring-thumb": 0.7780128345337607,
+            "little-thumb": 1.1563069051313475
+          },
+          "thumb_palm_volume_u3": 0.09314690511827246
+        }
+      },
+      "breasts": {},
+      "total_checks": 101,
+      "passed": 101,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "exact_authorized_changed_elements",
+          "passed": true,
+          "observed": [
+            "pelvis"
+          ],
+          "expected": [
+            "pelvis"
+          ]
+        },
+        {
+          "name": "same_element_names_order_and_UUIDs",
+          "passed": true
+        },
+        {
+          "name": "cube_count_and_unique_UUIDs",
+          "passed": true
+        },
+        {
+          "name": "unchanged_elements_are_exact_JSON_matches",
+          "passed": true
+        },
+        {
+          "name": "all_top_level_structure_materials_animations_preserved",
+          "passed": true
+        },
+        {
+          "name": "no_parent_transforms_or_inflation",
+          "passed": true
+        },
+        {
+          "name": "every_rotation_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_unmodified_element_metadata_field_preserved",
+          "passed": true
+        },
+        {
+          "name": "all_box_dimensions_positive",
+          "passed": true
+        },
+        {
+          "name": "pelvis_dimensions",
+          "passed": true,
+          "observed": [
+            5.5,
+            1.5,
+            2.4
+          ],
+          "expected": [
+            5.5,
+            1.5,
+            2.4
+          ]
+        },
+        {
+          "name": "pelvis_center_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            14.05,
+            0.0
+          ]
+        },
+        {
+          "name": "pelvis_origin_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            14.05,
+            0.0
+          ]
+        },
+        {
+          "name": "pelvis_Y_bounds_preserved",
+          "passed": true,
+          "observed": [
+            13.3,
+            14.8
+          ],
+          "expected": [
+            13.3,
+            14.8
+          ]
+        },
+        {
+          "name": "pelvis_X_Z_dimensions_both_reduced",
+          "passed": true
+        },
+        {
+          "name": "abdomen_pelvis_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/all_three_leg_boxes_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "R/waist_thigh_Y_contact",
+          "passed": true,
+          "observed": 13.3,
+          "expected": 13.3
+        },
+        {
+          "name": "R/waist_thigh_SAT_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/waist_thigh_nonzero_contact_area",
+          "passed": true,
+          "observed": [
+            2.55,
+            2.4
+          ]
+        },
+        {
+          "name": "R/waist_thigh_outer_step",
+          "passed": true,
+          "observed": 0.20000000000000018,
+          "expected": 0.2
+        },
+        {
+          "name": "R/waist_thigh_depth_steps",
+          "passed": true,
+          "observed": [
+            0.19999999999999996,
+            0.19999999999999996
+          ],
+          "expected": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "name": "R/waist_and_thigh_depths_not_equal",
+          "passed": true
+        },
+        {
+          "name": "R/thigh_shin_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/shin_foot_contact",
+          "passed": true,
+          "observed": 2.220446049250313e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "R/leg_ratio_excluding_foot",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/shin_longer_than_thigh",
+          "passed": true
+        },
+        {
+          "name": "R/arm_joint_axis_ratio_preserved",
+          "passed": true,
+          "observed": 0.48000000000147197,
+          "expected": 0.48
+        },
+        {
+          "name": "R/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "R/upper_arm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0999999999999996,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "R/forearm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0,
+            1.9
+          ],
+          "expected": [
+            2.0,
+            1.9
+          ]
+        },
+        {
+          "name": "R/upper_distal_face_at_elbow",
+          "passed": true,
+          "observed": [
+            4.508484564881075,
+            18.181984367710193,
+            4.338216773134572e-17
+          ],
+          "expected": [
+            4.5084845649,
+            18.1819843677,
+            0.0
+          ]
+        },
+        {
+          "name": "R/lower_distal_face_at_wrist",
+          "passed": true,
+          "observed": [
+            5.276009510187832,
+            13.82913409938604,
+            4.6997348375624545e-17
+          ],
+          "expected": [
+            5.2760095102,
+            13.8291340994,
+            0.0
+          ]
+        },
+        {
+          "name": "R/elbow_contact",
+          "passed": true,
+          "observed": 1.3322676295501878e-11,
+          "expected": 0.0
+        },
+        {
+          "name": "R/wrist_contact",
+          "passed": true,
+          "observed": -1.163513729807164e-11,
+          "expected": 0.0
+        },
+        {
+          "name": "R/shoulder_contact_chest",
+          "passed": true,
+          "observed": -0.886142593962898
+        },
+        {
+          "name": "R/neck_clearance",
+          "passed": true,
+          "observed": 1.5638574060371022
+        },
+        {
+          "name": "R/shoulder_below_neck_bottom",
+          "passed": true
+        },
+        {
+          "name": "R/male_elbow_edge_steps_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.04999999999999982,
+            0.10000000000000009
+          ]
+        },
+        {
+          "name": "R/male_forearm_not_bulging_beyond_upper_section",
+          "passed": true
+        },
+        {
+          "name": "R/index_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/index_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/index_palm_contact",
+          "passed": true,
+          "observed": -0.22852985363464207
+        },
+        {
+          "name": "R/middle_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/middle_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/middle_palm_contact",
+          "passed": true,
+          "observed": -0.24625542099681041
+        },
+        {
+          "name": "R/ring_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/ring_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/ring_palm_contact",
+          "passed": true,
+          "observed": -0.260866490870292
+        },
+        {
+          "name": "R/little_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/little_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "R/little_palm_contact",
+          "passed": true,
+          "observed": -0.28232166316595375
+        },
+        {
+          "name": "R/thumb_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/thumb_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4900000000000002,
+            0.6000000000000001
+          ],
+          "expected": [
+            0.49,
+            0.6
+          ]
+        },
+        {
+          "name": "R/thumb_palm_contact",
+          "passed": true,
+          "observed": -0.4077526440411089
+        },
+        {
+          "name": "R/all_finger_pairs_separate",
+          "passed": true,
+          "observed": 0.024897700755804664
+        },
+        {
+          "name": "R/thumb_root_has_positive_palm_overlap",
+          "passed": true,
+          "observed": 0.09314690511827246
+        },
+        {
+          "name": "R/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07435189270285925
+        },
+        {
+          "name": "L/all_three_leg_boxes_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "L/waist_thigh_Y_contact",
+          "passed": true,
+          "observed": 13.3,
+          "expected": 13.3
+        },
+        {
+          "name": "L/waist_thigh_SAT_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/waist_thigh_nonzero_contact_area",
+          "passed": true,
+          "observed": [
+            2.55,
+            2.4
+          ]
+        },
+        {
+          "name": "L/waist_thigh_outer_step",
+          "passed": true,
+          "observed": 0.20000000000000018,
+          "expected": 0.2
+        },
+        {
+          "name": "L/waist_thigh_depth_steps",
+          "passed": true,
+          "observed": [
+            0.19999999999999996,
+            0.19999999999999996
+          ],
+          "expected": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "name": "L/waist_and_thigh_depths_not_equal",
+          "passed": true
+        },
+        {
+          "name": "L/thigh_shin_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/shin_foot_contact",
+          "passed": true,
+          "observed": 2.220446049250313e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "L/leg_ratio_excluding_foot",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/shin_longer_than_thigh",
+          "passed": true
+        },
+        {
+          "name": "L/arm_joint_axis_ratio_preserved",
+          "passed": true,
+          "observed": 0.48000000000147197,
+          "expected": 0.48
+        },
+        {
+          "name": "L/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "L/upper_arm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0999999999999996,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "L/forearm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0,
+            1.9
+          ],
+          "expected": [
+            2.0,
+            1.9
+          ]
+        },
+        {
+          "name": "L/upper_distal_face_at_elbow",
+          "passed": true,
+          "observed": [
+            -4.508484564881075,
+            18.181984367710193,
+            4.338216773134572e-17
+          ],
+          "expected": [
+            -4.5084845649,
+            18.1819843677,
+            0.0
+          ]
+        },
+        {
+          "name": "L/lower_distal_face_at_wrist",
+          "passed": true,
+          "observed": [
+            -5.276009510187832,
+            13.82913409938604,
+            4.6997348375624545e-17
+          ],
+          "expected": [
+            -5.2760095102,
+            13.8291340994,
+            0.0
+          ]
+        },
+        {
+          "name": "L/elbow_contact",
+          "passed": true,
+          "observed": 1.3322676295501878e-11,
+          "expected": 0.0
+        },
+        {
+          "name": "L/wrist_contact",
+          "passed": true,
+          "observed": -1.163513729807164e-11,
+          "expected": 0.0
+        },
+        {
+          "name": "L/shoulder_contact_chest",
+          "passed": true,
+          "observed": -0.886142593962898
+        },
+        {
+          "name": "L/neck_clearance",
+          "passed": true,
+          "observed": 1.5638574060371022
+        },
+        {
+          "name": "L/shoulder_below_neck_bottom",
+          "passed": true
+        },
+        {
+          "name": "L/male_elbow_edge_steps_at_most_0_1u",
+          "passed": true,
+          "observed": [
+            0.04999999999999982,
+            0.10000000000000009
+          ]
+        },
+        {
+          "name": "L/male_forearm_not_bulging_beyond_upper_section",
+          "passed": true
+        },
+        {
+          "name": "L/index_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/index_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/index_palm_contact",
+          "passed": true,
+          "observed": -0.22852985363464207
+        },
+        {
+          "name": "L/middle_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/middle_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/middle_palm_contact",
+          "passed": true,
+          "observed": -0.24625542099681041
+        },
+        {
+          "name": "L/ring_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/ring_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/ring_palm_contact",
+          "passed": true,
+          "observed": -0.260866490870292
+        },
+        {
+          "name": "L/little_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/little_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.41999999999999993,
+            0.6
+          ],
+          "expected": [
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "name": "L/little_palm_contact",
+          "passed": true,
+          "observed": -0.28232166316595375
+        },
+        {
+          "name": "L/thumb_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/thumb_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4900000000000002,
+            0.6000000000000001
+          ],
+          "expected": [
+            0.49,
+            0.6
+          ]
+        },
+        {
+          "name": "L/thumb_palm_contact",
+          "passed": true,
+          "observed": -0.4077526440411089
+        },
+        {
+          "name": "L/all_finger_pairs_separate",
+          "passed": true,
+          "observed": 0.024897700755804664
+        },
+        {
+          "name": "L/thumb_root_has_positive_palm_overlap",
+          "passed": true,
+          "observed": 0.09314690511827246
+        },
+        {
+          "name": "L/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07435189270285925
+        },
+        {
+          "name": "all_left_right_cuboids_mirrored",
+          "passed": true,
+          "observed": 0.0
+        },
+        {
+          "name": "floor_and_full_height_fixed",
+          "passed": true,
+          "observed": [
+            0.0,
+            29.6
+          ],
+          "expected": [
+            0,
+            29.6
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "open",
+      "source_path": "v10/models/LifeRP_B-F2_open_v10.bbmodel",
+      "source_sha256": "3f3431344941b7c05ae01d6f839fda6fce4c417e7ed9a10670718b12279eab64",
+      "model_path": "v11/models/LifeRP_B-F2_open_v11.bbmodel",
+      "model_sha256": "60f7f4392a3cc7d87e79f60a96aa135d76e5599c41580da79795581170732274",
+      "changed_elements": [
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ],
+      "widths_u": {
+        "chest": 6.4,
+        "abdomen": 5.0,
+        "pelvis": 5.3
+      },
+      "waist_contacts": {
+        "R": {
+          "contact_area_u2": 5.39,
+          "outer_step_u": 0.20000000000000018,
+          "front_step_u": 0.19999999999999996,
+          "back_step_u": 0.19999999999999996,
+          "thigh_dimensions_u": [
+            2.65,
+            5.568,
+            2.6
+          ]
+        },
+        "L": {
+          "contact_area_u2": 5.39,
+          "outer_step_u": 0.20000000000000018,
+          "front_step_u": 0.19999999999999996,
+          "back_step_u": 0.19999999999999996,
+          "thigh_dimensions_u": [
+            2.65,
+            5.568,
+            2.6
+          ]
+        }
+      },
+      "limbs": {
+        "R": {
+          "shoulder_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "elbow_u": [
+            7.24,
+            21.3,
+            0.0
+          ],
+          "wrist_u": [
+            11.4,
+            21.3,
+            0.0
+          ],
+          "upper_axis_u": 3.8400000000000003,
+          "forearm_axis_u": 4.16,
+          "thigh_u": 5.568,
+          "shin_u": 6.032,
+          "knee_Y_u": 7.132,
+          "elbow_edge_steps_u": [
+            0.22499999999999987,
+            0.275
+          ]
+        },
+        "L": {
+          "shoulder_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "elbow_u": [
+            -7.24,
+            21.3,
+            0.0
+          ],
+          "wrist_u": [
+            -11.4,
+            21.3,
+            0.0
+          ],
+          "upper_axis_u": 3.8400000000000003,
+          "forearm_axis_u": 4.16,
+          "thigh_u": 5.568,
+          "shin_u": 6.032,
+          "knee_Y_u": 7.132,
+          "elbow_edge_steps_u": [
+            0.22499999999999987,
+            0.275
+          ]
+        }
+      },
+      "hands": {
+        "R": {
+          "minimum_pair_SAT_gap_u": 0.008009784597419412,
+          "pair_SAT_gaps_u": {
+            "index-middle": 0.008385175905544884,
+            "index-ring": 0.39880757712559856,
+            "index-little": 0.7762974149273703,
+            "index-thumb": 0.28584347824517176,
+            "middle-ring": 0.008009784597419412,
+            "middle-little": 0.39880757712559856,
+            "middle-thumb": 0.5254789554447687,
+            "ring-little": 0.008385175905544884,
+            "ring-thumb": 0.7640308446383655,
+            "little-thumb": 1.0066789041979736
+          },
+          "thumb_palm_volume_u3": 0.04229983950652739
+        },
+        "L": {
+          "minimum_pair_SAT_gap_u": 0.008009784597419412,
+          "pair_SAT_gaps_u": {
+            "index-middle": 0.008385175905544884,
+            "index-ring": 0.39880757712559856,
+            "index-little": 0.7762974149273703,
+            "index-thumb": 0.28584347824517176,
+            "middle-ring": 0.008009784597419412,
+            "middle-little": 0.39880757712559856,
+            "middle-thumb": 0.5254789554447687,
+            "ring-little": 0.008385175905544884,
+            "ring-thumb": 0.7640308446383655,
+            "little-thumb": 1.0066789041979736
+          },
+          "thumb_palm_volume_u3": 0.04229983950652713
+        }
+      },
+      "breasts": {
+        "R": {
+          "before_protrusion_u": 1.6224745511754812,
+          "after_protrusion_u": 0.8224745511754814,
+          "chest_overlap_u3": 7.749255435286695,
+          "section_points_u": [
+            [
+              1.4000000000000001,
+              18.25418182215936,
+              -1.2179640348382843
+            ],
+            [
+              1.4000000000000001,
+              19.974401115166245,
+              -2.4224745511754815
+            ],
+            [
+              1.4000000000000001,
+              21.178911631503443,
+              -0.7022552581685987
+            ],
+            [
+              1.4000000000000001,
+              19.458692338496558,
+              0.5022552581685987
+            ]
+          ],
+          "chest_front_roots_u": [
+            [
+              1.4000000000000001,
+              18.799785724308865,
+              -1.6
+            ],
+            [
+              1.4000000000000001,
+              20.550303995884967,
+              -1.6
+            ]
+          ],
+          "ridge_u": [
+            1.4000000000000001,
+            19.974401115166245,
+            -2.4224745511754815
+          ],
+          "front_face_visible_fraction": 0.6363636363636364,
+          "top_face_visible_fraction": 0.45454545454545453,
+          "front_normal": [
+            0.0,
+            -0.573576436351046,
+            -0.8191520442889918
+          ],
+          "top_normal": [
+            0.0,
+            0.8191520442889918,
+            -0.573576436351046
+          ]
+        },
+        "L": {
+          "before_protrusion_u": 1.6224745511754812,
+          "after_protrusion_u": 0.8224745511754814,
+          "chest_overlap_u3": 7.749255435286695,
+          "section_points_u": [
+            [
+              -1.4000000000000001,
+              18.25418182215936,
+              -1.2179640348382843
+            ],
+            [
+              -1.4000000000000001,
+              19.974401115166245,
+              -2.4224745511754815
+            ],
+            [
+              -1.4000000000000001,
+              21.178911631503443,
+              -0.7022552581685987
+            ],
+            [
+              -1.4000000000000001,
+              19.458692338496558,
+              0.5022552581685987
+            ]
+          ],
+          "chest_front_roots_u": [
+            [
+              -1.4000000000000001,
+              18.799785724308865,
+              -1.6
+            ],
+            [
+              -1.4000000000000001,
+              20.550303995884967,
+              -1.6
+            ]
+          ],
+          "ridge_u": [
+            -1.4000000000000001,
+            19.974401115166245,
+            -2.4224745511754815
+          ],
+          "front_face_visible_fraction": 0.6363636363636364,
+          "top_face_visible_fraction": 0.45454545454545453,
+          "front_normal": [
+            0.0,
+            -0.573576436351046,
+            -0.8191520442889918
+          ],
+          "top_normal": [
+            0.0,
+            0.8191520442889918,
+            -0.573576436351046
+          ]
+        }
+      },
+      "total_checks": 131,
+      "passed": 131,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "exact_authorized_changed_elements",
+          "passed": true,
+          "observed": [
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "expected": [
+            "breast_L",
+            "breast_R",
+            "pelvis"
+          ]
+        },
+        {
+          "name": "same_element_names_order_and_UUIDs",
+          "passed": true
+        },
+        {
+          "name": "cube_count_and_unique_UUIDs",
+          "passed": true
+        },
+        {
+          "name": "unchanged_elements_are_exact_JSON_matches",
+          "passed": true
+        },
+        {
+          "name": "all_top_level_structure_materials_animations_preserved",
+          "passed": true
+        },
+        {
+          "name": "no_parent_transforms_or_inflation",
+          "passed": true
+        },
+        {
+          "name": "every_rotation_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_unmodified_element_metadata_field_preserved",
+          "passed": true
+        },
+        {
+          "name": "all_box_dimensions_positive",
+          "passed": true
+        },
+        {
+          "name": "pelvis_dimensions",
+          "passed": true,
+          "observed": [
+            5.3,
+            1.5,
+            2.2
+          ],
+          "expected": [
+            5.3,
+            1.5,
+            2.2
+          ]
+        },
+        {
+          "name": "pelvis_center_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            13.45,
+            0.0
+          ]
+        },
+        {
+          "name": "pelvis_origin_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            13.45,
+            0.0
+          ]
+        },
+        {
+          "name": "pelvis_Y_bounds_preserved",
+          "passed": true,
+          "observed": [
+            12.7,
+            14.2
+          ],
+          "expected": [
+            12.7,
+            14.2
+          ]
+        },
+        {
+          "name": "pelvis_X_Z_dimensions_both_reduced",
+          "passed": true
+        },
+        {
+          "name": "abdomen_pelvis_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "female_abdomen_width_preserved_no_further_narrowing",
+          "passed": true,
+          "observed": 5.0,
+          "expected": 5.0
+        },
+        {
+          "name": "female_pelvis_abdomen_width_contrast_reduced",
+          "passed": true
+        },
+        {
+          "name": "R/all_three_leg_boxes_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "R/waist_thigh_Y_contact",
+          "passed": true,
+          "observed": 12.7,
+          "expected": 12.7
+        },
+        {
+          "name": "R/waist_thigh_SAT_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/waist_thigh_nonzero_contact_area",
+          "passed": true,
+          "observed": [
+            2.4499999999999997,
+            2.2
+          ]
+        },
+        {
+          "name": "R/waist_thigh_outer_step",
+          "passed": true,
+          "observed": 0.20000000000000018,
+          "expected": 0.2
+        },
+        {
+          "name": "R/waist_thigh_depth_steps",
+          "passed": true,
+          "observed": [
+            0.19999999999999996,
+            0.19999999999999996
+          ],
+          "expected": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "name": "R/waist_and_thigh_depths_not_equal",
+          "passed": true
+        },
+        {
+          "name": "R/thigh_shin_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/shin_foot_contact",
+          "passed": true,
+          "observed": -4.440892098500626e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "R/leg_ratio_excluding_foot",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/shin_longer_than_thigh",
+          "passed": true
+        },
+        {
+          "name": "R/arm_joint_axis_ratio_preserved",
+          "passed": true,
+          "observed": 0.48000000000000004,
+          "expected": 0.48
+        },
+        {
+          "name": "R/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "R/upper_arm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0000000000000004,
+            2.0
+          ],
+          "expected": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "name": "R/forearm_section_preserved",
+          "passed": true,
+          "observed": [
+            1.5500000000000007,
+            1.45
+          ],
+          "expected": [
+            1.55,
+            1.45
+          ]
+        },
+        {
+          "name": "R/upper_distal_face_at_elbow",
+          "passed": true,
+          "observed": [
+            7.24,
+            21.3,
+            0.0
+          ],
+          "expected": [
+            7.24,
+            21.3,
+            0.0
+          ]
+        },
+        {
+          "name": "R/lower_distal_face_at_wrist",
+          "passed": true,
+          "observed": [
+            11.4,
+            21.3,
+            0.0
+          ],
+          "expected": [
+            11.4,
+            21.3,
+            0.0
+          ]
+        },
+        {
+          "name": "R/elbow_contact",
+          "passed": true,
+          "observed": -8.881784197001252e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "R/wrist_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/shoulder_contact_chest",
+          "passed": true,
+          "observed": -0.10000000000000098
+        },
+        {
+          "name": "R/neck_clearance",
+          "passed": true,
+          "observed": 1.9499999999999993
+        },
+        {
+          "name": "R/index_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/index_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/index_palm_contact",
+          "passed": true,
+          "observed": -0.17151741984467606
+        },
+        {
+          "name": "R/middle_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/middle_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/middle_palm_contact",
+          "passed": true,
+          "observed": -0.14994383168616032
+        },
+        {
+          "name": "R/ring_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/ring_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/ring_palm_contact",
+          "passed": true,
+          "observed": -0.14994383168616032
+        },
+        {
+          "name": "R/little_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/little_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.38000000000000256,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/little_palm_contact",
+          "passed": true,
+          "observed": -0.17151741984467783
+        },
+        {
+          "name": "R/thumb_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/thumb_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4499999999999993,
+            0.55
+          ],
+          "expected": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "R/thumb_palm_contact",
+          "passed": true,
+          "observed": -0.26905469817898364
+        },
+        {
+          "name": "R/all_finger_pairs_separate",
+          "passed": true,
+          "observed": 0.008009784597419412
+        },
+        {
+          "name": "R/thumb_root_has_positive_palm_overlap",
+          "passed": true,
+          "observed": 0.04229983950652739
+        },
+        {
+          "name": "R/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07569079003497592
+        },
+        {
+          "name": "R/thumb_pivot_on_upper_side_near_wrist",
+          "passed": true
+        },
+        {
+          "name": "R/breast_dimensions_preserved",
+          "passed": true,
+          "observed": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "R/breast_rotation_preserved",
+          "passed": true,
+          "observed": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -35,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "R/breast_from_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.7999999999999998
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "R/breast_to_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "R/breast_origin_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "R/breast_world_vertices_rigid_translation",
+          "passed": true,
+          "observed": [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.7999999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.8000000000000002
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.7999999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.8000000000000002
+            ]
+          ],
+          "expected": [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ]
+          ]
+        },
+        {
+          "name": "R/breast_positive_chest_overlap",
+          "passed": true,
+          "observed": 7.749255435286695
+        },
+        {
+          "name": "R/breast_protrusion_positive_and_reduced",
+          "passed": true,
+          "observed": [
+            1.6224745511754812,
+            0.8224745511754814
+          ]
+        },
+        {
+          "name": "R/breast_protrusion_reduction",
+          "passed": true,
+          "observed": 0.7999999999999998,
+          "expected": 0.8
+        },
+        {
+          "name": "R/breast_two_silhouette_roots_on_chest_front",
+          "passed": true,
+          "observed": [
+            [
+              1.4000000000000001,
+              18.799785724308865,
+              -1.6
+            ],
+            [
+              1.4000000000000001,
+              20.550303995884967,
+              -1.6
+            ]
+          ]
+        },
+        {
+          "name": "R/breast_top_back_and_front_lower_edges_buried",
+          "passed": true,
+          "observed": [
+            -1.2179640348382843,
+            -0.7022552581685987
+          ]
+        },
+        {
+          "name": "R/breast_ridge_between_continuous_roots",
+          "passed": true,
+          "observed": [
+            1.4000000000000001,
+            19.974401115166245,
+            -2.4224745511754815
+          ]
+        },
+        {
+          "name": "R/breast_within_chest_height_and_width",
+          "passed": true
+        },
+        {
+          "name": "R/breast_front_downward_and_top_front_facing",
+          "passed": true
+        },
+        {
+          "name": "R/breast_both_exposed_planes_visible_from_front",
+          "passed": true,
+          "observed": [
+            0.6363636363636364,
+            0.45454545454545453
+          ]
+        },
+        {
+          "name": "R/breast_shared_edge_visible_from_front",
+          "passed": true
+        },
+        {
+          "name": "L/all_three_leg_boxes_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "L/waist_thigh_Y_contact",
+          "passed": true,
+          "observed": 12.7,
+          "expected": 12.7
+        },
+        {
+          "name": "L/waist_thigh_SAT_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/waist_thigh_nonzero_contact_area",
+          "passed": true,
+          "observed": [
+            2.4499999999999997,
+            2.2
+          ]
+        },
+        {
+          "name": "L/waist_thigh_outer_step",
+          "passed": true,
+          "observed": 0.20000000000000018,
+          "expected": 0.2
+        },
+        {
+          "name": "L/waist_thigh_depth_steps",
+          "passed": true,
+          "observed": [
+            0.19999999999999996,
+            0.19999999999999996
+          ],
+          "expected": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "name": "L/waist_and_thigh_depths_not_equal",
+          "passed": true
+        },
+        {
+          "name": "L/thigh_shin_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/shin_foot_contact",
+          "passed": true,
+          "observed": -4.440892098500626e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "L/leg_ratio_excluding_foot",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/shin_longer_than_thigh",
+          "passed": true
+        },
+        {
+          "name": "L/arm_joint_axis_ratio_preserved",
+          "passed": true,
+          "observed": 0.48000000000000004,
+          "expected": 0.48
+        },
+        {
+          "name": "L/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "L/upper_arm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0000000000000004,
+            2.0
+          ],
+          "expected": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "name": "L/forearm_section_preserved",
+          "passed": true,
+          "observed": [
+            1.5500000000000007,
+            1.45
+          ],
+          "expected": [
+            1.55,
+            1.45
+          ]
+        },
+        {
+          "name": "L/upper_distal_face_at_elbow",
+          "passed": true,
+          "observed": [
+            -7.24,
+            21.3,
+            0.0
+          ],
+          "expected": [
+            -7.24,
+            21.3,
+            0.0
+          ]
+        },
+        {
+          "name": "L/lower_distal_face_at_wrist",
+          "passed": true,
+          "observed": [
+            -11.4,
+            21.3,
+            0.0
+          ],
+          "expected": [
+            -11.4,
+            21.3,
+            0.0
+          ]
+        },
+        {
+          "name": "L/elbow_contact",
+          "passed": true,
+          "observed": -8.881784197001252e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "L/wrist_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/shoulder_contact_chest",
+          "passed": true,
+          "observed": -0.10000000000000098
+        },
+        {
+          "name": "L/neck_clearance",
+          "passed": true,
+          "observed": 1.9499999999999993
+        },
+        {
+          "name": "L/index_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/index_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/index_palm_contact",
+          "passed": true,
+          "observed": -0.17151741984467606
+        },
+        {
+          "name": "L/middle_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/middle_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/middle_palm_contact",
+          "passed": true,
+          "observed": -0.14994383168616032
+        },
+        {
+          "name": "L/ring_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/ring_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.379999999999999,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/ring_palm_contact",
+          "passed": true,
+          "observed": -0.14994383168616032
+        },
+        {
+          "name": "L/little_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/little_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.38000000000000256,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/little_palm_contact",
+          "passed": true,
+          "observed": -0.17151741984467783
+        },
+        {
+          "name": "L/thumb_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/thumb_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4499999999999993,
+            0.55
+          ],
+          "expected": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "L/thumb_palm_contact",
+          "passed": true,
+          "observed": -0.26905469817898364
+        },
+        {
+          "name": "L/all_finger_pairs_separate",
+          "passed": true,
+          "observed": 0.008009784597419412
+        },
+        {
+          "name": "L/thumb_root_has_positive_palm_overlap",
+          "passed": true,
+          "observed": 0.04229983950652713
+        },
+        {
+          "name": "L/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07569079003497592
+        },
+        {
+          "name": "L/thumb_pivot_on_upper_side_near_wrist",
+          "passed": true
+        },
+        {
+          "name": "L/breast_dimensions_preserved",
+          "passed": true,
+          "observed": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "L/breast_rotation_preserved",
+          "passed": true,
+          "observed": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -35,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "L/breast_from_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.7999999999999998
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "L/breast_to_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "L/breast_origin_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "L/breast_world_vertices_rigid_translation",
+          "passed": true,
+          "observed": [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.7999999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.8000000000000002
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.7999999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.8000000000000002
+            ]
+          ],
+          "expected": [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ]
+          ]
+        },
+        {
+          "name": "L/breast_positive_chest_overlap",
+          "passed": true,
+          "observed": 7.749255435286695
+        },
+        {
+          "name": "L/breast_protrusion_positive_and_reduced",
+          "passed": true,
+          "observed": [
+            1.6224745511754812,
+            0.8224745511754814
+          ]
+        },
+        {
+          "name": "L/breast_protrusion_reduction",
+          "passed": true,
+          "observed": 0.7999999999999998,
+          "expected": 0.8
+        },
+        {
+          "name": "L/breast_two_silhouette_roots_on_chest_front",
+          "passed": true,
+          "observed": [
+            [
+              -1.4000000000000001,
+              18.799785724308865,
+              -1.6
+            ],
+            [
+              -1.4000000000000001,
+              20.550303995884967,
+              -1.6
+            ]
+          ]
+        },
+        {
+          "name": "L/breast_top_back_and_front_lower_edges_buried",
+          "passed": true,
+          "observed": [
+            -1.2179640348382843,
+            -0.7022552581685987
+          ]
+        },
+        {
+          "name": "L/breast_ridge_between_continuous_roots",
+          "passed": true,
+          "observed": [
+            -1.4000000000000001,
+            19.974401115166245,
+            -2.4224745511754815
+          ]
+        },
+        {
+          "name": "L/breast_within_chest_height_and_width",
+          "passed": true
+        },
+        {
+          "name": "L/breast_front_downward_and_top_front_facing",
+          "passed": true
+        },
+        {
+          "name": "L/breast_both_exposed_planes_visible_from_front",
+          "passed": true,
+          "observed": [
+            0.6363636363636364,
+            0.45454545454545453
+          ]
+        },
+        {
+          "name": "L/breast_shared_edge_visible_from_front",
+          "passed": true
+        },
+        {
+          "name": "all_left_right_cuboids_mirrored",
+          "passed": true,
+          "observed": 0.0
+        },
+        {
+          "name": "floor_and_full_height_fixed",
+          "passed": true,
+          "observed": [
+            0.0,
+            28.4
+          ],
+          "expected": [
+            0,
+            28.4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "source_path": "v10/models/LifeRP_B-F2_relaxed_down_v10.bbmodel",
+      "source_sha256": "d59ab1e0d05c2ed0501d8159f5f092aeaa8936747559913e6d66cf402a1bcbbc",
+      "model_path": "v11/models/LifeRP_B-F2_relaxed_down_v11.bbmodel",
+      "model_sha256": "bdfb64c8fb0fdd5e251fddf9660133eecd089fa39dbf7ee538523630797f1a2d",
+      "changed_elements": [
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ],
+      "widths_u": {
+        "chest": 6.4,
+        "abdomen": 5.0,
+        "pelvis": 5.3
+      },
+      "waist_contacts": {
+        "R": {
+          "contact_area_u2": 5.39,
+          "outer_step_u": 0.20000000000000018,
+          "front_step_u": 0.19999999999999996,
+          "back_step_u": 0.19999999999999996,
+          "thigh_dimensions_u": [
+            2.65,
+            5.568,
+            2.6
+          ]
+        },
+        "L": {
+          "contact_area_u2": 5.39,
+          "outer_step_u": 0.20000000000000018,
+          "front_step_u": 0.19999999999999996,
+          "back_step_u": 0.19999999999999996,
+          "thigh_dimensions_u": [
+            2.65,
+            5.568,
+            2.6
+          ]
+        }
+      },
+      "limbs": {
+        "R": {
+          "shoulder_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "elbow_u": [
+            4.0668090022,
+            17.5183382284,
+            0.0
+          ],
+          "wrist_u": [
+            4.7891854213,
+            13.4215379759,
+            0.0
+          ],
+          "upper_axis_u": 3.840000000025496,
+          "forearm_axis_u": 4.15999999997065,
+          "thigh_u": 5.568,
+          "shin_u": 6.032,
+          "knee_Y_u": 7.132,
+          "elbow_edge_steps_u": [
+            0.2250000000000003,
+            0.275
+          ]
+        },
+        "L": {
+          "shoulder_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "elbow_u": [
+            -4.0668090022,
+            17.5183382284,
+            0.0
+          ],
+          "wrist_u": [
+            -4.7891854213,
+            13.4215379759,
+            0.0
+          ],
+          "upper_axis_u": 3.840000000025496,
+          "forearm_axis_u": 4.15999999997065,
+          "thigh_u": 5.568,
+          "shin_u": 6.032,
+          "knee_Y_u": 7.132,
+          "elbow_edge_steps_u": [
+            0.2250000000000003,
+            0.275
+          ]
+        }
+      },
+      "hands": {
+        "R": {
+          "minimum_pair_SAT_gap_u": 0.0034105557081182125,
+          "pair_SAT_gaps_u": {
+            "index-middle": 0.00507274477657782,
+            "index-ring": 0.3903798606178237,
+            "index-little": 0.7745647206980331,
+            "index-thumb": 0.006176505982157465,
+            "middle-ring": 0.004274233751799916,
+            "middle-little": 0.38797673877208017,
+            "middle-thumb": 0.3279310311566075,
+            "ring-little": 0.0034105557081182125,
+            "ring-thumb": 0.6535864315017523,
+            "little-thumb": 0.9788792873896481
+          },
+          "thumb_palm_volume_u3": 0.0729872929068965
+        },
+        "L": {
+          "minimum_pair_SAT_gap_u": 0.0034105557081182125,
+          "pair_SAT_gaps_u": {
+            "index-middle": 0.00507274477657782,
+            "index-ring": 0.3903798606178237,
+            "index-little": 0.7745647206980331,
+            "index-thumb": 0.006176505982157465,
+            "middle-ring": 0.004274233751799916,
+            "middle-little": 0.38797673877208017,
+            "middle-thumb": 0.3279310311566075,
+            "ring-little": 0.0034105557081182125,
+            "ring-thumb": 0.6535864315017523,
+            "little-thumb": 0.9788792873896481
+          },
+          "thumb_palm_volume_u3": 0.0729872929068965
+        }
+      },
+      "breasts": {
+        "R": {
+          "before_protrusion_u": 1.6224745511754812,
+          "after_protrusion_u": 0.8224745511754814,
+          "chest_overlap_u3": 7.749255435286695,
+          "section_points_u": [
+            [
+              1.4000000000000001,
+              18.25418182215936,
+              -1.2179640348382843
+            ],
+            [
+              1.4000000000000001,
+              19.974401115166245,
+              -2.4224745511754815
+            ],
+            [
+              1.4000000000000001,
+              21.178911631503443,
+              -0.7022552581685987
+            ],
+            [
+              1.4000000000000001,
+              19.458692338496558,
+              0.5022552581685987
+            ]
+          ],
+          "chest_front_roots_u": [
+            [
+              1.4000000000000001,
+              18.799785724308865,
+              -1.6
+            ],
+            [
+              1.4000000000000001,
+              20.550303995884967,
+              -1.6
+            ]
+          ],
+          "ridge_u": [
+            1.4000000000000001,
+            19.974401115166245,
+            -2.4224745511754815
+          ],
+          "front_face_visible_fraction": 0.6363636363636364,
+          "top_face_visible_fraction": 0.45454545454545453,
+          "front_normal": [
+            0.0,
+            -0.573576436351046,
+            -0.8191520442889918
+          ],
+          "top_normal": [
+            0.0,
+            0.8191520442889918,
+            -0.573576436351046
+          ]
+        },
+        "L": {
+          "before_protrusion_u": 1.6224745511754812,
+          "after_protrusion_u": 0.8224745511754814,
+          "chest_overlap_u3": 7.749255435286695,
+          "section_points_u": [
+            [
+              -1.4000000000000001,
+              18.25418182215936,
+              -1.2179640348382843
+            ],
+            [
+              -1.4000000000000001,
+              19.974401115166245,
+              -2.4224745511754815
+            ],
+            [
+              -1.4000000000000001,
+              21.178911631503443,
+              -0.7022552581685987
+            ],
+            [
+              -1.4000000000000001,
+              19.458692338496558,
+              0.5022552581685987
+            ]
+          ],
+          "chest_front_roots_u": [
+            [
+              -1.4000000000000001,
+              18.799785724308865,
+              -1.6
+            ],
+            [
+              -1.4000000000000001,
+              20.550303995884967,
+              -1.6
+            ]
+          ],
+          "ridge_u": [
+            -1.4000000000000001,
+            19.974401115166245,
+            -2.4224745511754815
+          ],
+          "front_face_visible_fraction": 0.6363636363636364,
+          "top_face_visible_fraction": 0.45454545454545453,
+          "front_normal": [
+            0.0,
+            -0.573576436351046,
+            -0.8191520442889918
+          ],
+          "top_normal": [
+            0.0,
+            0.8191520442889918,
+            -0.573576436351046
+          ]
+        }
+      },
+      "total_checks": 131,
+      "passed": 131,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "exact_authorized_changed_elements",
+          "passed": true,
+          "observed": [
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "expected": [
+            "breast_L",
+            "breast_R",
+            "pelvis"
+          ]
+        },
+        {
+          "name": "same_element_names_order_and_UUIDs",
+          "passed": true
+        },
+        {
+          "name": "cube_count_and_unique_UUIDs",
+          "passed": true
+        },
+        {
+          "name": "unchanged_elements_are_exact_JSON_matches",
+          "passed": true
+        },
+        {
+          "name": "all_top_level_structure_materials_animations_preserved",
+          "passed": true
+        },
+        {
+          "name": "no_parent_transforms_or_inflation",
+          "passed": true
+        },
+        {
+          "name": "every_rotation_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "every_unmodified_element_metadata_field_preserved",
+          "passed": true
+        },
+        {
+          "name": "all_box_dimensions_positive",
+          "passed": true
+        },
+        {
+          "name": "pelvis_dimensions",
+          "passed": true,
+          "observed": [
+            5.3,
+            1.5,
+            2.2
+          ],
+          "expected": [
+            5.3,
+            1.5,
+            2.2
+          ]
+        },
+        {
+          "name": "pelvis_center_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            13.45,
+            0.0
+          ]
+        },
+        {
+          "name": "pelvis_origin_preserved",
+          "passed": true,
+          "observed": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            13.45,
+            0.0
+          ]
+        },
+        {
+          "name": "pelvis_Y_bounds_preserved",
+          "passed": true,
+          "observed": [
+            12.7,
+            14.2
+          ],
+          "expected": [
+            12.7,
+            14.2
+          ]
+        },
+        {
+          "name": "pelvis_X_Z_dimensions_both_reduced",
+          "passed": true
+        },
+        {
+          "name": "abdomen_pelvis_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "female_abdomen_width_preserved_no_further_narrowing",
+          "passed": true,
+          "observed": 5.0,
+          "expected": 5.0
+        },
+        {
+          "name": "female_pelvis_abdomen_width_contrast_reduced",
+          "passed": true
+        },
+        {
+          "name": "R/all_three_leg_boxes_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "R/waist_thigh_Y_contact",
+          "passed": true,
+          "observed": 12.7,
+          "expected": 12.7
+        },
+        {
+          "name": "R/waist_thigh_SAT_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/waist_thigh_nonzero_contact_area",
+          "passed": true,
+          "observed": [
+            2.4499999999999997,
+            2.2
+          ]
+        },
+        {
+          "name": "R/waist_thigh_outer_step",
+          "passed": true,
+          "observed": 0.20000000000000018,
+          "expected": 0.2
+        },
+        {
+          "name": "R/waist_thigh_depth_steps",
+          "passed": true,
+          "observed": [
+            0.19999999999999996,
+            0.19999999999999996
+          ],
+          "expected": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "name": "R/waist_and_thigh_depths_not_equal",
+          "passed": true
+        },
+        {
+          "name": "R/thigh_shin_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "R/shin_foot_contact",
+          "passed": true,
+          "observed": -4.440892098500626e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "R/leg_ratio_excluding_foot",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "R/shin_longer_than_thigh",
+          "passed": true
+        },
+        {
+          "name": "R/arm_joint_axis_ratio_preserved",
+          "passed": true,
+          "observed": 0.4800000000034182,
+          "expected": 0.48
+        },
+        {
+          "name": "R/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "R/upper_arm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0000000000000004,
+            2.0
+          ],
+          "expected": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "name": "R/forearm_section_preserved",
+          "passed": true,
+          "observed": [
+            1.5499999999999998,
+            1.45
+          ],
+          "expected": [
+            1.55,
+            1.45
+          ]
+        },
+        {
+          "name": "R/upper_distal_face_at_elbow",
+          "passed": true,
+          "observed": [
+            4.066809002241012,
+            17.518338228433123,
+            -4.032589343382078e-16
+          ],
+          "expected": [
+            4.0668090022,
+            17.5183382284,
+            0.0
+          ]
+        },
+        {
+          "name": "R/lower_distal_face_at_wrist",
+          "passed": true,
+          "observed": [
+            4.789185421294431,
+            13.421537975869214,
+            9.324112181713014e-16
+          ],
+          "expected": [
+            4.7891854213,
+            13.4215379759,
+            0.0
+          ]
+        },
+        {
+          "name": "R/elbow_contact",
+          "passed": true,
+          "observed": 2.5494273359072395e-11,
+          "expected": 0.0
+        },
+        {
+          "name": "R/wrist_contact",
+          "passed": true,
+          "observed": -2.935252041424974e-11,
+          "expected": 0.0
+        },
+        {
+          "name": "R/shoulder_contact_chest",
+          "passed": true,
+          "observed": -0.8369022063122875
+        },
+        {
+          "name": "R/neck_clearance",
+          "passed": true,
+          "observed": 1.2130977936877128
+        },
+        {
+          "name": "R/shoulder_below_neck_bottom",
+          "passed": true
+        },
+        {
+          "name": "R/index_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/index_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.5499999999999999
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/index_palm_contact",
+          "passed": true,
+          "observed": -0.22102152594945323
+        },
+        {
+          "name": "R/middle_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/middle_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/middle_palm_contact",
+          "passed": true,
+          "observed": -0.23735717157262215
+        },
+        {
+          "name": "R/ring_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/ring_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/ring_palm_contact",
+          "passed": true,
+          "observed": -0.25075065228998206
+        },
+        {
+          "name": "R/little_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/little_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.5499999999999999
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "R/little_palm_contact",
+          "passed": true,
+          "observed": -0.27033068468649013
+        },
+        {
+          "name": "R/thumb_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "R/thumb_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4499999999999993,
+            0.55
+          ],
+          "expected": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "R/thumb_palm_contact",
+          "passed": true,
+          "observed": -0.37663041007964265
+        },
+        {
+          "name": "R/all_finger_pairs_separate",
+          "passed": true,
+          "observed": 0.0034105557081182125
+        },
+        {
+          "name": "R/thumb_root_has_positive_palm_overlap",
+          "passed": true,
+          "observed": 0.0729872929068965
+        },
+        {
+          "name": "R/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07127463582540905
+        },
+        {
+          "name": "R/breast_dimensions_preserved",
+          "passed": true,
+          "observed": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "R/breast_rotation_preserved",
+          "passed": true,
+          "observed": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -35,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "R/breast_from_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.7999999999999998
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "R/breast_to_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "R/breast_origin_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "R/breast_world_vertices_rigid_translation",
+          "passed": true,
+          "observed": [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.7999999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.8000000000000002
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.7999999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.8000000000000002
+            ]
+          ],
+          "expected": [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ]
+          ]
+        },
+        {
+          "name": "R/breast_positive_chest_overlap",
+          "passed": true,
+          "observed": 7.749255435286695
+        },
+        {
+          "name": "R/breast_protrusion_positive_and_reduced",
+          "passed": true,
+          "observed": [
+            1.6224745511754812,
+            0.8224745511754814
+          ]
+        },
+        {
+          "name": "R/breast_protrusion_reduction",
+          "passed": true,
+          "observed": 0.7999999999999998,
+          "expected": 0.8
+        },
+        {
+          "name": "R/breast_two_silhouette_roots_on_chest_front",
+          "passed": true,
+          "observed": [
+            [
+              1.4000000000000001,
+              18.799785724308865,
+              -1.6
+            ],
+            [
+              1.4000000000000001,
+              20.550303995884967,
+              -1.6
+            ]
+          ]
+        },
+        {
+          "name": "R/breast_top_back_and_front_lower_edges_buried",
+          "passed": true,
+          "observed": [
+            -1.2179640348382843,
+            -0.7022552581685987
+          ]
+        },
+        {
+          "name": "R/breast_ridge_between_continuous_roots",
+          "passed": true,
+          "observed": [
+            1.4000000000000001,
+            19.974401115166245,
+            -2.4224745511754815
+          ]
+        },
+        {
+          "name": "R/breast_within_chest_height_and_width",
+          "passed": true
+        },
+        {
+          "name": "R/breast_front_downward_and_top_front_facing",
+          "passed": true
+        },
+        {
+          "name": "R/breast_both_exposed_planes_visible_from_front",
+          "passed": true,
+          "observed": [
+            0.6363636363636364,
+            0.45454545454545453
+          ]
+        },
+        {
+          "name": "R/breast_shared_edge_visible_from_front",
+          "passed": true
+        },
+        {
+          "name": "L/all_three_leg_boxes_exactly_preserved",
+          "passed": true
+        },
+        {
+          "name": "L/waist_thigh_Y_contact",
+          "passed": true,
+          "observed": 12.7,
+          "expected": 12.7
+        },
+        {
+          "name": "L/waist_thigh_SAT_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/waist_thigh_nonzero_contact_area",
+          "passed": true,
+          "observed": [
+            2.4499999999999997,
+            2.2
+          ]
+        },
+        {
+          "name": "L/waist_thigh_outer_step",
+          "passed": true,
+          "observed": 0.20000000000000018,
+          "expected": 0.2
+        },
+        {
+          "name": "L/waist_thigh_depth_steps",
+          "passed": true,
+          "observed": [
+            0.19999999999999996,
+            0.19999999999999996
+          ],
+          "expected": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "name": "L/waist_and_thigh_depths_not_equal",
+          "passed": true
+        },
+        {
+          "name": "L/thigh_shin_contact",
+          "passed": true,
+          "observed": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "L/shin_foot_contact",
+          "passed": true,
+          "observed": -4.440892098500626e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "L/leg_ratio_excluding_foot",
+          "passed": true,
+          "observed": 0.48,
+          "expected": 0.48
+        },
+        {
+          "name": "L/shin_longer_than_thigh",
+          "passed": true
+        },
+        {
+          "name": "L/arm_joint_axis_ratio_preserved",
+          "passed": true,
+          "observed": 0.4800000000034182,
+          "expected": 0.48
+        },
+        {
+          "name": "L/forearm_longer_by_axis_and_box",
+          "passed": true
+        },
+        {
+          "name": "L/upper_arm_section_preserved",
+          "passed": true,
+          "observed": [
+            2.0000000000000004,
+            2.0
+          ],
+          "expected": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "name": "L/forearm_section_preserved",
+          "passed": true,
+          "observed": [
+            1.5499999999999998,
+            1.45
+          ],
+          "expected": [
+            1.55,
+            1.45
+          ]
+        },
+        {
+          "name": "L/upper_distal_face_at_elbow",
+          "passed": true,
+          "observed": [
+            -4.066809002241012,
+            17.518338228433123,
+            -4.032589343382078e-16
+          ],
+          "expected": [
+            -4.0668090022,
+            17.5183382284,
+            0.0
+          ]
+        },
+        {
+          "name": "L/lower_distal_face_at_wrist",
+          "passed": true,
+          "observed": [
+            -4.789185421294431,
+            13.421537975869214,
+            9.324112181713014e-16
+          ],
+          "expected": [
+            -4.7891854213,
+            13.4215379759,
+            0.0
+          ]
+        },
+        {
+          "name": "L/elbow_contact",
+          "passed": true,
+          "observed": 2.5494273359072395e-11,
+          "expected": 0.0
+        },
+        {
+          "name": "L/wrist_contact",
+          "passed": true,
+          "observed": -2.935252041424974e-11,
+          "expected": 0.0
+        },
+        {
+          "name": "L/shoulder_contact_chest",
+          "passed": true,
+          "observed": -0.8369022063122875
+        },
+        {
+          "name": "L/neck_clearance",
+          "passed": true,
+          "observed": 1.2130977936877128
+        },
+        {
+          "name": "L/shoulder_below_neck_bottom",
+          "passed": true
+        },
+        {
+          "name": "L/index_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/index_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.5499999999999999
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/index_palm_contact",
+          "passed": true,
+          "observed": -0.22102152594945323
+        },
+        {
+          "name": "L/middle_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/middle_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/middle_palm_contact",
+          "passed": true,
+          "observed": -0.23735717157262215
+        },
+        {
+          "name": "L/ring_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/ring_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.55
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/ring_palm_contact",
+          "passed": true,
+          "observed": -0.25075065228998206
+        },
+        {
+          "name": "L/little_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/little_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.3800000000000008,
+            0.5499999999999999
+          ],
+          "expected": [
+            0.38,
+            0.55
+          ]
+        },
+        {
+          "name": "L/little_palm_contact",
+          "passed": true,
+          "observed": -0.27033068468649013
+        },
+        {
+          "name": "L/thumb_exact_JSON_inherited",
+          "passed": true
+        },
+        {
+          "name": "L/thumb_inherited_cross_section",
+          "passed": true,
+          "observed": [
+            0.4499999999999993,
+            0.55
+          ],
+          "expected": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "L/thumb_palm_contact",
+          "passed": true,
+          "observed": -0.37663041007964265
+        },
+        {
+          "name": "L/all_finger_pairs_separate",
+          "passed": true,
+          "observed": 0.0034105557081182125
+        },
+        {
+          "name": "L/thumb_root_has_positive_palm_overlap",
+          "passed": true,
+          "observed": 0.0729872929068965
+        },
+        {
+          "name": "L/thumb_clear_of_forearm",
+          "passed": true,
+          "observed": 0.07127463582540905
+        },
+        {
+          "name": "L/breast_dimensions_preserved",
+          "passed": true,
+          "observed": [
+            2.1,
+            2.1000000000000014,
+            2.1
+          ],
+          "expected": [
+            2.1,
+            2.1,
+            2.1
+          ]
+        },
+        {
+          "name": "L/breast_rotation_preserved",
+          "passed": true,
+          "observed": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            -35,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "L/breast_from_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.7999999999999998
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "L/breast_to_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "L/breast_origin_rigid_Z_translation",
+          "passed": true,
+          "observed": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "expected": [
+            0,
+            0,
+            0.8
+          ]
+        },
+        {
+          "name": "L/breast_world_vertices_rigid_translation",
+          "passed": true,
+          "observed": [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.7999999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.8000000000000002
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.7999999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.8000000000000002
+            ]
+          ],
+          "expected": [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ]
+          ]
+        },
+        {
+          "name": "L/breast_positive_chest_overlap",
+          "passed": true,
+          "observed": 7.749255435286695
+        },
+        {
+          "name": "L/breast_protrusion_positive_and_reduced",
+          "passed": true,
+          "observed": [
+            1.6224745511754812,
+            0.8224745511754814
+          ]
+        },
+        {
+          "name": "L/breast_protrusion_reduction",
+          "passed": true,
+          "observed": 0.7999999999999998,
+          "expected": 0.8
+        },
+        {
+          "name": "L/breast_two_silhouette_roots_on_chest_front",
+          "passed": true,
+          "observed": [
+            [
+              -1.4000000000000001,
+              18.799785724308865,
+              -1.6
+            ],
+            [
+              -1.4000000000000001,
+              20.550303995884967,
+              -1.6
+            ]
+          ]
+        },
+        {
+          "name": "L/breast_top_back_and_front_lower_edges_buried",
+          "passed": true,
+          "observed": [
+            -1.2179640348382843,
+            -0.7022552581685987
+          ]
+        },
+        {
+          "name": "L/breast_ridge_between_continuous_roots",
+          "passed": true,
+          "observed": [
+            -1.4000000000000001,
+            19.974401115166245,
+            -2.4224745511754815
+          ]
+        },
+        {
+          "name": "L/breast_within_chest_height_and_width",
+          "passed": true
+        },
+        {
+          "name": "L/breast_front_downward_and_top_front_facing",
+          "passed": true
+        },
+        {
+          "name": "L/breast_both_exposed_planes_visible_from_front",
+          "passed": true,
+          "observed": [
+            0.6363636363636364,
+            0.45454545454545453
+          ]
+        },
+        {
+          "name": "L/breast_shared_edge_visible_from_front",
+          "passed": true
+        },
+        {
+          "name": "all_left_right_cuboids_mirrored",
+          "passed": true,
+          "observed": 0.0
+        },
+        {
+          "name": "floor_and_full_height_fixed",
+          "passed": true,
+          "observed": [
+            0.0,
+            28.4
+          ],
+          "expected": [
+            0,
+            28.4
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_pose_checks": [
+    {
+      "name": "B-M2/both_poses_same_box_dimensions",
+      "passed": true
+    },
+    {
+      "name": "B-M2/static_body_identical_between_poses",
+      "passed": true
+    },
+    {
+      "name": "B-F2/both_poses_same_box_dimensions",
+      "passed": true
+    },
+    {
+      "name": "B-F2/static_body_identical_between_poses",
+      "passed": true
+    }
+  ],
+  "total_checks": 468,
+  "passed": 468,
+  "failed": 0,
+  "total_failures": 0,
+  "pass_status": true,
+  "pass": true
+}

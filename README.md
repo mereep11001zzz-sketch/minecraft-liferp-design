@@ -4,15 +4,19 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**01-01：v09を直接修正元とする採用前ラフv10。** 腰と指の断面、男性の上腕・前腕、女性の胸・胴・上腕を調整した。肩位置と腕・脚の48：52、各箱の支点・回転を維持する。
+**01-01：直前のレビュー版v10を引き継ぐ、採用前の統合修正版v11。** 男女とも太ももを保持して腰だけを小さくし、女性胸の前への出幅を減らす。肩位置、腕脚の長さ配分、上腕の細化、男性の前腕と指の太化、女性のくびれ弱化は反映済みのため維持する。
 
-[v10比較PDF（A3縦13頁）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6・7頁は左右の開き手、8頁は女性の胸・胴・腰、9頁は男性の腕、10頁は腰と太ももの接合、11・12頁は寸法、13頁は原本と確認範囲。
+[v11比較PDF（A3縦14頁）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6・7頁は左右の開き手の保持確認、8頁は女性の胸・胴・腰、9頁は男性の腕の保持確認、10頁は男性の腰と太ももの接合、11頁は女性の同接合、12・13頁は男性／女性の寸法、14頁は編集原本と確認範囲。
 
-全身は腕を下ろした正面・真横・斜め前のv09/v10を同じ縮尺・床線・照明で比較する。腰を絞った接続に合わせ、太ももの外側面だけを調整。女性は胴幅を少し広げ、くびれを弱める。[設計書・変更寸法](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/design.md) ／ [版別索引・4編集原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [全変更箱CSV](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/changed-boxes.csv)。
+全身は腕を下ろした正面・真横・斜め前のv10/v11を、同じ縮尺・床線・照明で比較する。男性の腰は5.9×1.5×2.8→5.5×1.5×2.4u、女性は5.7×1.5×2.6→5.3×1.5×2.2u。太ももはv10の全要素を固定し、腰との段差を残す。女性胸は2.1u立方体とX=-35°を保ち、箱と支点をZ方向に+0.8u移動して胸郭への納まりを調整する。[設計書・変更寸法](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/design.md) ／ [版別索引・4編集原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [統合指示](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/request.md)。
 
-原本4点の独立数値確認496項目・失敗0。図版10枚・PDF全13頁の目視検版を完了。資料保存点 `5ef55fe` の全39ファイルをGitHubから独立取得し、原本・図版・PDFのバイト一致と全13頁の再描画を確認済み。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)。次は2・3頁の全身と4・5頁の輪郭をレビューする。
+v11は原本4点・図版11枚・PDF14頁。独立数値確認468項目・失敗0、図版11枚とPDF全14頁の目視検版を完了。GitHub固定コミットの再取得は資料保存後に確認する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md)。
 
-作業開始時のGitHub `main` は `02b3a24b02d5978a0372fe6106a66d7391708e2e`。直前のv09編集原本から差分を作り、v09以前の原本・図・PDFと[従来の成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。[修正元と照合記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/source-register.md)。
+作業開始時のGitHub `main` は `61f2b4157f65b115e97ca88641de1cfca6c350f1`。直接のv10原本は資料保存点 `5ef55fee2f1766735a35f7d668ff71ba01552270` と同一。v08 Bからの後続修正を引き継ぎ、二重に適用しない。[修正元と照合記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/source-register.md)。
+
+### v10と以前の比較履歴
+
+[v10](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/design.md)ではv09から腰・指・腕、女性胸と胴幅を調整した。原本4点の独立数値確認496項目・失敗0、図版10枚・PDF全13頁検版と、保存点 `5ef55fe` の39ファイル再取得を確認した履歴を保持する。[v10刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)。当時の太もも外面を腰に合わせる変更は、今回の腰だけを縮小する条件とは区別する。v10以前の原本・図・PDFと[従来の成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)は比較履歴として保持する。
 
 ## 資料
 

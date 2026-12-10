@@ -1,0 +1,165 @@
+{
+  "edition": "v11",
+  "audit": "preservation and local relative-link existence before publication",
+  "observed_at_utc": "2026-12-10T19:48:32.770250+00:00",
+  "baseline_commit": "61f2b4157f65b115e97ca88641de1cfca6c350f1",
+  "method": {
+    "baseline_inventory": "git ls-tree -r -z --full-tree 61f2b4157f65b115e97ca88641de1cfca6c350f1",
+    "comparison": "Read each baseline file as bytes, compute SHA-1 of b\"blob \"+decimal byte length+b\"\\0\"+bytes, and compare with baseline Git blob SHA. No content regeneration or previous audit result is used.",
+    "allowed_mutations": "Only the five listed entry documents may differ among baseline tracked files. New publication material is limited to v11/.",
+    "link_check": "Parse inline Markdown links, including images, in five entry documents and all v11 Markdown files; skip external schemes and fragment-only links; strip query/fragment, URL-decode and check local file/directory existence. The self-link resolves when this JSON is written. Anchors and external URL availability are not checked."
+  },
+  "preservation_result": "pass",
+  "tracked_baseline_files": 617,
+  "unchanged_baseline_files": 612,
+  "allowed_changed_entry_documents": 5,
+  "unexpected_changed_or_missing_baseline_files": 0,
+  "allowed_entry_documents": [
+    "README.md",
+    "docs/experience-design/design-person/01-01/README.md",
+    "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md",
+    "docs/experience-design/phase-01-person.md",
+    "docs/experience-design/progress.md"
+  ],
+  "observed_changed_entry_documents": [
+    {
+      "path": "README.md",
+      "baseline_git_blob_sha": "1130b8f3a1c5ffb4c983d0e96f723e71fc4f9cd4",
+      "observed_git_blob_sha": "b2bb4eaca3d0ccedb4c6eff8d0d1695308a0b3d2"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/README.md",
+      "baseline_git_blob_sha": "2d72eaf028e78f8f2b007e37c9bd73354ae0e025",
+      "observed_git_blob_sha": "156ff283564bafe8d9aa25118ba760bba796ab0a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md",
+      "baseline_git_blob_sha": "1beffb1ff2bcfaf9c7cbc961659e3bb898e13239",
+      "observed_git_blob_sha": "94c3f0b74e48a43b3097b23819d176315c55bbe8"
+    },
+    {
+      "path": "docs/experience-design/phase-01-person.md",
+      "baseline_git_blob_sha": "c352e22c7684436c09b4a82d5dbb3f64909f540b",
+      "observed_git_blob_sha": "5619d40907521ef9728c347cbf3ac00d270a6159"
+    },
+    {
+      "path": "docs/experience-design/progress.md",
+      "baseline_git_blob_sha": "559c6b13ae1c34d8590436bb37f4a2c539968148",
+      "observed_git_blob_sha": "fe4d308a7e1ea5df36e972be0b84556f5fd6cecb"
+    }
+  ],
+  "unchanged_inventory_sha256": "4ff1a922847e518355f5c171a7ddbff97873f99a4097c152dc2e62538bcadd22",
+  "unchanged_inventory_digest_definition": "SHA-256 of unchanged baseline entries in git ls-tree order: UTF-8(path + NUL + baseline Git blob SHA + LF).",
+  "historical_version_counts": {
+    "v01": {
+      "tracked_files": 5,
+      "unchanged_files": 5
+    },
+    "v02": {
+      "tracked_files": 18,
+      "unchanged_files": 18
+    },
+    "v03": {
+      "tracked_files": 25,
+      "unchanged_files": 25
+    },
+    "v04": {
+      "tracked_files": 30,
+      "unchanged_files": 30
+    },
+    "v05": {
+      "tracked_files": 27,
+      "unchanged_files": 27
+    },
+    "v06": {
+      "tracked_files": 26,
+      "unchanged_files": 26
+    },
+    "v07": {
+      "tracked_files": 38,
+      "unchanged_files": 38
+    },
+    "v08": {
+      "tracked_files": 37,
+      "unchanged_files": 37
+    },
+    "v09": {
+      "tracked_files": 35,
+      "unchanged_files": 35
+    },
+    "v10": {
+      "tracked_files": 35,
+      "unchanged_files": 35
+    }
+  },
+  "new_material_scan": {
+    "observed_v11_files_excluding_this_audit": 35,
+    "observed_files": [
+      "artifact-manifest.json",
+      "changed-boxes.csv",
+      "design.md",
+      "figures/B-F2-full-body-comparison.png",
+      "figures/B-F2-open-hands-comparison.png",
+      "figures/B-F2-pelvis-comparison.png",
+      "figures/B-F2-silhouette-comparison.png",
+      "figures/B-F2-torso-comparison.png",
+      "figures/B-M2-arms-comparison.png",
+      "figures/B-M2-full-body-comparison.png",
+      "figures/B-M2-open-hands-comparison.png",
+      "figures/B-M2-pelvis-comparison.png",
+      "figures/B-M2-silhouette-comparison.png",
+      "figures/v11-overview.png",
+      "metrics.json",
+      "models/LifeRP_B-F2_open_v11.bbmodel",
+      "models/LifeRP_B-F2_relaxed_down_v11.bbmodel",
+      "models/LifeRP_B-M2_open_v11.bbmodel",
+      "models/LifeRP_B-M2_relaxed_down_v11.bbmodel",
+      "numeric-audit.json",
+      "phase-impact.md",
+      "proof/figure-composition.json",
+      "proof/pdf-generation.json",
+      "proof/pdf-visual-review.json",
+      "publication-audit.md",
+      "render-manifest.json",
+      "request.md",
+      "review.pdf",
+      "source-register.md",
+      "tools/build_review.py",
+      "tools/compose_figures.py",
+      "tools/render_comparison.py",
+      "tools/requirements.txt",
+      "tools/revise_models.py",
+      "tools/verify_models.py"
+    ],
+    "unwanted_cache_or_temporary_files": [],
+    "untracked_paths_outside_v11": [],
+    "scope_note": "Final prepublication local inventory. Fixed-commit reopening is a separate subsequent audit."
+  },
+  "local_relative_links": {
+    "status": "pass",
+    "markdown_documents_checked": 10,
+    "inline_relative_links_checked": 505,
+    "unresolved_targets": [],
+    "unexpected_unresolved_targets": [],
+    "all_resolve": true,
+    "artifact_manifest_exists": true,
+    "documents": [
+      "README.md",
+      "docs/experience-design/design-person/01-01/README.md",
+      "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md",
+      "docs/experience-design/phase-01-person.md",
+      "docs/experience-design/progress.md",
+      "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/design.md",
+      "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/phase-impact.md",
+      "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md",
+      "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/request.md",
+      "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v11/source-register.md"
+    ],
+    "scope_note": "Local target existence only; external URLs and target fragments are not checked.",
+    "final_check_at_utc": "2026-12-10T19:48:36.998995+00:00",
+    "final_check_note": "Root repeated local link existence checks after artifact-manifest.json was generated; every relative target exists."
+  },
+  "github_fixed_commit_reopen": "not performed by this audit",
+  "adoption": "pending",
+  "result": "pass"
+}
