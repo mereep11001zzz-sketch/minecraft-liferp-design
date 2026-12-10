@@ -24,10 +24,14 @@
 
 ## 01-01の入口
 
-[01-01の索引](design-person/01-01/README.md)。現在の比較は[B-M2・B-F2の無地素体v03](design-person/01-01/roughs/b-m2-b-f2/README.md)。胸・上腕・太ももの量感を保ち、胴と腰の幅・高さ・奥行き、前腕とすね・足の太さ、親指の掌に対する位置を見直した採用前ラフ。[別冊8頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v03/review.pdf)の2頁（男性）→3頁（女性）が入口、4頁は胸・胴・腰、5頁は腕・脚、6頁は親指。修正方針とレビュー待ちの寸法は[v03設計書](design-person/01-01/roughs/b-m2-b-f2/v03/design.md)で区別する。
+> **v04の手は不合格（HAND FAIL）。** 男女の左右4手とも、上から親指→小指→薬指→中指→人差し指。要求する「親指の隣が人差し指」を満たしていない。回収原本・画像・PDFはそのまま保存し、合格扱いにしない。[回収と訂正](design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)。
 
-v02とv03の正面・真横・斜め前を共通のTポーズ、縮尺、床線、カメラで比較する。v02原本は変更せず、腕手の比較姿勢だけを剛体配置する。v03モデルは静止Tポーズで保存。独立数値検査197項目合格。6図版・PDF全8頁を検版し、固定版33ファイルを再取得してSHA一致を確認済み。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)。結果は[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)で管理する。
+[01-01の索引](design-person/01-01/README.md)。現在の比較は[B-M2・B-F2の無地素体v04](design-person/01-01/roughs/b-m2-b-f2/README.md)。v03の全身シルエットを土台に、腰を0.8u上げ、胴を下側から0.8u短くし、左右の親指を掌の上側面に接続した採用前ラフ。[別冊8頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v04/review.pdf)の **2頁（男性）→3頁（女性）** が入口。4→5頁は男女の両手、6頁は腰・胴・脚の接合、7頁は修正方針とレビュー待ちの寸法、8頁は出典と確認範囲。詳細は[v04設計書](design-person/01-01/roughs/b-m2-b-f2/v04/design.md)で区別する。
 
-直前の[v02別冊・原本](design-person/01-01/roughs/b-m2-b-f2/v02/design.md)、v01、既存の[成人15案・30頁版](design-person/01-01/review.pdf)と旧原本は保持。今回のv03は新01全体の完了や標準素体の採用を示さない。Blockbenchアプリ実開きは未確認で、JSON・画像・PDFの確認やGitHubからの取得と区別する。
+v03とv04の正面・真横を共通のTポーズ、縮尺、床線、カメラで比較する。胴の高さは男性5.4→4.6u、女性5.2→4.4u。腰の幅・高さ・奥行きは維持し、箱全体を上へ移す。胸と肩、頭、腕と掌・他4指、すねと足、女性胸下の回転2立方体はv03と同じ。太ももの上端と付け根支点だけを腰に合わせ、膝と足裏の高さを保つ。親指は箱本体と支点を動かし、正面で左右とも4指より上に置いた。5指の等長・平行、左右鏡像、腕の55:45を維持する。
 
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv03は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。
+従来の数値検査390項目には指の隣接順序が含まれていない。[今回の要求監査](design-person/01-01/roughs/b-m2-b-f2/v04/requirements-audit.json)では腰・胴と固定部位は一致、親指の隣が小指のため**要求全体は不合格**。6図版とPDF全8頁のレイアウト目視検版は合格。保存後のGitHub固定コミット開き直しは **未実施**。[v04刊行監査](design-person/01-01/roughs/b-m2-b-f2/v04/publication-audit.md)で、形状の要求・レイアウト検版・固定版取得・Blockbenchアプリ実開きを別々に管理する。[全26設計＋5実装の扱い](design-person/01-01/roughs/b-m2-b-f2/v04/phase-impact.md)は他冊の未照合を維持し、全体の照合完了を示さない。
+
+直前の[v03別冊・原本](design-person/01-01/roughs/b-m2-b-f2/v03/design.md)、v02、v01、既存の[成人15案・30頁版](design-person/01-01/review.pdf)と旧原本は保持する。v03の[固定版再取得記録](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)はv03の確認結果であり、v04へ流用しない。今回のv04は新01全体の完了や標準素体の採用を示さない。**Blockbenchアプリ実開きは未確認。**
+
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv04は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。

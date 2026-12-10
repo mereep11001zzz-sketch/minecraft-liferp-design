@@ -1,0 +1,141 @@
+{
+  "edition": "B-base v04",
+  "status": "pre-adoption rough; review pending",
+  "paths_relative_to": "roughs/b-m2-b-f2",
+  "scope": "2 models, 6 figures, 1 PDF, reproduction scripts and measurement/render audit JSONs",
+  "excludes": "Mutable documentation, this manifest, preservation/publication audit, and subsequent retrieval records",
+  "files": [
+    {
+      "path": "v04/figures/B-F2-before-after.png",
+      "bytes": 607085,
+      "sha256": "f3b3f990ff5e0fe21b9c74f6ca121ce25f19298e493514fdd61e1c0f5c23e515",
+      "kind": "png",
+      "width": 3200,
+      "height": 2800
+    },
+    {
+      "path": "v04/figures/B-F2-hands-before-after.png",
+      "bytes": 1657621,
+      "sha256": "58b531187241194c733c7f02fe7a22a4348ab99dda4b561c3e1ddb7b90f1d6f5",
+      "kind": "png",
+      "width": 3200,
+      "height": 3900
+    },
+    {
+      "path": "v04/figures/B-M2-before-after.png",
+      "bytes": 631672,
+      "sha256": "0c4d348cce5814bf613bffd2e9ea82ff58c3fc00d6c3ea20a1fa0b72da7b179a",
+      "kind": "png",
+      "width": 3200,
+      "height": 2800
+    },
+    {
+      "path": "v04/figures/B-M2-hands-before-after.png",
+      "bytes": 1815394,
+      "sha256": "3195f4b68dc37941caf01b0a47561c7343d8020d1395b406ea52c3aa4147c206",
+      "kind": "png",
+      "width": 3200,
+      "height": 3900
+    },
+    {
+      "path": "v04/figures/torso-before-after.png",
+      "bytes": 634749,
+      "sha256": "e60631dee305377aaf00229f9c17a568c496696afb9ebfda5e1a1faadca27abe",
+      "kind": "png",
+      "width": 3200,
+      "height": 2000
+    },
+    {
+      "path": "v04/figures/v04-overview.png",
+      "bytes": 592227,
+      "sha256": "ac1036a5695ae1a1a9466e1c7e3c2a37d132fec63002445e28b199bb3019d7ba",
+      "kind": "png",
+      "width": 3200,
+      "height": 1600
+    },
+    {
+      "path": "v04/metrics.json",
+      "bytes": 111274,
+      "sha256": "cf570f7792bed5502950d501f016f5641f08b20efc02df4822116a6c8e488b65",
+      "kind": "model_or_render_audit"
+    },
+    {
+      "path": "v04/models/LifeRP_B-F2_plain_base_v04.bbmodel",
+      "bytes": 45956,
+      "sha256": "e4e9f9f9cf3847d53515f2a689ec531b96b36c38e311143d127e0864b31e0283",
+      "kind": "editable_blockbench_json",
+      "elements": 29,
+      "pose": "static T",
+      "format": "free"
+    },
+    {
+      "path": "v04/models/LifeRP_B-M2_plain_base_v04.bbmodel",
+      "bytes": 42801,
+      "sha256": "15e76fe34f7af28545a06631c8760b94aa814192eb76338af00e6f86387ef77e",
+      "kind": "editable_blockbench_json",
+      "elements": 27,
+      "pose": "static T",
+      "format": "free"
+    },
+    {
+      "path": "v04/numeric-audit.json",
+      "bytes": 61680,
+      "sha256": "acd98a5014270115704d015fc9363225bd0fed329b6a4616c61703cd1af4dd84",
+      "kind": "model_or_render_audit"
+    },
+    {
+      "path": "v04/render-manifest.json",
+      "bytes": 37004,
+      "sha256": "c49a1a6024c830f942a7d02a1bddfe828ef6a9f2800694c2b578a5e574ab635e",
+      "kind": "model_or_render_audit"
+    },
+    {
+      "path": "v04/review.pdf",
+      "bytes": 5886459,
+      "sha256": "96e8c42fa23b47e10b88e656409e7aee91518d27638ec351c7b50c24c46fa49e",
+      "kind": "pdf",
+      "pages": 8,
+      "page": "A3 portrait",
+      "page_points": [
+        841.89,
+        1190.55
+      ]
+    },
+    {
+      "path": "v04/tools/build_review.py",
+      "bytes": 27860,
+      "sha256": "2eb183cd30a8040792e9131799899643254c7f3cb6fc06b2c8ed6d1252bbf1b2",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "v04/tools/compose_figures.py",
+      "bytes": 17208,
+      "sha256": "6ffa5f4cf86cb3c25458365bdc846f318a1ad856e889759cbac58066e85fe100",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "v04/tools/model_geometry.py",
+      "bytes": 4055,
+      "sha256": "9c3a7fd8824fcaf1bcec1b3039bfc61cdf2f68668f36a3885deb7c7cd38ec198",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "v04/tools/render_revision.py",
+      "bytes": 9349,
+      "sha256": "174720a227dd23bf12c752f80f2bb1ae8bca8387c66b365938785a5bdff4f8e7",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "v04/tools/revise_models.py",
+      "bytes": 6175,
+      "sha256": "c96931d41bd2f346e4bb59a11a8e224c8f4dce0a4be64e3924e3c49dc7c184ed",
+      "kind": "reproduction_source"
+    },
+    {
+      "path": "v04/tools/verify_models.py",
+      "bytes": 15024,
+      "sha256": "92479c1abda5cc4b973544b56ef92d82da3b5fe4af35914349ddfdfb877dd775",
+      "kind": "reproduction_source"
+    }
+  ]
+}

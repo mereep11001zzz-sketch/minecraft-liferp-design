@@ -1,6 +1,22 @@
 # 新01-01｜素体と体格差
 
-## 現在の比較｜B-M2・B-F2 無地素体 v03
+> **v04の手は不合格（HAND FAIL）。** 男女の左右4手とも、上から親指→小指→薬指→中指→人差し指。要求する「親指の隣が人差し指」を満たしていない。回収原本・画像・PDFはそのまま保存し、合格扱いにしない。[回収と訂正](roughs/b-m2-b-f2/v04/recovery-review.md)。
+
+## 現在の比較｜B-M2・B-F2 無地素体 v04
+
+**v03の全身シルエットを土台に、腰の高さ、胴の下側、開いた手の3点を修正した採用前ラフ。具体寸法と素体の採用はレビュー待ち。**
+
+- [v04別冊8頁PDF（A3縦）](roughs/b-m2-b-f2/v04/review.pdf)：**2頁（男性）→3頁（女性）**。両手は4頁（男性）→5頁（女性）、腰・胴・太ももの接合は6頁、修正方針とレビュー待ちは7頁、出典と確認範囲は8頁。
+- [版別索引](roughs/b-m2-b-f2/README.md) ／ [v04設計書](roughs/b-m2-b-f2/v04/design.md) ／ [男性編集モデル](roughs/b-m2-b-f2/v04/models/LifeRP_B-M2_plain_base_v04.bbmodel) ／ [女性編集モデル](roughs/b-m2-b-f2/v04/models/LifeRP_B-F2_plain_base_v04.bbmodel)。
+- [男性Tポーズ前後](roughs/b-m2-b-f2/v04/figures/B-M2-before-after.png) ／ [女性Tポーズ前後](roughs/b-m2-b-f2/v04/figures/B-F2-before-after.png) ／ [男性の両手](roughs/b-m2-b-f2/v04/figures/B-M2-hands-before-after.png) ／ [女性の両手](roughs/b-m2-b-f2/v04/figures/B-F2-hands-before-after.png) ／ [腰・胴の接合](roughs/b-m2-b-f2/v04/figures/torso-before-after.png)。
+
+胸と肩を固定して腰の箱全体を0.8u上へ移し、胴の下端を0.8u上げた。胴の高さは男性5.4→4.6u、女性5.2→4.4u。腰の横幅・高さ・奥行きは維持し、太ももの上端と付け根支点だけを腰に合わせて、膝と足裏の高さを保つ。胸の構造・腕の55:45・男女の体格はv03から変更しない。
+
+左右の親指の箱本体と支点を、掌の上側面の手首寄りへ移した。正面から左右とも4指より上にあり、掌へ直接接合する。前腕の回転、掌と他4指、5指の等長・平行、左右鏡像は維持。比較画像と拡大は保存した同じモデルから描画する。[修正元と参照の区別](roughs/b-m2-b-f2/v04/source-register.md)。
+
+[従来の数値検査390項目](roughs/b-m2-b-f2/v04/numeric-audit.json)は当時の検査範囲内で合格した記録で、指の隣接順序を含まない。[今回の要求監査](roughs/b-m2-b-f2/v04/requirements-audit.json)では腰・胴と固定部位は一致、親指の隣が小指のため**要求全体は不合格**。6図版とPDF全8頁のレイアウト目視検版は合格。保存後のGitHub固定コミット開き直しは **未実施** として[v04刊行監査](roughs/b-m2-b-f2/v04/publication-audit.md)で管理する。**Blockbenchアプリ実開きは未確認。** v03以前の原本・PDF・画像を維持し、採用確定・MOD実装・他フェーズ全体の影響照合を完了扱いにしない。
+
+## 直前の比較履歴｜B-M2・B-F2 無地素体 v03
 
 **v02の量感と厚みの差を見直した採用前ラフ。腰の立方体条件は取り消し、横長で低く薄い1箱へ変更。比率・寸法と素体の採用はレビュー待ち。**
 
@@ -12,7 +28,7 @@
 
 独立数値検査197項目合格。6図版・PDF全8頁を検版し、固定コミットの33ファイルを再取得してSHA一致と内容の読込を確認済み。[再取得記録](roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)。**Blockbenchアプリ実開きは未確認。** v02配下、v01、共有の旧生成ツール、既存30頁PDFと原本は上書きしない。
 
-## 直前の比較履歴｜B-M2・B-F2 無地素体 v02
+## 比較履歴｜B-M2・B-F2 無地素体 v02
 
 **胴延長・腰縮小・腕55:45の採用前ラフを追加。修正方針は反映、比率・寸法と素体の採用はレビュー待ち。**
 
@@ -81,6 +97,6 @@ Blockbenchでの実開き・編集・再保存、MOD実機、関節可動域、�
 ## 次のチャットで再開するとき
 
 1. 新リポジトリ `main` の先頭とこの索引を確認する。新側の後続成果を優先し、旧側へ書き込まない。
-2. 現在のB案ラフは[版別索引](roughs/b-m2-b-f2/README.md)から、[v03設計書](roughs/b-m2-b-f2/v03/design.md)、[v03刊行監査](roughs/b-m2-b-f2/v03/publication-audit.md)、[成果物SHA](roughs/b-m2-b-f2/v03/artifact-manifest.json)を照合する。v02や保存済みのv03モデル・画像・PDFを作り直さない。
+2. 現在のB案ラフは[版別索引](roughs/b-m2-b-f2/README.md)から、[回収と訂正](roughs/b-m2-b-f2/v04/recovery-review.md)、[要求監査](roughs/b-m2-b-f2/v04/requirements-audit.json)、[v04設計書](roughs/b-m2-b-f2/v04/design.md)、[v04刊行監査](roughs/b-m2-b-f2/v04/publication-audit.md)を照合する。指の隣接順序が不合格であることを引き継ぐ。v03以前や保存済みのv04モデル・画像・PDFは、追加指示がなければ作り直さない。
 3. 固定コミットの再取得記録があれば読み、完了済み工程を繰り返さず、けーくんの採否または不足する工程から続ける。GitHub取得とBlockbenchアプリ実開きは別の状態として引き継ぐ。
 4. 従来30頁版を扱う場合だけ、その版の[刊行監査](publication-audit.md)・[頁索引](page-map.json)・案IDを参照する。現在のB案ラフと旧成人15案を混同しない。

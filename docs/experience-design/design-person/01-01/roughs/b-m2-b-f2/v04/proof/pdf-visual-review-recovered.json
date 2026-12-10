@@ -1,0 +1,38 @@
+{
+  "pdf": "v04/review.pdf",
+  "pages": 8,
+  "size_bytes": 5886459,
+  "sha256": "96e8c42fa23b47e10b88e656409e7aee91518d27638ec351c7b50c24c46fa49e",
+  "page_format": "A3 portrait",
+  "fonts": "NotoSansCJKjp Regular/Bold with retained glyph IDs",
+  "rendered_pages": 8,
+  "model_sha256": {
+    "B-M2": {
+      "v03": "1915778e78f485a9e705227098c18914ef6a9096dbc62ff57ea8de893c355089",
+      "v04": "15e76fe34f7af28545a06631c8760b94aa814192eb76338af00e6f86387ef77e"
+    },
+    "B-F2": {
+      "v03": "7d79b0ae6f3636cdfd8cdf19124fca3158bdf94504de276b29cd1d657b662887",
+      "v04": "e4e9f9f9cf3847d53515f2a689ec531b96b36c38e311143d127e0864b31e0283"
+    }
+  },
+  "figure_sha256": {
+    "B-M2-before-after.png": "0c4d348cce5814bf613bffd2e9ea82ff58c3fc00d6c3ea20a1fa0b72da7b179a",
+    "B-F2-before-after.png": "f3b3f990ff5e0fe21b9c74f6ca121ce25f19298e493514fdd61e1c0f5c23e515",
+    "B-M2-hands-before-after.png": "3195f4b68dc37941caf01b0a47561c7343d8020d1395b406ea52c3aa4147c206",
+    "B-F2-hands-before-after.png": "58b531187241194c733c7f02fe7a22a4348ab99dda4b561c3e1ddb7b90f1d6f5",
+    "torso-before-after.png": "e60631dee305377aaf00229f9c17a568c496696afb9ebfda5e1a1faadca27abe",
+    "v04-overview.png": "ac1036a5695ae1a1a9466e1c7e3c2a37d132fec63002445e28b199bb3019d7ba"
+  },
+  "visual_review": "passed: final pages 1-8 individually inspected after final generation; no clipped text, missing glyphs, table overflow or image overlap observed",
+  "poppler_review": "all 8 pages rendered at 90 dpi; all-page sheet and Japanese text page 8 visually checked, consistent with PyMuPDF",
+  "source_consistency": "4 model SHA-256 values match metrics and render-manifest; all 6 figure SHA-256 values match render-manifest and the PDF generation inputs",
+  "blockbench_application": "実開き未確認",
+  "github_fixed_commit_retrieval": "parent task; not represented as completed in this PDF",
+  "first_review_pages": [
+    2,
+    3,
+    4,
+    5
+  ]
+}

@@ -1,27 +1,59 @@
 # LifeRP 01-01｜B-M2・B-F2 無地素体ラフ
 
-**現在の比較：採用前ラフ v03。寸法・55:45・素体の採用はレビュー待ち。**
+> **v04の手は不合格（HAND FAIL）。** 男女の左右4手とも、上から親指→小指→薬指→中指→人差し指。要求する「親指の隣が人差し指」を満たしていない。回収原本・画像・PDFは変更せず、採用前ラフとして保存する。[回収と訂正](v04/recovery-review.md)。
 
-最初は[v03別冊PDF（A3縦8頁）](v03/review.pdf)の **2頁（男性）→3頁（女性）**。4頁は胸・胴・腰、5頁は腕・脚、6頁は親指の掌基準移動、7頁はレビュー待ち、8頁は出典と確認範囲。
+**現在の比較：採用前ラフ v04。v03の全身シルエットの方向性を保ち、腰の高さ・胴の長さ・開いた手を修正。具体寸法・55:45・素体の採用はレビュー待ち。**
+
+最初は[v04別冊PDF（A3縦8頁）](v04/review.pdf)の **2頁（男性）→3頁（女性）**。両手は **4頁（男性）→5頁（女性）**。6頁は腰・胴・太ももの接合、7頁は修正方針とレビュー待ち、8頁は出典と確認範囲。
 
 | 版／区分 | 内容 | 入口 |
 |---|---|---|
-| v03 採用前ラフ | 胸・上腕・太ももの量感を残し、胴腰と末端の厚み差、親指の近位移動を比較 | [設計書](v03/design.md)、[PDF](v03/review.pdf)、[男性モデル](v03/models/LifeRP_B-M2_plain_base_v03.bbmodel)、[女性モデル](v03/models/LifeRP_B-F2_plain_base_v03.bbmodel) |
-| v03 モデル由来画像 | 共通Tポーズの正面・真横・斜め前、胴体、腕脚、手首と親指 | [男性前後](v03/figures/B-M2-before-after.png)、[女性前後](v03/figures/B-F2-before-after.png)、[胸胴腰](v03/figures/torso-before-after.png)、[腕脚](v03/figures/limbs-before-after.png)、[親指](v03/figures/hand-before-after.png)、[全体](v03/figures/v03-overview.png) |
-| v02 直接の修正元・比較履歴 | 胴延長・立方体腰縮小・腕55:45の前回ラフ。配下のファイルは変更しない | [設計書](v02/design.md)、[PDF](v02/review.pdf)、[男性モデル](v02/models/LifeRP_B-M2_plain_base_v02.bbmodel)、[女性モデル](v02/models/LifeRP_B-F2_plain_base_v02.bbmodel)、[刊行・再取得記録](v02/publication-audit.md) |
+| v04 採用前ラフ・手は不合格 | 腰を0.8u上げ、胴を下から短縮。親指は上だが隣は小指で、指の並びが要求と不一致 | [回収と訂正](v04/recovery-review.md)、[設計書](v04/design.md)、[PDF](v04/review.pdf)、[男性モデル](v04/models/LifeRP_B-M2_plain_base_v04.bbmodel)、[女性モデル](v04/models/LifeRP_B-F2_plain_base_v04.bbmodel) |
+| v04 モデル由来画像 | 共通Tポーズの正面・真横、左右両手の正面・斜め、腰と胴・脚の接合 | [男性前後](v04/figures/B-M2-before-after.png)、[女性前後](v04/figures/B-F2-before-after.png)、[男性両手](v04/figures/B-M2-hands-before-after.png)、[女性両手](v04/figures/B-F2-hands-before-after.png)、[腰胴接合](v04/figures/torso-before-after.png)、[全体](v04/figures/v04-overview.png) |
+| v03 直接の修正元・比較履歴 | 胴腰と末端の厚み差、親指の近位移動を比較した前回ラフ。配下のファイルは変更しない | [設計書](v03/design.md)、[PDF](v03/review.pdf)、[男性モデル](v03/models/LifeRP_B-M2_plain_base_v03.bbmodel)、[女性モデル](v03/models/LifeRP_B-F2_plain_base_v03.bbmodel)、[刊行・再取得記録](v03/publication-audit.md) |
+| v03 モデル由来画像（履歴） | 共通Tポーズの正面・真横・斜め前、胴体、腕脚、手首と親指 | [男性前後](v03/figures/B-M2-before-after.png)、[女性前後](v03/figures/B-F2-before-after.png)、[胸胴腰](v03/figures/torso-before-after.png)、[腕脚](v03/figures/limbs-before-after.png)、[親指](v03/figures/hand-before-after.png)、[全体](v03/figures/v03-overview.png) |
+| v02 比較履歴 | 胴延長・立方体腰縮小・腕55:45のラフ。配下のファイルは変更しない | [設計書](v02/design.md)、[PDF](v02/review.pdf)、[男性モデル](v02/models/LifeRP_B-M2_plain_base_v02.bbmodel)、[女性モデル](v02/models/LifeRP_B-F2_plain_base_v02.bbmodel)、[刊行・再取得記録](v02/publication-audit.md) |
 | v01 初期履歴 | 前回提出の原本と確認画像を変更せず保持 | [v01記録](v01/README.md)、[男性モデル](v01/models/LifeRP_B-M2_plain_base.bbmodel)、[女性モデル](v01/models/LifeRP_B-F2_plain_base.bbmodel) |
-| 元B案／参照資料 | 輪郭参考で、今回の編集原本や採用図ではない | [元B案台帳](references/source-register.md)、[男性](references/B-M2-original.png)、[女性](references/B-F2-original.png)、[v03修正元の区別](v03/source-register.md) |
+| 元B案／参照資料 | 輪郭参考で、今回の編集原本や採用図ではない | [元B案台帳](references/source-register.md)、[男性](references/B-M2-original.png)、[女性](references/B-F2-original.png)、[v04修正元の区別](v04/source-register.md) |
 | 従来の成人15案 | 既存30頁版と旧編集原本を維持した比較履歴 | [01-01索引](../../README.md)、[既存30頁PDF](../../review.pdf) |
 
-公開した6図版・別冊全8頁を目視検版し、固定コミットから計33ファイルを再取得してSHA一致と内容の読込を確認した。[再取得記録](v03/proof/fixed-commit-reopen.json)。アプリ実開きとは区別する。
+## v04で変更すること
 
-## v03で変更すること
+胸と肩の位置を維持し、腰の箱全体を0.8u上へ移す。腰の横幅・高さ・奥行きは変えず、胸と腰の間の胴の下端だけを0.8u上げる。胴の高さは男性5.4→4.6u、女性5.2→4.4u。太ももの上端と付け根支点だけを腰に合わせ、膝・足裏の高さと脚3箱構成を保つ。
+
+両手の親指の箱本体と支点を、掌の上側面の手首寄りへ移す。掌の世界Y中心面を基準に接続側を反転し、正面から左右とも親指全体が4指より上になる。掌・他4指・前腕の回転を変えず、親指は前腕に接触させず掌へ直接つなぐ。5指は等長・平行、左右は鏡像のまま。[詳細寸法と移動量](v04/design.md)。
+
+v03とv04は保存済みの同じTポーズで比較する。胸・女性胸下の回転2立方体・腕の55:45・男女それぞれの体格を維持し、変更要素は各モデルの腰・胴・左右太もも・左右親指の6箱に限定した。0.8uや短縮後の寸法、親指の配置は採用前の試案。
+
+## v04の確認範囲
+
+従来の数値検査は **390項目が当時の検査範囲内で合格**（男性190・女性200）。腰の寸法維持と上方移動、胴の下側からの短縮、膝と足裏の固定、掌上側の親指支点と接合、5指等長・平行、左右鏡像、全回転の維持を確認したが、指の隣接順序は検査していなかった。今回の原本再確認では男女左右4手の親指の隣が小指で、**要求全体は不合格**。[要求監査](v04/requirements-audit.json)と[検査スクリプト](v04/tools/audit_user_requirements.py)、[回収と訂正](v04/recovery-review.md)を参照する。同じモデルの箱と回転から図版を描画し、左右の手の拡大にも全身と同じ手・前腕端を使う。[従来の数値検査](v04/numeric-audit.json)、[寸法・掌相対座標](v04/metrics.json)、[レンダー記録](v04/render-manifest.json)、[刊行監査](v04/publication-audit.md)、[全26設計＋5実装の扱い](v04/phase-impact.md)。
+
+6図版とPDF全8頁のレイアウト目視検版は合格。手の仕様の不合格とは別判定とする。PDF4→5頁は不一致の手の確認用として扱う。保存後のGitHub固定コミットからの開き直しは **未実施**。v03の[固定版再取得記録](v03/proof/fixed-commit-reopen.json)は過去の比較履歴として保持し、v04の確認結果に流用しない。v03以前の原本・画像・PDF・共有の旧生成ツールは上書きしない。
+
+**Blockbenchアプリ実開きは未確認。** JSON解析・数値検査・画像描画・GitHub取得とは別の確認項目。リグ、アニメーション、MOD実装、実機、採用判断は今回の対象外。他フェーズの未照合を残し、全体の影響照合を完了とは扱わない。
+
+## v04の再現
+
+このディレクトリで次の順に実行する。v04の生成ファイルを更新するため、寸法を試す場合は別の作業コピーを使う。v03以前と元B案を上書きしない。
+
+```sh
+python v04/tools/revise_models.py
+python v04/tools/verify_models.py
+blender -b --python v04/tools/render_revision.py -- --output /tmp/liferp-b-base-render-v04
+python v04/tools/compose_figures.py --input /tmp/liferp-b-base-render-v04
+python v04/tools/build_review.py --proof-dir /tmp/liferp-b-base-v04-pdf-proof
+```
+
+使用環境と描画条件、入力原本SHAは[レンダー記録](v04/render-manifest.json)を参照する。数値の確認とアプリ実開きは独立して記録する。
+
+## v03の比較履歴
 
 腰の「3辺が等しい立方体」は取り消し、独立した横長・低い・薄い1箱にする。胸と胴の分離、女性胸下の回転2立方体、脚の3箱と各長さ、男女の体格差を維持。親指は箱本体と支点を掌基準で0.25u手首側へ移し、手首面からの根元距離を0.35u→0.10uにした。掌や他4指の相対形状は維持する。
 
 v03の保存モデルは静止Tポーズ。v02原本はAポーズのまま保持し、比較時だけ腕と手の一式を剛体配置する。両版共通で肩を胸側面へ寄せ、上腕上辺と胸上辺を揃えるため、T姿勢で肩と胸に隙間を作らない。これは箱の寸法差とは別の比較姿勢の規則。[寸法と配置の定義](v03/design.md)。
 
-## 確認範囲
+### v03の確認範囲（履歴）
 
 保存JSONの再読込による独立数値検査は**197項目合格**。同じモデルの箱と回転から図版を描画し、手の拡大は全身と同じ右手と前腕端を表示する。[数値検査](v03/numeric-audit.json)、[寸法・掌相対座標](v03/metrics.json)、[レンダー記録](v03/render-manifest.json)、[刊行監査](v03/publication-audit.md)、[全26設計＋5実装の扱い](v03/phase-impact.md)。
 
@@ -29,7 +61,7 @@ v03の保存モデルは静止Tポーズ。v02原本はAポーズのまま保持
 
 **Blockbenchアプリ実開きは未確認。** 既存確認環境のWeb版でWebGL初期化エラーがあり、JSON解析・数値確認・画像描画・GitHub取得と区別する。可動リグ、アニメーション、MOD、実機、採用判断は今回の検証範囲に含めない。
 
-## v03の再現
+### v03の再現（履歴）
 
 このディレクトリで次の順に実行する。v03の生成ファイルを更新するため、寸法を試す場合は別の作業コピーを使う。v02、v01、元B案を上書きしない。
 
@@ -45,7 +77,7 @@ python v03/tools/build_review.py --proof-dir /tmp/liferp-b-base-v03-pdf-proof
 
 ## v02の再現（履歴）
 
-以下はv02を再現する旧手順。共有の`tools/`は今回変更していない。現在のv03作成には上の専用手順を使う。
+以下はv02を再現する旧手順。共有の`tools/`は今回変更していない。v03の再現には上の専用手順を使う。
 
 
 `tools/revise_models.py` は保存したv01を読み、v02の必要な差分だけを適用する。v01と元B案の画像は生成し直さない。再生成はこのディレクトリで、次の順に行う。v02のファイルを更新するため、寸法を試す場合は別の作業コピーを使う。

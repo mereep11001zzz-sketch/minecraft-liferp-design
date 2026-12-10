@@ -2,9 +2,11 @@
 
 設計の採否、PDFの刊行、実機検証は別管理。2026-12-10 JST更新。01-01は今回の刊行状態、その他の行は移行時点の状態を保持し、旧資料の完成率を流用しない。[フェーズ順と範囲](phase-sequence.md) ／ [更新ルール](phase-publication.md)
 
+> **01-01 v04の手は不合格（HAND FAIL）。** 男女の左右4手とも、上から親指→小指→薬指→中指→人差し指。要求する「親指の隣が人差し指」を満たしていない。原本・画像・PDFは回収版を保持し、合格扱いにしない。[回収と訂正](design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)。
+
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v03採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。胸・上腕・太ももの量感を保持し、胴腰・末端の厚み差と親指近位0.25u移動をTポーズで比較。数値197項目合格。寸法・55:45・採用はレビュー待ち。全8頁検版・固定版再取得一致済み。アプリ実開きは未確認。v02と旧資料は履歴保持、01-02以降は未変更 | [新別冊8頁 v03](design-person/01-01/roughs/b-m2-b-f2/v03/review.pdf) ／ [v02別冊](design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v04採用前ラフ・手は不合格](design-person/01-01/roughs/b-m2-b-f2/README.md)。腰+0.8u、胴は男性5.4→4.6u・女性5.2→4.4u、胸肩・膝・足裏の固定と腰の接合は一致。4手とも親指の隣が小指で要求全体は不合格。従来390項目は指の隣接順序を未検査。6図版・PDF全8頁のレイアウト検版は合格。固定版開き直しは未実施。Blockbench実開きは未確認。採用未確定、v03以前は履歴保持、01-02以降は未変更 | [回収版8頁 v04](design-person/01-01/roughs/b-m2-b-f2/v04/review.pdf) ／ [v03別冊](design-person/01-01/roughs/b-m2-b-f2/v03/review.pdf) ／ [v02別冊](design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -31,4 +33,4 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** けーくんがv03別冊の2→3頁で男女のTポーズ前後、4頁で胸・胴・腰、5頁で腕・脚、6頁で親指の掌基準の移動をレビューする。55:45と新寸法は未採用。[v03刊行監査](design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)。[固定版33ファイルの再取得・SHA一致を確認済み](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)。[v02の再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)と[従来30頁版の記録](design-person/01-01/proof/publication-verification.json)は各版の履歴として保持。Blockbenchアプリ実開き・MOD実装・実機は未確認。今回別冊の刊行と新01全体の完了は別。
+**次：** v04別冊の2→3頁で腰と胴、4→5頁で手の不合格箇所、6頁で腰・胴・太ももの接合を確認する。[今回の要求監査](design-person/01-01/roughs/b-m2-b-f2/v04/requirements-audit.json)で不一致を引き継ぎ、回収版を合格版として使わない。腰上げ0.8u、胴の短縮後寸法、親指の配置と55:45は未採用。[v04刊行監査](design-person/01-01/roughs/b-m2-b-f2/v04/publication-audit.md)。6図版とPDF全8頁のレイアウト目視検版は合格。保存後のGitHub固定コミットからの開き直しは **未実施**。直前の[v03再取得記録](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)、[v02の再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)、[従来30頁版の記録](design-person/01-01/proof/publication-verification.json)は各版の履歴として保持し、v04の確認結果には流用しない。Blockbenchアプリ実開き・MOD実装・実機は未確認。今回別冊の刊行、新01全体の完了、他フェーズ全体の影響照合を別に扱う。
