@@ -24,14 +24,12 @@
 
 ## 01-01の入口
 
-[01-01索引](design-person/01-01/README.md)。現在は[B-M2・B-F2 無地素体v06](design-person/01-01/roughs/b-m2-b-f2/README.md)の採用前比較。[比較PDF10頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v06/review.pdf)は **2頁（男性）→3頁（女性）**から。4頁は腰の高さと脚、5頁は腰・太ももの前後面、6頁は女性の胸、7頁は男女4手の指順維持、8頁は寸法、9頁は確認範囲、10頁は出典。
+[01-01索引](design-person/01-01/README.md)。現在は[B-M2・B-F2 開き手と自然な手v07](design-person/01-01/roughs/b-m2-b-f2/README.md)の採用前比較。[比較PDF12頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf)は **2頁（男性右手）→4頁（女性右手）**から。3・5頁は左手、6・7頁は腕を下ろした左右の自然手、8頁は全身、9頁は寸法、10頁は確認範囲と出典、11・12頁は等長案と長さ差案の追加比較。
 
-腰の幅・奥行きは保持し、高さ1.5u、上端+0.4u。上端／下端は男性14.8／13.3u、女性14.2／12.7u。胸郭を動かさず胴を下から詰め、太もも上端を新しい腰下端まで伸ばす。太ももの奥行き・前後面を腰と同寸同位置へ。横幅、膝、足裏、全高、片脚3箱は維持する。
+v06の前腕・全身の比率を保持し、掌と5指だけを見直す。等長の4指を扇状に開き、親指は手首寄りから上へ開く。男女左右とも親指→人差し指→中指→薬指→小指の順。自然な手は同じ箱構成で指を掌側へ軽く向け、腕を下ろした静止姿勢でも確認する。箱の追加分割、リグ、アニメーションを作成しない。
 
-女性胸はv05の付け根とローカル立方体を固定し、X回転だけ-10°→-20°の試案。男女の腕・掌・指はv05と完全一致し、4手の親指→人差し指→中指→薬指→小指を維持する。
+[v07設計書・8編集原本](design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v07/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。[他設計の扱い](design-person/01-01/roughs/b-m2-b-f2/v07/phase-impact.md)は他冊の未照合を残す。
 
-[v06設計書](design-person/01-01/roughs/b-m2-b-f2/v06/design.md) ／ [男性編集原本](design-person/01-01/roughs/b-m2-b-f2/v06/models/LifeRP_B-M2_plain_base_v06.bbmodel) ／ [女性編集原本](design-person/01-01/roughs/b-m2-b-f2/v06/models/LifeRP_B-F2_plain_base_v06.bbmodel) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v06/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v06/publication-audit.md)。原本の独立検査364項目合格。図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。[他設計の扱い](design-person/01-01/roughs/b-m2-b-f2/v06/phase-impact.md)は他冊の未照合を残す。
+[v06の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v06/publication-audit.md)、[v05の確認記録](design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)、[v04の指順不一致履歴](design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、v03以前と既存の[成人15案・30頁PDF](design-person/01-01/review.pdf)は保持する。v04の指順不一致は当時の不合格として継承する。
 
-[v05の確認済み原本・PDF](design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)、[v04の指順不一致履歴](design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、v03以前と既存の[成人15案・30頁PDF](design-person/01-01/review.pdf)は保持する。v04のレイアウト検版と取得が済んでいても、指順不一致を合格扱いへ変更しない。
-
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv06は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv07は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。

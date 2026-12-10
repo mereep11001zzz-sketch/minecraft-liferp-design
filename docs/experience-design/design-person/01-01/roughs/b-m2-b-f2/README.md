@@ -1,12 +1,14 @@
 # LifeRP 01-01｜B-M2・B-F2 無地素体ラフ
 
-**現在の比較：採用前ラフ v06。** 腰を男女とも縦1.5u、上端+0.4uへ。太ももの上端と前後面を腰へ合わせ、女性胸は付け根固定でさらに10°下へ回す。v05の全体像と指順を維持する。
+**現在の比較：採用前ラフ v07。** v06から掌と5指だけを見直す。等長の開き手を基準に、同じ箱の自然な手を並べる。前腕・全身の寸法はv06を保持する。
 
-最初は[v06比較PDF（A3縦10頁）](v06/review.pdf)の **2頁（男性）→3頁（女性）**から。4頁は腰の高さと脚、5頁は腰・太ももの前後面、6頁は女性の胸、7頁は男女4手の指順維持、8頁は寸法、9頁は確認範囲、10頁は出典。
+[v07比較PDF（A3縦12頁）](v07/review.pdf)は **2頁（男性右手）→4頁（女性右手）**から。3・5頁は左手、6・7頁は腕を下ろした左右の自然手、8頁は全身、9頁は寸法、10頁は確認範囲と出典、11・12頁は等長案と長さ差案の追加比較。
 
 | 版／区分 | 内容 | 入口 |
 |---|---|---|
-| v06 現在の採用前ラフ | 腰1.5u、上端+0.4u、太ももの接合と前後面一致、女性胸の付け根固定回転 | [設計書](v06/design.md)、[PDF](v06/review.pdf)、[男性モデル](v06/models/LifeRP_B-M2_plain_base_v06.bbmodel)、[女性モデル](v06/models/LifeRP_B-F2_plain_base_v06.bbmodel) |
+| v07 現在の採用前ラフ | 等長の扇状開き手、掌幅、親指の開き、同じ箱構成の自然な静止手 | [設計書](v07/design.md)、[PDF](v07/review.pdf)、[8編集原本](v07/models/)、[刊行監査](v07/publication-audit.md) |
+| v07 原本由来画像10枚 | 男女左右4手のv06／開き手／自然手、下ろした手、全身、等長／長さ差 | [男性右](v07/figures/B-M2-hand-R-comparison.png)、[男性左](v07/figures/B-M2-hand-L-comparison.png)、[女性右](v07/figures/B-F2-hand-R-comparison.png)、[女性左](v07/figures/B-F2-hand-L-comparison.png)、[男性下ろし](v07/figures/B-M2-relaxed-down.png)、[女性下ろし](v07/figures/B-F2-relaxed-down.png)、[全身](v07/figures/full-body-comparison.png)、[概要](v07/figures/v07-overview.png)、[男性長さ差](v07/figures/B-M2-length-trial.png)、[女性長さ差](v07/figures/B-F2-length-trial.png) |
+| v06 比較履歴・採用前ラフ | 腰1.5u、上端+0.4u、太ももの接合と前後面一致、女性胸の付け根固定回転 | [設計書](v06/design.md)、[PDF](v06/review.pdf)、[男性モデル](v06/models/LifeRP_B-M2_plain_base_v06.bbmodel)、[女性モデル](v06/models/LifeRP_B-F2_plain_base_v06.bbmodel) |
 | v06 原本由来画像7枚 | 同縮尺の全身前後、腰と脚、腰腿の前後面、女性胸、指順維持 | [男性](v06/figures/B-M2-before-after.png)、[女性](v06/figures/B-F2-before-after.png)、[腰脚](v06/figures/pelvis-legs-before-after.png)、[奥行き](v06/figures/pelvis-thigh-depth-before-after.png)、[女性胸](v06/figures/B-F2-chest-before-after.png)、[4手](v06/figures/hands-preserved.png)、[全体](v06/figures/v06-overview.png) |
 | v05 比較履歴 | 腰の上端を固定して高さ−0.8u。女性の胸の実中心+0.4u、正面法線を下向き10°。名前・UUIDを保つ指の実箱移動で指順を修正 | [設計書](v05/design.md)、[PDF](v05/review.pdf)、[男性モデル](v05/models/LifeRP_B-M2_plain_base_v05.bbmodel)、[女性モデル](v05/models/LifeRP_B-F2_plain_base_v05.bbmodel) |
 | v05 モデル由来画像7枚（履歴） | 全身前後、腰と脚、女性の胸、左右の指名と実配置 | [男性前後](v05/figures/B-M2-before-after.png)、[女性前後](v05/figures/B-F2-before-after.png)、[腰脚](v05/figures/pelvis-legs-before-after.png)、[女性胸](v05/figures/B-F2-chest-before-after.png)、[男性両手](v05/figures/B-M2-hands-before-after.png)、[女性両手](v05/figures/B-F2-hands-before-after.png)、[全体](v05/figures/v05-overview.png) |
@@ -19,7 +21,20 @@
 | 元B案／参照資料 | 輪郭参考で、今回の編集原本や採用図ではない | [元B案台帳](references/source-register.md)、[男性](references/B-M2-original.png)、[女性](references/B-F2-original.png)、[v05修正元の区別](v05/source-register.md)、[v04の出典履歴](v04/source-register.md) |
 | 従来の成人15案 | 既存30頁版と旧編集原本を維持した比較履歴 | [01-01索引](../../README.md)、[既存30頁PDF](../../review.pdf) |
 
-## v06で変更したこと
+## v07の編集原本と確認範囲
+
+| 役割 | 男性 B-M2 | 女性 B-F2 |
+|---|---|---|
+| 基準の開き手・Tポーズ | [open](v07/models/LifeRP_B-M2_open_v07.bbmodel) | [open](v07/models/LifeRP_B-F2_open_v07.bbmodel) |
+| 自然手の形を同じ向きで比較 | [relaxed_local](v07/models/LifeRP_B-M2_relaxed_local_v07.bbmodel) | [relaxed_local](v07/models/LifeRP_B-F2_relaxed_local_v07.bbmodel) |
+| 腕を下ろした静止姿勢 | [relaxed_down](v07/models/LifeRP_B-M2_relaxed_down_v07.bbmodel) | [relaxed_down](v07/models/LifeRP_B-F2_relaxed_down_v07.bbmodel) |
+| 長さ差の追加比較・開き手 | [open_length_trial](v07/models/LifeRP_B-M2_open_length_trial_v07.bbmodel) | [open_length_trial](v07/models/LifeRP_B-F2_open_length_trial_v07.bbmodel) |
+
+掌1箱＋5指各1箱のまま、根元を掌につなぎ、指名・UUID・左右の鏡像を保持する。基準は等長。等長案の先行目視で櫛状の印象が残ったため、中指をわずかに長く・小指を少し短くした比較専用案を追加した。長さ差は未採用。寸法と角度、補助姿勢の定義は[v07設計書](v07/design.md)を参照する。
+
+[数値監査](v07/numeric-audit.json) ／ [描画台帳](v07/render-manifest.json) ／ [刊行監査](v07/publication-audit.md) ／ [修正元](v07/source-register.md) ／ [保持照合](v07/preservation-audit.json) ／ [他設計の扱い](v07/phase-impact.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用はレビュー待ち。v06以前はそのまま保持する。
+
+## v06で変更したこと（比較履歴）
 
 腰は男性6.4×1.5×2.8u、女性6.2×1.5×2.6u。上端／下端は男性14.8／13.3u、女性14.2／12.7u。胴を下から0.4u短縮し、太もも上端を男性1.1u・女性0.9u延長。太ももの前後面は男性Z=-1.4／+1.4、女性Z=-1.3／+1.3で腰と同位置。太ももの横幅、胸郭、膝、足裏、全高、片脚3箱は維持する。
 

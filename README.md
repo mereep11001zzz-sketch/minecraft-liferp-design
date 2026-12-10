@@ -4,15 +4,15 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**01-01：B-M2・B-F2の無地素体 v06 を採用前ラフとして比較する。** v05の全体像と指順を維持し、腰を男女とも縦1.5u、上端は+0.4uの試案へ。胸郭を固定して胴を下から詰め、太ももの上端と前後面を新しい腰へそろえた。女性胸は付け根を保ち、下向き10°から20°へ回す。
+**01-01：B-M2・B-F2の手を、採用前ラフv07で比較する。** v06の前腕・全身の比率を保ち、掌と5指だけを見直す。基準は等長の扇状の開き手。親指を手首寄りから別方向へ開き、同じ箱構成の自然な手を静止姿勢で並べる。
 
-[v06比較PDF（A3縦10頁）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v06/review.pdf)は **2頁（男性）→3頁（女性）**から。4頁は腰の高さと脚、5頁は腰・太ももの前後面、6頁は女性の胸、7頁は男女4手の指順維持、8頁は寸法、9頁は確認範囲、10頁は出典。
+[v07比較PDF（A3縦12頁）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf)は **2頁（男性右手）→4頁（女性右手）**から。3・5頁は左手、6・7頁は腕を下ろした左右の自然手、8頁は全身、9頁は寸法、10頁は確認範囲と出典、11・12頁は等長案と長さ差案の追加比較。
 
-[版別索引・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [男性原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v06/models/LifeRP_B-M2_plain_base_v06.bbmodel) ／ [女性原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v06/models/LifeRP_B-F2_plain_base_v06.bbmodel) ／ [設計書](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v06/design.md)。
+[版別索引・8編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [v07設計書](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)。
 
-**寸法と素体の採用は未確定。** [数値監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v06/numeric-audit.json) ／ [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v06/publication-audit.md)。原本の独立検査364項目合格。図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。新01全体・他フェーズ・MOD実装は完了扱いにしない。
+**手の形・角度・寸法の採用は未確定。** 原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。リグ・アニメーション・MOD実装は今回の対象外。
 
-[v05](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)と[v04の指順不一致](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、v03以前、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)は比較履歴として保持する。
+[v06の原本・PDF・確認記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v06/publication-audit.md)、v05以前、[v04の指順不一致](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)を比較履歴として保持する。
 
 ## 資料
 

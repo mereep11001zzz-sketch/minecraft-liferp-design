@@ -1,0 +1,6070 @@
+{
+  "edition": "B-base v07 pre-adoption hands",
+  "baseline_commit": "234c8776ef31e0df3b2d117d066f7d119993c57f",
+  "method": "Saved JSON only; independent scipy extrinsic Euler transforms, world vertices, OBB separating axes, root-face clipping, convex intersection and proper rigid fitting. No generator or measurements are imported.",
+  "limitations": "Numerical static cuboid inspection. Visual preference, Blockbench application opening, animation and adoption are separate.",
+  "pass": true,
+  "total_checks": 644,
+  "total_failures": 0,
+  "sources": [
+    {
+      "path": "v06/models/LifeRP_B-M2_plain_base_v06.bbmodel",
+      "sha256": "39b864c8cba698ab54b942c1cab40356d2c9f7c85e9d85fe8877cf156fbb917a",
+      "bytes": 42802
+    },
+    {
+      "path": "v07/models/LifeRP_B-M2_open_v07.bbmodel",
+      "sha256": "9a6af1953c1dd2d90d9686ab4beffaeeeb5840655f2f8c45b69ad06be85f9dac",
+      "bytes": 42826
+    },
+    {
+      "path": "v07/models/LifeRP_B-M2_relaxed_local_v07.bbmodel",
+      "sha256": "818e43d9b1600c3c173f22dd17fe7764e4c1d65287e555bc0fded9a33d9e8f1a",
+      "bytes": 42855
+    },
+    {
+      "path": "v07/models/LifeRP_B-M2_relaxed_down_v07.bbmodel",
+      "sha256": "ffbacc26afd451a118a12cd4d247e09e34192d8a9b0d74487ee573520640494f",
+      "bytes": 43804
+    },
+    {
+      "path": "v07/models/LifeRP_B-M2_open_length_trial_v07.bbmodel",
+      "sha256": "f3fff97ff9e1bdf85df56e2d7082e676a4ee6804fca1a1d83b7a732b69f34e68",
+      "bytes": 42852
+    },
+    {
+      "path": "v06/models/LifeRP_B-F2_plain_base_v06.bbmodel",
+      "sha256": "450c444aaa35aa64e4cde3fc5da696afed02d3b15a8fca0a2cc65fd7a8c65935",
+      "bytes": 46007
+    },
+    {
+      "path": "v07/models/LifeRP_B-F2_open_v07.bbmodel",
+      "sha256": "b98ba7072355caab3a3266e9f103cd8c4f82f5eec81d40044ce708063125fdd9",
+      "bytes": 46053
+    },
+    {
+      "path": "v07/models/LifeRP_B-F2_relaxed_local_v07.bbmodel",
+      "sha256": "736320e2417272ba9a733278e411ab79175fa121d0f3ebbf7629237decac19da",
+      "bytes": 46082
+    },
+    {
+      "path": "v07/models/LifeRP_B-F2_relaxed_down_v07.bbmodel",
+      "sha256": "5293226d1e5c5da7aa1750690964d7cad312fbb0326c2c26695c645aea890241",
+      "bytes": 47025
+    },
+    {
+      "path": "v07/models/LifeRP_B-F2_open_length_trial_v07.bbmodel",
+      "sha256": "998195d7a81483628491aca48b853ae11119615ba1073154594f8cf7b8c24401",
+      "bytes": 46079
+    }
+  ],
+  "measurements": {
+    "B-M2/open": {
+      "R": {
+        "thumb": {
+          "root": [
+            12.25,
+            22.5,
+            0.0
+          ],
+          "tip": [
+            13.053007011,
+            23.646812862,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2403,
+          "palm_intersection_volume_u3": 0.04400282
+        },
+        "index": {
+          "root": [
+            13.86,
+            22.3875,
+            0.0
+          ],
+          "tip": [
+            15.238730854,
+            22.630607449,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.029171176
+        },
+        "middle": {
+          "root": [
+            13.86,
+            21.8625,
+            0.0
+          ],
+          "tip": [
+            15.258081349,
+            21.935770339,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.028767425
+        },
+        "ring": {
+          "root": [
+            13.86,
+            21.3375,
+            0.0
+          ],
+          "tip": [
+            15.258081349,
+            21.264229661,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.028767425
+        },
+        "little": {
+          "root": [
+            13.86,
+            20.8125,
+            0.0
+          ],
+          "tip": [
+            15.238730854,
+            20.569392551,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.029171176
+        }
+      },
+      "L": {
+        "thumb": {
+          "root": [
+            -12.25,
+            22.5,
+            0.0
+          ],
+          "tip": [
+            -13.053007011,
+            23.646812862,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2403,
+          "palm_intersection_volume_u3": 0.04400282
+        },
+        "index": {
+          "root": [
+            -13.86,
+            22.3875,
+            0.0
+          ],
+          "tip": [
+            -15.238730854,
+            22.630607449,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.029171176
+        },
+        "middle": {
+          "root": [
+            -13.86,
+            21.8625,
+            0.0
+          ],
+          "tip": [
+            -15.258081349,
+            21.935770339,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.028767425
+        },
+        "ring": {
+          "root": [
+            -13.86,
+            21.3375,
+            0.0
+          ],
+          "tip": [
+            -15.258081349,
+            21.264229661,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.028767425
+        },
+        "little": {
+          "root": [
+            -13.86,
+            20.8125,
+            0.0
+          ],
+          "tip": [
+            -15.238730854,
+            20.569392551,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.029171176
+        }
+      }
+    },
+    "B-M2/relaxed": {
+      "R": {
+        "thumb": {
+          "root": [
+            12.25,
+            22.5,
+            0.0
+          ],
+          "tip": [
+            13.501181106,
+            22.95539268,
+            -0.432623792
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2063484,
+          "palm_intersection_volume_u3": 0.113012315
+        },
+        "index": {
+          "root": [
+            13.86,
+            22.3875,
+            0.0
+          ],
+          "tip": [
+            15.210442882,
+            22.458273712,
+            -0.362346663
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.02978223
+        },
+        "middle": {
+          "root": [
+            13.86,
+            21.8625,
+            0.0
+          ],
+          "tip": [
+            15.175369301,
+            21.885459857,
+            -0.478828201
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.030576356
+        },
+        "ring": {
+          "root": [
+            13.86,
+            21.3375,
+            0.0
+          ],
+          "tip": [
+            15.148510519,
+            21.315008965,
+            -0.54702358
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.031213715
+        },
+        "little": {
+          "root": [
+            13.86,
+            20.8125,
+            0.0
+          ],
+          "tip": [
+            15.116587192,
+            20.746645056,
+            -0.613719606
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.032006693
+        }
+      },
+      "L": {
+        "thumb": {
+          "root": [
+            -12.25,
+            22.5,
+            0.0
+          ],
+          "tip": [
+            -13.501181106,
+            22.95539268,
+            -0.432623792
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2063484,
+          "palm_intersection_volume_u3": 0.113012315
+        },
+        "index": {
+          "root": [
+            -13.86,
+            22.3875,
+            0.0
+          ],
+          "tip": [
+            -15.210442882,
+            22.458273712,
+            -0.362346663
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.02978223
+        },
+        "middle": {
+          "root": [
+            -13.86,
+            21.8625,
+            0.0
+          ],
+          "tip": [
+            -15.175369301,
+            21.885459857,
+            -0.478828201
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.030576356
+        },
+        "ring": {
+          "root": [
+            -13.86,
+            21.3375,
+            0.0
+          ],
+          "tip": [
+            -15.148510519,
+            21.315008965,
+            -0.54702358
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.031213715
+        },
+        "little": {
+          "root": [
+            -13.86,
+            20.8125,
+            0.0
+          ],
+          "tip": [
+            -15.116587192,
+            20.746645056,
+            -0.613719606
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.032006693
+        }
+      }
+    },
+    "B-M2/lowered": {
+      "R": {
+        "thumb": {
+          "root": [
+            5.267327101,
+            13.278374487,
+            -0.9
+          ],
+          "tip": [
+            5.058541156,
+            11.9710773,
+            -1.35539268
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2063484,
+          "palm_intersection_volume_u3": 0.113012315
+        },
+        "index": {
+          "root": [
+            5.546900667,
+            11.692834005,
+            -0.7875
+          ],
+          "tip": [
+            5.42456081,
+            10.299986547,
+            -0.858273712
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.02978223
+        },
+        "middle": {
+          "root": [
+            5.546900667,
+            11.692834005,
+            -0.2625
+          ],
+          "tip": [
+            5.303758425,
+            10.314300474,
+            -0.285459857
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.030576356
+        },
+        "ring": {
+          "root": [
+            5.546900667,
+            11.692834005,
+            0.2625
+          ],
+          "tip": [
+            5.231935108,
+            10.328909208,
+            0.284991035
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.031213715
+        },
+        "little": {
+          "root": [
+            5.546900667,
+            11.692834005,
+            0.7875
+          ],
+          "tip": [
+            5.160708918,
+            10.348765904,
+            0.853354944
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.032006693
+        }
+      },
+      "L": {
+        "thumb": {
+          "root": [
+            -5.267327101,
+            13.278374487,
+            -0.9
+          ],
+          "tip": [
+            -5.058541156,
+            11.9710773,
+            -1.35539268
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2063484,
+          "palm_intersection_volume_u3": 0.113012315
+        },
+        "index": {
+          "root": [
+            -5.546900667,
+            11.692834005,
+            -0.7875
+          ],
+          "tip": [
+            -5.42456081,
+            10.299986547,
+            -0.858273712
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.02978223
+        },
+        "middle": {
+          "root": [
+            -5.546900667,
+            11.692834005,
+            -0.2625
+          ],
+          "tip": [
+            -5.303758425,
+            10.314300474,
+            -0.285459857
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.030576356
+        },
+        "ring": {
+          "root": [
+            -5.546900667,
+            11.692834005,
+            0.2625
+          ],
+          "tip": [
+            -5.231935108,
+            10.328909208,
+            0.284991035
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.031213715
+        },
+        "little": {
+          "root": [
+            -5.546900667,
+            11.692834005,
+            0.7875
+          ],
+          "tip": [
+            -5.160708918,
+            10.348765904,
+            0.853354944
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.032006693
+        }
+      }
+    },
+    "B-M2/length_trial": {
+      "R": {
+        "thumb": {
+          "root": [
+            12.25,
+            22.5,
+            0.0
+          ],
+          "tip": [
+            13.053007011,
+            23.646812862,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2403,
+          "palm_intersection_volume_u3": 0.04400282
+        },
+        "index": {
+          "root": [
+            13.86,
+            22.3875,
+            0.0
+          ],
+          "tip": [
+            15.238730854,
+            22.630607449,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.029171176
+        },
+        "middle": {
+          "root": [
+            13.86,
+            21.8625,
+            0.0
+          ],
+          "tip": [
+            15.357944302,
+            21.941003934,
+            0.0
+          ],
+          "length_u": 1.5,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.028767425
+        },
+        "ring": {
+          "root": [
+            13.86,
+            21.3375,
+            0.0
+          ],
+          "tip": [
+            15.258081349,
+            21.264229661,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.028767425
+        },
+        "little": {
+          "root": [
+            13.86,
+            20.8125,
+            0.0
+          ],
+          "tip": [
+            15.100857769,
+            20.593703296,
+            0.0
+          ],
+          "length_u": 1.26,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.029171176
+        }
+      },
+      "L": {
+        "thumb": {
+          "root": [
+            -12.25,
+            22.5,
+            0.0
+          ],
+          "tip": [
+            -13.053007011,
+            23.646812862,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2403,
+          "palm_intersection_volume_u3": 0.04400282
+        },
+        "index": {
+          "root": [
+            -13.86,
+            22.3875,
+            0.0
+          ],
+          "tip": [
+            -15.238730854,
+            22.630607449,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.029171176
+        },
+        "middle": {
+          "root": [
+            -13.86,
+            21.8625,
+            0.0
+          ],
+          "tip": [
+            -15.357944302,
+            21.941003934,
+            0.0
+          ],
+          "length_u": 1.5,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.028767425
+        },
+        "ring": {
+          "root": [
+            -13.86,
+            21.3375,
+            0.0
+          ],
+          "tip": [
+            -15.258081349,
+            21.264229661,
+            0.0
+          ],
+          "length_u": 1.4,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.028767425
+        },
+        "little": {
+          "root": [
+            -13.86,
+            20.8125,
+            0.0
+          ],
+          "tip": [
+            -15.100857769,
+            20.593703296,
+            0.0
+          ],
+          "length_u": 1.26,
+          "root_contact_area_u2": 0.2052,
+          "palm_intersection_volume_u3": 0.029171176
+        }
+      }
+    },
+    "B-F2/open": {
+      "R": {
+        "thumb": {
+          "root": [
+            11.33,
+            21.535,
+            0.0
+          ],
+          "tip": [
+            12.075649367,
+            22.599897658,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.2125,
+          "palm_intersection_volume_u3": 0.036318044
+        },
+        "index": {
+          "root": [
+            12.86,
+            21.43125,
+            0.0
+          ],
+          "tip": [
+            14.140250079,
+            21.656992631,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025588751
+        },
+        "middle": {
+          "root": [
+            12.86,
+            20.94375,
+            0.0
+          ],
+          "tip": [
+            14.158218395,
+            21.011786743,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025234583
+        },
+        "ring": {
+          "root": [
+            12.86,
+            20.45625,
+            0.0
+          ],
+          "tip": [
+            14.158218395,
+            20.388213257,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025234583
+        },
+        "little": {
+          "root": [
+            12.86,
+            19.96875,
+            0.0
+          ],
+          "tip": [
+            14.140250079,
+            19.743007369,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025588751
+        }
+      },
+      "L": {
+        "thumb": {
+          "root": [
+            -11.33,
+            21.535,
+            0.0
+          ],
+          "tip": [
+            -12.075649367,
+            22.599897658,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.2125,
+          "palm_intersection_volume_u3": 0.036318044
+        },
+        "index": {
+          "root": [
+            -12.86,
+            21.43125,
+            0.0
+          ],
+          "tip": [
+            -14.140250079,
+            21.656992631,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025588751
+        },
+        "middle": {
+          "root": [
+            -12.86,
+            20.94375,
+            0.0
+          ],
+          "tip": [
+            -14.158218395,
+            21.011786743,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025234583
+        },
+        "ring": {
+          "root": [
+            -12.86,
+            20.45625,
+            0.0
+          ],
+          "tip": [
+            -14.158218395,
+            20.388213257,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025234583
+        },
+        "little": {
+          "root": [
+            -12.86,
+            19.96875,
+            0.0
+          ],
+          "tip": [
+            -14.140250079,
+            19.743007369,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025588751
+        }
+      }
+    },
+    "B-F2/relaxed": {
+      "R": {
+        "thumb": {
+          "root": [
+            11.33,
+            21.535,
+            0.0
+          ],
+          "tip": [
+            12.491811027,
+            21.957864632,
+            -0.401722093
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.180742444,
+          "palm_intersection_volume_u3": 0.093131817
+        },
+        "index": {
+          "root": [
+            12.86,
+            21.43125,
+            0.0
+          ],
+          "tip": [
+            14.113982676,
+            21.496968447,
+            -0.336464759
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.026124763
+        },
+        "middle": {
+          "root": [
+            12.86,
+            20.94375,
+            0.0
+          ],
+          "tip": [
+            14.081414351,
+            20.965069867,
+            -0.444626186
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.026821365
+        },
+        "ring": {
+          "root": [
+            12.86,
+            20.45625,
+            0.0
+          ],
+          "tip": [
+            14.056474053,
+            20.435365468,
+            -0.507950467
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.027380452
+        },
+        "little": {
+          "root": [
+            12.86,
+            19.96875,
+            0.0
+          ],
+          "tip": [
+            14.026830964,
+            19.90759898,
+            -0.569882491
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.028076046
+        }
+      },
+      "L": {
+        "thumb": {
+          "root": [
+            -11.33,
+            21.535,
+            0.0
+          ],
+          "tip": [
+            -12.491811027,
+            21.957864632,
+            -0.401722093
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.180742444,
+          "palm_intersection_volume_u3": 0.093131817
+        },
+        "index": {
+          "root": [
+            -12.86,
+            21.43125,
+            0.0
+          ],
+          "tip": [
+            -14.113982676,
+            21.496968447,
+            -0.336464759
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.026124763
+        },
+        "middle": {
+          "root": [
+            -12.86,
+            20.94375,
+            0.0
+          ],
+          "tip": [
+            -14.081414351,
+            20.965069867,
+            -0.444626186
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.026821365
+        },
+        "ring": {
+          "root": [
+            -12.86,
+            20.45625,
+            0.0
+          ],
+          "tip": [
+            -14.056474053,
+            20.435365468,
+            -0.507950467
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.027380452
+        },
+        "little": {
+          "root": [
+            -12.86,
+            19.96875,
+            0.0
+          ],
+          "tip": [
+            -14.026830964,
+            19.90759898,
+            -0.569882491
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.028076046
+        }
+      }
+    },
+    "B-F2/lowered": {
+      "R": {
+        "thumb": {
+          "root": [
+            4.777030049,
+            12.890474519,
+            -0.835
+          ],
+          "tip": [
+            4.583157385,
+            11.676555702,
+            -1.257864632
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.180742444,
+          "palm_intersection_volume_u3": 0.093131817
+        },
+        "index": {
+          "root": [
+            5.042711761,
+            11.383718656,
+            -0.73125
+          ],
+          "tip": [
+            4.929110464,
+            10.090360303,
+            -0.796968447
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.026124763
+        },
+        "middle": {
+          "root": [
+            5.042711761,
+            11.383718656,
+            -0.24375
+          ],
+          "tip": [
+            4.816936822,
+            10.103651807,
+            -0.265069867
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.026821365
+        },
+        "ring": {
+          "root": [
+            5.042711761,
+            11.383718656,
+            0.24375
+          ],
+          "tip": [
+            4.750243742,
+            10.11721706,
+            0.264634532
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.027380452
+        },
+        "little": {
+          "root": [
+            5.042711761,
+            11.383718656,
+            0.73125
+          ],
+          "tip": [
+            4.684105136,
+            10.13565542,
+            0.79240102
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.028076046
+        }
+      },
+      "L": {
+        "thumb": {
+          "root": [
+            -4.777030049,
+            12.890474519,
+            -0.835
+          ],
+          "tip": [
+            -4.583157385,
+            11.676555702,
+            -1.257864632
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.180742444,
+          "palm_intersection_volume_u3": 0.093131817
+        },
+        "index": {
+          "root": [
+            -5.042711761,
+            11.383718656,
+            -0.73125
+          ],
+          "tip": [
+            -4.929110464,
+            10.090360303,
+            -0.796968447
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.026124763
+        },
+        "middle": {
+          "root": [
+            -5.042711761,
+            11.383718656,
+            -0.24375
+          ],
+          "tip": [
+            -4.816936822,
+            10.103651807,
+            -0.265069867
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.026821365
+        },
+        "ring": {
+          "root": [
+            -5.042711761,
+            11.383718656,
+            0.24375
+          ],
+          "tip": [
+            -4.750243742,
+            10.11721706,
+            0.264634532
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.027380452
+        },
+        "little": {
+          "root": [
+            -5.042711761,
+            11.383718656,
+            0.73125
+          ],
+          "tip": [
+            -4.684105136,
+            10.13565542,
+            0.79240102
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.028076046
+        }
+      }
+    },
+    "B-F2/length_trial": {
+      "R": {
+        "thumb": {
+          "root": [
+            11.33,
+            21.535,
+            0.0
+          ],
+          "tip": [
+            12.075649367,
+            22.599897658,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.2125,
+          "palm_intersection_volume_u3": 0.036318044
+        },
+        "index": {
+          "root": [
+            12.86,
+            21.43125,
+            0.0
+          ],
+          "tip": [
+            14.140250079,
+            21.656992631,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025588751
+        },
+        "middle": {
+          "root": [
+            12.86,
+            20.94375,
+            0.0
+          ],
+          "tip": [
+            14.248095053,
+            21.016496979,
+            0.0
+          ],
+          "length_u": 1.39,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025234583
+        },
+        "ring": {
+          "root": [
+            12.86,
+            20.45625,
+            0.0
+          ],
+          "tip": [
+            14.158218395,
+            20.388213257,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025234583
+        },
+        "little": {
+          "root": [
+            12.86,
+            19.96875,
+            0.0
+          ],
+          "tip": [
+            14.012225071,
+            19.765581632,
+            0.0
+          ],
+          "length_u": 1.17,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025588751
+        }
+      },
+      "L": {
+        "thumb": {
+          "root": [
+            -11.33,
+            21.535,
+            0.0
+          ],
+          "tip": [
+            -12.075649367,
+            22.599897658,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.2125,
+          "palm_intersection_volume_u3": 0.036318044
+        },
+        "index": {
+          "root": [
+            -12.86,
+            21.43125,
+            0.0
+          ],
+          "tip": [
+            -14.140250079,
+            21.656992631,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025588751
+        },
+        "middle": {
+          "root": [
+            -12.86,
+            20.94375,
+            0.0
+          ],
+          "tip": [
+            -14.248095053,
+            21.016496979,
+            0.0
+          ],
+          "length_u": 1.39,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025234583
+        },
+        "ring": {
+          "root": [
+            -12.86,
+            20.45625,
+            0.0
+          ],
+          "tip": [
+            -14.158218395,
+            20.388213257,
+            0.0
+          ],
+          "length_u": 1.3,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025234583
+        },
+        "little": {
+          "root": [
+            -12.86,
+            19.96875,
+            0.0
+          ],
+          "tip": [
+            -14.012225071,
+            19.765581632,
+            0.0
+          ],
+          "length_u": 1.17,
+          "root_contact_area_u2": 0.18,
+          "palm_intersection_volume_u3": 0.025588751
+        }
+      }
+    }
+  },
+  "failures": [],
+  "checks": [
+    {
+      "scope": "B-M2/open",
+      "check": "same named elements and UUIDs in the same order",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "cube-only unchanged element count",
+      "pass": true,
+      "count": 27
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "no animation or groups added",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "saved materials and resolution preserved",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "finite cuboid values and positive dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "sharp uninflated unit-stretch boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "mirrored hand geometry palm",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "mirrored hand geometry thumb",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "mirrored hand geometry index",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "mirrored hand geometry middle",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "mirrored hand geometry ring",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "mirrored hand geometry little",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": -3.552713678800501e-15
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        12.25,
+        22.5,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.24029999999999918,
+      "overlap_volume_u3": 0.04400282007726357
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        13.053007011,
+        23.646812862,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        22.3875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999978,
+      "overlap_volume_u3": 0.02917117572588047
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.238730854,
+        22.630607449,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        21.8625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20520000000000108,
+      "overlap_volume_u3": 0.0287674248062079
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.258081349,
+        21.935770339,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        21.3375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20520000000000108,
+      "overlap_volume_u3": 0.028767424806207798
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.258081349,
+        21.264229661,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        20.8125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999997,
+      "overlap_volume_u3": 0.029171175725880516
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.238730854,
+        20.569392551,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0265118519693255
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.3450140891671947
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.6624327383590582
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.9839475579169346
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14569673693430119
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6734306991831112
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.1825306130449036
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.1453213456261757
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.673430699183104
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14569673693429763
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": -3.552713678800501e-15
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.25,
+        22.5,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.24029999999999918,
+      "overlap_volume_u3": 0.044002820077263784
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -13.053007011,
+        23.646812862,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        22.3875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999978,
+      "overlap_volume_u3": 0.029171175725880624
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.238730854,
+        22.630607449,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        21.8625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20520000000000108,
+      "overlap_volume_u3": 0.028767424806207795
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.258081349,
+        21.935770339,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        21.3375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20520000000000108,
+      "overlap_volume_u3": 0.02876742480620781
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.258081349,
+        21.264229661,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        20.8125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999997,
+      "overlap_volume_u3": 0.029171175725880686
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.238730854,
+        20.569392551,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0265118519693255
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.3450140891671947
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.6624327383590582
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.9839475579169346
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14569673693430119
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6734306991831112
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.1825306130449036
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.1453213456261757
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.673430699183104
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14569673693429763
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "same named elements and UUIDs in the same order",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "cube-only unchanged element count",
+      "pass": true,
+      "count": 27
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "no animation or groups added",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "saved materials and resolution preserved",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "finite cuboid values and positive dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "sharp uninflated unit-stretch boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "mirrored hand geometry palm",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "mirrored hand geometry thumb",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "mirrored hand geometry index",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "mirrored hand geometry middle",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "mirrored hand geometry ring",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "mirrored hand geometry little",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": -3.552713678800501e-15
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        12.25,
+        22.5,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20634839957054818,
+      "overlap_volume_u3": 0.11301231465206438
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        13.501181106,
+        22.95539268,
+        -0.432623792
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        22.3875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999991,
+      "overlap_volume_u3": 0.02978222964339486
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.210442882,
+        22.458273712,
+        -0.362346663
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        21.8625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999938,
+      "overlap_volume_u3": 0.03057635596924738
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.175369301,
+        21.885459857,
+        -0.478828201
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        21.3375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999933,
+      "overlap_volume_u3": 0.031213714884453566
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.148510519,
+        21.315008965,
+        -0.54702358
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        20.8125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2052000000000031,
+      "overlap_volume_u3": 0.03200669265117932
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.116587192,
+        20.746645056,
+        -0.613719606
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.23173867829330064
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.7174932130920517
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.2053579327816148
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.6927407878964296
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14259696613248352
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.665428248305318
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.1867415761350486
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.141812973490147
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6627921385876725
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14090507107767536
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": -3.552713678800501e-15
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.25,
+        22.5,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20634839957054818,
+      "overlap_volume_u3": 0.11301231465206377
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -13.501181106,
+        22.95539268,
+        -0.432623792
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        22.3875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999991,
+      "overlap_volume_u3": 0.029782229643394827
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.210442882,
+        22.458273712,
+        -0.362346663
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        21.8625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999938,
+      "overlap_volume_u3": 0.03057635596924735
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.175369301,
+        21.885459857,
+        -0.478828201
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        21.3375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999933,
+      "overlap_volume_u3": 0.031213714884453746
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.148510519,
+        21.315008965,
+        -0.54702358
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        20.8125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2052000000000031,
+      "overlap_volume_u3": 0.03200669265117932
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.116587192,
+        20.746645056,
+        -0.613719606
+      ]
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.23173867829330064
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.7174932130920517
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.2053579327816148
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.6927407878964296
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14259696613248352
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.665428248305318
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.1867415761350486
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.141812973490147
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6627921385876725
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14090507107767536
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "same named elements and UUIDs in the same order",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "cube-only unchanged element count",
+      "pass": true,
+      "count": 27
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "no animation or groups added",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "saved materials and resolution preserved",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "finite cuboid values and positive dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "sharp uninflated unit-stretch boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "mirrored hand geometry palm",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "mirrored hand geometry thumb",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "mirrored hand geometry index",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "mirrored hand geometry middle",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "mirrored hand geometry ring",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "mirrored hand geometry little",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": -2.8350655156827997e-11
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        5.267327101,
+        13.278374487,
+        -0.9
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20634839957051726,
+      "overlap_volume_u3": 0.11301231465833314
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        5.058541156,
+        11.9710773,
+        -1.35539268
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        5.546900667,
+        11.692834005,
+        -0.7875
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999977,
+      "overlap_volume_u3": 0.029782229550794972
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        5.42456081,
+        10.299986547,
+        -0.858273712
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        5.546900667,
+        11.692834005,
+        -0.2625
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999993,
+      "overlap_volume_u3": 0.030576355897530827
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        5.303758425,
+        10.314300474,
+        -0.285459857
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        5.546900667,
+        11.692834005,
+        0.2625
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999977,
+      "overlap_volume_u3": 0.031213714953300997
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        5.231935108,
+        10.328909208,
+        0.284991035
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        5.546900667,
+        11.692834005,
+        0.7875
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999938,
+      "overlap_volume_u3": 0.032006692627187854
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        5.160708918,
+        10.348765904,
+        0.853354944
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.2317386782725439
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.7174932130716298
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.2053579327613861
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.6927407878763083
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14259696613263773
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6654282483054497
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.1867415761350453
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14181297349012573
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6627921385875056
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14090507107755512
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": -2.8350655156827997e-11
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.267327101,
+        13.278374487,
+        -0.9
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20634839957051726,
+      "overlap_volume_u3": 0.11301231465833314
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -5.058541156,
+        11.9710773,
+        -1.35539268
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.546900667,
+        11.692834005,
+        -0.7875
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999977,
+      "overlap_volume_u3": 0.029782229550794955
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -5.42456081,
+        10.299986547,
+        -0.858273712
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.546900667,
+        11.692834005,
+        -0.2625
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999993,
+      "overlap_volume_u3": 0.030576355897530827
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -5.303758425,
+        10.314300474,
+        -0.285459857
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.546900667,
+        11.692834005,
+        0.2625
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999977,
+      "overlap_volume_u3": 0.031213714953300997
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -5.231935108,
+        10.328909208,
+        0.284991035
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.546900667,
+        11.692834005,
+        0.7875
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20519999999999938,
+      "overlap_volume_u3": 0.03200669262718798
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -5.160708918,
+        10.348765904,
+        0.853354944
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.2317386782725439
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.7174932130716298
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.2053579327613861
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.6927407878763083
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14259696613263773
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6654282483054497
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.1867415761350453
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14181297349012573
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6627921385875056
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14090507107755512
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "all non-hand dictionaries exactly preserve v06",
+      "pass": true,
+      "changed_names": []
+    },
+    {
+      "scope": "B-M2/open",
+      "check": "hand revision is present",
+      "pass": true,
+      "changed_names": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "palm slightly wider than wrist in frontal plane",
+      "pass": true,
+      "palm_width_u": 2.1,
+      "wrist_width_u": 1.8,
+      "ratio": 1.166666667
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "palm broad face points front/back",
+      "pass": true,
+      "broad_face_normal": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "five equal finger-box lengths",
+      "pass": true,
+      "lengths_u": [
+        1.4,
+        1.4,
+        1.4,
+        1.4,
+        1.4
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "finger lengths retained from v06",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb/index/middle/ring/little roots are ordered top to bottom",
+      "pass": true,
+      "root_Y_u": [
+        22.5,
+        22.3875,
+        21.8625,
+        21.3375,
+        20.8125
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb/index/middle/ring/little tips are ordered top to bottom",
+      "pass": true,
+      "tip_Y_u": [
+        23.646812862,
+        22.630607449,
+        21.935770339,
+        21.264229661,
+        20.569392551
+      ]
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "four fingers fan in a strictly ordered gentle angular range",
+      "pass": true,
+      "angles_degrees": {
+        "index": 10.0,
+        "middle": 3.0,
+        "ring": -3.0,
+        "little": -10.0
+      }
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb opens upward in a distinct direction",
+      "pass": true,
+      "angle_degrees": 54.99999999999998
+    },
+    {
+      "scope": "B-M2/open/R",
+      "check": "thumb attaches on wrist-side half of palm",
+      "pass": true,
+      "root_distance_from_wrist_u": 0.35,
+      "palm_length_u": 2.1
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "palm slightly wider than wrist in frontal plane",
+      "pass": true,
+      "palm_width_u": 2.1,
+      "wrist_width_u": 1.8,
+      "ratio": 1.166666667
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "palm broad face points front/back",
+      "pass": true,
+      "broad_face_normal": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "five equal finger-box lengths",
+      "pass": true,
+      "lengths_u": [
+        1.4,
+        1.4,
+        1.4,
+        1.4,
+        1.4
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "finger lengths retained from v06",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb/index/middle/ring/little roots are ordered top to bottom",
+      "pass": true,
+      "root_Y_u": [
+        22.5,
+        22.3875,
+        21.8625,
+        21.3375,
+        20.8125
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb/index/middle/ring/little tips are ordered top to bottom",
+      "pass": true,
+      "tip_Y_u": [
+        23.646812862,
+        22.630607449,
+        21.935770339,
+        21.264229661,
+        20.569392551
+      ]
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "four fingers fan in a strictly ordered gentle angular range",
+      "pass": true,
+      "angles_degrees": {
+        "index": 10.0,
+        "middle": 3.0,
+        "ring": -3.0,
+        "little": -10.0
+      }
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb opens upward in a distinct direction",
+      "pass": true,
+      "angle_degrees": 54.99999999999998
+    },
+    {
+      "scope": "B-M2/open/L",
+      "check": "thumb attaches on wrist-side half of palm",
+      "pass": true,
+      "root_distance_from_wrist_u": 0.35,
+      "palm_length_u": 2.1
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "relaxing fingers preserves all box dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/relaxed",
+      "check": "relaxed T-local changes only fingers",
+      "pass": true,
+      "changed_names": []
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "index inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 15.000000000000005
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "middle inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 20.00000000000001
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "ring inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 23.000000000000014
+    },
+    {
+      "scope": "B-M2/relaxed/R",
+      "check": "little inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 26.000000000000004
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "index inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 15.000000000000005
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "middle inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 20.00000000000001
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "ring inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 23.000000000000014
+    },
+    {
+      "scope": "B-M2/relaxed/L",
+      "check": "little inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 26.000000000000004
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "body outside posed arms exactly preserves v06",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered",
+      "check": "lowering arms preserves all box dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "single rigid placement lowers complete arm and relaxed hand",
+      "pass": true,
+      "max_vertex_error_u": 4.099321523382872e-11,
+      "rotation_matrix": [
+        [
+          0.173648178,
+          0.0,
+          0.984807753
+        ],
+        [
+          -0.984807753,
+          0.0,
+          0.173648178
+        ],
+        [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "translation_u": [
+        3.140136925,
+        25.342269461,
+        21.6
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/R",
+      "check": "hand is below shoulder",
+      "pass": true,
+      "palm_center_Y_u": 12.58900906,
+      "shoulder_Y_u": 21.6
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "single rigid placement lowers complete arm and relaxed hand",
+      "pass": true,
+      "max_vertex_error_u": 4.099321523382872e-11,
+      "rotation_matrix": [
+        [
+          0.173648178,
+          -0.0,
+          -0.984807753
+        ],
+        [
+          0.984807753,
+          0.0,
+          0.173648178
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "translation_u": [
+        -3.140136925,
+        25.342269461,
+        21.6
+      ]
+    },
+    {
+      "scope": "B-M2/lowered/L",
+      "check": "hand is below shoulder",
+      "pass": true,
+      "palm_center_Y_u": 12.58900906,
+      "shoulder_Y_u": 21.6
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "same named elements and UUIDs in the same order",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "cube-only unchanged element count",
+      "pass": true,
+      "count": 27
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "no animation or groups added",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "saved materials and resolution preserved",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "finite cuboid values and positive dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "sharp uninflated unit-stretch boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "mirrored hand geometry palm",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "mirrored hand geometry thumb",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "mirrored hand geometry index",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "mirrored hand geometry middle",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "mirrored hand geometry ring",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "mirrored hand geometry little",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": -3.552713678800501e-15
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        12.25,
+        22.5,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.24029999999999918,
+      "overlap_volume_u3": 0.04400282007726357
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        13.053007011,
+        23.646812862,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        22.3875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999978,
+      "overlap_volume_u3": 0.02917117572588047
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.238730854,
+        22.630607449,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        21.8625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20520000000000108,
+      "overlap_volume_u3": 0.0287674248062079
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.357944302,
+        21.941003934,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        21.3375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20520000000000108,
+      "overlap_volume_u3": 0.028767424806207798
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.258081349,
+        21.264229661,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        13.86,
+        20.8125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999997,
+      "overlap_volume_u3": 0.029171175725880516
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        15.100857769,
+        20.593703296,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0265118519693255
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.3450140891671947
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.6624327383590582
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.9839475579169346
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14569673693430119
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6734306991831112
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.1825306130449071
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.1453213456261757
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.673430699183104
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14569673693429763
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": -3.552713678800501e-15
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.25,
+        22.5,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.24029999999999918,
+      "overlap_volume_u3": 0.044002820077263784
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -13.053007011,
+        23.646812862,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        22.3875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999978,
+      "overlap_volume_u3": 0.029171175725880624
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.238730854,
+        22.630607449,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        21.8625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20520000000000108,
+      "overlap_volume_u3": 0.028767424806207795
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.357944302,
+        21.941003934,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        21.3375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.20520000000000108,
+      "overlap_volume_u3": 0.02876742480620781
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.258081349,
+        21.264229661,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        -13.86,
+        20.8125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2051999999999997,
+      "overlap_volume_u3": 0.029171175725880686
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -15.100857769,
+        20.593703296,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0265118519693255
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.3450140891671947
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.6624327383590582
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.9839475579169346
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14569673693430119
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6734306991831112
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.1825306130449071
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.1453213456261757
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.673430699183104
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.14569673693429763
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "only middle and little on both hands differ from equal-length open",
+      "pass": true,
+      "changed_names": [
+        "hand_L_little",
+        "hand_L_middle",
+        "hand_R_little",
+        "hand_R_middle"
+      ]
+    },
+    {
+      "scope": "B-M2/length_trial",
+      "check": "all non-hand dictionaries exactly preserve v06",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle changes only the distal local-X endpoint",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle length delta equals the comparison-only amount",
+      "pass": true,
+      "delta_u": 0.09999999999999964,
+      "expected_delta_u": 0.1
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle root face and root center stay fixed",
+      "pass": true,
+      "max_root_face_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "middle world direction is unchanged",
+      "pass": true,
+      "unit_direction_error": 6.453171330633722e-16
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "little changes only the distal local-X endpoint",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "little length delta equals the comparison-only amount",
+      "pass": true,
+      "delta_u": -0.14000000000000057,
+      "expected_delta_u": -0.14
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "little root face and root center stay fixed",
+      "pass": true,
+      "max_root_face_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "little world direction is unchanged",
+      "pass": true,
+      "unit_direction_error": 1.0881460057406233e-15
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "semantic root order is retained",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/R",
+      "check": "semantic fingertip order is retained",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle changes only the distal local-X endpoint",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle length delta equals the comparison-only amount",
+      "pass": true,
+      "delta_u": 0.09999999999999964,
+      "expected_delta_u": 0.1
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle root face and root center stay fixed",
+      "pass": true,
+      "max_root_face_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "middle world direction is unchanged",
+      "pass": true,
+      "unit_direction_error": 6.453171330633722e-16
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "little changes only the distal local-X endpoint",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "little length delta equals the comparison-only amount",
+      "pass": true,
+      "delta_u": -0.14000000000000057,
+      "expected_delta_u": -0.14
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "little root face and root center stay fixed",
+      "pass": true,
+      "max_root_face_error_u": 0.0
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "little world direction is unchanged",
+      "pass": true,
+      "unit_direction_error": 1.0881460057406233e-15
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "semantic root order is retained",
+      "pass": true
+    },
+    {
+      "scope": "B-M2/length_trial/L",
+      "check": "semantic fingertip order is retained",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "same named elements and UUIDs in the same order",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "cube-only unchanged element count",
+      "pass": true,
+      "count": 29
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "no animation or groups added",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "saved materials and resolution preserved",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "finite cuboid values and positive dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "sharp uninflated unit-stretch boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "mirrored hand geometry palm",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "mirrored hand geometry thumb",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "mirrored hand geometry index",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "mirrored hand geometry middle",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "mirrored hand geometry ring",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "mirrored hand geometry little",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": 1.7763568394002505e-15
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        11.33,
+        21.535,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2124999999999985,
+      "overlap_volume_u3": 0.03631804397123622
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        12.075649367,
+        22.599897658,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        21.43125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999913,
+      "overlap_volume_u3": 0.025588750637377138
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.140250079,
+        21.656992631,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        20.94375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999985,
+      "overlap_volume_u3": 0.025234583080742903
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.158218395,
+        21.011786743,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        20.45625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999985,
+      "overlap_volume_u3": 0.025234583080742928
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.158218395,
+        20.388213257,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        19.96875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999913,
+      "overlap_volume_u3": 0.025588750637377127
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.140250079,
+        19.743007369,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.9730319624200012
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.2691106301960944
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.5641627409138734
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.8630954340836583
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12817359089741487
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6182771847243664
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0911366670388887
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12781795702656495
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.61827718472437
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12817359089741842
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": 1.7763568394002505e-15
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        -11.33,
+        21.535,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2124999999999985,
+      "overlap_volume_u3": 0.036318043971236454
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -12.075649367,
+        22.599897658,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        21.43125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999913,
+      "overlap_volume_u3": 0.025588750637377106
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.140250079,
+        21.656992631,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        20.94375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999985,
+      "overlap_volume_u3": 0.025234583080742952
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.158218395,
+        21.011786743,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        20.45625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999985,
+      "overlap_volume_u3": 0.02523458308074294
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.158218395,
+        20.388213257,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        19.96875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999913,
+      "overlap_volume_u3": 0.025588750637376992
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.140250079,
+        19.743007369,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.9730319624200012
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.2691106301960944
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.5641627409138734
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.8630954340836583
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12817359089741487
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6182771847243664
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0911366670388887
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12781795702656495
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.61827718472437
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12817359089741842
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "same named elements and UUIDs in the same order",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "cube-only unchanged element count",
+      "pass": true,
+      "count": 29
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "no animation or groups added",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "saved materials and resolution preserved",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "finite cuboid values and positive dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "sharp uninflated unit-stretch boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "mirrored hand geometry palm",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "mirrored hand geometry thumb",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "mirrored hand geometry index",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "mirrored hand geometry middle",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "mirrored hand geometry ring",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "mirrored hand geometry little",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": 1.7763568394002505e-15
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        11.33,
+        21.535,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.18074244407331527,
+      "overlap_volume_u3": 0.09313181700039608
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        12.491811027,
+        21.957864632,
+        -0.401722093
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        21.43125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999794,
+      "overlap_volume_u3": 0.02612476286860353
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.113982676,
+        21.496968447,
+        -0.336464759
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        20.94375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999947,
+      "overlap_volume_u3": 0.026821364886858004
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.081414351,
+        20.965069867,
+        -0.444626186
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        20.45625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.1799999999999994,
+      "overlap_volume_u3": 0.02738045170693922
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.056474053,
+        20.435365468,
+        -0.507950467
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        19.96875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.1799999999999998,
+      "overlap_volume_u3": 0.02807604618601862
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.026830964,
+        19.90759898,
+        -0.569882491
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.21723123126363575
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6683530210076345
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.121433378856521
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.5740721997522549
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.1252772389225285
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.610776397749671
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.094868914935148
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12455131980926026
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6083322557220612
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12371066942734288
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": 1.7763568394002505e-15
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        -11.33,
+        21.535,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.18074244407331527,
+      "overlap_volume_u3": 0.09313181700039588
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -12.491811027,
+        21.957864632,
+        -0.401722093
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        21.43125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999794,
+      "overlap_volume_u3": 0.026124762868603546
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.113982676,
+        21.496968447,
+        -0.336464759
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        20.94375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999947,
+      "overlap_volume_u3": 0.026821364886857667
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.081414351,
+        20.965069867,
+        -0.444626186
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        20.45625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.1799999999999994,
+      "overlap_volume_u3": 0.027380451706939448
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.056474053,
+        20.435365468,
+        -0.507950467
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        19.96875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.1799999999999998,
+      "overlap_volume_u3": 0.028076046186018763
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.026830964,
+        19.90759898,
+        -0.569882491
+      ]
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.21723123126363575
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6683530210076345
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.121433378856521
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.5740721997522549
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.1252772389225285
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.610776397749671
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.094868914935148
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12455131980926026
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6083322557220612
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12371066942734288
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "same named elements and UUIDs in the same order",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "cube-only unchanged element count",
+      "pass": true,
+      "count": 29
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "no animation or groups added",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "saved materials and resolution preserved",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "finite cuboid values and positive dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "sharp uninflated unit-stretch boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "mirrored hand geometry palm",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "mirrored hand geometry thumb",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "mirrored hand geometry index",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "mirrored hand geometry middle",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "mirrored hand geometry ring",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "mirrored hand geometry little",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": 1.2008172234345693e-11
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        4.777030049,
+        12.890474519,
+        -0.835
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.18074244407328605,
+      "overlap_volume_u3": 0.09313181698749799
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        4.583157385,
+        11.676555702,
+        -1.257864632
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        5.042711761,
+        11.383718656,
+        -0.73125
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.18000000000000058,
+      "overlap_volume_u3": 0.026124762845413256
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        4.929110464,
+        10.090360303,
+        -0.796968447
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        5.042711761,
+        11.383718656,
+        -0.24375
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.1800000000000007,
+      "overlap_volume_u3": 0.02682136492601242
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        4.816936822,
+        10.103651807,
+        -0.265069867
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        5.042711761,
+        11.383718656,
+        0.24375
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.18000000000000085,
+      "overlap_volume_u3": 0.027380451756110955
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        4.750243742,
+        10.11721706,
+        0.264634532
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        5.042711761,
+        11.383718656,
+        0.73125
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.1800000000000004,
+      "overlap_volume_u3": 0.028076046162072
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        4.684105136,
+        10.13565542,
+        0.79240102
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.2172312312575304
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6683530210018525
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.121433378850912
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.5740721997467442
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12527723892267228
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6107763977497904
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0948689149351396
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12455131980923517
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6083322557218985
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12371066942722542
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": 1.2008172234345693e-11
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        -4.777030049,
+        12.890474519,
+        -0.835
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.18074244407328605,
+      "overlap_volume_u3": 0.09313181698749798
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -4.583157385,
+        11.676555702,
+        -1.257864632
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.042711761,
+        11.383718656,
+        -0.73125
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.18000000000000058,
+      "overlap_volume_u3": 0.026124762845413256
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -4.929110464,
+        10.090360303,
+        -0.796968447
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.042711761,
+        11.383718656,
+        -0.24375
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.1800000000000007,
+      "overlap_volume_u3": 0.02682136492601242
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -4.816936822,
+        10.103651807,
+        -0.265069867
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.042711761,
+        11.383718656,
+        0.24375
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.18000000000000085,
+      "overlap_volume_u3": 0.02738045175611095
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -4.750243742,
+        10.11721706,
+        0.264634532
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        -5.042711761,
+        11.383718656,
+        0.73125
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.1800000000000004,
+      "overlap_volume_u3": 0.028076046162072
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -4.684105136,
+        10.13565542,
+        0.79240102
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.2172312312575304
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6683530210018525
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.121433378850912
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.5740721997467442
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12527723892267228
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6107763977497904
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0948689149351396
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12455131980923517
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6083322557218985
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12371066942722542
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "all non-hand dictionaries exactly preserve v06",
+      "pass": true,
+      "changed_names": []
+    },
+    {
+      "scope": "B-F2/open",
+      "check": "hand revision is present",
+      "pass": true,
+      "changed_names": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "palm slightly wider than wrist in frontal plane",
+      "pass": true,
+      "palm_width_u": 1.95,
+      "wrist_width_u": 1.55,
+      "ratio": 1.258064516
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "palm broad face points front/back",
+      "pass": true,
+      "broad_face_normal": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "five equal finger-box lengths",
+      "pass": true,
+      "lengths_u": [
+        1.3,
+        1.3,
+        1.3,
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "finger lengths retained from v06",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb/index/middle/ring/little roots are ordered top to bottom",
+      "pass": true,
+      "root_Y_u": [
+        21.535,
+        21.43125,
+        20.94375,
+        20.45625,
+        19.96875
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb/index/middle/ring/little tips are ordered top to bottom",
+      "pass": true,
+      "tip_Y_u": [
+        22.599897658,
+        21.656992631,
+        21.011786743,
+        20.388213257,
+        19.743007369
+      ]
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "four fingers fan in a strictly ordered gentle angular range",
+      "pass": true,
+      "angles_degrees": {
+        "index": 10.0,
+        "middle": 3.0,
+        "ring": -3.0,
+        "little": -10.0
+      }
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb opens upward in a distinct direction",
+      "pass": true,
+      "angle_degrees": 54.99999999999995
+    },
+    {
+      "scope": "B-F2/open/R",
+      "check": "thumb attaches on wrist-side half of palm",
+      "pass": true,
+      "root_distance_from_wrist_u": 0.33,
+      "palm_length_u": 2.0
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "palm slightly wider than wrist in frontal plane",
+      "pass": true,
+      "palm_width_u": 1.95,
+      "wrist_width_u": 1.55,
+      "ratio": 1.258064516
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "palm broad face points front/back",
+      "pass": true,
+      "broad_face_normal": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "five equal finger-box lengths",
+      "pass": true,
+      "lengths_u": [
+        1.3,
+        1.3,
+        1.3,
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "finger lengths retained from v06",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb/index/middle/ring/little roots are ordered top to bottom",
+      "pass": true,
+      "root_Y_u": [
+        21.535,
+        21.43125,
+        20.94375,
+        20.45625,
+        19.96875
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb/index/middle/ring/little tips are ordered top to bottom",
+      "pass": true,
+      "tip_Y_u": [
+        22.599897658,
+        21.656992631,
+        21.011786743,
+        20.388213257,
+        19.743007369
+      ]
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "four fingers fan in a strictly ordered gentle angular range",
+      "pass": true,
+      "angles_degrees": {
+        "index": 10.0,
+        "middle": 3.0,
+        "ring": -3.0,
+        "little": -10.0
+      }
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb opens upward in a distinct direction",
+      "pass": true,
+      "angle_degrees": 54.99999999999995
+    },
+    {
+      "scope": "B-F2/open/L",
+      "check": "thumb attaches on wrist-side half of palm",
+      "pass": true,
+      "root_distance_from_wrist_u": 0.33,
+      "palm_length_u": 2.0
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "relaxing fingers preserves all box dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/relaxed",
+      "check": "relaxed T-local changes only fingers",
+      "pass": true,
+      "changed_names": []
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "index inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 14.999999999999993
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "middle inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 20.000000000000007
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "ring inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 22.999999999999993
+    },
+    {
+      "scope": "B-F2/relaxed/R",
+      "check": "little inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 26.0
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "index inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 14.999999999999993
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "middle inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 20.000000000000007
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "ring inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 22.999999999999993
+    },
+    {
+      "scope": "B-F2/relaxed/L",
+      "check": "little inclines gently toward palm side",
+      "pass": true,
+      "inward_angle_degrees": 26.0
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "body outside posed arms exactly preserves v06",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered",
+      "check": "lowering arms preserves all box dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "single rigid placement lowers complete arm and relaxed hand",
+      "pass": true,
+      "max_vertex_error_u": 7.911623727204485e-11,
+      "rotation_matrix": [
+        [
+          0.173648178,
+          0.0,
+          0.984807753
+        ],
+        [
+          -0.984807753,
+          0.0,
+          0.173648178
+        ],
+        [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "translation_u": [
+        2.809596196,
+        24.04834636,
+        20.7
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/R",
+      "check": "hand is below shoulder",
+      "pass": true,
+      "palm_center_Y_u": 12.230653324,
+      "shoulder_Y_u": 20.7
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "single rigid placement lowers complete arm and relaxed hand",
+      "pass": true,
+      "max_vertex_error_u": 7.911708580691753e-11,
+      "rotation_matrix": [
+        [
+          0.173648178,
+          -0.0,
+          -0.984807753
+        ],
+        [
+          0.984807753,
+          0.0,
+          0.173648178
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "translation_u": [
+        -2.809596196,
+        24.04834636,
+        20.7
+      ]
+    },
+    {
+      "scope": "B-F2/lowered/L",
+      "check": "hand is below shoulder",
+      "pass": true,
+      "palm_center_Y_u": 12.230653324,
+      "shoulder_Y_u": 20.7
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "same named elements and UUIDs in the same order",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "cube-only unchanged element count",
+      "pass": true,
+      "count": 29
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "no animation or groups added",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "saved materials and resolution preserved",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "finite cuboid values and positive dimensions",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "sharp uninflated unit-stretch boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "one palm plus exactly five finger boxes",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "mirrored hand geometry palm",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "mirrored hand geometry thumb",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "mirrored hand geometry index",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "mirrored hand geometry middle",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "mirrored hand geometry ring",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "mirrored hand geometry little",
+      "pass": true,
+      "max_vertex_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": 1.7763568394002505e-15
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        11.33,
+        21.535,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2124999999999985,
+      "overlap_volume_u3": 0.03631804397123622
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        12.075649367,
+        22.599897658,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        21.43125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999913,
+      "overlap_volume_u3": 0.025588750637377138
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.140250079,
+        21.656992631,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        20.94375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999985,
+      "overlap_volume_u3": 0.025234583080742903
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.248095053,
+        21.016496979,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        20.45625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999985,
+      "overlap_volume_u3": 0.025234583080742928
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.158218395,
+        20.388213257,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        12.86,
+        19.96875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999913,
+      "overlap_volume_u3": 0.025588750637377127
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        14.012225071,
+        19.765581632,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.9730319624200012
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.2691106301960944
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.5641627409138734
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.8630954340836583
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12817359089741487
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6182771847243664
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0911366670388887
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12781795702656495
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.61827718472437
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12817359089741842
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "palm touches or overlaps unchanged wrist geometry",
+      "pass": true,
+      "separating_axis_gap_u": 1.7763568394002505e-15
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "thumb root center remains in palm",
+      "pass": true,
+      "root": [
+        -11.33,
+        21.535,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "thumb root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.2124999999999985,
+      "overlap_volume_u3": 0.036318043971236454
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "thumb tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -12.075649367,
+        22.599897658,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "index root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        21.43125,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "index root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999913,
+      "overlap_volume_u3": 0.025588750637377106
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "index tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.140250079,
+        21.656992631,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        20.94375,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999985,
+      "overlap_volume_u3": 0.025234583080742952
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.248095053,
+        21.016496979,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "ring root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        20.45625,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "ring root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999985,
+      "overlap_volume_u3": 0.02523458308074294
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "ring tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.158218395,
+        20.388213257,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "little root center remains in palm",
+      "pass": true,
+      "root": [
+        -12.86,
+        19.96875,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "little root face has palm contact area",
+      "pass": true,
+      "clipped_area_u2": 0.17999999999999913,
+      "overlap_volume_u3": 0.025588750637376992
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "little tip projects beyond palm",
+      "pass": true,
+      "tip": [
+        -14.012225071,
+        19.765581632,
+        0.0
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "thumb/index have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.9730319624200012
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "thumb/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.2691106301960944
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "thumb/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.5641627409138734
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "thumb/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.8630954340836583
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "index/middle have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12817359089741487
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "index/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.6182771847243664
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "index/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 1.0911366670388887
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle/ring have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12781795702656495
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.61827718472437
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "ring/little have no overlapping interiors",
+      "pass": true,
+      "separating_axis_gap_u": 0.12817359089741842
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "only middle and little on both hands differ from equal-length open",
+      "pass": true,
+      "changed_names": [
+        "hand_L_little",
+        "hand_L_middle",
+        "hand_R_little",
+        "hand_R_middle"
+      ]
+    },
+    {
+      "scope": "B-F2/length_trial",
+      "check": "all non-hand dictionaries exactly preserve v06",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle changes only the distal local-X endpoint",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle length delta equals the comparison-only amount",
+      "pass": true,
+      "delta_u": 0.08999999999999986,
+      "expected_delta_u": 0.09
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle root face and root center stay fixed",
+      "pass": true,
+      "max_root_face_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "middle world direction is unchanged",
+      "pass": true,
+      "unit_direction_error": 2.92505449144803e-16
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "little changes only the distal local-X endpoint",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "little length delta equals the comparison-only amount",
+      "pass": true,
+      "delta_u": -0.13000000000000078,
+      "expected_delta_u": -0.13
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "little root face and root center stay fixed",
+      "pass": true,
+      "max_root_face_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "little world direction is unchanged",
+      "pass": true,
+      "unit_direction_error": 5.273559366969494e-16
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "semantic root order is retained",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/R",
+      "check": "semantic fingertip order is retained",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle changes only the distal local-X endpoint",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle length delta equals the comparison-only amount",
+      "pass": true,
+      "delta_u": 0.08999999999999986,
+      "expected_delta_u": 0.09
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle root face and root center stay fixed",
+      "pass": true,
+      "max_root_face_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "middle world direction is unchanged",
+      "pass": true,
+      "unit_direction_error": 2.92505449144803e-16
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "little changes only the distal local-X endpoint",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "little length delta equals the comparison-only amount",
+      "pass": true,
+      "delta_u": -0.13000000000000078,
+      "expected_delta_u": -0.13
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "little root face and root center stay fixed",
+      "pass": true,
+      "max_root_face_error_u": 0.0
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "little world direction is unchanged",
+      "pass": true,
+      "unit_direction_error": 5.273559366969494e-16
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "semantic root order is retained",
+      "pass": true
+    },
+    {
+      "scope": "B-F2/length_trial/L",
+      "check": "semantic fingertip order is retained",
+      "pass": true
+    }
+  ]
+}

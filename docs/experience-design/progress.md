@@ -2,11 +2,11 @@
 
 設計の採否、PDFの刊行、実機検証は別管理。2026-12-10 JST更新。01-01は今回の刊行状態、その他の行は移行時点の状態を保持し、旧資料の完成率を流用しない。[フェーズ順と範囲](phase-sequence.md) ／ [更新ルール](phase-publication.md)
 
-**現在：01-01 v06の採用前ラフ。具体寸法と素体の採用は未確定。** v05の全体像と指順を引き継ぐ。[v06設計書](design-person/01-01/roughs/b-m2-b-f2/v06/design.md) ／ [v05の確認記録](design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)。
+**現在：01-01 v07「開き手と自然な手」の採用前ラフ。手の形・寸法・角度の採用は未確定。** v06から手だけを見直し、前腕・全身の比率を保持する。[v07設計書](design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [v06の確認記録](design-person/01-01/roughs/b-m2-b-f2/v06/publication-audit.md)。
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v06採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。腰1.5u・上端+0.4u、胴下側を短縮、太もも上端と前後面を腰へ合わせる。女性胸は付け根固定で-10°→-20°。指・腕はv05不変。原本の独立検査364項目合格。図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。v05以前を保持、01-02以降は未変更 | [比較10頁 v06](design-person/01-01/roughs/b-m2-b-f2/v06/review.pdf) ／ [v05](design-person/01-01/roughs/b-m2-b-f2/v05/review.pdf) ／ [指順不一致 v04](design-person/01-01/roughs/b-m2-b-f2/v04/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [01-01 B-M2/B-F2 v07採用前ラフ](design-person/01-01/roughs/b-m2-b-f2/README.md)。等長の扇状開き手、掌幅、親指の開き、同じ箱の自然な静止手。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。v06以前を保持、01-02以降は未変更 | [比較12頁 v07](design-person/01-01/roughs/b-m2-b-f2/v07/review.pdf) ／ [v06](design-person/01-01/roughs/b-m2-b-f2/v06/review.pdf) ／ [v05](design-person/01-01/roughs/b-m2-b-f2/v05/review.pdf) ／ [従来30頁](design-person/01-01/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -33,6 +33,8 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** v06 PDFの**2頁（男性）→3頁（女性）**から。4頁は腰の高さと脚、5頁は腰・太ももの前後面、6頁は女性の胸、7頁は男女4手の指順維持、8頁は寸法、9頁は確認範囲、10頁は出典。 [男性原本](design-person/01-01/roughs/b-m2-b-f2/v06/models/LifeRP_B-M2_plain_base_v06.bbmodel) ／ [女性原本](design-person/01-01/roughs/b-m2-b-f2/v06/models/LifeRP_B-F2_plain_base_v06.bbmodel) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v06/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v06/publication-audit.md)。原本の独立検査364項目合格。図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。
+**次：** v07 PDFの**2頁（男性右手）→4頁（女性右手）**から。3・5頁は左手、6・7頁は腕を下ろした左右の自然手、8頁は全身、9頁は寸法、10頁は確認範囲と出典、11・12頁は等長案と長さ差案の追加比較。 [8編集原本と姿勢の区別](design-person/01-01/roughs/b-m2-b-f2/v07/design.md) ／ [数値監査](design-person/01-01/roughs/b-m2-b-f2/v07/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v07/publication-audit.md)。原本8点の独立検査644項目合格。図版10枚・PDF全12頁の目視検版：確認済み。固定コミット再取得：未実施。 Blockbench実開き未確認。
 
-v05配下27ファイルと[確認記録](design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)を変更せず保持する。v04の原本・図版・PDFと[不合格記録](design-person/01-01/roughs/b-m2-b-f2/v04/requirements-audit.json)は保持する。v04の従来390項目検査に指の隣接順は含まれず、要求全体は不合格だった。当時の6図版・PDF全8頁のレイアウト検版とGitHub固定版再取得は確認済みであり、履歴を変更しない。[v03再取得記録](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)、[v02の再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)、[従来30頁版の記録](design-person/01-01/proof/publication-verification.json)も各版の履歴として保持する。v06の数値検査・刊行、新01全体の完了、他フェーズ全体の影響照合、MOD実装・実機は別に扱う。
+v06配下の原本・画像・PDF・確認記録を変更せず保持する。
+
+v05配下27ファイルと[確認記録](design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)を変更せず保持する。v04の原本・図版・PDFと[不合格記録](design-person/01-01/roughs/b-m2-b-f2/v04/requirements-audit.json)は保持する。v04の従来390項目検査に指の隣接順は含まれず、要求全体は不合格だった。当時の6図版・PDF全8頁のレイアウト検版とGitHub固定版再取得は確認済みであり、履歴を変更しない。[v03再取得記録](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)、[v02の再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)、[従来30頁版の記録](design-person/01-01/proof/publication-verification.json)も各版の履歴として保持する。v07の数値検査・刊行、新01全体の完了、他フェーズ全体の影響照合、MOD実装・実機は別に扱う。
