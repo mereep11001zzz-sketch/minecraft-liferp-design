@@ -4,11 +4,11 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**01-01：B-M2・B-F2の無地素体 v02 を採用前ラフとして追加。** 胴を伸ばし、腰立方体を縮小し、肩→手首の全長を保った腕55:45を比較する。[別冊8頁PDF](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf)は **2頁（男性）→3頁（女性）** から。腕の支点測定は4頁、親指接合は5頁、胴・腰は6頁。
+**01-01：B-M2・B-F2の無地素体 v03 を採用前ラフとして比較する。** 胸・上腕・太ももの量感を残し、長く薄い胴、横長で低く薄い腰、前腕・すね・足の太さの差を作った。親指の箱本体と支点を掌基準で手首側へ0.25u動かしている。[別冊8頁PDF（A3縦）](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v03/review.pdf)は **2頁（男性）→3頁（女性）** から。4頁は胸・胴・腰、5頁は腕・脚、6頁は親指。
 
-[v02の設計・編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md)に、確定した修正方針とレビュー待ちの寸法を分けて記録。修正前v01も版別に保存し、元B案の男女2枚は参照資料として区別する。既存の[成人15案・30頁比較PDF](docs/experience-design/design-person/01-01/review.pdf)と30編集原本は変更せず保持。
+[v03の設計・編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md)に、今回の修正方針とレビュー待ちの寸法を分けて記録。v02とv03を共通のTポーズ・縮尺・床線・カメラで比較する。v02原本は変更せず、比較時だけ腕と手を剛体配置した。[v02の比較履歴](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/design.md)、v01、元B案、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)と旧原本は保持する。
 
-**次：けーくんが胴の長さ・腰の大きさ・腕55:45の見え方をレビューする。採用は未確定。** 数値162項目・モデル由来6図版・別冊8頁を検版済み。PDF・画像・編集原本を含む37ファイルの固定版再取得も一致確認済み。[再取得記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)。[01-01索引](docs/experience-design/design-person/01-01/README.md) ／ [v02刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v02/publication-audit.md)。Blockbenchアプリ実開きは未確認で、GitHubからの取得確認とは分ける。新01全体・他フェーズ・MOD実装の完了を示さない。
+**次：けーくんが正面の腰幅と量感、真横の厚み差、末端の太さ、親指の近位移動をレビューする。採用は未確定。** 独立数値検査197項目は合格。図版・PDFの検版とGitHub固定版の再取得は、[v03刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)で分けて管理する。[01-01索引](docs/experience-design/design-person/01-01/README.md)。Blockbenchアプリ実開きは未確認。新01全体・他フェーズ・MOD実装の完了を示さない。
 
 ## 資料
 

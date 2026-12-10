@@ -1,10 +1,22 @@
 # 新01-01｜素体と体格差
 
-## 現在の比較｜B-M2・B-F2 無地素体 v02
+## 現在の比較｜B-M2・B-F2 無地素体 v03
+
+**v02の量感と厚みの差を見直した採用前ラフ。腰の立方体条件は取り消し、横長で低く薄い1箱へ変更。比率・寸法と素体の採用はレビュー待ち。**
+
+- [v03別冊8頁PDF（A3縦）](roughs/b-m2-b-f2/v03/review.pdf)：**2頁（男性）→3頁（女性）**。4頁は胸・胴・腰、5頁は腕・脚、6頁は親指、7頁はレビュー待ち、8頁は出典と確認範囲。
+- [版別索引](roughs/b-m2-b-f2/README.md) ／ [v03設計書](roughs/b-m2-b-f2/v03/design.md) ／ [男性編集モデル](roughs/b-m2-b-f2/v03/models/LifeRP_B-M2_plain_base_v03.bbmodel) ／ [女性編集モデル](roughs/b-m2-b-f2/v03/models/LifeRP_B-F2_plain_base_v03.bbmodel)。
+- [男性Tポーズ前後画像](roughs/b-m2-b-f2/v03/figures/B-M2-before-after.png) ／ [女性Tポーズ前後画像](roughs/b-m2-b-f2/v03/figures/B-F2-before-after.png) ／ [親指の移動](roughs/b-m2-b-f2/v03/figures/hand-before-after.png) ／ [数値検査](roughs/b-m2-b-f2/v03/numeric-audit.json) ／ [刊行監査](roughs/b-m2-b-f2/v03/publication-audit.md)。
+
+胸・上腕・太ももの形と男女の量感差を保ち、胴・腰・前腕・すね・足の幅や奥行きを部位ごとに調整した。脚3箱の長さ、足の前後長、女性胸の回転2立方体は維持。親指は箱8頂点と支点の両方を掌基準で近位へ0.25u動かした。v03はTポーズで保存し、v02は原本を変えず比較時に同じ配置規則でTポーズ表示する。55:45は今回も比較条件であり採用値ではない。[修正元と参照の区別](roughs/b-m2-b-f2/v03/source-register.md)。
+
+独立数値検査197項目合格。図版・PDFの検版結果と保存後の固定URL再取得結果は刊行監査で別管理。**Blockbenchアプリ実開きは未確認。** v02配下、v01、共有の旧生成ツール、既存30頁PDFと原本は上書きしない。
+
+## 直前の比較履歴｜B-M2・B-F2 無地素体 v02
 
 **胴延長・腰縮小・腕55:45の採用前ラフを追加。修正方針は反映、比率・寸法と素体の採用はレビュー待ち。**
 
-- [新しい別冊8頁PDF](roughs/b-m2-b-f2/v02/review.pdf)：**2頁（男性）→3頁（女性）**。腕の支点は4頁、親指は5頁、胴・腰は6頁、確定方針とレビュー待ちは7頁。
+- [v02別冊8頁PDF](roughs/b-m2-b-f2/v02/review.pdf)：**2頁（男性）→3頁（女性）**。腕の支点は4頁、親指は5頁、胴・腰は6頁、確定方針とレビュー待ちは7頁。
 - [版別索引](roughs/b-m2-b-f2/README.md) ／ [v02設計書](roughs/b-m2-b-f2/v02/design.md) ／ [男性編集モデル](roughs/b-m2-b-f2/v02/models/LifeRP_B-M2_plain_base_v02.bbmodel) ／ [女性編集モデル](roughs/b-m2-b-f2/v02/models/LifeRP_B-F2_plain_base_v02.bbmodel)。
 - [男性前後画像](roughs/b-m2-b-f2/v02/figures/B-M2-before-after.png) ／ [女性前後画像](roughs/b-m2-b-f2/v02/figures/B-F2-before-after.png) ／ [数値検査](roughs/b-m2-b-f2/v02/numeric-audit.json) ／ [刊行監査](roughs/b-m2-b-f2/v02/publication-audit.md)。
 - [修正前v01の原本と画像](roughs/b-m2-b-f2/v01/README.md)を履歴として保存。[元B案の男女画像](roughs/b-m2-b-f2/references/source-register.md)は輪郭参考として区別。
@@ -69,5 +81,6 @@ Blockbenchでの実開き・編集・再保存、MOD実機、関節可動域、�
 ## 次のチャットで再開するとき
 
 1. 新リポジトリ `main` の先頭とこの索引を確認する。新側の後続成果を優先し、旧側へ書き込まない。
-2. [刊行監査](publication-audit.md)のPDF SHA、[頁索引](page-map.json)、案ID・形状SHAを照合する。保存済みのモデル・画像・PDFを作り直さない。
-3. 固定コミットの再取得記録があれば読み、完了済み工程を繰り返さず、けーくんの採否または不足する工程から続ける。
+2. 現在のB案ラフは[版別索引](roughs/b-m2-b-f2/README.md)から、[v03設計書](roughs/b-m2-b-f2/v03/design.md)、[v03刊行監査](roughs/b-m2-b-f2/v03/publication-audit.md)、[成果物SHA](roughs/b-m2-b-f2/v03/artifact-manifest.json)を照合する。v02や保存済みのv03モデル・画像・PDFを作り直さない。
+3. 固定コミットの再取得記録があれば読み、完了済み工程を繰り返さず、けーくんの採否または不足する工程から続ける。GitHub取得とBlockbenchアプリ実開きは別の状態として引き継ぐ。
+4. 従来30頁版を扱う場合だけ、その版の[刊行監査](publication-audit.md)・[頁索引](page-map.json)・案IDを参照する。現在のB案ラフと旧成人15案を混同しない。

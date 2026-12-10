@@ -24,10 +24,10 @@
 
 ## 01-01の入口
 
-[01-01の索引](design-person/01-01/README.md)。現在の追加比較は[B-M2・B-F2の無地素体v02](design-person/01-01/roughs/b-m2-b-f2/README.md)。胴延長・腰縮小・肩→手首全長を維持した腕55:45を採用前ラフとして比較する。[別冊8頁](design-person/01-01/roughs/b-m2-b-f2/v02/review.pdf)の2頁（男性）→3頁（女性）が入口、4頁で腕、5頁で親指、6頁で胴・腰を確認する。方針とレビュー待ちの寸法を[設計書](design-person/01-01/roughs/b-m2-b-f2/v02/design.md)で区別する。
+[01-01の索引](design-person/01-01/README.md)。現在の比較は[B-M2・B-F2の無地素体v03](design-person/01-01/roughs/b-m2-b-f2/README.md)。胸・上腕・太ももの量感を保ち、胴と腰の幅・高さ・奥行き、前腕とすね・足の太さ、親指の掌に対する位置を見直した採用前ラフ。[別冊8頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v03/review.pdf)の2頁（男性）→3頁（女性）が入口、4頁は胸・胴・腰、5頁は腕・脚、6頁は親指。修正方針とレビュー待ちの寸法は[v03設計書](design-person/01-01/roughs/b-m2-b-f2/v03/design.md)で区別する。
 
-別冊全8頁の検版と、固定コミットからのPDF・画像・編集原本の再取得・SHA一致を確認した。[再取得記録](design-person/01-01/roughs/b-m2-b-f2/v02/proof/fixed-commit-reopen.json)。
+v02とv03の正面・真横・斜め前を共通のTポーズ、縮尺、床線、カメラで比較する。v02原本は変更せず、腕手の比較姿勢だけを剛体配置する。v03モデルは静止Tポーズで保存。独立数値検査197項目合格。図版・PDFの検版と保存後の固定URL再取得の状態は[刊行監査](design-person/01-01/roughs/b-m2-b-f2/v03/publication-audit.md)で管理する。
 
-既存の[成人15案・30頁版](design-person/01-01/review.pdf)と30編集原本は変更せず比較履歴として保持。今回のv02刊行は、新01全体の完了や標準素体の採用を示さない。Blockbenchアプリ実開きは未確認で、JSON・画像・PDFの確認やGitHubからの取得と区別する。
+直前の[v02別冊・原本](design-person/01-01/roughs/b-m2-b-f2/v02/design.md)、v01、既存の[成人15案・30頁版](design-person/01-01/review.pdf)と旧原本は保持。今回のv03は新01全体の完了や標準素体の採用を示さない。Blockbenchアプリ実開きは未確認で、JSON・画像・PDFの確認やGitHubからの取得と区別する。
 
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv02は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv03は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。

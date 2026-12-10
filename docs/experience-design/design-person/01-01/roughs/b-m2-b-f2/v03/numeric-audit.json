@@ -1,0 +1,2638 @@
+{
+  "audit_version": 1,
+  "scope": "Independent re-read of saved v02/v03 JSON, without importing or reading the generator. Cuboid geometry and an analytical common T pose; no Blockbench application launch or image inspection.",
+  "unit": "16 u = 1 m = 1 block",
+  "coordinate_convention": "+Y up, -Z front, right +X, Euler Rz @ Ry @ Rx",
+  "tolerance_u": 1e-07,
+  "pass": true,
+  "total_checks": 197,
+  "arm_measurement": "Euclidean shoulder pivot to elbow to wrist. Upper cuboid includes a 0.3 u proximal cap.",
+  "thumb_measurement": "All eight cuboid vertices and origin are expressed in the actual palm local frame relative to the wrist origin. The expected proximal displacement is [0,+0.25,0] u.",
+  "comparison_pose": "v02 arm and hand sets undergo a single rigid +/-82.5 degree shoulder rotation, then shoulder placement x=+/- (chest_width/2+0.2), y=chest_top-upper_arm_width/2, z=0; no shape edits to v02.",
+  "models": [
+    {
+      "model": "B-M2",
+      "pass": true,
+      "check_count": 95,
+      "before": {
+        "file": "v02/models/LifeRP_B-M2_plain_base_v02.bbmodel",
+        "sha256": "095db74a8eb48e1d58a308aa2f18a7d704a096f7b78345664956e79ec826c419"
+      },
+      "after": {
+        "file": "v03/models/LifeRP_B-M2_plain_base_v03.bbmodel",
+        "sha256": "1915778e78f485a9e705227098c18914ef6a9096dbc62ff57ea8de893c355089"
+      },
+      "v02_comparison_pose_transforms": [
+        {
+          "side": "R",
+          "rotation_about_original_shoulder_degrees": 82.5,
+          "original_shoulder_u": [
+            4.6,
+            23.7,
+            0.0
+          ],
+          "target_shoulder_u": [
+            3.8000000000000003,
+            22.8,
+            0.0
+          ],
+          "parts": [
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb"
+          ]
+        },
+        {
+          "side": "L",
+          "rotation_about_original_shoulder_degrees": -82.5,
+          "original_shoulder_u": [
+            -4.6,
+            23.7,
+            0.0
+          ],
+          "target_shoulder_u": [
+            -3.8000000000000003,
+            22.8,
+            0.0
+          ],
+          "parts": [
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "check": "v02_source_bytes_unchanged",
+          "pass": true
+        },
+        {
+          "check": "same_number_and_names_of_cuboids",
+          "pass": true,
+          "count": 27
+        },
+        {
+          "check": "unique_names_uuids_editable_cubes",
+          "pass": true
+        },
+        {
+          "check": "uuid_identity_preserved",
+          "pass": true
+        },
+        {
+          "check": "generic_model_no_rig_no_animation",
+          "pass": true
+        },
+        {
+          "check": "flat_complete_outliner",
+          "pass": true
+        },
+        {
+          "check": "finite_unscaled_unbeveled_positive_boxes",
+          "pass": true
+        },
+        {
+          "check": "same_single_plain_embedded_material",
+          "pass": true,
+          "rgba": [
+            152,
+            165,
+            178,
+            255
+          ]
+        },
+        {
+          "check": "face_materials_preserved",
+          "pass": true
+        },
+        {
+          "check": "head_shape_preserved_translation_only",
+          "pass": true,
+          "translation_u": [
+            0.0,
+            -1.2,
+            0.0
+          ],
+          "dimensions_u": [
+            6.0,
+            6.0,
+            6.0
+          ]
+        },
+        {
+          "check": "neck_shape_preserved_translation_only",
+          "pass": true,
+          "translation_u": [
+            0.0,
+            -1.2,
+            0.0
+          ],
+          "dimensions_u": [
+            2.3,
+            0.8000000000000007,
+            2.3
+          ]
+        },
+        {
+          "check": "chest_shape_preserved_translation_only",
+          "pass": true,
+          "translation_u": [
+            0.0,
+            -1.2,
+            0.0
+          ],
+          "dimensions_u": [
+            7.2,
+            3.8000000000000007,
+            3.6
+          ]
+        },
+        {
+          "check": "head_single_cube_preserved",
+          "pass": true
+        },
+        {
+          "check": "abdomen_trial_dimensions",
+          "pass": true,
+          "before_u": [
+            6.0,
+            4.0,
+            3.2
+          ],
+          "after_u": [
+            5.4,
+            5.4,
+            2.4
+          ]
+        },
+        {
+          "check": "abdomen_longer_narrower_thinner",
+          "pass": true
+        },
+        {
+          "check": "pelvis_single_wide_low_thin_cuboid",
+          "pass": true,
+          "before_u": [
+            5.6,
+            5.6,
+            5.6
+          ],
+          "after_u": [
+            6.4,
+            3.0,
+            2.8
+          ]
+        },
+        {
+          "check": "pelvis_bottom_and_centerline_preserved",
+          "pass": true
+        },
+        {
+          "check": "distinct_chest_abdomen_pelvis_depths",
+          "pass": true
+        },
+        {
+          "check": "sex_specific_breast_count",
+          "pass": true
+        },
+        {
+          "check": "R_true_T_pose_horizontal_segments",
+          "pass": true
+        },
+        {
+          "check": "R_arm_total_and_55_45_preserved",
+          "pass": true,
+          "segment_lengths_u": [
+            4.455000000000001,
+            3.6449999999999996
+          ],
+          "total_u": 8.100000000000001,
+          "upper_fraction": 0.55
+        },
+        {
+          "check": "R_shoulder_pose_placement_matches_common_rule",
+          "pass": true,
+          "target_u": [
+            3.8000000000000003,
+            21.6,
+            0
+          ],
+          "actual_u": [
+            3.8,
+            21.6,
+            0.0
+          ]
+        },
+        {
+          "check": "R_upper_arm_box_shape_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_upper_arm_top_aligns_chest_top",
+          "pass": true
+        },
+        {
+          "check": "R_forearm_cross_section_reduced",
+          "pass": true,
+          "before_u": [
+            2.2,
+            2.2
+          ],
+          "after_u": [
+            1.799999999999999,
+            1.7
+          ]
+        },
+        {
+          "check": "R_pivot_centrelines_preserved_in_comparison_pose",
+          "pass": true
+        },
+        {
+          "check": "R_elbow_wrist_on_distal_faces",
+          "pass": true
+        },
+        {
+          "check": "R_palm_same_shape_in_same_arm_pose",
+          "pass": true
+        },
+        {
+          "check": "R_five_fingers_equal_length_parallel",
+          "pass": true,
+          "lengths_u": [
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021
+          ],
+          "direction": [
+            1.0,
+            -6.123233995736766e-17,
+            0.0
+          ]
+        },
+        {
+          "check": "R_other_four_fingers_preserved_relative_to_palm",
+          "pass": true
+        },
+        {
+          "check": "R_thumb_entire_box_and_pivot_move_proximally",
+          "pass": true,
+          "pivot_delta_palm_axes_u": [
+            -5.692257776246379e-11,
+            0.24999999930918843,
+            0.0
+          ],
+          "every_vertex_delta_palm_axes_u": [
+            [
+              -5.6924243097000726e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              -5.6924243097000726e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              -5.692446514160565e-11,
+              0.2499999993091875,
+              0.0
+            ],
+            [
+              -5.692446514160565e-11,
+              0.2499999993091875,
+              0.0
+            ],
+            [
+              -5.692357696318595e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              -5.692357696318595e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              -5.692357696318595e-11,
+              0.24999999930918926,
+              0.0
+            ],
+            [
+              -5.692357696318595e-11,
+              0.24999999930918926,
+              0.0
+            ]
+          ]
+        },
+        {
+          "check": "R_thumb_wrist_distance_035_to_010",
+          "pass": true,
+          "before_u": 0.3500000003091882,
+          "after_u": 0.10000000099999978
+        },
+        {
+          "check": "R_thumb_origin_on_proximal_palm_side",
+          "pass": true
+        },
+        {
+          "check": "R_thumb_attaches_to_palm_not_forearm",
+          "pass": true,
+          "thumb_palm_contact": {
+            "connected": true,
+            "max_separating_axis_gap_u": -0.02499999999999858,
+            "minimum_penetration_u": 0.02499999999999858
+          },
+          "thumb_forearm": {
+            "connected": false,
+            "max_separating_axis_gap_u": 0.10000000099999795,
+            "minimum_penetration_u": 0.0
+          }
+        },
+        {
+          "check": "R_four_distal_finger_roots_on_palm",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_box_entirely_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_three_leg_boxes_and_all_lengths_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_shin_narrower_thinner_with_same_axis",
+          "pass": true,
+          "cross_section_u": [
+            2.3,
+            2.5
+          ]
+        },
+        {
+          "check": "R_foot_width_trial_length_and_floor_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_pelvis_thigh_positive_face_contact_no_gap",
+          "pass": true,
+          "vertical_gap_u": 0.0,
+          "contact_xz_u": [
+            3.0,
+            2.8
+          ],
+          "area_u2": 8.399999999999999,
+          "outer_overhang_u": 0.0
+        },
+        {
+          "check": "L_true_T_pose_horizontal_segments",
+          "pass": true
+        },
+        {
+          "check": "L_arm_total_and_55_45_preserved",
+          "pass": true,
+          "segment_lengths_u": [
+            4.455000000000001,
+            3.6449999999999996
+          ],
+          "total_u": 8.100000000000001,
+          "upper_fraction": 0.55
+        },
+        {
+          "check": "L_shoulder_pose_placement_matches_common_rule",
+          "pass": true,
+          "target_u": [
+            -3.8000000000000003,
+            21.6,
+            0
+          ],
+          "actual_u": [
+            -3.8,
+            21.6,
+            0.0
+          ]
+        },
+        {
+          "check": "L_upper_arm_box_shape_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_upper_arm_top_aligns_chest_top",
+          "pass": true
+        },
+        {
+          "check": "L_forearm_cross_section_reduced",
+          "pass": true,
+          "before_u": [
+            2.2,
+            2.2
+          ],
+          "after_u": [
+            1.799999999999999,
+            1.7
+          ]
+        },
+        {
+          "check": "L_pivot_centrelines_preserved_in_comparison_pose",
+          "pass": true
+        },
+        {
+          "check": "L_elbow_wrist_on_distal_faces",
+          "pass": true
+        },
+        {
+          "check": "L_palm_same_shape_in_same_arm_pose",
+          "pass": true
+        },
+        {
+          "check": "L_five_fingers_equal_length_parallel",
+          "pass": true,
+          "lengths_u": [
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021
+          ],
+          "direction": [
+            -1.0,
+            -6.123233995736766e-17,
+            0.0
+          ]
+        },
+        {
+          "check": "L_other_four_fingers_preserved_relative_to_palm",
+          "pass": true
+        },
+        {
+          "check": "L_thumb_entire_box_and_pivot_move_proximally",
+          "pass": true,
+          "pivot_delta_palm_axes_u": [
+            5.692257776246379e-11,
+            0.24999999930918843,
+            0.0
+          ],
+          "every_vertex_delta_palm_axes_u": [
+            [
+              5.692357696318595e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              5.692357696318595e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              5.692357696318595e-11,
+              0.24999999930918926,
+              0.0
+            ],
+            [
+              5.692357696318595e-11,
+              0.24999999930918926,
+              0.0
+            ],
+            [
+              5.6924243097000726e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              5.6924243097000726e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              5.692446514160565e-11,
+              0.2499999993091875,
+              0.0
+            ],
+            [
+              5.692446514160565e-11,
+              0.2499999993091875,
+              0.0
+            ]
+          ]
+        },
+        {
+          "check": "L_thumb_wrist_distance_035_to_010",
+          "pass": true,
+          "before_u": 0.3500000003091882,
+          "after_u": 0.10000000099999978
+        },
+        {
+          "check": "L_thumb_origin_on_proximal_palm_side",
+          "pass": true
+        },
+        {
+          "check": "L_thumb_attaches_to_palm_not_forearm",
+          "pass": true,
+          "thumb_palm_contact": {
+            "connected": true,
+            "max_separating_axis_gap_u": -0.02499999999999858,
+            "minimum_penetration_u": 0.02499999999999858
+          },
+          "thumb_forearm": {
+            "connected": false,
+            "max_separating_axis_gap_u": 0.10000000099999795,
+            "minimum_penetration_u": 0.0
+          }
+        },
+        {
+          "check": "L_four_distal_finger_roots_on_palm",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_box_entirely_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_three_leg_boxes_and_all_lengths_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_shin_narrower_thinner_with_same_axis",
+          "pass": true,
+          "cross_section_u": [
+            2.3,
+            2.5
+          ]
+        },
+        {
+          "check": "L_foot_width_trial_length_and_floor_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_pelvis_thigh_positive_face_contact_no_gap",
+          "pass": true,
+          "vertical_gap_u": 0.0,
+          "contact_xz_u": [
+            3.0,
+            2.8
+          ],
+          "area_u2": 8.399999999999999,
+          "outer_overhang_u": 0.0
+        },
+        {
+          "check": "mirror_hands_palm",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_index",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_middle",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_ring",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_little",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_thumb",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "expected_height_with_original_floor",
+          "pass": true,
+          "height_u": 29.6
+        },
+        {
+          "check": "contact_head_neck",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "check": "contact_neck_chest",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 3.552713678800501e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_chest_abdomen",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -2.6645352591003757e-15,
+          "minimum_penetration_u": 2.6645352591003757e-15
+        },
+        {
+          "check": "contact_abdomen_pelvis",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 8.881784197001252e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_chest_arm_R_upper",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -0.09999999999999876,
+          "minimum_penetration_u": 0.09999999999999876
+        },
+        {
+          "check": "contact_arm_R_upper_arm_R_lower",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 8.881784197001252e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_arm_R_lower_hand_R_palm",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -3.552713678800501e-15,
+          "minimum_penetration_u": 3.552713678800501e-15
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_index",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_middle",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_ring",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_little",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_thumb",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -0.02499999999999858,
+          "minimum_penetration_u": 0.02499999999999858
+        },
+        {
+          "check": "contact_pelvis_leg_R_thigh",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 4.440892098500626e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_leg_R_thigh_leg_R_shin",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_leg_R_shin_leg_R_foot",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_chest_arm_L_upper",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -0.09999999999999876,
+          "minimum_penetration_u": 0.09999999999999876
+        },
+        {
+          "check": "contact_arm_L_upper_arm_L_lower",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 8.881784197001252e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_arm_L_lower_hand_L_palm",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -3.552713678800501e-15,
+          "minimum_penetration_u": 3.552713678800501e-15
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_index",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_middle",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_ring",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_little",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_thumb",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -0.02499999999999858,
+          "minimum_penetration_u": 0.02499999999999858
+        },
+        {
+          "check": "contact_pelvis_leg_L_thigh",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 4.440892098500626e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_leg_L_thigh_leg_L_shin",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_leg_L_shin_leg_L_foot",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "no_new_unrelated_intersections_against_common_T_pose",
+          "pass": true,
+          "additional_contacts": []
+        }
+      ],
+      "failures": [],
+      "arm_measurements": [
+        {
+          "side": "R",
+          "shoulder_u": [
+            3.8,
+            21.6,
+            0.0
+          ],
+          "elbow_u": [
+            8.255,
+            21.6,
+            0.0
+          ],
+          "wrist_u": [
+            11.9,
+            21.6,
+            0.0
+          ],
+          "segments_u": [
+            4.455000000000001,
+            3.6449999999999996
+          ],
+          "upper_fraction": 0.55
+        },
+        {
+          "side": "L",
+          "shoulder_u": [
+            -3.8,
+            21.6,
+            0.0
+          ],
+          "elbow_u": [
+            -8.255,
+            21.6,
+            0.0
+          ],
+          "wrist_u": [
+            -11.9,
+            21.6,
+            0.0
+          ],
+          "segments_u": [
+            4.455000000000001,
+            3.6449999999999996
+          ],
+          "upper_fraction": 0.55
+        }
+      ],
+      "hand_measurements": [
+        {
+          "side": "R",
+          "old_thumb_pivot_relative_to_palm_u": [
+            -0.9999999999430774,
+            -0.3500000003091882,
+            0.0
+          ],
+          "new_thumb_pivot_relative_to_palm_u": [
+            -1.0,
+            -0.10000000099999978,
+            0.0
+          ],
+          "thumb_pivot_delta_palm_axes_u": [
+            -5.692257776246379e-11,
+            0.24999999930918843,
+            0.0
+          ],
+          "thumb_box_vertex_deltas_palm_axes_u": [
+            [
+              -5.6924243097000726e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              -5.6924243097000726e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              -5.692446514160565e-11,
+              0.2499999993091875,
+              0.0
+            ],
+            [
+              -5.692446514160565e-11,
+              0.2499999993091875,
+              0.0
+            ],
+            [
+              -5.692357696318595e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              -5.692357696318595e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              -5.692357696318595e-11,
+              0.24999999930918926,
+              0.0
+            ],
+            [
+              -5.692357696318595e-11,
+              0.24999999930918926,
+              0.0
+            ]
+          ],
+          "finger_lengths_u": [
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021
+          ],
+          "direction": [
+            1.0,
+            -6.123233995736766e-17,
+            0.0
+          ]
+        },
+        {
+          "side": "L",
+          "old_thumb_pivot_relative_to_palm_u": [
+            0.9999999999430774,
+            -0.3500000003091882,
+            0.0
+          ],
+          "new_thumb_pivot_relative_to_palm_u": [
+            1.0,
+            -0.10000000099999978,
+            0.0
+          ],
+          "thumb_pivot_delta_palm_axes_u": [
+            5.692257776246379e-11,
+            0.24999999930918843,
+            0.0
+          ],
+          "thumb_box_vertex_deltas_palm_axes_u": [
+            [
+              5.692357696318595e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              5.692357696318595e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              5.692357696318595e-11,
+              0.24999999930918926,
+              0.0
+            ],
+            [
+              5.692357696318595e-11,
+              0.24999999930918926,
+              0.0
+            ],
+            [
+              5.6924243097000726e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              5.6924243097000726e-11,
+              0.24999999930918726,
+              0.0
+            ],
+            [
+              5.692446514160565e-11,
+              0.2499999993091875,
+              0.0
+            ],
+            [
+              5.692446514160565e-11,
+              0.2499999993091875,
+              0.0
+            ]
+          ],
+          "finger_lengths_u": [
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021,
+            1.4000000000000021
+          ],
+          "direction": [
+            -1.0,
+            -6.123233995736766e-17,
+            0.0
+          ]
+        }
+      ],
+      "pelvis_thigh_contacts": [
+        {
+          "side": "R",
+          "vertical_gap_u": 0.0,
+          "contact_xz_u": [
+            3.0,
+            2.8
+          ],
+          "area_u2": 8.399999999999999,
+          "outer_overhang_u": 0.0,
+          "thigh_top_coverage": 0.7777777777777776
+        },
+        {
+          "side": "L",
+          "vertical_gap_u": 0.0,
+          "contact_xz_u": [
+            3.0,
+            2.8
+          ],
+          "area_u2": 8.399999999999999,
+          "outer_overhang_u": 0.0,
+          "thigh_top_coverage": 0.7777777777777776
+        }
+      ],
+      "required_contacts": [
+        {
+          "parts": [
+            "head",
+            "neck"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "parts": [
+            "neck",
+            "chest"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 3.552713678800501e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "chest",
+            "abdomen"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -2.6645352591003757e-15,
+          "minimum_penetration_u": 2.6645352591003757e-15
+        },
+        {
+          "parts": [
+            "abdomen",
+            "pelvis"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 8.881784197001252e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "chest",
+            "arm_R_upper"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -0.09999999999999876,
+          "minimum_penetration_u": 0.09999999999999876
+        },
+        {
+          "parts": [
+            "arm_R_upper",
+            "arm_R_lower"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 8.881784197001252e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "arm_R_lower",
+            "hand_R_palm"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -3.552713678800501e-15,
+          "minimum_penetration_u": 3.552713678800501e-15
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_index"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_middle"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_ring"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_little"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_thumb"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -0.02499999999999858,
+          "minimum_penetration_u": 0.02499999999999858
+        },
+        {
+          "parts": [
+            "pelvis",
+            "leg_R_thigh"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 4.440892098500626e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "leg_R_thigh",
+            "leg_R_shin"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "leg_R_shin",
+            "leg_R_foot"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "chest",
+            "arm_L_upper"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -0.09999999999999876,
+          "minimum_penetration_u": 0.09999999999999876
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "arm_L_lower"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 8.881784197001252e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "arm_L_lower",
+            "hand_L_palm"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -3.552713678800501e-15,
+          "minimum_penetration_u": 3.552713678800501e-15
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_index"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_middle"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_ring"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_little"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_thumb"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -0.02499999999999858,
+          "minimum_penetration_u": 0.02499999999999858
+        },
+        {
+          "parts": [
+            "pelvis",
+            "leg_L_thigh"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 4.440892098500626e-16,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "leg_L_thigh",
+            "leg_L_shin"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        }
+      ],
+      "additional_contacts": [],
+      "maximum_positive_contact_roundoff_u": 3.552713678800501e-15
+    },
+    {
+      "model": "B-F2",
+      "pass": true,
+      "check_count": 99,
+      "before": {
+        "file": "v02/models/LifeRP_B-F2_plain_base_v02.bbmodel",
+        "sha256": "3f094b02e6a3ee33ec19d519a48112f7b7bab40715072d7327031e62b1051d23"
+      },
+      "after": {
+        "file": "v03/models/LifeRP_B-F2_plain_base_v03.bbmodel",
+        "sha256": "7d79b0ae6f3636cdfd8cdf19124fca3158bdf94504de276b29cd1d657b662887"
+      },
+      "v02_comparison_pose_transforms": [
+        {
+          "side": "R",
+          "rotation_about_original_shoulder_degrees": 82.5,
+          "original_shoulder_u": [
+            4.1,
+            22.7,
+            0.0
+          ],
+          "target_shoulder_u": [
+            3.4000000000000004,
+            21.9,
+            0.0
+          ],
+          "parts": [
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb"
+          ]
+        },
+        {
+          "side": "L",
+          "rotation_about_original_shoulder_degrees": -82.5,
+          "original_shoulder_u": [
+            -4.1,
+            22.7,
+            0.0
+          ],
+          "target_shoulder_u": [
+            -3.4000000000000004,
+            21.9,
+            0.0
+          ],
+          "parts": [
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "check": "v02_source_bytes_unchanged",
+          "pass": true
+        },
+        {
+          "check": "same_number_and_names_of_cuboids",
+          "pass": true,
+          "count": 29
+        },
+        {
+          "check": "unique_names_uuids_editable_cubes",
+          "pass": true
+        },
+        {
+          "check": "uuid_identity_preserved",
+          "pass": true
+        },
+        {
+          "check": "generic_model_no_rig_no_animation",
+          "pass": true
+        },
+        {
+          "check": "flat_complete_outliner",
+          "pass": true
+        },
+        {
+          "check": "finite_unscaled_unbeveled_positive_boxes",
+          "pass": true
+        },
+        {
+          "check": "same_single_plain_embedded_material",
+          "pass": true,
+          "rgba": [
+            152,
+            165,
+            178,
+            255
+          ]
+        },
+        {
+          "check": "face_materials_preserved",
+          "pass": true
+        },
+        {
+          "check": "head_shape_preserved_translation_only",
+          "pass": true,
+          "translation_u": [
+            0.0,
+            -1.2,
+            0.0
+          ],
+          "dimensions_u": [
+            5.8,
+            5.799999999999997,
+            5.8
+          ]
+        },
+        {
+          "check": "neck_shape_preserved_translation_only",
+          "pass": true,
+          "translation_u": [
+            0.0,
+            -1.2,
+            0.0
+          ],
+          "dimensions_u": [
+            2.3,
+            0.8000000000000007,
+            2.3
+          ]
+        },
+        {
+          "check": "chest_shape_preserved_translation_only",
+          "pass": true,
+          "translation_u": [
+            0.0,
+            -1.2,
+            0.0
+          ],
+          "dimensions_u": [
+            6.4,
+            3.6000000000000014,
+            3.2
+          ]
+        },
+        {
+          "check": "head_single_cube_preserved",
+          "pass": true
+        },
+        {
+          "check": "abdomen_trial_dimensions",
+          "pass": true,
+          "before_u": [
+            5.4,
+            3.799999999999999,
+            2.8
+          ],
+          "after_u": [
+            4.6,
+            5.199999999999999,
+            2.1
+          ]
+        },
+        {
+          "check": "abdomen_longer_narrower_thinner",
+          "pass": true
+        },
+        {
+          "check": "pelvis_single_wide_low_thin_cuboid",
+          "pass": true,
+          "before_u": [
+            5.4,
+            5.4,
+            5.4
+          ],
+          "after_u": [
+            6.2,
+            2.8000000000000007,
+            2.6
+          ]
+        },
+        {
+          "check": "pelvis_bottom_and_centerline_preserved",
+          "pass": true
+        },
+        {
+          "check": "distinct_chest_abdomen_pelvis_depths",
+          "pass": true
+        },
+        {
+          "check": "sex_specific_breast_count",
+          "pass": true
+        },
+        {
+          "check": "breast_L_rotated_cube_preserved",
+          "pass": true,
+          "edges_u": [
+            2.4,
+            2.3999999999999986,
+            2.4
+          ],
+          "rotation_deg": [
+            20.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "check": "breast_R_rotated_cube_preserved",
+          "pass": true,
+          "edges_u": [
+            2.4,
+            2.3999999999999986,
+            2.4
+          ],
+          "rotation_deg": [
+            20.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "check": "R_true_T_pose_horizontal_segments",
+          "pass": true
+        },
+        {
+          "check": "R_arm_total_and_55_45_preserved",
+          "pass": true,
+          "segment_lengths_u": [
+            4.18,
+            3.42
+          ],
+          "total_u": 7.6,
+          "upper_fraction": 0.5499999999999999
+        },
+        {
+          "check": "R_shoulder_pose_placement_matches_common_rule",
+          "pass": true,
+          "target_u": [
+            3.4000000000000004,
+            20.7,
+            0
+          ],
+          "actual_u": [
+            3.4,
+            20.7,
+            0.0
+          ]
+        },
+        {
+          "check": "R_upper_arm_box_shape_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_upper_arm_top_aligns_chest_top",
+          "pass": true
+        },
+        {
+          "check": "R_forearm_cross_section_reduced",
+          "pass": true,
+          "before_u": [
+            2.0,
+            2.0
+          ],
+          "after_u": [
+            1.5500000000000007,
+            1.45
+          ]
+        },
+        {
+          "check": "R_pivot_centrelines_preserved_in_comparison_pose",
+          "pass": true
+        },
+        {
+          "check": "R_elbow_wrist_on_distal_faces",
+          "pass": true
+        },
+        {
+          "check": "R_palm_same_shape_in_same_arm_pose",
+          "pass": true
+        },
+        {
+          "check": "R_five_fingers_equal_length_parallel",
+          "pass": true,
+          "lengths_u": [
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007
+          ],
+          "direction": [
+            1.0,
+            -6.123233995736766e-17,
+            0.0
+          ]
+        },
+        {
+          "check": "R_other_four_fingers_preserved_relative_to_palm",
+          "pass": true
+        },
+        {
+          "check": "R_thumb_entire_box_and_pivot_move_proximally",
+          "pass": true,
+          "pivot_delta_palm_axes_u": [
+            9.093392705494807e-11,
+            0.2499999999059997,
+            0.0
+          ],
+          "every_vertex_delta_palm_axes_u": [
+            [
+              9.093104047508405e-11,
+              0.24999999990599697,
+              0.0
+            ],
+            [
+              9.093104047508405e-11,
+              0.24999999990599697,
+              0.0
+            ],
+            [
+              9.093481523336777e-11,
+              0.24999999990600028,
+              0.0
+            ],
+            [
+              9.093481523336777e-11,
+              0.24999999990600028,
+              0.0
+            ],
+            [
+              9.093170660889882e-11,
+              0.24999999990599742,
+              0.0
+            ],
+            [
+              9.093170660889882e-11,
+              0.24999999990599742,
+              0.0
+            ],
+            [
+              9.093170660889882e-11,
+              0.24999999990599886,
+              0.0
+            ],
+            [
+              9.093170660889882e-11,
+              0.24999999990599886,
+              0.0
+            ]
+          ]
+        },
+        {
+          "check": "R_thumb_wrist_distance_035_to_010",
+          "pass": true,
+          "before_u": 0.3500000009059995,
+          "after_u": 0.10000000099999978
+        },
+        {
+          "check": "R_thumb_origin_on_proximal_palm_side",
+          "pass": true
+        },
+        {
+          "check": "R_thumb_attaches_to_palm_not_forearm",
+          "pass": true,
+          "thumb_palm_contact": {
+            "connected": true,
+            "max_separating_axis_gap_u": -0.025000000000000355,
+            "minimum_penetration_u": 0.025000000000000355
+          },
+          "thumb_forearm": {
+            "connected": false,
+            "max_separating_axis_gap_u": 0.15000000099999844,
+            "minimum_penetration_u": 0.0
+          }
+        },
+        {
+          "check": "R_four_distal_finger_roots_on_palm",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_box_entirely_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_three_leg_boxes_and_all_lengths_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_shin_narrower_thinner_with_same_axis",
+          "pass": true,
+          "cross_section_u": [
+            2.1,
+            2.3
+          ]
+        },
+        {
+          "check": "R_foot_width_trial_length_and_floor_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_pelvis_thigh_positive_face_contact_no_gap",
+          "pass": true,
+          "vertical_gap_u": 0.0,
+          "contact_xz_u": [
+            2.9,
+            2.6
+          ],
+          "area_u2": 7.54,
+          "outer_overhang_u": 0.0
+        },
+        {
+          "check": "L_true_T_pose_horizontal_segments",
+          "pass": true
+        },
+        {
+          "check": "L_arm_total_and_55_45_preserved",
+          "pass": true,
+          "segment_lengths_u": [
+            4.18,
+            3.42
+          ],
+          "total_u": 7.6,
+          "upper_fraction": 0.5499999999999999
+        },
+        {
+          "check": "L_shoulder_pose_placement_matches_common_rule",
+          "pass": true,
+          "target_u": [
+            -3.4000000000000004,
+            20.7,
+            0
+          ],
+          "actual_u": [
+            -3.4,
+            20.7,
+            0.0
+          ]
+        },
+        {
+          "check": "L_upper_arm_box_shape_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_upper_arm_top_aligns_chest_top",
+          "pass": true
+        },
+        {
+          "check": "L_forearm_cross_section_reduced",
+          "pass": true,
+          "before_u": [
+            2.0,
+            2.0
+          ],
+          "after_u": [
+            1.5500000000000007,
+            1.45
+          ]
+        },
+        {
+          "check": "L_pivot_centrelines_preserved_in_comparison_pose",
+          "pass": true
+        },
+        {
+          "check": "L_elbow_wrist_on_distal_faces",
+          "pass": true
+        },
+        {
+          "check": "L_palm_same_shape_in_same_arm_pose",
+          "pass": true
+        },
+        {
+          "check": "L_five_fingers_equal_length_parallel",
+          "pass": true,
+          "lengths_u": [
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007
+          ],
+          "direction": [
+            -1.0,
+            -6.123233995736766e-17,
+            0.0
+          ]
+        },
+        {
+          "check": "L_other_four_fingers_preserved_relative_to_palm",
+          "pass": true
+        },
+        {
+          "check": "L_thumb_entire_box_and_pivot_move_proximally",
+          "pass": true,
+          "pivot_delta_palm_axes_u": [
+            -9.093392705494807e-11,
+            0.2499999999059997,
+            0.0
+          ],
+          "every_vertex_delta_palm_axes_u": [
+            [
+              -9.093170660889882e-11,
+              0.24999999990599742,
+              0.0
+            ],
+            [
+              -9.093170660889882e-11,
+              0.24999999990599742,
+              0.0
+            ],
+            [
+              -9.093170660889882e-11,
+              0.24999999990599886,
+              0.0
+            ],
+            [
+              -9.093170660889882e-11,
+              0.24999999990599886,
+              0.0
+            ],
+            [
+              -9.093104047508405e-11,
+              0.24999999990599697,
+              0.0
+            ],
+            [
+              -9.093104047508405e-11,
+              0.24999999990599697,
+              0.0
+            ],
+            [
+              -9.093481523336777e-11,
+              0.24999999990600028,
+              0.0
+            ],
+            [
+              -9.093481523336777e-11,
+              0.24999999990600028,
+              0.0
+            ]
+          ]
+        },
+        {
+          "check": "L_thumb_wrist_distance_035_to_010",
+          "pass": true,
+          "before_u": 0.3500000009059995,
+          "after_u": 0.10000000099999978
+        },
+        {
+          "check": "L_thumb_origin_on_proximal_palm_side",
+          "pass": true
+        },
+        {
+          "check": "L_thumb_attaches_to_palm_not_forearm",
+          "pass": true,
+          "thumb_palm_contact": {
+            "connected": true,
+            "max_separating_axis_gap_u": -0.025000000000000355,
+            "minimum_penetration_u": 0.025000000000000355
+          },
+          "thumb_forearm": {
+            "connected": false,
+            "max_separating_axis_gap_u": 0.15000000099999844,
+            "minimum_penetration_u": 0.0
+          }
+        },
+        {
+          "check": "L_four_distal_finger_roots_on_palm",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_box_entirely_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_three_leg_boxes_and_all_lengths_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_shin_narrower_thinner_with_same_axis",
+          "pass": true,
+          "cross_section_u": [
+            2.1,
+            2.3
+          ]
+        },
+        {
+          "check": "L_foot_width_trial_length_and_floor_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_pelvis_thigh_positive_face_contact_no_gap",
+          "pass": true,
+          "vertical_gap_u": 0.0,
+          "contact_xz_u": [
+            2.9,
+            2.6
+          ],
+          "area_u2": 7.54,
+          "outer_overhang_u": 0.0
+        },
+        {
+          "check": "mirror_hands_palm",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_index",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_middle",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_ring",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_little",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "mirror_hands_thumb",
+          "pass": true,
+          "max_vertex_error_u": 0.0,
+          "pivot_error_u": 0.0
+        },
+        {
+          "check": "expected_height_with_original_floor",
+          "pass": true,
+          "height_u": 28.4
+        },
+        {
+          "check": "contact_head_neck",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "check": "contact_neck_chest",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_chest_abdomen",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_abdomen_pelvis",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_chest_arm_R_upper",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -0.09999999999999876,
+          "minimum_penetration_u": 0.09999999999999876
+        },
+        {
+          "check": "contact_arm_R_upper_arm_R_lower",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_arm_R_lower_hand_R_palm",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_index",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_middle",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_ring",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_little",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "check": "contact_hand_R_palm_hand_R_thumb",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -0.025000000000000355,
+          "minimum_penetration_u": 0.025000000000000355
+        },
+        {
+          "check": "contact_pelvis_leg_R_thigh",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_leg_R_thigh_leg_R_shin",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_leg_R_shin_leg_R_foot",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_chest_arm_L_upper",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -0.09999999999999876,
+          "minimum_penetration_u": 0.09999999999999876
+        },
+        {
+          "check": "contact_arm_L_upper_arm_L_lower",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_arm_L_lower_hand_L_palm",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_index",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_middle",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_ring",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_little",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "check": "contact_hand_L_palm_hand_L_thumb",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -0.025000000000000355,
+          "minimum_penetration_u": 0.025000000000000355
+        },
+        {
+          "check": "contact_pelvis_leg_L_thigh",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_leg_L_thigh_leg_L_shin",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_leg_L_shin_leg_L_foot",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "check": "contact_chest_breast_R",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -1.1104241719908017,
+          "minimum_penetration_u": 1.1104241719908017
+        },
+        {
+          "check": "contact_chest_breast_L",
+          "pass": true,
+          "connected": true,
+          "max_separating_axis_gap_u": -1.1104241719908017,
+          "minimum_penetration_u": 1.1104241719908017
+        },
+        {
+          "check": "no_new_unrelated_intersections_against_common_T_pose",
+          "pass": true,
+          "additional_contacts": []
+        }
+      ],
+      "failures": [],
+      "arm_measurements": [
+        {
+          "side": "R",
+          "shoulder_u": [
+            3.4,
+            20.7,
+            0.0
+          ],
+          "elbow_u": [
+            7.58,
+            20.700000001,
+            0.0
+          ],
+          "wrist_u": [
+            11.0,
+            20.7,
+            0.0
+          ],
+          "segments_u": [
+            4.18,
+            3.42
+          ],
+          "upper_fraction": 0.5499999999999999
+        },
+        {
+          "side": "L",
+          "shoulder_u": [
+            -3.4,
+            20.7,
+            0.0
+          ],
+          "elbow_u": [
+            -7.58,
+            20.700000001,
+            0.0
+          ],
+          "wrist_u": [
+            -11.0,
+            20.7,
+            0.0
+          ],
+          "segments_u": [
+            4.18,
+            3.42
+          ],
+          "upper_fraction": 0.5499999999999999
+        }
+      ],
+      "hand_measurements": [
+        {
+          "side": "R",
+          "old_thumb_pivot_relative_to_palm_u": [
+            -0.9500000000909332,
+            -0.3500000009059995,
+            0.0
+          ],
+          "new_thumb_pivot_relative_to_palm_u": [
+            -0.9499999999999993,
+            -0.10000000099999978,
+            0.0
+          ],
+          "thumb_pivot_delta_palm_axes_u": [
+            9.093392705494807e-11,
+            0.2499999999059997,
+            0.0
+          ],
+          "thumb_box_vertex_deltas_palm_axes_u": [
+            [
+              9.093104047508405e-11,
+              0.24999999990599697,
+              0.0
+            ],
+            [
+              9.093104047508405e-11,
+              0.24999999990599697,
+              0.0
+            ],
+            [
+              9.093481523336777e-11,
+              0.24999999990600028,
+              0.0
+            ],
+            [
+              9.093481523336777e-11,
+              0.24999999990600028,
+              0.0
+            ],
+            [
+              9.093170660889882e-11,
+              0.24999999990599742,
+              0.0
+            ],
+            [
+              9.093170660889882e-11,
+              0.24999999990599742,
+              0.0
+            ],
+            [
+              9.093170660889882e-11,
+              0.24999999990599886,
+              0.0
+            ],
+            [
+              9.093170660889882e-11,
+              0.24999999990599886,
+              0.0
+            ]
+          ],
+          "finger_lengths_u": [
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007
+          ],
+          "direction": [
+            1.0,
+            -6.123233995736766e-17,
+            0.0
+          ]
+        },
+        {
+          "side": "L",
+          "old_thumb_pivot_relative_to_palm_u": [
+            0.9500000000909332,
+            -0.3500000009059995,
+            0.0
+          ],
+          "new_thumb_pivot_relative_to_palm_u": [
+            0.9499999999999993,
+            -0.10000000099999978,
+            0.0
+          ],
+          "thumb_pivot_delta_palm_axes_u": [
+            -9.093392705494807e-11,
+            0.2499999999059997,
+            0.0
+          ],
+          "thumb_box_vertex_deltas_palm_axes_u": [
+            [
+              -9.093170660889882e-11,
+              0.24999999990599742,
+              0.0
+            ],
+            [
+              -9.093170660889882e-11,
+              0.24999999990599742,
+              0.0
+            ],
+            [
+              -9.093170660889882e-11,
+              0.24999999990599886,
+              0.0
+            ],
+            [
+              -9.093170660889882e-11,
+              0.24999999990599886,
+              0.0
+            ],
+            [
+              -9.093104047508405e-11,
+              0.24999999990599697,
+              0.0
+            ],
+            [
+              -9.093104047508405e-11,
+              0.24999999990599697,
+              0.0
+            ],
+            [
+              -9.093481523336777e-11,
+              0.24999999990600028,
+              0.0
+            ],
+            [
+              -9.093481523336777e-11,
+              0.24999999990600028,
+              0.0
+            ]
+          ],
+          "finger_lengths_u": [
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007,
+            1.3000000000000007
+          ],
+          "direction": [
+            -1.0,
+            -6.123233995736766e-17,
+            0.0
+          ]
+        }
+      ],
+      "pelvis_thigh_contacts": [
+        {
+          "side": "R",
+          "vertical_gap_u": 0.0,
+          "contact_xz_u": [
+            2.9,
+            2.6
+          ],
+          "area_u2": 7.54,
+          "outer_overhang_u": 0.0,
+          "thigh_top_coverage": 0.7647058823529412
+        },
+        {
+          "side": "L",
+          "vertical_gap_u": 0.0,
+          "contact_xz_u": [
+            2.9,
+            2.6
+          ],
+          "area_u2": 7.54,
+          "outer_overhang_u": 0.0,
+          "thigh_top_coverage": 0.7647058823529412
+        }
+      ],
+      "required_contacts": [
+        {
+          "parts": [
+            "head",
+            "neck"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "parts": [
+            "neck",
+            "chest"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "chest",
+            "abdomen"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "abdomen",
+            "pelvis"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "chest",
+            "arm_R_upper"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -0.09999999999999876,
+          "minimum_penetration_u": 0.09999999999999876
+        },
+        {
+          "parts": [
+            "arm_R_upper",
+            "arm_R_lower"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "arm_R_lower",
+            "hand_R_palm"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_index"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_middle"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_ring"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_little"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "hand_R_thumb"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -0.025000000000000355,
+          "minimum_penetration_u": 0.025000000000000355
+        },
+        {
+          "parts": [
+            "pelvis",
+            "leg_R_thigh"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "leg_R_thigh",
+            "leg_R_shin"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "leg_R_shin",
+            "leg_R_foot"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "chest",
+            "arm_L_upper"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -0.09999999999999876,
+          "minimum_penetration_u": 0.09999999999999876
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "arm_L_lower"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "arm_L_lower",
+            "hand_L_palm"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_index"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_middle"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_ring"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 1.7763568394002505e-15,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_little"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -1.7763568394002505e-15,
+          "minimum_penetration_u": 1.7763568394002505e-15
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "hand_L_thumb"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -0.025000000000000355,
+          "minimum_penetration_u": 0.025000000000000355
+        },
+        {
+          "parts": [
+            "pelvis",
+            "leg_L_thigh"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "leg_L_thigh",
+            "leg_L_shin"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": 0.0,
+          "minimum_penetration_u": 0.0
+        },
+        {
+          "parts": [
+            "chest",
+            "breast_R"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -1.1104241719908017,
+          "minimum_penetration_u": 1.1104241719908017
+        },
+        {
+          "parts": [
+            "chest",
+            "breast_L"
+          ],
+          "connected": true,
+          "max_separating_axis_gap_u": -1.1104241719908017,
+          "minimum_penetration_u": 1.1104241719908017
+        }
+      ],
+      "additional_contacts": [],
+      "maximum_positive_contact_roundoff_u": 1.7763568394002505e-15
+    }
+  ],
+  "cross_model_checks": [
+    {
+      "check": "sex_specific_mass_retained_chest",
+      "pass": true,
+      "male_width_depth_u": [
+        7.2,
+        3.6
+      ],
+      "female_width_depth_u": [
+        6.4,
+        3.2
+      ]
+    },
+    {
+      "check": "sex_specific_mass_retained_arm_R_upper",
+      "pass": true,
+      "male_width_depth_u": [
+        2.4,
+        2.4
+      ],
+      "female_width_depth_u": [
+        2.2,
+        2.2
+      ]
+    },
+    {
+      "check": "sex_specific_mass_retained_leg_R_thigh",
+      "pass": true,
+      "male_width_depth_u": [
+        3.0,
+        3.6
+      ],
+      "female_width_depth_u": [
+        2.9,
+        3.4
+      ]
+    }
+  ]
+}
