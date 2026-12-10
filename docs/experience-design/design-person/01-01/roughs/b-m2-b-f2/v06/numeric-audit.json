@@ -1,0 +1,3570 @@
+{
+  "audit_version": "B-base v06 independent saved-JSON requirements audit",
+  "status": "pre-adoption rough; dimensions are trials; adoption pending",
+  "pass": true,
+  "source_commit": "47e2f7b1c6579ebd168a9a75dfb5d09144f73db8",
+  "unit": "u;16u=1m",
+  "tolerance_u": 1e-07,
+  "coordinate_convention": "+Y up; -Z front; Rz@Ry@Rx",
+  "total_checks": 364,
+  "total_failures": 0,
+  "blockbench_application_opened": false,
+  "source_models_modified_by_audit": false,
+  "false_positive_guards": [
+    "Fixed v05 source hashes",
+    "Actual element UUID/name pairs retained",
+    "Exact changed-element whitelist and strict changed-property sets",
+    "Both explicit pelvis Y bounds and 1.5u height checked",
+    "Thigh front/back world Z planes checked individually, not depth alone",
+    "Every v05 hand/arm element and world vertex unchanged plus semantic order check",
+    "Female local bounds and full pivot fixed; rear attachment world center fixed",
+    "All front face vertices and true front normal checked separately from pivot",
+    "Breast/chest SAT plus exact oriented polygon-clipping volume"
+  ],
+  "pelvis_pivot_note": "The pelvis editor pivot is recentered inside the resized box; this changes no static vertices and approves no rig or animation.",
+  "models": [
+    {
+      "model": "B-M2",
+      "pass": true,
+      "check_count": 170,
+      "failures": [],
+      "before": {
+        "file": "LifeRP_B-M2_plain_base_v05.bbmodel",
+        "sha256": "08e8615bbe2f66d8a10b65470bf78830c4f6a4f9243dd8f34a3a0fa136d10233",
+        "size_bytes": 42801
+      },
+      "after": {
+        "file": "LifeRP_B-M2_plain_base_v06.bbmodel",
+        "sha256": "39b864c8cba698ab54b942c1cab40356d2c9f7c85e9d85fe8877cf156fbb917a",
+        "size_bytes": 42802
+      },
+      "changed_element_count": 4,
+      "changed_elements": [
+        "abdomen",
+        "leg_L_thigh",
+        "leg_R_thigh",
+        "pelvis"
+      ],
+      "pelvis_dimensions_before_u": [
+        6.4,
+        2.2,
+        2.8
+      ],
+      "pelvis_dimensions_after_u": [
+        6.4,
+        1.5,
+        2.8
+      ],
+      "pelvis_y_bounds_before_u": [
+        12.2,
+        14.4
+      ],
+      "pelvis_y_bounds_after_u": [
+        13.3,
+        14.8
+      ],
+      "pelvis_editor_pivot_before_after_u": [
+        [
+          0.0,
+          12.9,
+          0.0
+        ],
+        [
+          0.0,
+          14.05,
+          0.0
+        ]
+      ],
+      "abdomen_height_before_after_u": [
+        4.6,
+        4.2
+      ],
+      "height_before_after_u": [
+        29.6,
+        29.6
+      ],
+      "full_body_bounds_before_after_u": [
+        [
+          [
+            -15.4,
+            0.0,
+            -3.0
+          ],
+          [
+            15.4,
+            29.6,
+            3.0
+          ]
+        ],
+        [
+          [
+            -15.4,
+            0.0,
+            -3.0
+          ],
+          [
+            15.4,
+            29.6,
+            3.0
+          ]
+        ]
+      ],
+      "legs": {
+        "R": {
+          "pelvis_bottom_y_u": 13.3,
+          "thigh_top_y_u": 13.3,
+          "knee_y_u": 5.8,
+          "sole_y_u": 0.0,
+          "vertical_gap_u": 0.0,
+          "thigh_dimensions_before_u": [
+            3.0,
+            6.4,
+            3.6
+          ],
+          "thigh_dimensions_after_u": [
+            3.0,
+            7.5,
+            2.8
+          ],
+          "pelvis_depth_u": 2.8,
+          "front_plane_step_before_u": -0.4,
+          "back_plane_step_before_u": 0.4,
+          "front_plane_step_after_u": 0.0,
+          "back_plane_step_after_u": 0.0,
+          "contact_area_u2": 8.4
+        },
+        "L": {
+          "pelvis_bottom_y_u": 13.3,
+          "thigh_top_y_u": 13.3,
+          "knee_y_u": 5.8,
+          "sole_y_u": 0.0,
+          "vertical_gap_u": 0.0,
+          "thigh_dimensions_before_u": [
+            3.0,
+            6.4,
+            3.6
+          ],
+          "thigh_dimensions_after_u": [
+            3.0,
+            7.5,
+            2.8
+          ],
+          "pelvis_depth_u": 2.8,
+          "front_plane_step_before_u": -0.4,
+          "back_plane_step_before_u": 0.4,
+          "front_plane_step_after_u": 0.0,
+          "back_plane_step_after_u": 0.0,
+          "contact_area_u2": 8.4
+        }
+      },
+      "hands": {
+        "R": {
+          "before_order_top_to_bottom": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "after_order_top_to_bottom": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "world_centers_before": {
+            "thumb": [
+              12.700000001,
+              22.7975,
+              0.0
+            ],
+            "index": [
+              14.7,
+              22.35,
+              0.0
+            ],
+            "middle": [
+              14.7,
+              21.85,
+              0.0
+            ],
+            "ring": [
+              14.7,
+              21.35,
+              0.0
+            ],
+            "little": [
+              14.7,
+              20.85,
+              0.0
+            ]
+          },
+          "world_centers_after": {
+            "thumb": [
+              12.700000001,
+              22.7975,
+              0.0
+            ],
+            "index": [
+              14.7,
+              22.35,
+              0.0
+            ],
+            "middle": [
+              14.7,
+              21.85,
+              0.0
+            ],
+            "ring": [
+              14.7,
+              21.35,
+              0.0
+            ],
+            "little": [
+              14.7,
+              20.85,
+              0.0
+            ]
+          },
+          "named_finger_world_translations_u": {
+            "thumb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "index": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "middle": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ring": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "little": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "thumb_pivot": [
+            12.000000001,
+            22.6,
+            0.0
+          ],
+          "nearest_to_thumb": "index",
+          "thumb_to_finger_distances_u": {
+            "index": 0.601019965,
+            "middle": 0.803881209,
+            "ring": 1.196338162,
+            "little": 1.648097388
+          },
+          "thumb_above_four_clearance_u": 0.035
+        },
+        "L": {
+          "before_order_top_to_bottom": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "after_order_top_to_bottom": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "world_centers_before": {
+            "thumb": [
+              -12.700000001,
+              22.7975,
+              0.0
+            ],
+            "index": [
+              -14.7,
+              22.35,
+              0.0
+            ],
+            "middle": [
+              -14.7,
+              21.85,
+              0.0
+            ],
+            "ring": [
+              -14.7,
+              21.35,
+              0.0
+            ],
+            "little": [
+              -14.7,
+              20.85,
+              0.0
+            ]
+          },
+          "world_centers_after": {
+            "thumb": [
+              -12.700000001,
+              22.7975,
+              0.0
+            ],
+            "index": [
+              -14.7,
+              22.35,
+              0.0
+            ],
+            "middle": [
+              -14.7,
+              21.85,
+              0.0
+            ],
+            "ring": [
+              -14.7,
+              21.35,
+              0.0
+            ],
+            "little": [
+              -14.7,
+              20.85,
+              0.0
+            ]
+          },
+          "named_finger_world_translations_u": {
+            "thumb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "index": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "middle": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ring": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "little": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "thumb_pivot": [
+            -12.000000001,
+            22.6,
+            0.0
+          ],
+          "nearest_to_thumb": "index",
+          "thumb_to_finger_distances_u": {
+            "index": 0.601019965,
+            "middle": 0.803881209,
+            "ring": 1.196338162,
+            "little": 1.648097388
+          },
+          "thumb_above_four_clearance_u": 0.035
+        }
+      },
+      "breasts": {},
+      "checks": [
+        {
+          "check": "v05_source_bytes_match_published_fixed_commit",
+          "pass": true,
+          "actual": "08e8615bbe2f66d8a10b65470bf78830c4f6a4f9243dd8f34a3a0fa136d10233",
+          "expected": "08e8615bbe2f66d8a10b65470bf78830c4f6a4f9243dd8f34a3a0fa136d10233"
+        },
+        {
+          "check": "same_cube_count_and_unique_names_uuids",
+          "pass": true
+        },
+        {
+          "check": "same_name_uuid_pairs_in_same_order",
+          "pass": true
+        },
+        {
+          "check": "same_flat_outliner_and_no_parent_transforms",
+          "pass": true
+        },
+        {
+          "check": "no_rig_or_animation",
+          "pass": true
+        },
+        {
+          "check": "top_level_properties_unchanged_except_edition_identifiers_and_elements",
+          "pass": true
+        },
+        {
+          "check": "edition_name_and_identifier_are_v06",
+          "pass": true
+        },
+        {
+          "check": "generic_free_bbmodel",
+          "pass": true
+        },
+        {
+          "check": "neutral_material_preserved",
+          "pass": true
+        },
+        {
+          "check": "exact_changed_element_whitelist",
+          "pass": true,
+          "actual": [
+            "abdomen",
+            "leg_L_thigh",
+            "leg_R_thigh",
+            "pelvis"
+          ],
+          "expected": [
+            "abdomen",
+            "leg_L_thigh",
+            "leg_R_thigh",
+            "pelvis"
+          ]
+        },
+        {
+          "check": "exact_changed_count",
+          "pass": true,
+          "actual": 4,
+          "expected": 4
+        },
+        {
+          "check": "head_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "head_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "head_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "neck_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "neck_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "neck_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "chest_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "chest_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "chest_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "abdomen_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "abdomen_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "pelvis_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "pelvis_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_R_upper_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "arm_R_upper_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_R_upper_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "arm_R_lower_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "arm_R_lower_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_R_lower_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_palm_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_palm_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_palm_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_index_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_index_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_index_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_middle_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_middle_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_middle_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_ring_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_ring_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_ring_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_little_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_little_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_little_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_thumb_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_thumb_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_thumb_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "arm_L_upper_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "arm_L_upper_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_L_upper_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "arm_L_lower_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "arm_L_lower_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_L_lower_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_palm_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_palm_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_palm_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_index_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_index_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_index_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_middle_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_middle_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_middle_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_ring_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_ring_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_ring_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_little_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_little_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_little_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_thumb_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_thumb_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_thumb_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "leg_R_thigh_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_R_thigh_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_R_shin_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_R_shin_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_R_shin_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "leg_R_foot_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_R_foot_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_R_foot_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "leg_L_thigh_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_L_thigh_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_L_shin_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_L_shin_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_L_shin_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "leg_L_foot_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_L_foot_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_L_foot_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "pelvis_exact_y_bounds",
+          "pass": true,
+          "actual": [
+            13.3,
+            14.8
+          ],
+          "expected": [
+            13.3,
+            14.8
+          ]
+        },
+        {
+          "check": "pelvis_exact_height_1_5u",
+          "pass": true,
+          "actual": 1.5,
+          "expected": 1.5
+        },
+        {
+          "check": "pelvis_upper_edge_rises_0_4u",
+          "pass": true
+        },
+        {
+          "check": "pelvis_width_depth_and_x_z_planes_preserved",
+          "pass": true
+        },
+        {
+          "check": "pelvis_remains_axis_aligned_and_unrotated",
+          "pass": true
+        },
+        {
+          "check": "pelvis_editor_pivot_recentered_inside_box_x_z_fixed",
+          "pass": true,
+          "actual": {
+            "before": [
+              0.0,
+              12.9,
+              0.0
+            ],
+            "after": [
+              0.0,
+              14.05,
+              0.0
+            ]
+          }
+        },
+        {
+          "check": "pelvis_pivot_recenter_has_zero_static_vertex_effect",
+          "pass": true
+        },
+        {
+          "check": "abdomen_lower_edge_only_raised_0_4u",
+          "pass": true
+        },
+        {
+          "check": "abdomen_height_reduced_0_4u_and_top_fixed",
+          "pass": true,
+          "actual": {
+            "before": 4.6,
+            "after": 4.2
+          }
+        },
+        {
+          "check": "chest_entire_box_unchanged",
+          "pass": true
+        },
+        {
+          "check": "pelvis_abdomen_face_contact_without_gap",
+          "pass": true
+        },
+        {
+          "check": "abdomen_chest_face_contact_without_gap",
+          "pass": true
+        },
+        {
+          "check": "overall_height_and_floor_unchanged",
+          "pass": true,
+          "actual": 29.6,
+          "expected": 29.6
+        },
+        {
+          "check": "full_body_width_head_top_and_floor_preserved",
+          "pass": true,
+          "actual": {
+            "before_bounds": [
+              [
+                -15.4,
+                0.0,
+                -3.0
+              ],
+              [
+                15.4,
+                29.6,
+                3.0
+              ]
+            ],
+            "after_bounds": [
+              [
+                -15.4,
+                0.0,
+                -3.0
+              ],
+              [
+                15.4,
+                29.6,
+                3.0
+              ]
+            ]
+          },
+          "expected": "X width and Y height/floor fixed; female breast rotation may change extreme Z"
+        },
+        {
+          "check": "R_three_boxes_per_leg_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_upper_edge_and_root_pivot_reach_pelvis_lower_edge",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_width_x_planes_and_knee_y_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_depth_matches_pelvis",
+          "pass": true,
+          "actual": {
+            "pelvis_depth": 2.8,
+            "thigh_depth": 2.8
+          }
+        },
+        {
+          "check": "R_thigh_front_and_back_world_planes_align_with_pelvis",
+          "pass": true,
+          "actual": {
+            "pelvis_z": [
+              -1.4,
+              1.4
+            ],
+            "thigh_z": [
+              -1.4,
+              1.4
+            ]
+          }
+        },
+        {
+          "check": "R_knee_shin_sole_and_foot_unchanged",
+          "pass": true
+        },
+        {
+          "check": "R_pelvis_thigh_face_contact_without_gap",
+          "pass": true,
+          "actual": {
+            "overlap_xyz_u": [
+              3.0,
+              0.0,
+              2.8
+            ],
+            "positive_gap_u": 0.0,
+            "face_or_volume_contact": true
+          }
+        },
+        {
+          "check": "R_pelvis_thigh_full_thigh_top_area_contact",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_shin_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_v05_correct_named_finger_order_detected",
+          "pass": true,
+          "actual": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "expected": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "check": "R_v06_correct_named_finger_order_preserved",
+          "pass": true,
+          "actual": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "expected": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "check": "R_thumb_entire_box_and_anchor_unchanged",
+          "pass": true
+        },
+        {
+          "check": "R_palm_forearm_and_upper_arm_unchanged",
+          "pass": true
+        },
+        {
+          "check": "R_thumb_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_index_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_middle_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_ring_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_little_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_index_is_immediately_next_and_geometrically_nearest_to_thumb",
+          "pass": true,
+          "actual": {
+            "top_two": [
+              "thumb",
+              "index"
+            ],
+            "closest": "index"
+          }
+        },
+        {
+          "check": "R_little_is_opposite_thumb_side",
+          "pass": true
+        },
+        {
+          "check": "R_all_five_fingers_equal_length_parallel_and_outward",
+          "pass": true,
+          "actual": [
+            1.4,
+            1.4,
+            1.4,
+            1.4,
+            1.4
+          ]
+        },
+        {
+          "check": "R_thumb_remains_above_all_four",
+          "pass": true,
+          "actual": 0.035
+        },
+        {
+          "check": "R_thumb_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_index_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_middle_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_ring_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_little_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_palm_faces_front",
+          "pass": true
+        },
+        {
+          "check": "R_horizontal_T_pose_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_three_boxes_per_leg_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_upper_edge_and_root_pivot_reach_pelvis_lower_edge",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_width_x_planes_and_knee_y_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_depth_matches_pelvis",
+          "pass": true,
+          "actual": {
+            "pelvis_depth": 2.8,
+            "thigh_depth": 2.8
+          }
+        },
+        {
+          "check": "L_thigh_front_and_back_world_planes_align_with_pelvis",
+          "pass": true,
+          "actual": {
+            "pelvis_z": [
+              -1.4,
+              1.4
+            ],
+            "thigh_z": [
+              -1.4,
+              1.4
+            ]
+          }
+        },
+        {
+          "check": "L_knee_shin_sole_and_foot_unchanged",
+          "pass": true
+        },
+        {
+          "check": "L_pelvis_thigh_face_contact_without_gap",
+          "pass": true,
+          "actual": {
+            "overlap_xyz_u": [
+              3.0,
+              0.0,
+              2.8
+            ],
+            "positive_gap_u": 0.0,
+            "face_or_volume_contact": true
+          }
+        },
+        {
+          "check": "L_pelvis_thigh_full_thigh_top_area_contact",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_shin_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_v05_correct_named_finger_order_detected",
+          "pass": true,
+          "actual": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "expected": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "check": "L_v06_correct_named_finger_order_preserved",
+          "pass": true,
+          "actual": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "expected": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "check": "L_thumb_entire_box_and_anchor_unchanged",
+          "pass": true
+        },
+        {
+          "check": "L_palm_forearm_and_upper_arm_unchanged",
+          "pass": true
+        },
+        {
+          "check": "L_thumb_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_index_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_middle_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_ring_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_little_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_index_is_immediately_next_and_geometrically_nearest_to_thumb",
+          "pass": true,
+          "actual": {
+            "top_two": [
+              "thumb",
+              "index"
+            ],
+            "closest": "index"
+          }
+        },
+        {
+          "check": "L_little_is_opposite_thumb_side",
+          "pass": true
+        },
+        {
+          "check": "L_all_five_fingers_equal_length_parallel_and_outward",
+          "pass": true,
+          "actual": [
+            1.4,
+            1.4,
+            1.4,
+            1.4,
+            1.4
+          ]
+        },
+        {
+          "check": "L_thumb_remains_above_all_four",
+          "pass": true,
+          "actual": 0.035
+        },
+        {
+          "check": "L_thumb_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_index_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_middle_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_ring_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_little_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_palm_faces_front",
+          "pass": true
+        },
+        {
+          "check": "L_horizontal_T_pose_preserved",
+          "pass": true
+        },
+        {
+          "check": "palm_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "thumb_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "index_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "middle_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "ring_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "little_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "leg_thigh_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "leg_shin_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "leg_foot_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "male_chest_unchanged_and_no_breast_added",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "model": "B-F2",
+      "pass": true,
+      "check_count": 194,
+      "failures": [],
+      "before": {
+        "file": "LifeRP_B-F2_plain_base_v05.bbmodel",
+        "sha256": "944d7b3a814e303d785f9a40d3cd2e8ec238845d0fbb480a0a7ca9ae50e0d332",
+        "size_bytes": 46006
+      },
+      "after": {
+        "file": "LifeRP_B-F2_plain_base_v06.bbmodel",
+        "sha256": "450c444aaa35aa64e4cde3fc5da696afed02d3b15a8fca0a2cc65fd7a8c65935",
+        "size_bytes": 46007
+      },
+      "changed_element_count": 6,
+      "changed_elements": [
+        "abdomen",
+        "breast_L",
+        "breast_R",
+        "leg_L_thigh",
+        "leg_R_thigh",
+        "pelvis"
+      ],
+      "pelvis_dimensions_before_u": [
+        6.2,
+        2.0,
+        2.6
+      ],
+      "pelvis_dimensions_after_u": [
+        6.2,
+        1.5,
+        2.6
+      ],
+      "pelvis_y_bounds_before_u": [
+        11.8,
+        13.8
+      ],
+      "pelvis_y_bounds_after_u": [
+        12.7,
+        14.2
+      ],
+      "pelvis_editor_pivot_before_after_u": [
+        [
+          0.0,
+          12.4,
+          0.0
+        ],
+        [
+          0.0,
+          13.45,
+          0.0
+        ]
+      ],
+      "abdomen_height_before_after_u": [
+        4.4,
+        4.0
+      ],
+      "height_before_after_u": [
+        28.4,
+        28.4
+      ],
+      "full_body_bounds_before_after_u": [
+        [
+          [
+            -14.3,
+            0.0,
+            -3.47191642
+          ],
+          [
+            14.3,
+            28.4,
+            2.9
+          ]
+        ],
+        [
+          [
+            -14.3,
+            0.0,
+            -3.565686462
+          ],
+          [
+            14.3,
+            28.4,
+            2.9
+          ]
+        ]
+      ],
+      "legs": {
+        "R": {
+          "pelvis_bottom_y_u": 12.7,
+          "thigh_top_y_u": 12.7,
+          "knee_y_u": 5.5,
+          "sole_y_u": 0.0,
+          "vertical_gap_u": 0.0,
+          "thigh_dimensions_before_u": [
+            2.9,
+            6.3,
+            3.4
+          ],
+          "thigh_dimensions_after_u": [
+            2.9,
+            7.2,
+            2.6
+          ],
+          "pelvis_depth_u": 2.6,
+          "front_plane_step_before_u": -0.4,
+          "back_plane_step_before_u": 0.4,
+          "front_plane_step_after_u": 0.0,
+          "back_plane_step_after_u": 0.0,
+          "contact_area_u2": 7.54
+        },
+        "L": {
+          "pelvis_bottom_y_u": 12.7,
+          "thigh_top_y_u": 12.7,
+          "knee_y_u": 5.5,
+          "sole_y_u": 0.0,
+          "vertical_gap_u": 0.0,
+          "thigh_dimensions_before_u": [
+            2.9,
+            6.3,
+            3.4
+          ],
+          "thigh_dimensions_after_u": [
+            2.9,
+            7.2,
+            2.6
+          ],
+          "pelvis_depth_u": 2.6,
+          "front_plane_step_before_u": -0.4,
+          "back_plane_step_before_u": 0.4,
+          "front_plane_step_after_u": 0.0,
+          "back_plane_step_after_u": 0.0,
+          "contact_area_u2": 7.54
+        }
+      },
+      "hands": {
+        "R": {
+          "before_order_top_to_bottom": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "after_order_top_to_bottom": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "world_centers_before": {
+            "thumb": [
+              11.750000001,
+              21.8375,
+              0.0
+            ],
+            "index": [
+              13.65,
+              21.42,
+              0.0
+            ],
+            "middle": [
+              13.65,
+              20.94,
+              0.0
+            ],
+            "ring": [
+              13.65,
+              20.46,
+              0.0
+            ],
+            "little": [
+              13.65,
+              19.98,
+              0.0
+            ]
+          },
+          "world_centers_after": {
+            "thumb": [
+              11.750000001,
+              21.8375,
+              0.0
+            ],
+            "index": [
+              13.65,
+              21.42,
+              0.0
+            ],
+            "middle": [
+              13.65,
+              20.94,
+              0.0
+            ],
+            "ring": [
+              13.65,
+              20.46,
+              0.0
+            ],
+            "little": [
+              13.65,
+              19.98,
+              0.0
+            ]
+          },
+          "named_finger_world_translations_u": {
+            "thumb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "index": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "middle": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ring": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "little": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "thumb_pivot": [
+            11.100000001,
+            21.65,
+            0.0
+          ],
+          "nearest_to_thumb": "index",
+          "thumb_to_finger_distances_u": {
+            "index": 0.600520606,
+            "middle": 0.784235296,
+            "ring": 1.153353805,
+            "little": 1.583106124
+          },
+          "thumb_above_four_clearance_u": 0.025
+        },
+        "L": {
+          "before_order_top_to_bottom": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "after_order_top_to_bottom": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "world_centers_before": {
+            "thumb": [
+              -11.750000001,
+              21.8375,
+              0.0
+            ],
+            "index": [
+              -13.65,
+              21.42,
+              0.0
+            ],
+            "middle": [
+              -13.65,
+              20.94,
+              0.0
+            ],
+            "ring": [
+              -13.65,
+              20.46,
+              0.0
+            ],
+            "little": [
+              -13.65,
+              19.98,
+              0.0
+            ]
+          },
+          "world_centers_after": {
+            "thumb": [
+              -11.750000001,
+              21.8375,
+              0.0
+            ],
+            "index": [
+              -13.65,
+              21.42,
+              0.0
+            ],
+            "middle": [
+              -13.65,
+              20.94,
+              0.0
+            ],
+            "ring": [
+              -13.65,
+              20.46,
+              0.0
+            ],
+            "little": [
+              -13.65,
+              19.98,
+              0.0
+            ]
+          },
+          "named_finger_world_translations_u": {
+            "thumb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "index": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "middle": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ring": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "little": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "thumb_pivot": [
+            -11.100000001,
+            21.65,
+            0.0
+          ],
+          "nearest_to_thumb": "index",
+          "thumb_to_finger_distances_u": {
+            "index": 0.600520606,
+            "middle": 0.784235296,
+            "ring": 1.153353805,
+            "little": 1.583106124
+          },
+          "thumb_above_four_clearance_u": 0.025
+        }
+      },
+      "breasts": {
+        "R": {
+          "before": {
+            "dimensions_u": [
+              2.4,
+              2.4,
+              2.4
+            ],
+            "origin": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation_degrees": [
+              -10.0,
+              0.0,
+              0.0
+            ],
+            "world_center": [
+              1.4,
+              20.110424172,
+              -2.081769304
+            ],
+            "world_bounds": [
+              [
+                0.2,
+                18.720277055,
+                -3.47191642
+              ],
+              [
+                2.6,
+                21.500571289,
+                -0.691622187
+              ]
+            ],
+            "rear_face_world_center": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "front_face_world_center": [
+              1.4,
+              19.902046359,
+              -3.263538607
+            ],
+            "front_normal_world": [
+              0.0,
+              -0.173648178,
+              -0.984807753
+            ],
+            "front_normal_elevation_degrees": -10.0
+          },
+          "after": {
+            "dimensions_u": [
+              2.4,
+              2.4,
+              2.4
+            ],
+            "origin": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation_degrees": [
+              -20.0,
+              0.0,
+              0.0
+            ],
+            "world_center": [
+              1.4,
+              19.908377813,
+              -2.027631145
+            ],
+            "world_bounds": [
+              [
+                0.2,
+                18.370322496,
+                -3.565686462
+              ],
+              [
+                2.6,
+                21.44643313,
+                -0.489575828
+              ]
+            ],
+            "rear_face_world_center": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "front_face_world_center": [
+              1.4,
+              19.497953641,
+              -3.15526229
+            ],
+            "front_normal_world": [
+              0.0,
+              -0.342020143,
+              -0.939692621
+            ],
+            "front_normal_elevation_degrees": -20.0
+          },
+          "world_center_delta": [
+            0.0,
+            -0.202046359,
+            0.054138159
+          ],
+          "pivot_delta": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rear_attachment_delta": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "front_face_center_delta": [
+            0.0,
+            -0.404092718,
+            0.108276317
+          ],
+          "front_face_vertex_deltas": [
+            [
+              0.0,
+              -0.349954559,
+              0.310322676
+            ],
+            [
+              0.0,
+              -0.458230876,
+              -0.093770041
+            ],
+            [
+              0.0,
+              -0.349954559,
+              0.310322676
+            ],
+            [
+              0.0,
+              -0.458230876,
+              -0.093770041
+            ]
+          ],
+          "chest_intersection_SAT": {
+            "method": "OBB separating-axis theorem: 3+3 face axes and 9 cross axes",
+            "candidate_axis_count": 15,
+            "nondegenerate_axis_count": 14,
+            "intersects": true,
+            "positive_volume_overlap": true,
+            "minimum_projection_overlap_u": 1.110424172,
+            "axes": [
+              {
+                "axis": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.939692621,
+                  -0.342020143
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.342020143,
+                  0.939692621
+                ],
+                "projection_overlap_u": 1.382457793
+              },
+              {
+                "axis": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "projection_overlap_u": 3.076110634
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "projection_overlap_u": 1.110424172
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "projection_overlap_u": 1.110424172
+              },
+              {
+                "axis": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "projection_overlap_u": 3.076110634
+              },
+              {
+                "axis": [
+                  0.0,
+                  -0.342020143,
+                  -0.939692621
+                ],
+                "projection_overlap_u": 1.382457793
+              },
+              {
+                "axis": [
+                  1.0,
+                  -0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  1.0,
+                  -0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.939692621,
+                  -0.342020143
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              }
+            ]
+          },
+          "chest_intersection_volume_before": {
+            "applicable": true,
+            "method": "X-only oriented cube YZ polygon clipped by fixed chest rectangle; area × X overlap",
+            "clipped_yz_polygon": [
+              [
+                18.976861164,
+                -1.6
+              ],
+              [
+                21.413885033,
+                -1.6
+              ],
+              [
+                21.500571289,
+                -1.108377813
+              ],
+              [
+                19.137032681,
+                -0.691622187
+              ]
+            ],
+            "cross_section_area_u2": 1.705916708,
+            "overlap_x_u": 2.4,
+            "volume_u3": 4.094200099
+          },
+          "chest_intersection_volume_after": {
+            "applicable": true,
+            "method": "X-only oriented cube YZ polygon clipped by fixed chest rectangle; area × X overlap",
+            "clipped_yz_polygon": [
+              [
+                18.787009494,
+                -1.6
+              ],
+              [
+                21.341036148,
+                -1.6
+              ],
+              [
+                21.44643313,
+                -1.310424172
+              ],
+              [
+                19.19117084,
+                -0.489575828
+              ]
+            ],
+            "cross_section_area_u2": 1.787818658,
+            "overlap_x_u": 2.4,
+            "volume_u3": 4.290764779
+          }
+        },
+        "L": {
+          "before": {
+            "dimensions_u": [
+              2.4,
+              2.4,
+              2.4
+            ],
+            "origin": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation_degrees": [
+              -10.0,
+              0.0,
+              0.0
+            ],
+            "world_center": [
+              -1.4,
+              20.110424172,
+              -2.081769304
+            ],
+            "world_bounds": [
+              [
+                -2.6,
+                18.720277055,
+                -3.47191642
+              ],
+              [
+                -0.2,
+                21.500571289,
+                -0.691622187
+              ]
+            ],
+            "rear_face_world_center": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "front_face_world_center": [
+              -1.4,
+              19.902046359,
+              -3.263538607
+            ],
+            "front_normal_world": [
+              0.0,
+              -0.173648178,
+              -0.984807753
+            ],
+            "front_normal_elevation_degrees": -10.0
+          },
+          "after": {
+            "dimensions_u": [
+              2.4,
+              2.4,
+              2.4
+            ],
+            "origin": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "rotation_degrees": [
+              -20.0,
+              0.0,
+              0.0
+            ],
+            "world_center": [
+              -1.4,
+              19.908377813,
+              -2.027631145
+            ],
+            "world_bounds": [
+              [
+                -2.6,
+                18.370322496,
+                -3.565686462
+              ],
+              [
+                -0.2,
+                21.44643313,
+                -0.489575828
+              ]
+            ],
+            "rear_face_world_center": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "front_face_world_center": [
+              -1.4,
+              19.497953641,
+              -3.15526229
+            ],
+            "front_normal_world": [
+              0.0,
+              -0.342020143,
+              -0.939692621
+            ],
+            "front_normal_elevation_degrees": -20.0
+          },
+          "world_center_delta": [
+            0.0,
+            -0.202046359,
+            0.054138159
+          ],
+          "pivot_delta": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rear_attachment_delta": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "front_face_center_delta": [
+            0.0,
+            -0.404092718,
+            0.108276317
+          ],
+          "front_face_vertex_deltas": [
+            [
+              0.0,
+              -0.349954559,
+              0.310322676
+            ],
+            [
+              0.0,
+              -0.458230876,
+              -0.093770041
+            ],
+            [
+              0.0,
+              -0.349954559,
+              0.310322676
+            ],
+            [
+              0.0,
+              -0.458230876,
+              -0.093770041
+            ]
+          ],
+          "chest_intersection_SAT": {
+            "method": "OBB separating-axis theorem: 3+3 face axes and 9 cross axes",
+            "candidate_axis_count": 15,
+            "nondegenerate_axis_count": 14,
+            "intersects": true,
+            "positive_volume_overlap": true,
+            "minimum_projection_overlap_u": 1.110424172,
+            "axes": [
+              {
+                "axis": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.939692621,
+                  -0.342020143
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.342020143,
+                  0.939692621
+                ],
+                "projection_overlap_u": 1.382457793
+              },
+              {
+                "axis": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "projection_overlap_u": 3.076110634
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "projection_overlap_u": 1.110424172
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "projection_overlap_u": 1.110424172
+              },
+              {
+                "axis": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "projection_overlap_u": 3.076110634
+              },
+              {
+                "axis": [
+                  0.0,
+                  -0.342020143,
+                  -0.939692621
+                ],
+                "projection_overlap_u": 1.382457793
+              },
+              {
+                "axis": [
+                  1.0,
+                  -0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  1.0,
+                  -0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  0.0,
+                  0.939692621,
+                  -0.342020143
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              },
+              {
+                "axis": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "projection_overlap_u": 2.4
+              }
+            ]
+          },
+          "chest_intersection_volume_before": {
+            "applicable": true,
+            "method": "X-only oriented cube YZ polygon clipped by fixed chest rectangle; area × X overlap",
+            "clipped_yz_polygon": [
+              [
+                18.976861164,
+                -1.6
+              ],
+              [
+                21.413885033,
+                -1.6
+              ],
+              [
+                21.500571289,
+                -1.108377813
+              ],
+              [
+                19.137032681,
+                -0.691622187
+              ]
+            ],
+            "cross_section_area_u2": 1.705916708,
+            "overlap_x_u": 2.4,
+            "volume_u3": 4.094200099
+          },
+          "chest_intersection_volume_after": {
+            "applicable": true,
+            "method": "X-only oriented cube YZ polygon clipped by fixed chest rectangle; area × X overlap",
+            "clipped_yz_polygon": [
+              [
+                18.787009494,
+                -1.6
+              ],
+              [
+                21.341036148,
+                -1.6
+              ],
+              [
+                21.44643313,
+                -1.310424172
+              ],
+              [
+                19.19117084,
+                -0.489575828
+              ]
+            ],
+            "cross_section_area_u2": 1.787818658,
+            "overlap_x_u": 2.4,
+            "volume_u3": 4.290764779
+          }
+        }
+      },
+      "checks": [
+        {
+          "check": "v05_source_bytes_match_published_fixed_commit",
+          "pass": true,
+          "actual": "944d7b3a814e303d785f9a40d3cd2e8ec238845d0fbb480a0a7ca9ae50e0d332",
+          "expected": "944d7b3a814e303d785f9a40d3cd2e8ec238845d0fbb480a0a7ca9ae50e0d332"
+        },
+        {
+          "check": "same_cube_count_and_unique_names_uuids",
+          "pass": true
+        },
+        {
+          "check": "same_name_uuid_pairs_in_same_order",
+          "pass": true
+        },
+        {
+          "check": "same_flat_outliner_and_no_parent_transforms",
+          "pass": true
+        },
+        {
+          "check": "no_rig_or_animation",
+          "pass": true
+        },
+        {
+          "check": "top_level_properties_unchanged_except_edition_identifiers_and_elements",
+          "pass": true
+        },
+        {
+          "check": "edition_name_and_identifier_are_v06",
+          "pass": true
+        },
+        {
+          "check": "generic_free_bbmodel",
+          "pass": true
+        },
+        {
+          "check": "neutral_material_preserved",
+          "pass": true
+        },
+        {
+          "check": "exact_changed_element_whitelist",
+          "pass": true,
+          "actual": [
+            "abdomen",
+            "breast_L",
+            "breast_R",
+            "leg_L_thigh",
+            "leg_R_thigh",
+            "pelvis"
+          ],
+          "expected": [
+            "abdomen",
+            "breast_L",
+            "breast_R",
+            "leg_L_thigh",
+            "leg_R_thigh",
+            "pelvis"
+          ]
+        },
+        {
+          "check": "exact_changed_count",
+          "pass": true,
+          "actual": 6,
+          "expected": 6
+        },
+        {
+          "check": "head_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "head_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "head_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "neck_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "neck_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "neck_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "chest_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "chest_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "chest_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "abdomen_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "abdomen_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "pelvis_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "pelvis_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "breast_R_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "breast_R_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "breast_L_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "breast_L_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_R_upper_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "arm_R_upper_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_R_upper_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "arm_R_lower_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "arm_R_lower_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_R_lower_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_palm_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_palm_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_palm_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_index_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_index_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_index_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_middle_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_middle_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_middle_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_ring_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_ring_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_ring_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_little_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_little_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_little_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_R_thumb_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_R_thumb_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_R_thumb_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "arm_L_upper_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "arm_L_upper_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_L_upper_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "arm_L_lower_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "arm_L_lower_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "arm_L_lower_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_palm_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_palm_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_palm_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_index_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_index_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_index_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_middle_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_middle_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_middle_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_ring_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_ring_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_ring_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_little_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_little_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_little_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "hand_L_thumb_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "hand_L_thumb_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "hand_L_thumb_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "leg_R_thigh_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_R_thigh_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_R_shin_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_R_shin_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_R_shin_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "leg_R_foot_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_R_foot_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_R_foot_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "leg_L_thigh_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_L_thigh_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_L_shin_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_L_shin_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_L_shin_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "leg_L_foot_unbevelled_valid_cube",
+          "pass": true
+        },
+        {
+          "check": "leg_L_foot_identity_surface_and_unmodified_properties_preserved",
+          "pass": true
+        },
+        {
+          "check": "leg_L_foot_entire_element_unchanged",
+          "pass": true
+        },
+        {
+          "check": "pelvis_exact_y_bounds",
+          "pass": true,
+          "actual": [
+            12.7,
+            14.2
+          ],
+          "expected": [
+            12.7,
+            14.2
+          ]
+        },
+        {
+          "check": "pelvis_exact_height_1_5u",
+          "pass": true,
+          "actual": 1.5,
+          "expected": 1.5
+        },
+        {
+          "check": "pelvis_upper_edge_rises_0_4u",
+          "pass": true
+        },
+        {
+          "check": "pelvis_width_depth_and_x_z_planes_preserved",
+          "pass": true
+        },
+        {
+          "check": "pelvis_remains_axis_aligned_and_unrotated",
+          "pass": true
+        },
+        {
+          "check": "pelvis_editor_pivot_recentered_inside_box_x_z_fixed",
+          "pass": true,
+          "actual": {
+            "before": [
+              0.0,
+              12.4,
+              0.0
+            ],
+            "after": [
+              0.0,
+              13.45,
+              0.0
+            ]
+          }
+        },
+        {
+          "check": "pelvis_pivot_recenter_has_zero_static_vertex_effect",
+          "pass": true
+        },
+        {
+          "check": "abdomen_lower_edge_only_raised_0_4u",
+          "pass": true
+        },
+        {
+          "check": "abdomen_height_reduced_0_4u_and_top_fixed",
+          "pass": true,
+          "actual": {
+            "before": 4.4,
+            "after": 4.0
+          }
+        },
+        {
+          "check": "chest_entire_box_unchanged",
+          "pass": true
+        },
+        {
+          "check": "pelvis_abdomen_face_contact_without_gap",
+          "pass": true
+        },
+        {
+          "check": "abdomen_chest_face_contact_without_gap",
+          "pass": true
+        },
+        {
+          "check": "overall_height_and_floor_unchanged",
+          "pass": true,
+          "actual": 28.4,
+          "expected": 28.4
+        },
+        {
+          "check": "full_body_width_head_top_and_floor_preserved",
+          "pass": true,
+          "actual": {
+            "before_bounds": [
+              [
+                -14.3,
+                0.0,
+                -3.47191642
+              ],
+              [
+                14.3,
+                28.4,
+                2.9
+              ]
+            ],
+            "after_bounds": [
+              [
+                -14.3,
+                0.0,
+                -3.565686462
+              ],
+              [
+                14.3,
+                28.4,
+                2.9
+              ]
+            ]
+          },
+          "expected": "X width and Y height/floor fixed; female breast rotation may change extreme Z"
+        },
+        {
+          "check": "R_three_boxes_per_leg_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_upper_edge_and_root_pivot_reach_pelvis_lower_edge",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_width_x_planes_and_knee_y_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_depth_matches_pelvis",
+          "pass": true,
+          "actual": {
+            "pelvis_depth": 2.6,
+            "thigh_depth": 2.6
+          }
+        },
+        {
+          "check": "R_thigh_front_and_back_world_planes_align_with_pelvis",
+          "pass": true,
+          "actual": {
+            "pelvis_z": [
+              -1.3,
+              1.3
+            ],
+            "thigh_z": [
+              -1.3,
+              1.3
+            ]
+          }
+        },
+        {
+          "check": "R_knee_shin_sole_and_foot_unchanged",
+          "pass": true
+        },
+        {
+          "check": "R_pelvis_thigh_face_contact_without_gap",
+          "pass": true,
+          "actual": {
+            "overlap_xyz_u": [
+              2.9,
+              0.0,
+              2.6
+            ],
+            "positive_gap_u": 0.0,
+            "face_or_volume_contact": true
+          }
+        },
+        {
+          "check": "R_pelvis_thigh_full_thigh_top_area_contact",
+          "pass": true
+        },
+        {
+          "check": "R_thigh_shin_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_v05_correct_named_finger_order_detected",
+          "pass": true,
+          "actual": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "expected": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "check": "R_v06_correct_named_finger_order_preserved",
+          "pass": true,
+          "actual": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "expected": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "check": "R_thumb_entire_box_and_anchor_unchanged",
+          "pass": true
+        },
+        {
+          "check": "R_palm_forearm_and_upper_arm_unchanged",
+          "pass": true
+        },
+        {
+          "check": "R_thumb_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_index_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_middle_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_ring_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_little_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "R_index_is_immediately_next_and_geometrically_nearest_to_thumb",
+          "pass": true,
+          "actual": {
+            "top_two": [
+              "thumb",
+              "index"
+            ],
+            "closest": "index"
+          }
+        },
+        {
+          "check": "R_little_is_opposite_thumb_side",
+          "pass": true
+        },
+        {
+          "check": "R_all_five_fingers_equal_length_parallel_and_outward",
+          "pass": true,
+          "actual": [
+            1.3,
+            1.3,
+            1.3,
+            1.3,
+            1.3
+          ]
+        },
+        {
+          "check": "R_thumb_remains_above_all_four",
+          "pass": true,
+          "actual": 0.025
+        },
+        {
+          "check": "R_thumb_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_index_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_middle_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_ring_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_little_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "R_palm_faces_front",
+          "pass": true
+        },
+        {
+          "check": "R_horizontal_T_pose_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_three_boxes_per_leg_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_upper_edge_and_root_pivot_reach_pelvis_lower_edge",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_width_x_planes_and_knee_y_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_depth_matches_pelvis",
+          "pass": true,
+          "actual": {
+            "pelvis_depth": 2.6,
+            "thigh_depth": 2.6
+          }
+        },
+        {
+          "check": "L_thigh_front_and_back_world_planes_align_with_pelvis",
+          "pass": true,
+          "actual": {
+            "pelvis_z": [
+              -1.3,
+              1.3
+            ],
+            "thigh_z": [
+              -1.3,
+              1.3
+            ]
+          }
+        },
+        {
+          "check": "L_knee_shin_sole_and_foot_unchanged",
+          "pass": true
+        },
+        {
+          "check": "L_pelvis_thigh_face_contact_without_gap",
+          "pass": true,
+          "actual": {
+            "overlap_xyz_u": [
+              2.9,
+              0.0,
+              2.6
+            ],
+            "positive_gap_u": 0.0,
+            "face_or_volume_contact": true
+          }
+        },
+        {
+          "check": "L_pelvis_thigh_full_thigh_top_area_contact",
+          "pass": true
+        },
+        {
+          "check": "L_thigh_shin_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_v05_correct_named_finger_order_detected",
+          "pass": true,
+          "actual": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "expected": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "check": "L_v06_correct_named_finger_order_preserved",
+          "pass": true,
+          "actual": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "expected": [
+            "thumb",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "check": "L_thumb_entire_box_and_anchor_unchanged",
+          "pass": true
+        },
+        {
+          "check": "L_palm_forearm_and_upper_arm_unchanged",
+          "pass": true
+        },
+        {
+          "check": "L_thumb_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_index_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_middle_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_ring_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_little_named_box_and_world_vertices_unchanged",
+          "pass": true,
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "L_index_is_immediately_next_and_geometrically_nearest_to_thumb",
+          "pass": true,
+          "actual": {
+            "top_two": [
+              "thumb",
+              "index"
+            ],
+            "closest": "index"
+          }
+        },
+        {
+          "check": "L_little_is_opposite_thumb_side",
+          "pass": true
+        },
+        {
+          "check": "L_all_five_fingers_equal_length_parallel_and_outward",
+          "pass": true,
+          "actual": [
+            1.3,
+            1.3,
+            1.3,
+            1.3,
+            1.3
+          ]
+        },
+        {
+          "check": "L_thumb_remains_above_all_four",
+          "pass": true,
+          "actual": 0.025
+        },
+        {
+          "check": "L_thumb_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_index_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_middle_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_ring_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_little_palm_contact_preserved",
+          "pass": true
+        },
+        {
+          "check": "L_palm_faces_front",
+          "pass": true
+        },
+        {
+          "check": "L_horizontal_T_pose_preserved",
+          "pass": true
+        },
+        {
+          "check": "palm_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "thumb_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "index_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "middle_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "ring_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "little_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "leg_thigh_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "leg_shin_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "leg_foot_left_right_world_geometry_and_pivots_mirror",
+          "pass": true
+        },
+        {
+          "check": "R_breast_remains_same_2_4u_cube",
+          "pass": true
+        },
+        {
+          "check": "R_breast_local_bounds_and_pivot_completely_fixed",
+          "pass": true
+        },
+        {
+          "check": "R_breast_only_x_rotation_changes_by_minus_10deg",
+          "pass": true
+        },
+        {
+          "check": "R_breast_rear_attachment_world_center_fixed_at_v05_pivot",
+          "pass": true,
+          "actual": {
+            "before": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "after": [
+              1.4,
+              20.318801985,
+              -0.9
+            ],
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "check": "R_breast_front_normal_down_20deg",
+          "pass": true,
+          "actual": {
+            "before_degrees": -10.0,
+            "after_degrees": -20.0
+          }
+        },
+        {
+          "check": "R_breast_actual_front_face_center_lowers_under_fixed_attachment",
+          "pass": true,
+          "actual": [
+            0.0,
+            -0.404092718,
+            0.108276317
+          ],
+          "expected": [
+            0,
+            -0.404092718,
+            "rotation-induced Z change"
+          ]
+        },
+        {
+          "check": "R_breast_center_change_is_rotation_about_fixed_root_not_translation",
+          "pass": true,
+          "actual": [
+            0.0,
+            -0.202046359,
+            0.054138159
+          ]
+        },
+        {
+          "check": "R_breast_all_front_face_vertices_lower",
+          "pass": true,
+          "actual": [
+            [
+              0.0,
+              -0.349954559,
+              0.310322676
+            ],
+            [
+              0.0,
+              -0.458230876,
+              -0.093770041
+            ],
+            [
+              0.0,
+              -0.349954559,
+              0.310322676
+            ],
+            [
+              0.0,
+              -0.458230876,
+              -0.093770041
+            ]
+          ]
+        },
+        {
+          "check": "R_breast_real_oriented_chest_intersection_SAT",
+          "pass": true,
+          "actual": 1.110424172
+        },
+        {
+          "check": "R_breast_positive_exact_chest_intersection_volume",
+          "pass": true,
+          "actual": 4.290764779,
+          "expected": "positive exact oriented-cube intersection volume; no floating"
+        },
+        {
+          "check": "L_breast_remains_same_2_4u_cube",
+          "pass": true
+        },
+        {
+          "check": "L_breast_local_bounds_and_pivot_completely_fixed",
+          "pass": true
+        },
+        {
+          "check": "L_breast_only_x_rotation_changes_by_minus_10deg",
+          "pass": true
+        },
+        {
+          "check": "L_breast_rear_attachment_world_center_fixed_at_v05_pivot",
+          "pass": true,
+          "actual": {
+            "before": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "after": [
+              -1.4,
+              20.318801985,
+              -0.9
+            ],
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "check": "L_breast_front_normal_down_20deg",
+          "pass": true,
+          "actual": {
+            "before_degrees": -10.0,
+            "after_degrees": -20.0
+          }
+        },
+        {
+          "check": "L_breast_actual_front_face_center_lowers_under_fixed_attachment",
+          "pass": true,
+          "actual": [
+            0.0,
+            -0.404092718,
+            0.108276317
+          ],
+          "expected": [
+            0,
+            -0.404092718,
+            "rotation-induced Z change"
+          ]
+        },
+        {
+          "check": "L_breast_center_change_is_rotation_about_fixed_root_not_translation",
+          "pass": true,
+          "actual": [
+            0.0,
+            -0.202046359,
+            0.054138159
+          ]
+        },
+        {
+          "check": "L_breast_all_front_face_vertices_lower",
+          "pass": true,
+          "actual": [
+            [
+              0.0,
+              -0.349954559,
+              0.310322676
+            ],
+            [
+              0.0,
+              -0.458230876,
+              -0.093770041
+            ],
+            [
+              0.0,
+              -0.349954559,
+              0.310322676
+            ],
+            [
+              0.0,
+              -0.458230876,
+              -0.093770041
+            ]
+          ]
+        },
+        {
+          "check": "L_breast_real_oriented_chest_intersection_SAT",
+          "pass": true,
+          "actual": 1.110424172
+        },
+        {
+          "check": "L_breast_positive_exact_chest_intersection_volume",
+          "pass": true,
+          "actual": 4.290764779,
+          "expected": "positive exact oriented-cube intersection volume; no floating"
+        },
+        {
+          "check": "female_breast_geometry_and_pivots_left_right_mirror",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

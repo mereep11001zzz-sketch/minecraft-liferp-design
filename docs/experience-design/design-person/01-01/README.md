@@ -1,6 +1,21 @@
 # 新01-01｜素体と体格差
 
-## 現在の比較｜B-M2・B-F2 無地素体 v05
+## 現在の比較｜B-M2・B-F2 無地素体 v06
+
+**v05の全体像と指順を引き継ぐ採用前ラフ。腰1.5u・腰上端+0.4u、太ももの前後面合わせ、女性胸の付け根固定回転を比較する。**
+
+- [v06比較PDF（A3縦10頁）](roughs/b-m2-b-f2/v06/review.pdf)：**2頁（男性）→3頁（女性）**から。4頁は腰の高さと脚、5頁は腰・太ももの前後面、6頁は女性の胸、7頁は男女4手の指順維持、8頁は寸法、9頁は確認範囲、10頁は出典。
+- [版別索引](roughs/b-m2-b-f2/README.md) ／ [設計書](roughs/b-m2-b-f2/v06/design.md) ／ [男性編集原本](roughs/b-m2-b-f2/v06/models/LifeRP_B-M2_plain_base_v06.bbmodel) ／ [女性編集原本](roughs/b-m2-b-f2/v06/models/LifeRP_B-F2_plain_base_v06.bbmodel)。
+- [男性全身](roughs/b-m2-b-f2/v06/figures/B-M2-before-after.png) ／ [女性全身](roughs/b-m2-b-f2/v06/figures/B-F2-before-after.png) ／ [腰と脚](roughs/b-m2-b-f2/v06/figures/pelvis-legs-before-after.png) ／ [前後面の一致](roughs/b-m2-b-f2/v06/figures/pelvis-thigh-depth-before-after.png)。
+- [女性胸](roughs/b-m2-b-f2/v06/figures/B-F2-chest-before-after.png) ／ [4手の指順維持](roughs/b-m2-b-f2/v06/figures/hands-preserved.png) ／ [全体](roughs/b-m2-b-f2/v06/figures/v06-overview.png)。
+
+腰上端／下端は男性14.8／13.3u、女性14.2／12.7u。胴は男性4.2u・女性4.0u、太ももは男性7.5u・女性7.2uへ。太ももの奥行きは腰と同じ男性2.8u・女性2.6uとし、前後面も一致。幅、膝、足裏、全高、脚3箱を維持する。
+
+女性胸はv05の付け根とローカル立方体を固定し、X回転だけ-10°→-20°の試案。前面中心Yは約0.4041u下がる。胸郭と左右対称は維持し、接続を確認する。指・掌・腕はv05の要素辞書と完全一致で、4手の上からの順序を親指→人差し指→中指→薬指→小指に保つ。
+
+[数値監査](roughs/b-m2-b-f2/v06/numeric-audit.json) ／ [描画台帳](roughs/b-m2-b-f2/v06/render-manifest.json) ／ [刊行監査](roughs/b-m2-b-f2/v06/publication-audit.md) ／ [他設計の扱い](roughs/b-m2-b-f2/v06/phase-impact.md)。原本の独立検査364項目合格。図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。 **Blockbench実開き未確認。** 採用・MOD実装は未実施。v05以前の原本・図版・PDFと確認記録は変更しない。
+
+## 比較履歴｜B-M2・B-F2 無地素体 v05
 
 **v04を修正元に、腰の厚み、女性の胸の高さ・向き、左右の指順を直した採用前ラフ。具体寸法・55:45・素体の採用はレビュー待ち。**
 
@@ -114,6 +129,6 @@ Blockbenchでの実開き・編集・再保存、MOD実機、関節可動域、�
 ## 次のチャットで再開するとき
 
 1. 新リポジトリ `main` の先頭とこの索引を確認する。新側の後続成果を優先し、旧側へ書き込まない。
-2. 現在のB案ラフは[版別索引](roughs/b-m2-b-f2/README.md)から、[v05設計書](roughs/b-m2-b-f2/v05/design.md)、[独立数値監査](roughs/b-m2-b-f2/v05/numeric-audit.json)、[v05刊行監査](roughs/b-m2-b-f2/v05/publication-audit.md)を照合する。寸法・素体は未採用、数値検査と図版・PDF検版・固定版取得を分けて引き継ぐ。v04の[指順不一致記録](roughs/b-m2-b-f2/v04/recovery-review.md)と保存原本・画像・PDF、v03以前は履歴として保持し、追加指示がなければ作り直さない。
+2. 現在のB案ラフは[版別索引](roughs/b-m2-b-f2/README.md)、[v06設計書](roughs/b-m2-b-f2/v06/design.md)、[独立数値監査](roughs/b-m2-b-f2/v06/numeric-audit.json)、[刊行監査](roughs/b-m2-b-f2/v06/publication-audit.md)を照合する。寸法・素体は未採用。v05の指順修正とv04の不合格履歴、保存済みの原本・図版・PDFを保持し、追加指示がなければ再生成しない。
 3. 固定コミットの再取得記録があれば読み、完了済み工程を繰り返さず、けーくんの採否または不足する工程から続ける。GitHub取得とBlockbenchアプリ実開きは別の状態として引き継ぐ。
 4. 従来30頁版を扱う場合だけ、その版の[刊行監査](publication-audit.md)・[頁索引](page-map.json)・案IDを参照する。現在のB案ラフと旧成人15案を混同しない。
