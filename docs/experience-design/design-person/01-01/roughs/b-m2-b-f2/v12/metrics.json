@@ -1,0 +1,2867 @@
+{
+  "edition": "LifeRP 01-01 v12 pre-adoption integrated final-review revision",
+  "source_commit": "a975d880d90d763bf01179d1d96b00afae0843ad",
+  "source_publication_commit": "1dde281166e7c8d19a17de320b2a771f898b412f",
+  "origin": "v08 B -> v09 -> v10 -> v11 -> v12",
+  "units": "16u = 1m; 1 Minecraft block = 1m",
+  "parameters": {
+    "B-M2": {
+      "torso_shortening_u": 1.0,
+      "abdomen_width_u": 5.9,
+      "abdomen_depth_u": 2.8,
+      "upper_axis_fraction": 0.5
+    },
+    "B-F2": {
+      "torso_shortening_u": 1.0,
+      "abdomen_width_u": 5.7,
+      "abdomen_depth_u": 2.6,
+      "upper_axis_fraction": 0.5,
+      "breast_edge_fraction_of_chest_width": 0.5,
+      "breast_center_gap_u": 0.2,
+      "breast_pivot_Y_u": 20.318801985,
+      "breast_pivot_Z_u": 0.4,
+      "breast_rotation_X_deg": -35.0
+    }
+  },
+  "models": [
+    {
+      "code": "B-M2",
+      "pose": "open",
+      "source_model": "v11/models/LifeRP_B-M2_open_v11.bbmodel",
+      "source_sha256": "e8912eb5aab294cce486aa3ec29d233850338d2c280f346587de33ae080d096b",
+      "model": "v12/models/LifeRP_B-M2_open_v12.bbmodel",
+      "sha256": "7fd5616e7b67d72a3e90db0793302381152bec25131e183fbe235498b9d7ab70",
+      "element_count": 27,
+      "before": {
+        "chest_size_u": [
+          7.2,
+          3.8,
+          3.6
+        ],
+        "abdomen_size_u": [
+          5.4,
+          4.2,
+          2.4
+        ],
+        "abdomen_Y_u": [
+          14.8,
+          19.0
+        ],
+        "pelvis_size_u": [
+          5.5,
+          1.5,
+          2.4
+        ],
+        "pelvis_Y_u": [
+          13.3,
+          14.8
+        ],
+        "thigh_size_u": [
+          2.75,
+          5.808,
+          2.8
+        ],
+        "knee_Y_u": 7.492,
+        "shin_size_u": [
+          2.3,
+          6.292,
+          2.5
+        ],
+        "sole_Y_u": 0.0,
+        "height_u": 29.6,
+        "arm_joint_axis_lengths_u": [
+          4.08,
+          4.42
+        ],
+        "arm_joint_axis_ratio_percent": [
+          48.0,
+          52.0
+        ],
+        "arm_cuboid_lengths_u": [
+          4.38,
+          4.42
+        ],
+        "arm_cuboid_ratio_percent": [
+          49.7727272727,
+          50.2272727273
+        ],
+        "arm_cross_sections_u": [
+          [
+            2.1,
+            2.1
+          ],
+          [
+            2.0,
+            1.9
+          ]
+        ],
+        "breast_size_u": null,
+        "breast_pivot_u": null,
+        "breast_rotation_deg": null,
+        "hand_palm_length_u": 1.25,
+        "hand_index_length_u": 2.25
+      },
+      "after": {
+        "chest_size_u": [
+          7.2,
+          3.8,
+          3.6
+        ],
+        "abdomen_size_u": [
+          5.9,
+          3.2,
+          2.8
+        ],
+        "abdomen_Y_u": [
+          15.8,
+          19.0
+        ],
+        "pelvis_size_u": [
+          5.5,
+          1.5,
+          2.4
+        ],
+        "pelvis_Y_u": [
+          14.3,
+          15.8
+        ],
+        "thigh_size_u": [
+          2.75,
+          6.808,
+          2.8
+        ],
+        "knee_Y_u": 7.492,
+        "shin_size_u": [
+          2.3,
+          6.292,
+          2.5
+        ],
+        "sole_Y_u": 0.0,
+        "height_u": 29.6,
+        "arm_joint_axis_lengths_u": [
+          4.25,
+          4.25
+        ],
+        "arm_joint_axis_ratio_percent": [
+          50.0,
+          50.0
+        ],
+        "arm_cuboid_lengths_u": [
+          4.55,
+          4.25
+        ],
+        "arm_cuboid_ratio_percent": [
+          51.7045454545,
+          48.2954545455
+        ],
+        "arm_cross_sections_u": [
+          [
+            2.1,
+            2.1
+          ],
+          [
+            2.0,
+            1.9
+          ]
+        ],
+        "breast_size_u": null,
+        "breast_pivot_u": null,
+        "breast_rotation_deg": null,
+        "hand_palm_length_u": 1.25,
+        "hand_index_length_u": 2.25
+      },
+      "changed_elements": [
+        {
+          "name": "abdomen",
+          "uuid": "0240f462-dade-55e6-b097-f28b4355e220",
+          "before_size_u": [
+            5.4,
+            4.2,
+            2.4
+          ],
+          "after_size_u": [
+            5.9,
+            3.2,
+            2.8
+          ],
+          "before_from_u": [
+            -2.7,
+            14.8,
+            -1.2
+          ],
+          "before_to_u": [
+            2.7,
+            19.0,
+            1.2
+          ],
+          "after_from_u": [
+            -2.95,
+            15.8,
+            -1.4
+          ],
+          "after_to_u": [
+            2.95,
+            19.0,
+            1.4
+          ],
+          "before_origin_u": [
+            0.0,
+            16.7,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            17.2,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "pelvis",
+          "uuid": "a05dc794-5d1c-5c6a-8421-aeaaebb47579",
+          "before_size_u": [
+            5.5,
+            1.5,
+            2.4
+          ],
+          "after_size_u": [
+            5.5,
+            1.5,
+            2.4
+          ],
+          "before_from_u": [
+            -2.75,
+            13.3,
+            -1.2
+          ],
+          "before_to_u": [
+            2.75,
+            14.8,
+            1.2
+          ],
+          "after_from_u": [
+            -2.75,
+            14.3,
+            -1.2
+          ],
+          "after_to_u": [
+            2.75,
+            15.8,
+            1.2
+          ],
+          "before_origin_u": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            15.05,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "arm_R_upper",
+          "uuid": "c389b821-0da0-5aad-9212-7fee81b26039",
+          "before_size_u": [
+            2.1,
+            4.38,
+            2.1
+          ],
+          "after_size_u": [
+            2.1,
+            4.55,
+            2.1
+          ],
+          "before_from_u": [
+            2.75,
+            18.12,
+            -1.05
+          ],
+          "before_to_u": [
+            4.85,
+            22.5,
+            1.05
+          ],
+          "after_from_u": [
+            2.75,
+            17.95,
+            -1.05
+          ],
+          "after_to_u": [
+            4.85,
+            22.5,
+            1.05
+          ],
+          "before_origin_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "after_origin_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "changed_fields": [
+            "from"
+          ]
+        },
+        {
+          "name": "arm_R_lower",
+          "uuid": "9a64ef94-1bac-5132-8996-3f8ec71654e1",
+          "before_size_u": [
+            2.0,
+            4.42,
+            1.9
+          ],
+          "after_size_u": [
+            2.0,
+            4.25,
+            1.9
+          ],
+          "before_from_u": [
+            6.88,
+            17.78,
+            -0.95
+          ],
+          "before_to_u": [
+            8.88,
+            22.2,
+            0.95
+          ],
+          "after_from_u": [
+            7.05,
+            17.95,
+            -0.95
+          ],
+          "after_to_u": [
+            9.05,
+            22.2,
+            0.95
+          ],
+          "before_origin_u": [
+            7.88,
+            22.2,
+            0.0
+          ],
+          "after_origin_u": [
+            8.05,
+            22.2,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "arm_L_upper",
+          "uuid": "3b458b8b-460b-50b7-83b5-10621b31790e",
+          "before_size_u": [
+            2.1,
+            4.38,
+            2.1
+          ],
+          "after_size_u": [
+            2.1,
+            4.55,
+            2.1
+          ],
+          "before_from_u": [
+            -4.85,
+            18.12,
+            -1.05
+          ],
+          "before_to_u": [
+            -2.75,
+            22.5,
+            1.05
+          ],
+          "after_from_u": [
+            -4.85,
+            17.95,
+            -1.05
+          ],
+          "after_to_u": [
+            -2.75,
+            22.5,
+            1.05
+          ],
+          "before_origin_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "after_origin_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "changed_fields": [
+            "from"
+          ]
+        },
+        {
+          "name": "arm_L_lower",
+          "uuid": "b9415cf9-5eb6-5ee1-b2bc-09ee4da168ff",
+          "before_size_u": [
+            2.0,
+            4.42,
+            1.9
+          ],
+          "after_size_u": [
+            2.0,
+            4.25,
+            1.9
+          ],
+          "before_from_u": [
+            -8.88,
+            17.78,
+            -0.95
+          ],
+          "before_to_u": [
+            -6.88,
+            22.2,
+            0.95
+          ],
+          "after_from_u": [
+            -9.05,
+            17.95,
+            -0.95
+          ],
+          "after_to_u": [
+            -7.05,
+            22.2,
+            0.95
+          ],
+          "before_origin_u": [
+            -7.88,
+            22.2,
+            0.0
+          ],
+          "after_origin_u": [
+            -8.05,
+            22.2,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "leg_R_thigh",
+          "uuid": "0896b4f6-62c1-56d5-a32e-c393c141a1ab",
+          "before_size_u": [
+            2.75,
+            5.808,
+            2.8
+          ],
+          "after_size_u": [
+            2.75,
+            6.808,
+            2.8
+          ],
+          "before_from_u": [
+            0.2,
+            7.492,
+            -1.4
+          ],
+          "before_to_u": [
+            2.95,
+            13.3,
+            1.4
+          ],
+          "after_from_u": [
+            0.2,
+            7.492,
+            -1.4
+          ],
+          "after_to_u": [
+            2.95,
+            14.3,
+            1.4
+          ],
+          "before_origin_u": [
+            1.7,
+            13.3,
+            0.0
+          ],
+          "after_origin_u": [
+            1.7,
+            14.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "leg_L_thigh",
+          "uuid": "bd7b6266-e348-5087-8f54-f2c5d0fa933e",
+          "before_size_u": [
+            2.75,
+            5.808,
+            2.8
+          ],
+          "after_size_u": [
+            2.75,
+            6.808,
+            2.8
+          ],
+          "before_from_u": [
+            -2.95,
+            7.492,
+            -1.4
+          ],
+          "before_to_u": [
+            -0.2,
+            13.3,
+            1.4
+          ],
+          "after_from_u": [
+            -2.95,
+            7.492,
+            -1.4
+          ],
+          "after_to_u": [
+            -0.2,
+            14.3,
+            1.4
+          ],
+          "before_origin_u": [
+            -1.7,
+            13.3,
+            0.0
+          ],
+          "after_origin_u": [
+            -1.7,
+            14.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "to",
+            "origin"
+          ]
+        }
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_shin",
+        "leg_L_foot"
+      ]
+    },
+    {
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "source_model": "v11/models/LifeRP_B-M2_relaxed_down_v11.bbmodel",
+      "source_sha256": "873dd2c89f0cf142e306bf17f933e46b08e5d9ee5d68ecc3852fb206efe9eaef",
+      "model": "v12/models/LifeRP_B-M2_relaxed_down_v12.bbmodel",
+      "sha256": "a76b85cd76fa3293933c3a0eb11ce11b2ab6ab36890754b399a20ba06f5cabe1",
+      "element_count": 27,
+      "before": {
+        "chest_size_u": [
+          7.2,
+          3.8,
+          3.6
+        ],
+        "abdomen_size_u": [
+          5.4,
+          4.2,
+          2.4
+        ],
+        "abdomen_Y_u": [
+          14.8,
+          19.0
+        ],
+        "pelvis_size_u": [
+          5.5,
+          1.5,
+          2.4
+        ],
+        "pelvis_Y_u": [
+          13.3,
+          14.8
+        ],
+        "thigh_size_u": [
+          2.75,
+          5.808,
+          2.8
+        ],
+        "knee_Y_u": 7.492,
+        "shin_size_u": [
+          2.3,
+          6.292,
+          2.5
+        ],
+        "sole_Y_u": 0.0,
+        "height_u": 29.6,
+        "arm_joint_axis_lengths_u": [
+          4.08,
+          4.42
+        ],
+        "arm_joint_axis_ratio_percent": [
+          48.0000000001,
+          51.9999999999
+        ],
+        "arm_cuboid_lengths_u": [
+          4.38,
+          4.42
+        ],
+        "arm_cuboid_ratio_percent": [
+          49.7727272727,
+          50.2272727273
+        ],
+        "arm_cross_sections_u": [
+          [
+            2.1,
+            2.1
+          ],
+          [
+            2.0,
+            1.9
+          ]
+        ],
+        "breast_size_u": null,
+        "breast_pivot_u": null,
+        "breast_rotation_deg": null,
+        "hand_palm_length_u": 1.25,
+        "hand_index_length_u": 2.25
+      },
+      "after": {
+        "chest_size_u": [
+          7.2,
+          3.8,
+          3.6
+        ],
+        "abdomen_size_u": [
+          5.9,
+          3.2,
+          2.8
+        ],
+        "abdomen_Y_u": [
+          15.8,
+          19.0
+        ],
+        "pelvis_size_u": [
+          5.5,
+          1.5,
+          2.4
+        ],
+        "pelvis_Y_u": [
+          14.3,
+          15.8
+        ],
+        "thigh_size_u": [
+          2.75,
+          6.808,
+          2.8
+        ],
+        "knee_Y_u": 7.492,
+        "shin_size_u": [
+          2.3,
+          6.292,
+          2.5
+        ],
+        "sole_Y_u": 0.0,
+        "height_u": 29.6,
+        "arm_joint_axis_lengths_u": [
+          4.25,
+          4.25
+        ],
+        "arm_joint_axis_ratio_percent": [
+          50.0,
+          50.0
+        ],
+        "arm_cuboid_lengths_u": [
+          4.55,
+          4.25
+        ],
+        "arm_cuboid_ratio_percent": [
+          51.7045454545,
+          48.2954545455
+        ],
+        "arm_cross_sections_u": [
+          [
+            2.1,
+            2.1
+          ],
+          [
+            2.0,
+            1.9
+          ]
+        ],
+        "breast_size_u": null,
+        "breast_pivot_u": null,
+        "breast_rotation_deg": null,
+        "hand_palm_length_u": 1.25,
+        "hand_index_length_u": 2.25
+      },
+      "changed_elements": [
+        {
+          "name": "abdomen",
+          "uuid": "0240f462-dade-55e6-b097-f28b4355e220",
+          "before_size_u": [
+            5.4,
+            4.2,
+            2.4
+          ],
+          "after_size_u": [
+            5.9,
+            3.2,
+            2.8
+          ],
+          "before_from_u": [
+            -2.7,
+            14.8,
+            -1.2
+          ],
+          "before_to_u": [
+            2.7,
+            19.0,
+            1.2
+          ],
+          "after_from_u": [
+            -2.95,
+            15.8,
+            -1.4
+          ],
+          "after_to_u": [
+            2.95,
+            19.0,
+            1.4
+          ],
+          "before_origin_u": [
+            0.0,
+            16.7,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            17.2,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "pelvis",
+          "uuid": "a05dc794-5d1c-5c6a-8421-aeaaebb47579",
+          "before_size_u": [
+            5.5,
+            1.5,
+            2.4
+          ],
+          "after_size_u": [
+            5.5,
+            1.5,
+            2.4
+          ],
+          "before_from_u": [
+            -2.75,
+            13.3,
+            -1.2
+          ],
+          "before_to_u": [
+            2.75,
+            14.8,
+            1.2
+          ],
+          "after_from_u": [
+            -2.75,
+            14.3,
+            -1.2
+          ],
+          "after_to_u": [
+            2.75,
+            15.8,
+            1.2
+          ],
+          "before_origin_u": [
+            0.0,
+            14.05,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            15.05,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "arm_R_upper",
+          "uuid": "c389b821-0da0-5aad-9212-7fee81b26039",
+          "before_size_u": [
+            2.1,
+            4.38,
+            2.1
+          ],
+          "after_size_u": [
+            2.1,
+            4.55,
+            2.1
+          ],
+          "before_from_u": [
+            2.75,
+            18.12,
+            -1.05
+          ],
+          "before_to_u": [
+            4.85,
+            22.5,
+            1.05
+          ],
+          "after_from_u": [
+            2.75,
+            17.95,
+            -1.05
+          ],
+          "after_to_u": [
+            4.85,
+            22.5,
+            1.05
+          ],
+          "before_origin_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "after_origin_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "before_rotation_deg": [
+            -10.0,
+            90.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -10.0,
+            90.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from"
+          ]
+        },
+        {
+          "name": "arm_R_lower",
+          "uuid": "9a64ef94-1bac-5132-8996-3f8ec71654e1",
+          "before_size_u": [
+            2.0,
+            4.42,
+            1.9
+          ],
+          "after_size_u": [
+            2.0,
+            4.25,
+            1.9
+          ],
+          "before_from_u": [
+            3.5084845649,
+            13.7619843677,
+            -0.95
+          ],
+          "before_to_u": [
+            5.5084845649,
+            18.1819843677,
+            0.95
+          ],
+          "after_from_u": [
+            3.5380047551,
+            13.7645670497,
+            -0.95
+          ],
+          "after_to_u": [
+            5.5380047551,
+            18.0145670497,
+            0.95
+          ],
+          "before_origin_u": [
+            4.5084845649,
+            18.1819843677,
+            0.0
+          ],
+          "after_origin_u": [
+            4.5380047551,
+            18.0145670497,
+            0.0
+          ],
+          "before_rotation_deg": [
+            -10.0,
+            90.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -10.0,
+            90.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "arm_L_upper",
+          "uuid": "3b458b8b-460b-50b7-83b5-10621b31790e",
+          "before_size_u": [
+            2.1,
+            4.38,
+            2.1
+          ],
+          "after_size_u": [
+            2.1,
+            4.55,
+            2.1
+          ],
+          "before_from_u": [
+            -4.85,
+            18.12,
+            -1.05
+          ],
+          "before_to_u": [
+            -2.75,
+            22.5,
+            1.05
+          ],
+          "after_from_u": [
+            -4.85,
+            17.95,
+            -1.05
+          ],
+          "after_to_u": [
+            -2.75,
+            22.5,
+            1.05
+          ],
+          "before_origin_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "after_origin_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "before_rotation_deg": [
+            -10.0,
+            -90.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -10.0,
+            -90.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from"
+          ]
+        },
+        {
+          "name": "arm_L_lower",
+          "uuid": "b9415cf9-5eb6-5ee1-b2bc-09ee4da168ff",
+          "before_size_u": [
+            2.0,
+            4.42,
+            1.9
+          ],
+          "after_size_u": [
+            2.0,
+            4.25,
+            1.9
+          ],
+          "before_from_u": [
+            -5.5084845649,
+            13.7619843677,
+            -0.95
+          ],
+          "before_to_u": [
+            -3.5084845649,
+            18.1819843677,
+            0.95
+          ],
+          "after_from_u": [
+            -5.5380047551,
+            13.7645670497,
+            -0.95
+          ],
+          "after_to_u": [
+            -3.5380047551,
+            18.0145670497,
+            0.95
+          ],
+          "before_origin_u": [
+            -4.5084845649,
+            18.1819843677,
+            0.0
+          ],
+          "after_origin_u": [
+            -4.5380047551,
+            18.0145670497,
+            0.0
+          ],
+          "before_rotation_deg": [
+            -10.0,
+            -90.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -10.0,
+            -90.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "leg_R_thigh",
+          "uuid": "0896b4f6-62c1-56d5-a32e-c393c141a1ab",
+          "before_size_u": [
+            2.75,
+            5.808,
+            2.8
+          ],
+          "after_size_u": [
+            2.75,
+            6.808,
+            2.8
+          ],
+          "before_from_u": [
+            0.2,
+            7.492,
+            -1.4
+          ],
+          "before_to_u": [
+            2.95,
+            13.3,
+            1.4
+          ],
+          "after_from_u": [
+            0.2,
+            7.492,
+            -1.4
+          ],
+          "after_to_u": [
+            2.95,
+            14.3,
+            1.4
+          ],
+          "before_origin_u": [
+            1.7,
+            13.3,
+            0.0
+          ],
+          "after_origin_u": [
+            1.7,
+            14.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "leg_L_thigh",
+          "uuid": "bd7b6266-e348-5087-8f54-f2c5d0fa933e",
+          "before_size_u": [
+            2.75,
+            5.808,
+            2.8
+          ],
+          "after_size_u": [
+            2.75,
+            6.808,
+            2.8
+          ],
+          "before_from_u": [
+            -2.95,
+            7.492,
+            -1.4
+          ],
+          "before_to_u": [
+            -0.2,
+            13.3,
+            1.4
+          ],
+          "after_from_u": [
+            -2.95,
+            7.492,
+            -1.4
+          ],
+          "after_to_u": [
+            -0.2,
+            14.3,
+            1.4
+          ],
+          "before_origin_u": [
+            -1.7,
+            13.3,
+            0.0
+          ],
+          "after_origin_u": [
+            -1.7,
+            14.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "to",
+            "origin"
+          ]
+        }
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_shin",
+        "leg_L_foot"
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "open",
+      "source_model": "v11/models/LifeRP_B-F2_open_v11.bbmodel",
+      "source_sha256": "60f7f4392a3cc7d87e79f60a96aa135d76e5599c41580da79795581170732274",
+      "model": "v12/models/LifeRP_B-F2_open_v12.bbmodel",
+      "sha256": "2a76d3567a53ae9e451bd7b103ef9a819fd5d7da9026ab543e77b7c440a6d4b2",
+      "element_count": 29,
+      "before": {
+        "chest_size_u": [
+          6.4,
+          3.6,
+          3.2
+        ],
+        "abdomen_size_u": [
+          5.0,
+          4.0,
+          2.1
+        ],
+        "abdomen_Y_u": [
+          14.2,
+          18.2
+        ],
+        "pelvis_size_u": [
+          5.3,
+          1.5,
+          2.2
+        ],
+        "pelvis_Y_u": [
+          12.7,
+          14.2
+        ],
+        "thigh_size_u": [
+          2.65,
+          5.568,
+          2.6
+        ],
+        "knee_Y_u": 7.132,
+        "shin_size_u": [
+          2.1,
+          6.032,
+          2.3
+        ],
+        "sole_Y_u": 0.0,
+        "height_u": 28.4,
+        "arm_joint_axis_lengths_u": [
+          3.84,
+          4.16
+        ],
+        "arm_joint_axis_ratio_percent": [
+          48.0,
+          52.0
+        ],
+        "arm_cuboid_lengths_u": [
+          4.14,
+          4.16
+        ],
+        "arm_cuboid_ratio_percent": [
+          49.8795180723,
+          50.1204819277
+        ],
+        "arm_cross_sections_u": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            1.55,
+            1.45
+          ]
+        ],
+        "breast_size_u": [
+          2.1,
+          2.1,
+          2.1
+        ],
+        "breast_pivot_u": [
+          1.4,
+          20.318801985,
+          -0.1
+        ],
+        "breast_rotation_deg": [
+          -35.0,
+          0.0,
+          0.0
+        ],
+        "hand_palm_length_u": 1.15,
+        "hand_index_length_u": 2.15
+      },
+      "after": {
+        "chest_size_u": [
+          6.4,
+          3.6,
+          3.2
+        ],
+        "abdomen_size_u": [
+          5.7,
+          3.0,
+          2.6
+        ],
+        "abdomen_Y_u": [
+          15.2,
+          18.2
+        ],
+        "pelvis_size_u": [
+          5.3,
+          1.5,
+          2.2
+        ],
+        "pelvis_Y_u": [
+          13.7,
+          15.2
+        ],
+        "thigh_size_u": [
+          2.65,
+          6.568,
+          2.6
+        ],
+        "knee_Y_u": 7.132,
+        "shin_size_u": [
+          2.1,
+          6.032,
+          2.3
+        ],
+        "sole_Y_u": 0.0,
+        "height_u": 28.4,
+        "arm_joint_axis_lengths_u": [
+          4.0,
+          4.0
+        ],
+        "arm_joint_axis_ratio_percent": [
+          50.0,
+          50.0
+        ],
+        "arm_cuboid_lengths_u": [
+          4.3,
+          4.0
+        ],
+        "arm_cuboid_ratio_percent": [
+          51.8072289157,
+          48.1927710843
+        ],
+        "arm_cross_sections_u": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            1.55,
+            1.45
+          ]
+        ],
+        "breast_size_u": [
+          3.2,
+          3.2,
+          3.2
+        ],
+        "breast_pivot_u": [
+          1.7,
+          20.318801985,
+          0.4
+        ],
+        "breast_rotation_deg": [
+          -35.0,
+          0.0,
+          0.0
+        ],
+        "hand_palm_length_u": 1.15,
+        "hand_index_length_u": 2.15
+      },
+      "changed_elements": [
+        {
+          "name": "abdomen",
+          "uuid": "e95d8783-c76e-5ab1-875d-6b85cbe641b7",
+          "before_size_u": [
+            5.0,
+            4.0,
+            2.1
+          ],
+          "after_size_u": [
+            5.7,
+            3.0,
+            2.6
+          ],
+          "before_from_u": [
+            -2.5,
+            14.2,
+            -1.05
+          ],
+          "before_to_u": [
+            2.5,
+            18.2,
+            1.05
+          ],
+          "after_from_u": [
+            -2.85,
+            15.2,
+            -1.3
+          ],
+          "after_to_u": [
+            2.85,
+            18.2,
+            1.3
+          ],
+          "before_origin_u": [
+            0.0,
+            16.0,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            16.5,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "pelvis",
+          "uuid": "0094b0f9-2d64-54d9-8809-fe189d77827c",
+          "before_size_u": [
+            5.3,
+            1.5,
+            2.2
+          ],
+          "after_size_u": [
+            5.3,
+            1.5,
+            2.2
+          ],
+          "before_from_u": [
+            -2.65,
+            12.7,
+            -1.1
+          ],
+          "before_to_u": [
+            2.65,
+            14.2,
+            1.1
+          ],
+          "after_from_u": [
+            -2.65,
+            13.7,
+            -1.1
+          ],
+          "after_to_u": [
+            2.65,
+            15.2,
+            1.1
+          ],
+          "before_origin_u": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            14.45,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "breast_R",
+          "uuid": "98eb2c99-2e5e-567a-9019-2d73bb3e9777",
+          "before_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "after_size_u": [
+            3.2,
+            3.2,
+            3.2
+          ],
+          "before_from_u": [
+            0.35,
+            19.268801985,
+            -2.2
+          ],
+          "before_to_u": [
+            2.45,
+            21.368801985,
+            -0.1
+          ],
+          "after_from_u": [
+            0.1,
+            18.718801985,
+            -2.8
+          ],
+          "after_to_u": [
+            3.3,
+            21.918801985,
+            0.4
+          ],
+          "before_origin_u": [
+            1.4,
+            20.318801985,
+            -0.1
+          ],
+          "after_origin_u": [
+            1.7,
+            20.318801985,
+            0.4
+          ],
+          "before_rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "breast_L",
+          "uuid": "ec7aef9f-e364-5031-a2f9-fda72f13ceb0",
+          "before_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "after_size_u": [
+            3.2,
+            3.2,
+            3.2
+          ],
+          "before_from_u": [
+            -2.45,
+            19.268801985,
+            -2.2
+          ],
+          "before_to_u": [
+            -0.35,
+            21.368801985,
+            -0.1
+          ],
+          "after_from_u": [
+            -3.3,
+            18.718801985,
+            -2.8
+          ],
+          "after_to_u": [
+            -0.1,
+            21.918801985,
+            0.4
+          ],
+          "before_origin_u": [
+            -1.4,
+            20.318801985,
+            -0.1
+          ],
+          "after_origin_u": [
+            -1.7,
+            20.318801985,
+            0.4
+          ],
+          "before_rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "arm_R_upper",
+          "uuid": "a69c3c62-46d3-53d0-99af-f87d83f91a0d",
+          "before_size_u": [
+            2.0,
+            4.14,
+            2.0
+          ],
+          "after_size_u": [
+            2.0,
+            4.3,
+            2.0
+          ],
+          "before_from_u": [
+            2.4,
+            17.46,
+            -1.0
+          ],
+          "before_to_u": [
+            4.4,
+            21.6,
+            1.0
+          ],
+          "after_from_u": [
+            2.4,
+            17.3,
+            -1.0
+          ],
+          "after_to_u": [
+            4.4,
+            21.6,
+            1.0
+          ],
+          "before_origin_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "after_origin_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "changed_fields": [
+            "from"
+          ]
+        },
+        {
+          "name": "arm_R_lower",
+          "uuid": "7b7c7805-92e3-5340-944b-6e77d05c37b9",
+          "before_size_u": [
+            1.55,
+            4.16,
+            1.45
+          ],
+          "after_size_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "before_from_u": [
+            6.465,
+            17.14,
+            -0.725
+          ],
+          "before_to_u": [
+            8.015,
+            21.3,
+            0.725
+          ],
+          "after_from_u": [
+            6.625,
+            17.3,
+            -0.725
+          ],
+          "after_to_u": [
+            8.175,
+            21.3,
+            0.725
+          ],
+          "before_origin_u": [
+            7.24,
+            21.3,
+            0.0
+          ],
+          "after_origin_u": [
+            7.4,
+            21.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "arm_L_upper",
+          "uuid": "db1fd874-abc3-57a5-96ba-15b21fd2bf6c",
+          "before_size_u": [
+            2.0,
+            4.14,
+            2.0
+          ],
+          "after_size_u": [
+            2.0,
+            4.3,
+            2.0
+          ],
+          "before_from_u": [
+            -4.4,
+            17.46,
+            -1.0
+          ],
+          "before_to_u": [
+            -2.4,
+            21.6,
+            1.0
+          ],
+          "after_from_u": [
+            -4.4,
+            17.3,
+            -1.0
+          ],
+          "after_to_u": [
+            -2.4,
+            21.6,
+            1.0
+          ],
+          "before_origin_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "after_origin_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "changed_fields": [
+            "from"
+          ]
+        },
+        {
+          "name": "arm_L_lower",
+          "uuid": "674ce1e8-ea43-5cef-8b43-2f1eaa1adb0f",
+          "before_size_u": [
+            1.55,
+            4.16,
+            1.45
+          ],
+          "after_size_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "before_from_u": [
+            -8.015,
+            17.14,
+            -0.725
+          ],
+          "before_to_u": [
+            -6.465,
+            21.3,
+            0.725
+          ],
+          "after_from_u": [
+            -8.175,
+            17.3,
+            -0.725
+          ],
+          "after_to_u": [
+            -6.625,
+            21.3,
+            0.725
+          ],
+          "before_origin_u": [
+            -7.24,
+            21.3,
+            0.0
+          ],
+          "after_origin_u": [
+            -7.4,
+            21.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "leg_R_thigh",
+          "uuid": "d51f09e7-d0bb-515e-8ed3-b2503b2a1411",
+          "before_size_u": [
+            2.65,
+            5.568,
+            2.6
+          ],
+          "after_size_u": [
+            2.65,
+            6.568,
+            2.6
+          ],
+          "before_from_u": [
+            0.2,
+            7.132,
+            -1.3
+          ],
+          "before_to_u": [
+            2.85,
+            12.7,
+            1.3
+          ],
+          "after_from_u": [
+            0.2,
+            7.132,
+            -1.3
+          ],
+          "after_to_u": [
+            2.85,
+            13.7,
+            1.3
+          ],
+          "before_origin_u": [
+            1.65,
+            12.7,
+            0.0
+          ],
+          "after_origin_u": [
+            1.65,
+            13.7,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "leg_L_thigh",
+          "uuid": "5785df99-b984-55dc-81d5-16bab4013efb",
+          "before_size_u": [
+            2.65,
+            5.568,
+            2.6
+          ],
+          "after_size_u": [
+            2.65,
+            6.568,
+            2.6
+          ],
+          "before_from_u": [
+            -2.85,
+            7.132,
+            -1.3
+          ],
+          "before_to_u": [
+            -0.2,
+            12.7,
+            1.3
+          ],
+          "after_from_u": [
+            -2.85,
+            7.132,
+            -1.3
+          ],
+          "after_to_u": [
+            -0.2,
+            13.7,
+            1.3
+          ],
+          "before_origin_u": [
+            -1.65,
+            12.7,
+            0.0
+          ],
+          "after_origin_u": [
+            -1.65,
+            13.7,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "to",
+            "origin"
+          ]
+        }
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_shin",
+        "leg_L_foot"
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "source_model": "v11/models/LifeRP_B-F2_relaxed_down_v11.bbmodel",
+      "source_sha256": "bdfb64c8fb0fdd5e251fddf9660133eecd089fa39dbf7ee538523630797f1a2d",
+      "model": "v12/models/LifeRP_B-F2_relaxed_down_v12.bbmodel",
+      "sha256": "4a2a09046c91eab3be7e005cafd8171356a58fe63136ee20d2c0ae252631d61d",
+      "element_count": 29,
+      "before": {
+        "chest_size_u": [
+          6.4,
+          3.6,
+          3.2
+        ],
+        "abdomen_size_u": [
+          5.0,
+          4.0,
+          2.1
+        ],
+        "abdomen_Y_u": [
+          14.2,
+          18.2
+        ],
+        "pelvis_size_u": [
+          5.3,
+          1.5,
+          2.2
+        ],
+        "pelvis_Y_u": [
+          12.7,
+          14.2
+        ],
+        "thigh_size_u": [
+          2.65,
+          5.568,
+          2.6
+        ],
+        "knee_Y_u": 7.132,
+        "shin_size_u": [
+          2.1,
+          6.032,
+          2.3
+        ],
+        "sole_Y_u": 0.0,
+        "height_u": 28.4,
+        "arm_joint_axis_lengths_u": [
+          3.84,
+          4.16
+        ],
+        "arm_joint_axis_ratio_percent": [
+          48.0000000003,
+          51.9999999997
+        ],
+        "arm_cuboid_lengths_u": [
+          4.14,
+          4.16
+        ],
+        "arm_cuboid_ratio_percent": [
+          49.8795180723,
+          50.1204819277
+        ],
+        "arm_cross_sections_u": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            1.55,
+            1.45
+          ]
+        ],
+        "breast_size_u": [
+          2.1,
+          2.1,
+          2.1
+        ],
+        "breast_pivot_u": [
+          1.4,
+          20.318801985,
+          -0.1
+        ],
+        "breast_rotation_deg": [
+          -35.0,
+          0.0,
+          0.0
+        ],
+        "hand_palm_length_u": 1.15,
+        "hand_index_length_u": 2.15
+      },
+      "after": {
+        "chest_size_u": [
+          6.4,
+          3.6,
+          3.2
+        ],
+        "abdomen_size_u": [
+          5.7,
+          3.0,
+          2.6
+        ],
+        "abdomen_Y_u": [
+          15.2,
+          18.2
+        ],
+        "pelvis_size_u": [
+          5.3,
+          1.5,
+          2.2
+        ],
+        "pelvis_Y_u": [
+          13.7,
+          15.2
+        ],
+        "thigh_size_u": [
+          2.65,
+          6.568,
+          2.6
+        ],
+        "knee_Y_u": 7.132,
+        "shin_size_u": [
+          2.1,
+          6.032,
+          2.3
+        ],
+        "sole_Y_u": 0.0,
+        "height_u": 28.4,
+        "arm_joint_axis_lengths_u": [
+          4.0,
+          4.0
+        ],
+        "arm_joint_axis_ratio_percent": [
+          50.0000000005,
+          49.9999999995
+        ],
+        "arm_cuboid_lengths_u": [
+          4.3,
+          4.0
+        ],
+        "arm_cuboid_ratio_percent": [
+          51.8072289157,
+          48.1927710843
+        ],
+        "arm_cross_sections_u": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            1.55,
+            1.45
+          ]
+        ],
+        "breast_size_u": [
+          3.2,
+          3.2,
+          3.2
+        ],
+        "breast_pivot_u": [
+          1.7,
+          20.318801985,
+          0.4
+        ],
+        "breast_rotation_deg": [
+          -35.0,
+          0.0,
+          0.0
+        ],
+        "hand_palm_length_u": 1.15,
+        "hand_index_length_u": 2.15
+      },
+      "changed_elements": [
+        {
+          "name": "abdomen",
+          "uuid": "e95d8783-c76e-5ab1-875d-6b85cbe641b7",
+          "before_size_u": [
+            5.0,
+            4.0,
+            2.1
+          ],
+          "after_size_u": [
+            5.7,
+            3.0,
+            2.6
+          ],
+          "before_from_u": [
+            -2.5,
+            14.2,
+            -1.05
+          ],
+          "before_to_u": [
+            2.5,
+            18.2,
+            1.05
+          ],
+          "after_from_u": [
+            -2.85,
+            15.2,
+            -1.3
+          ],
+          "after_to_u": [
+            2.85,
+            18.2,
+            1.3
+          ],
+          "before_origin_u": [
+            0.0,
+            16.0,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            16.5,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "pelvis",
+          "uuid": "0094b0f9-2d64-54d9-8809-fe189d77827c",
+          "before_size_u": [
+            5.3,
+            1.5,
+            2.2
+          ],
+          "after_size_u": [
+            5.3,
+            1.5,
+            2.2
+          ],
+          "before_from_u": [
+            -2.65,
+            12.7,
+            -1.1
+          ],
+          "before_to_u": [
+            2.65,
+            14.2,
+            1.1
+          ],
+          "after_from_u": [
+            -2.65,
+            13.7,
+            -1.1
+          ],
+          "after_to_u": [
+            2.65,
+            15.2,
+            1.1
+          ],
+          "before_origin_u": [
+            0.0,
+            13.45,
+            0.0
+          ],
+          "after_origin_u": [
+            0.0,
+            14.45,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "breast_R",
+          "uuid": "98eb2c99-2e5e-567a-9019-2d73bb3e9777",
+          "before_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "after_size_u": [
+            3.2,
+            3.2,
+            3.2
+          ],
+          "before_from_u": [
+            0.35,
+            19.268801985,
+            -2.2
+          ],
+          "before_to_u": [
+            2.45,
+            21.368801985,
+            -0.1
+          ],
+          "after_from_u": [
+            0.1,
+            18.718801985,
+            -2.8
+          ],
+          "after_to_u": [
+            3.3,
+            21.918801985,
+            0.4
+          ],
+          "before_origin_u": [
+            1.4,
+            20.318801985,
+            -0.1
+          ],
+          "after_origin_u": [
+            1.7,
+            20.318801985,
+            0.4
+          ],
+          "before_rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "breast_L",
+          "uuid": "ec7aef9f-e364-5031-a2f9-fda72f13ceb0",
+          "before_size_u": [
+            2.1,
+            2.1,
+            2.1
+          ],
+          "after_size_u": [
+            3.2,
+            3.2,
+            3.2
+          ],
+          "before_from_u": [
+            -2.45,
+            19.268801985,
+            -2.2
+          ],
+          "before_to_u": [
+            -0.35,
+            21.368801985,
+            -0.1
+          ],
+          "after_from_u": [
+            -3.3,
+            18.718801985,
+            -2.8
+          ],
+          "after_to_u": [
+            -0.1,
+            21.918801985,
+            0.4
+          ],
+          "before_origin_u": [
+            -1.4,
+            20.318801985,
+            -0.1
+          ],
+          "after_origin_u": [
+            -1.7,
+            20.318801985,
+            0.4
+          ],
+          "before_rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "arm_R_upper",
+          "uuid": "a69c3c62-46d3-53d0-99af-f87d83f91a0d",
+          "before_size_u": [
+            2.0,
+            4.14,
+            2.0
+          ],
+          "after_size_u": [
+            2.0,
+            4.3,
+            2.0
+          ],
+          "before_from_u": [
+            2.4,
+            17.46,
+            -1.0
+          ],
+          "before_to_u": [
+            4.4,
+            21.6,
+            1.0
+          ],
+          "after_from_u": [
+            2.4,
+            17.3,
+            -1.0
+          ],
+          "after_to_u": [
+            4.4,
+            21.6,
+            1.0
+          ],
+          "before_origin_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "after_origin_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            -10.0,
+            90.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -10.0,
+            90.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from"
+          ]
+        },
+        {
+          "name": "arm_R_lower",
+          "uuid": "7b7c7805-92e3-5340-944b-6e77d05c37b9",
+          "before_size_u": [
+            1.55,
+            4.16,
+            1.45
+          ],
+          "after_size_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "before_from_u": [
+            3.2918090022,
+            13.3583382284,
+            -0.725
+          ],
+          "before_to_u": [
+            4.8418090022,
+            17.5183382284,
+            0.725
+          ],
+          "after_from_u": [
+            3.3195927106,
+            13.3607689879,
+            -0.725
+          ],
+          "after_to_u": [
+            4.8695927106,
+            17.3607689879,
+            0.725
+          ],
+          "before_origin_u": [
+            4.0668090022,
+            17.5183382284,
+            0.0
+          ],
+          "after_origin_u": [
+            4.0945927106,
+            17.3607689879,
+            0.0
+          ],
+          "before_rotation_deg": [
+            -10.0,
+            90.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -10.0,
+            90.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "arm_L_upper",
+          "uuid": "db1fd874-abc3-57a5-96ba-15b21fd2bf6c",
+          "before_size_u": [
+            2.0,
+            4.14,
+            2.0
+          ],
+          "after_size_u": [
+            2.0,
+            4.3,
+            2.0
+          ],
+          "before_from_u": [
+            -4.4,
+            17.46,
+            -1.0
+          ],
+          "before_to_u": [
+            -2.4,
+            21.6,
+            1.0
+          ],
+          "after_from_u": [
+            -4.4,
+            17.3,
+            -1.0
+          ],
+          "after_to_u": [
+            -2.4,
+            21.6,
+            1.0
+          ],
+          "before_origin_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "after_origin_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "before_rotation_deg": [
+            -10.0,
+            -90.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -10.0,
+            -90.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from"
+          ]
+        },
+        {
+          "name": "arm_L_lower",
+          "uuid": "674ce1e8-ea43-5cef-8b43-2f1eaa1adb0f",
+          "before_size_u": [
+            1.55,
+            4.16,
+            1.45
+          ],
+          "after_size_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "before_from_u": [
+            -4.8418090022,
+            13.3583382284,
+            -0.725
+          ],
+          "before_to_u": [
+            -3.2918090022,
+            17.5183382284,
+            0.725
+          ],
+          "after_from_u": [
+            -4.8695927106,
+            13.3607689879,
+            -0.725
+          ],
+          "after_to_u": [
+            -3.3195927106,
+            17.3607689879,
+            0.725
+          ],
+          "before_origin_u": [
+            -4.0668090022,
+            17.5183382284,
+            0.0
+          ],
+          "after_origin_u": [
+            -4.0945927106,
+            17.3607689879,
+            0.0
+          ],
+          "before_rotation_deg": [
+            -10.0,
+            -90.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            -10.0,
+            -90.0,
+            0.0
+          ],
+          "changed_fields": [
+            "from",
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "leg_R_thigh",
+          "uuid": "d51f09e7-d0bb-515e-8ed3-b2503b2a1411",
+          "before_size_u": [
+            2.65,
+            5.568,
+            2.6
+          ],
+          "after_size_u": [
+            2.65,
+            6.568,
+            2.6
+          ],
+          "before_from_u": [
+            0.2,
+            7.132,
+            -1.3
+          ],
+          "before_to_u": [
+            2.85,
+            12.7,
+            1.3
+          ],
+          "after_from_u": [
+            0.2,
+            7.132,
+            -1.3
+          ],
+          "after_to_u": [
+            2.85,
+            13.7,
+            1.3
+          ],
+          "before_origin_u": [
+            1.65,
+            12.7,
+            0.0
+          ],
+          "after_origin_u": [
+            1.65,
+            13.7,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "to",
+            "origin"
+          ]
+        },
+        {
+          "name": "leg_L_thigh",
+          "uuid": "5785df99-b984-55dc-81d5-16bab4013efb",
+          "before_size_u": [
+            2.65,
+            5.568,
+            2.6
+          ],
+          "after_size_u": [
+            2.65,
+            6.568,
+            2.6
+          ],
+          "before_from_u": [
+            -2.85,
+            7.132,
+            -1.3
+          ],
+          "before_to_u": [
+            -0.2,
+            12.7,
+            1.3
+          ],
+          "after_from_u": [
+            -2.85,
+            7.132,
+            -1.3
+          ],
+          "after_to_u": [
+            -0.2,
+            13.7,
+            1.3
+          ],
+          "before_origin_u": [
+            -1.65,
+            12.7,
+            0.0
+          ],
+          "after_origin_u": [
+            -1.65,
+            13.7,
+            0.0
+          ],
+          "before_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "after_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "changed_fields": [
+            "to",
+            "origin"
+          ]
+        }
+      ],
+      "unchanged_elements": [
+        "head",
+        "neck",
+        "chest",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_shin",
+        "leg_L_foot"
+      ]
+    }
+  ],
+  "inherited_without_reapplication": [
+    "v11 narrowed pelvis X/Z",
+    "shoulder locations",
+    "thinner upper-arm cross sections",
+    "sex-specific forearm cross sections",
+    "palm and finger lengths",
+    "thickened finger sections",
+    "all hand pivots and poses"
+  ],
+  "arm_ratio_definition": "The standard is shoulder-to-elbow : elbow-to-wrist = 50:50. Upper box includes the inherited 0.3u shoulder cap, so actual cuboid lengths and their ratios are separately reported.",
+  "adoption": "pending"
+}

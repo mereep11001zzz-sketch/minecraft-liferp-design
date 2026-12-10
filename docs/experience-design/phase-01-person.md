@@ -24,16 +24,20 @@
 
 ## 01-01の入口
 
-[01-01索引](design-person/01-01/README.md)。現在は[B-M2・B-F2 v11](design-person/01-01/roughs/b-m2-b-f2/README.md)の採用前統合比較。[比較PDF14頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v11/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6・7頁は左右の開き手の保持確認、8頁は女性の胸・胴・腰、9頁は男性の腕の保持確認、10頁は男性の腰と太ももの接合、11頁は女性の同接合、12・13頁は男性／女性の寸法、14頁は編集原本と確認範囲。
+[01-01索引](design-person/01-01/README.md)。現在は[B-M2・B-F2 v12](design-person/01-01/roughs/b-m2-b-f2/README.md)の採用前統合比較。[比較PDF15頁（A3縦）](design-person/01-01/roughs/b-m2-b-f2/v12/review.pdf)は **2頁（男性全身）→3頁（女性全身）**から。4・5頁は黒輪郭、6・7頁は男女の胴・腰・太もも、8頁は女性胸、9・10頁は男女の腕、11・12頁は左右の開き手、13・14頁は実寸法、15頁は原本と確認範囲。
 
-直接の修正元はGitHub `61f2b4157f65b115e97ca88641de1cfca6c350f1` のv10原本4点（資料保存点 `5ef55fe` と同一）。男女の腰だけを幅・奥行きで小さくし、女性胸の箱と支点をZ方向へ+0.8u移す。太ももはv10の全要素を保持し、腰との段差を残す。肩位置、腕脚48：52、上腕の細化、男性前腕と指の太化、女性の胴幅は反映済みのため再適用しない。
+男女とも胴を下から1.0u短くし、腰を1.0u上げ、太ももを付け根側へ1.0u伸ばす。膝・すね・足裏・全高は保持。胴と腰の幅・奥行きに段差を付け、女性胸は胸郭幅6.4uの半分に当たる各3.2u立方体へ。腕は肩・手首を保持した関節間50：50とし、男女別の太さと太化済みの手を引き継ぐ。
 
-[設計書・編集原本](design-person/01-01/roughs/b-m2-b-f2/v11/design.md) ／ [変更寸法CSV](design-person/01-01/roughs/b-m2-b-f2/v11/changed-boxes.csv) ／ [統合指示](design-person/01-01/roughs/b-m2-b-f2/v11/request.md) ／ [修正元](design-person/01-01/roughs/b-m2-b-f2/v11/source-register.md) ／ [影響整理](design-person/01-01/roughs/b-m2-b-f2/v11/phase-impact.md)。
+直接の修正元はGitHub `a975d880d90d763bf01179d1d96b00afae0843ad` のv11原本4点（資料保存点 `1dde281` と同一）。反映済みの腰の縮小と指の太化を二重にかけず、v08 Bへ戻らない。腕の標準比率は関節間距離で定義し、肩側0.3uを含む箱の実長比も別記する。
 
-v11は原本4点・図版11枚・PDF14頁。独立数値確認468項目・失敗0、図版11枚とPDF全14頁の目視検版を完了。資料保存点 `1dde281` の全41ファイルをGitHubから独立取得し、全バイトとPDF全14頁の再描画結果が一致。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](design-person/01-01/roughs/b-m2-b-f2/v11/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md)。
+[設計書・編集原本](design-person/01-01/roughs/b-m2-b-f2/v12/design.md) ／ [変更寸法CSV](design-person/01-01/roughs/b-m2-b-f2/v12/changed-boxes.csv) ／ [統合指示](design-person/01-01/roughs/b-m2-b-f2/v12/request.md) ／ [修正元](design-person/01-01/roughs/b-m2-b-f2/v12/source-register.md) ／ [影響整理](design-person/01-01/roughs/b-m2-b-f2/v12/phase-impact.md)。
+
+v12は編集原本4点・図版12枚・比較PDF15頁。4原本の静止形状・保持条件を独立確認し、図版12枚とPDF全15頁の目視検版を完了した。GitHub固定コミットからの再取得は保存後に実施し、結果を刊行監査へ記録する。Blockbenchアプリ実開き・可動確認・採用確定は未実施。 [数値監査](design-person/01-01/roughs/b-m2-b-f2/v12/numeric-audit.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v12/publication-audit.md)。
 
 ### 比較履歴
 
+[v11の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v11/publication-audit.md)は比較履歴として保持する。v11当時は原本4点・図版11枚・PDF14頁、独立数値確認468項目・失敗0、保存点 `1dde281` の41ファイル再取得を確認した。腰の小型化を引き継ぎ、胸2.1u・腕脚48：52・太もも全要素固定の旧条件は最新の統合指示で差し替える。
+
 [v10の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)では原本4点・図版10枚・PDF13頁、独立数値確認496項目・失敗0、保存点 `5ef55fe` の39ファイル再取得を確認した。v10当時の太もも外面を腰に合わせる変更は今回の条件とは区別する。[v09の記録](design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)と以前の版、[成人15案・30頁PDF](design-person/01-01/review.pdf)も比較履歴として保持する。
 
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv11は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv12は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。

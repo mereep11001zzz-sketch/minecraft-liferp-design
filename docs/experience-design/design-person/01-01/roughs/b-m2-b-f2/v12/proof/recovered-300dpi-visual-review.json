@@ -1,0 +1,135 @@
+{
+  "edition": "LifeRP01-01 v12 pre-adoption",
+  "pdf": "review.pdf",
+  "pdf_sha256": "377c9744ba3ea8f33dc4f2e45bf7d6fcd00d8ce4567c1e78daa465f39e3bddca",
+  "pages": 15,
+  "visual_review": "passed",
+  "all_pages_visually_reviewed": true,
+  "missing_figures": 0,
+  "clipped_text": 0,
+  "unreadable_CJK_glyphs": 0,
+  "mismatched_version_headers": 0,
+  "method": "Every final PDF page rendered with PyMuPDF1.25x and visually inspected individually. The12 embedded original figure files are SHA-256 linked by figure-composition.json and pdf-generation.json; original male pelvis and female torso plates were additionally opened at full image resolution.",
+  "page_reviews": [
+    {
+      "page": 1,
+      "raster_sha256": "a92fc21807ac751fbe3d0c70eb51c17053324bd7e555be5d486a530288a2e553",
+      "result": "pass",
+      "notes": "Overview and review navigation complete; before/after full body and three main dimension choices are visible."
+    },
+    {
+      "page": 2,
+      "raster_sha256": "7333b4cef0ed2eef8b053bd5d9569a41d5e26a58ee8135b380f2ed47c63aaf67",
+      "result": "pass",
+      "notes": "Male front, side, oblique: common scale and floor; no clipped extremities; abdomen/pelvis step visible."
+    },
+    {
+      "page": 3,
+      "raster_sha256": "41ff33ca0a813cfcc0805b5aa90a3b1b79f62eab2af450cf9c351c282335e40d",
+      "result": "pass",
+      "notes": "Female front, side, oblique: exact breast cubes and abdomen/hip step visible; no clipped extremities."
+    },
+    {
+      "page": 4,
+      "raster_sha256": "64703299d33612f1e9204fb0a62af33509464bc139b651cde802b8e9e144ffd8",
+      "result": "pass",
+      "notes": "Male black alpha silhouettes preserve exact contour, common scale and floor."
+    },
+    {
+      "page": 5,
+      "raster_sha256": "3201780f4be8c1f64d7b6b90a7edfbfc2d97f585df1e33d9792936cc8d8fb111",
+      "result": "pass",
+      "notes": "Female black alpha silhouettes preserve exact contour; chest and pelvis differences visible."
+    },
+    {
+      "page": 6,
+      "raster_sha256": "9287b4465be927abf51dc659299eb0f207c762dea5e3cb68757d779fd1567228",
+      "result": "pass",
+      "notes": "Male abdomen/thigh dimension lines agree with table; knee7.492u fixed; widths and depths readable. Wording now distinguishes vertical redistribution from abdomen width/depth changes."
+    },
+    {
+      "page": 7,
+      "raster_sha256": "c2298334697c99b0018ee1a7e2bb64cb502e3ae45f4a5f91e039da610ebb4b5c",
+      "result": "pass",
+      "notes": "Female abdomen/thigh dimension lines agree with table; knee7.132u fixed; widths and depths readable. Wording now distinguishes vertical redistribution from abdomen width/depth changes."
+    },
+    {
+      "page": 8,
+      "raster_sha256": "979d584790c2e5950fb0bbf86a438f9679228c3190633f34055ab0842766627c",
+      "result": "pass",
+      "notes": "Female3.2u cubes and6.4u chest read clearly; two front planes,0.2u center gap, attachment and dimension table visible."
+    },
+    {
+      "page": 9,
+      "raster_sha256": "7f69669a0e092f6145f06046207da327684c3e5e66d9948cda6d8425a606bb8c",
+      "result": "pass",
+      "notes": "Male arms compared at same scale; joint-axis50:50 and actual cuboid lengths clearly distinguished."
+    },
+    {
+      "page": 10,
+      "raster_sha256": "1029df7a961cf228be4954bbfc277f56abbb7f72e7fdb560b1880c4b890cd594",
+      "result": "pass",
+      "notes": "Female arms compared at same scale; sex-specific section values and actual cuboid ratio preserved. Figure explicitly labels the2breast cubes as hidden for arm inspection."
+    },
+    {
+      "page": 11,
+      "raster_sha256": "fea15de1b866e17ce9879c10467ea86adce35744fbb1e5b6a5743b19bbc85d4e",
+      "result": "pass",
+      "notes": "Male open right/left hands show five separated digits and unchanged attachment; lengths/sections readable."
+    },
+    {
+      "page": 12,
+      "raster_sha256": "8d5b5aa4e52c3d52ea3a6d732f1b60ae5fd9329b78ea63819a8d1c9b140f1cae",
+      "result": "pass",
+      "notes": "Female open right/left hands show five separated digits and unchanged attachment; lengths/sections readable."
+    },
+    {
+      "page": 13,
+      "raster_sha256": "0e2bf290983610a9f95f5c95d27f929fe0d3ce0d440ab055866d7e3bbf9c6725",
+      "result": "pass",
+      "notes": "Male dimension table correct; unchanged shoulder, knee, foot, full height and construction stated."
+    },
+    {
+      "page": 14,
+      "raster_sha256": "a866edb22d198620a3c819e3bf286f588c5a9237c7039db8d36a12db99d3d6e6",
+      "result": "pass",
+      "notes": "Female dimension table correct; unchanged shoulder, knee, foot, full height and construction stated."
+    },
+    {
+      "page": 15,
+      "raster_sha256": "78e3878171c74eab83f7a0bdfe9a5e10a71886460120ee2f746044379212ed28",
+      "result": "pass",
+      "notes": "Source commit, editable model filenames, verification limits and review navigation readable."
+    }
+  ],
+  "scope": "Visual publication review and static comparison only. Does not establish Blockbench application opening, dynamic motion, MOD implementation or adoption.",
+  "source_commit": "a975d880d90d763bf01179d1d96b00afae0843ad",
+  "figure_count": 12,
+  "first_review_pages": [
+    2,
+    3
+  ],
+  "wording_revision": {
+    "previous_pdf_sha256": "80da9b0e09fada6de68ba2c4d79a604b93c45f4b33127f52cf5861498fd2ce85",
+    "visually_rechecked_pages": [
+      6,
+      7,
+      10
+    ],
+    "unchanged_page_rasters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "checks": "All12 unaffected page raster hashes exactly match the previously individually reviewed proofs. Updated6,7,10 visually re-inspected; no clipping, missing images or glyph defects."
+  }
+}
