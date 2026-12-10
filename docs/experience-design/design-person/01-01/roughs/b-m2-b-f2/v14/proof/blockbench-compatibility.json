@@ -1,0 +1,1993 @@
+{
+  "edition": "v14",
+  "passed": true,
+  "method": "Execute official TextureLayer constructor/extend/getSaveCopy and Texture.extend/getSaveCopy/updateLayerChanges/getDataURL/updateImageFromCanvas under a minimal host with real Canvas rasterization. Reopen each saved layer and recomposite after a native save/reload.",
+  "limitations": "Headless native-method verification. The full Blockbench GUI and complete project codec were not launched. Host stubs replace UI-only services; real official property and native layer runtime code is executed.",
+  "blockbench_commit": "a9603c8f144de07ef2fad03102fe0ef648ff014e",
+  "blockbench_version": "5.2.4",
+  "node_version": "v24.22.3",
+  "layer_order": "array order bottom to top; source-over at 100% opacity; nearest sampling",
+  "reference_sources": [
+    {
+      "path": "js/texturing/layers.ts",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/texturing/layers.ts",
+      "git_blob": "30442f49ef7fb9253a2719ba202d44566d2c4a55",
+      "sha256": "67292b7164a44dee0fd16cfed5f943274ce27b7ef7895f224dc39f911a88e358"
+    },
+    {
+      "path": "js/util/property.ts",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/util/property.ts",
+      "git_blob": "0de595efb8e316d8b9b7a0be888bb66e08b84449",
+      "sha256": "dfe6e666faa259f200c3f214b5eb7c21006ebb1077861d20ded0f2cd158cead7"
+    },
+    {
+      "path": "js/texturing/textures.js",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/texturing/textures.js",
+      "git_blob": "c7b11f9cda590e773042c6b3f7cdc147b91dded4",
+      "sha256": "8016bcb9742bb6c666ce085994a61f0a1afc80df280804255162565fcf1e3fa3"
+    },
+    {
+      "path": "js/formats/bbmodel.js",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/formats/bbmodel.js",
+      "git_blob": "66ccb9124a7157e700a743c729e68e9082e30eb0",
+      "sha256": "fac90000f26f16d9b9f7b4303d658b0f1b624d8d4b4b026ab8f4a31df1d42316"
+    },
+    {
+      "path": "js/formats/generic.ts",
+      "url": "https://github.com/JannisX11/blockbench/blob/a9603c8f144de07ef2fad03102fe0ef648ff014e/js/formats/generic.ts",
+      "git_blob": "6729669140308357ee5ea76f539d7d4096ea9061",
+      "sha256": "7fc5ef646b66058f8071d033a26c5fe29ddf6d71f1c98bf2c76fc4cc73ccc0f0"
+    }
+  ],
+  "codec_inspection": {
+    "parse": "bbmodel.js creates new Texture(tex, tex.uuid) then loads source data URL; face texture indices resolved to texture UUIDs",
+    "save": "bbmodel.js calls tex.getSaveCopy and embeds tex.getDataURL; getSaveCopy serializes native layers",
+    "format": "Generic/free supports per-texture UV dimensions and optional Box UV; layers are Texture properties and do not need geometry."
+  },
+  "models": [
+    {
+      "model": "models/LifeRP_B-F2_open_checker_v14.bbmodel",
+      "sha256": "2c16442f02b61735076fac737851d28047e44a316a27b44b4264ad65c0de0048",
+      "textures": [
+        {
+          "name": "B-F2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "1e597b9b445b71c3738419404d67ee3efb7ef049508c4f00449d155bbd3934c6"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "6e77f2a377cb47456a5b8fd5ee2553d818613e841828ad4183e0f868a5a4d55a"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "5382b2fad48db18c5a6f6dcad32ccb8db629dcdd31358274185991ffbfc9a837",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-F2_open_painted_v14.bbmodel",
+      "sha256": "e3ec2318364b9ad94fed940d0675f4d1b9d11d47841693cf51f7e3db18aaa5a1",
+      "textures": [
+        {
+          "name": "B-F2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "1e597b9b445b71c3738419404d67ee3efb7ef049508c4f00449d155bbd3934c6"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "6e77f2a377cb47456a5b8fd5ee2553d818613e841828ad4183e0f868a5a4d55a"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "5382b2fad48db18c5a6f6dcad32ccb8db629dcdd31358274185991ffbfc9a837",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-F2_open_plain_v14.bbmodel",
+      "sha256": "13351b2706d267465f1e09813c4431de2989001b4a83598105c262928eefebdc",
+      "textures": [
+        {
+          "name": "B-F2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "1e597b9b445b71c3738419404d67ee3efb7ef049508c4f00449d155bbd3934c6"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "6e77f2a377cb47456a5b8fd5ee2553d818613e841828ad4183e0f868a5a4d55a"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "5382b2fad48db18c5a6f6dcad32ccb8db629dcdd31358274185991ffbfc9a837",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-F2_relaxed_down_checker_v14.bbmodel",
+      "sha256": "d427dbf822236abb7b33d2aeb6be0da81f8ca18110368c5269fb56d26322b4f8",
+      "textures": [
+        {
+          "name": "B-F2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "1e597b9b445b71c3738419404d67ee3efb7ef049508c4f00449d155bbd3934c6"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "6e77f2a377cb47456a5b8fd5ee2553d818613e841828ad4183e0f868a5a4d55a"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "5382b2fad48db18c5a6f6dcad32ccb8db629dcdd31358274185991ffbfc9a837",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-F2_relaxed_down_painted_v14.bbmodel",
+      "sha256": "01db680773b7477c865c885299019b1892ff8292ad86e8d24578d2dc078ce590",
+      "textures": [
+        {
+          "name": "B-F2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "1e597b9b445b71c3738419404d67ee3efb7ef049508c4f00449d155bbd3934c6"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "6e77f2a377cb47456a5b8fd5ee2553d818613e841828ad4183e0f868a5a4d55a"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "5382b2fad48db18c5a6f6dcad32ccb8db629dcdd31358274185991ffbfc9a837",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-F2_relaxed_down_plain_v14.bbmodel",
+      "sha256": "f92e00ad19e77593476a8efa81bf96b3621d3233f1a15351edb8c0cfccb040da",
+      "textures": [
+        {
+          "name": "B-F2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "1e597b9b445b71c3738419404d67ee3efb7ef049508c4f00449d155bbd3934c6"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "6e77f2a377cb47456a5b8fd5ee2553d818613e841828ad4183e0f868a5a4d55a"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "5382b2fad48db18c5a6f6dcad32ccb8db629dcdd31358274185991ffbfc9a837",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-M2_open_checker_v14.bbmodel",
+      "sha256": "7e38229a2cd268164b5a0eaed0752438e9b2c2ee3eb248327c8d3a169b868b5f",
+      "textures": [
+        {
+          "name": "B-M2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "ccb5df79240938ad7c16162062c9098e3c663f4c5c30cc7218d5e353142ecf59"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "e6ae4bf563dbbaf563eb52a2b4f67c21dcd13d5d30222c414cad172563721d99"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "2405f6671cb6732bd601187bbf4d98baf7bc9659c1310006801f78842d4b3857",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-M2_open_painted_v14.bbmodel",
+      "sha256": "399b73a7024a87ec3882afb02f6371ad40693418863e1c8cec59b081e02363c1",
+      "textures": [
+        {
+          "name": "B-M2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "ccb5df79240938ad7c16162062c9098e3c663f4c5c30cc7218d5e353142ecf59"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "e6ae4bf563dbbaf563eb52a2b4f67c21dcd13d5d30222c414cad172563721d99"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "2405f6671cb6732bd601187bbf4d98baf7bc9659c1310006801f78842d4b3857",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-M2_open_plain_v14.bbmodel",
+      "sha256": "78d7d3cbfaed2decf85732353ed42f466c5b7c308dd4f425eeacafaa63a7ca30",
+      "textures": [
+        {
+          "name": "B-M2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "ccb5df79240938ad7c16162062c9098e3c663f4c5c30cc7218d5e353142ecf59"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "e6ae4bf563dbbaf563eb52a2b4f67c21dcd13d5d30222c414cad172563721d99"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "2405f6671cb6732bd601187bbf4d98baf7bc9659c1310006801f78842d4b3857",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-M2_relaxed_down_checker_v14.bbmodel",
+      "sha256": "a9c2ae32a37a7966f399f65d0017f633ca59348aa450d8a61eac95a634de3344",
+      "textures": [
+        {
+          "name": "B-M2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "ccb5df79240938ad7c16162062c9098e3c663f4c5c30cc7218d5e353142ecf59"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "e6ae4bf563dbbaf563eb52a2b4f67c21dcd13d5d30222c414cad172563721d99"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "2405f6671cb6732bd601187bbf4d98baf7bc9659c1310006801f78842d4b3857",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-M2_relaxed_down_painted_v14.bbmodel",
+      "sha256": "de394ec0eda5a950077c6ce64cb931f9cb66d0579718d1fb99ecdc6792f80cc0",
+      "textures": [
+        {
+          "name": "B-M2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "ccb5df79240938ad7c16162062c9098e3c663f4c5c30cc7218d5e353142ecf59"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "e6ae4bf563dbbaf563eb52a2b4f67c21dcd13d5d30222c414cad172563721d99"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "2405f6671cb6732bd601187bbf4d98baf7bc9659c1310006801f78842d4b3857",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "models/LifeRP_B-M2_relaxed_down_plain_v14.bbmodel",
+      "sha256": "72d76a5637f251341aa4b8f3ef63eabdeaa6074f4c89dd4989ef2b66d50efa0c",
+      "textures": [
+        {
+          "name": "B-M2-painted-48x96.png",
+          "size": [
+            48,
+            96
+          ],
+          "layer_count": 6,
+          "layers": [
+            {
+              "name": "body-base",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "ccb5df79240938ad7c16162062c9098e3c663f4c5c30cc7218d5e353142ecf59"
+            },
+            {
+              "name": "test-clothes",
+              "type": "pixel_layer",
+              "size": [
+                48,
+                96
+              ],
+              "offset": [
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "e6ae4bf563dbbaf563eb52a2b4f67c21dcd13d5d30222c414cad172563721d99"
+            },
+            {
+              "name": "face-base",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "bc497a90a669049538e12f79518072789d8ca9645162d4afdcc98b72570992ed"
+            },
+            {
+              "name": "eyes",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "43429fb0c5a66ecdbd17309fa0197931b1c6b3ab2ba69fc00625474dc8db2f71"
+            },
+            {
+              "name": "brows",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "41156499941f61c5891cee4c3ceaf894f599d3463a30e4fe4cbfccf10f4db073"
+            },
+            {
+              "name": "mouth",
+              "type": "pixel_layer",
+              "size": [
+                8,
+                8
+              ],
+              "offset": [
+                8,
+                8
+              ],
+              "scale": [
+                1,
+                1
+              ],
+              "opacity": 100,
+              "visible": true,
+              "blend_mode": "default",
+              "rgba_sha256": "2ac414557b2cff31d4d8a6001b925f0bec66d849937e2353c3dbebb4981650cf"
+            }
+          ],
+          "rgba_sha256": "2405f6671cb6732bd601187bbf4d98baf7bc9659c1310006801f78842d4b3857",
+          "composite_identical": true,
+          "native_save_reload_identical": true,
+          "editable_feature_checks": [
+            {
+              "layer": "eyes",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "brows",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            },
+            {
+              "layer": "mouth",
+              "visibility_changed_pixels": 2,
+              "single_pixel_edit_changed_pixels": 1,
+              "changed_only_expected_face_pixel": true,
+              "restored_identical": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

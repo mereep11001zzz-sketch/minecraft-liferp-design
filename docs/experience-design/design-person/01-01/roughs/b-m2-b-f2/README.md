@@ -1,5 +1,17 @@
 # LifeRP 01-01｜B-M2・B-F2 無地素体ラフ
 
+**01-01 v14：現在の等身・頭の大きさ・箱構成を保つ、顔8×8と全身整数UVの採用前比較。** 修正元は `538d232` のv13。男女の形状・小数寸法・関節支点を保持し、UVと塗り原本だけを更新した。
+
+[比較PDF（A3縦24頁）](v14/review.pdf)は **2頁（顔8×8と透過レイヤー）→7・8頁（男女の全身試し塗り）**から。3・4頁は顔の3状態×3方向、5・6頁は全身の3状態×3方向、9・10頁は2/4/8m相当、11〜13頁は境界・細い面、14・15頁はテンプレートと共通ルール、16〜23頁は全336面台帳。
+
+顔正面は8×8px、全身は必要な面と1px以上の余白を先に配置した **48×96px**。整数UVと1u＝1pxの密度は別条件として、全336面の実寸・割当px・伸縮を記録。男女×2姿勢×無地／チェック／試し塗りの12原本に、編集できる顔ベース・目・眉・口の8×8レイヤーを保存した。
+
+[設計書](v14/design.md) ／ [共通UVルール](v14/common-uv-rules.md) ／ [12編集原本](v14/models/README.md) ／ [塗れるテンプレート](v14/templates/README.md) ／ [透過レイヤー](v14/layers/README.md) ／ [336面CSV](v14/uv-faces.csv) ／ [刊行監査](v14/publication-audit.md)。
+
+形状保持・整数座標・画像内・非重複・最小1px余白・合成PNGを照合。公式Blockbenchのレイヤーメソッドで読込・保存・合成と1px編集を確認した。顔8:6と箱の展開切断部のチェック位相は例外として可視化し、肌色の境界と襟・袖口・裾の連続を確認。フルGUIインポート・MOD実機・採用確定は未実施。
+
+## v13の比較履歴
+
 **01-01 v13：v12から胴の横幅とUVだけを更新した採用前比較。** 男性の胴5.9→5.3u／腰5.5u、女性の胴5.7→5.1u／腰5.3u。腰より左右各0.1u細くする。胴の高さ・奥行き、腰・太もも・女性胸・腕・手はv12を保持。
 
 [比較PDF（A3縦23頁）](v13/review.pdf)は **2頁（男性の胴幅）→3頁（女性の胴幅）**から。4・5頁は全身の無地/1pxチェック、6・7頁は腰、8・9頁は左右の手、10頁はピクセルの端数、11〜14頁はUV展開、15〜22頁は全336面の寸法・画素数・UV範囲、23頁は出典・原本。
@@ -10,7 +22,8 @@
 
 | 版／区分 | 内容 | 入口 |
 |---|---|---|
-| v13 現在の採用前比較 | v12から胴X幅だけ縮小。全336面を1u=1pxのBox配置へ。小数の面・腰1.5u・指の制約を明記 | [PDF23頁](v13/review.pdf)、[設計書](v13/design.md)、[4原本・8表示ファイル](v13/models/README.md)、[8比較図](v13/figures/)、[UV展開](v13/uv/README.md)、[全336面CSV](v13/uv-faces.csv)、[刊行監査](v13/publication-audit.md) |
+| v14 現在の採用前比較 | 造形を保持。顔正面8×8、全身48×96整数UV・最小1px余白、透過レイヤーと仮服 | [24頁PDF](v14/review.pdf)、[設計](v14/design.md)、[12原本](v14/models/README.md)、[テンプレート](v14/templates/README.md)、[共通ルール](v14/common-uv-rules.md) |
+| v13 比較履歴・v14の直接修正元 | v12から胴X幅だけ縮小。全336面を1u=1pxのBox配置へ。小数の面・腰1.5u・指の制約を明記 | [PDF23頁](v13/review.pdf)、[設計書](v13/design.md)、[4原本・8表示ファイル](v13/models/README.md)、[8比較図](v13/figures/)、[UV展開](v13/uv/README.md)、[全336面CSV](v13/uv-faces.csv)、[刊行監査](v13/publication-audit.md) |
 | v12 比較履歴・v13の直接修正元 | v11から胴の短縮と太ももの同量延長、胴・腰の段差、女性胸各3.2u、腕関節間50：50 | [設計書](v12/design.md)、[PDF](v12/review.pdf)、[4編集原本](v12/models/)、[全変更箱CSV](v12/changed-boxes.csv)、[刊行監査](v12/publication-audit.md) |
 | v12 原本由来画像12枚 | 全身3方向・黒輪郭、胴腰と太ももの延長、女性胸、男女の腕、左右の開き手、概要 | [男性全身](v12/figures/B-M2-full-body-comparison.png)、[女性全身](v12/figures/B-F2-full-body-comparison.png)、[男性黒輪郭](v12/figures/B-M2-silhouette-comparison.png)、[女性黒輪郭](v12/figures/B-F2-silhouette-comparison.png)、[男性胴腰腿](v12/figures/B-M2-pelvis-comparison.png)、[女性胴腰腿](v12/figures/B-F2-pelvis-comparison.png)、[女性胸](v12/figures/B-F2-torso-comparison.png)、[男性腕](v12/figures/B-M2-arms-comparison.png)、[女性腕](v12/figures/B-F2-arms-comparison.png)、[男性両手](v12/figures/B-M2-open-hands-comparison.png)、[女性両手](v12/figures/B-F2-open-hands-comparison.png)、[概要](v12/figures/v12-overview.png) |
 | v11 比較履歴・v12の直接修正元 | v10から腰だけの縮小と女性胸の出幅を調整。反映済みの肩・腕脚・指は維持 | [設計書](v11/design.md)、[PDF](v11/review.pdf)、[4編集原本](v11/models/)、[全変更箱CSV](v11/changed-boxes.csv)、[刊行監査](v11/publication-audit.md) |

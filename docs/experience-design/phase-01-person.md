@@ -26,6 +26,18 @@
 
 [01-01索引](design-person/01-01/README.md)。
 
+**01-01 v14：現在の等身・頭の大きさ・箱構成を保つ、顔8×8と全身整数UVの採用前比較。** 修正元は `538d232` のv13。男女の形状・小数寸法・関節支点を保持し、UVと塗り原本だけを更新した。
+
+[比較PDF（A3縦24頁）](design-person/01-01/roughs/b-m2-b-f2/v14/review.pdf)は **2頁（顔8×8と透過レイヤー）→7・8頁（男女の全身試し塗り）**から。3・4頁は顔の3状態×3方向、5・6頁は全身の3状態×3方向、9・10頁は2/4/8m相当、11〜13頁は境界・細い面、14・15頁はテンプレートと共通ルール、16〜23頁は全336面台帳。
+
+顔正面は8×8px、全身は必要な面と1px以上の余白を先に配置した **48×96px**。整数UVと1u＝1pxの密度は別条件として、全336面の実寸・割当px・伸縮を記録。男女×2姿勢×無地／チェック／試し塗りの12原本に、編集できる顔ベース・目・眉・口の8×8レイヤーを保存した。
+
+[設計書](design-person/01-01/roughs/b-m2-b-f2/v14/design.md) ／ [共通UVルール](design-person/01-01/roughs/b-m2-b-f2/v14/common-uv-rules.md) ／ [12編集原本](design-person/01-01/roughs/b-m2-b-f2/v14/models/README.md) ／ [塗れるテンプレート](design-person/01-01/roughs/b-m2-b-f2/v14/templates/README.md) ／ [透過レイヤー](design-person/01-01/roughs/b-m2-b-f2/v14/layers/README.md) ／ [336面CSV](design-person/01-01/roughs/b-m2-b-f2/v14/uv-faces.csv) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v14/publication-audit.md)。
+
+形状保持・整数座標・画像内・非重複・最小1px余白・合成PNGを照合。公式Blockbenchのレイヤーメソッドで読込・保存・合成と1px編集を確認した。顔8:6と箱の展開切断部のチェック位相は例外として可視化し、肌色の境界と襟・袖口・裾の連続を確認。フルGUIインポート・MOD実機・採用確定は未実施。
+
+### v13の比較履歴
+
 **01-01 v13：v12から胴の横幅とUVだけを更新した採用前比較。** 男性の胴5.9→5.3u／腰5.5u、女性の胴5.7→5.1u／腰5.3u。腰より左右各0.1u細くする。胴の高さ・奥行き、腰・太もも・女性胸・腕・手はv12を保持。
 
 [比較PDF（A3縦23頁）](design-person/01-01/roughs/b-m2-b-f2/v13/review.pdf)は **2頁（男性の胴幅）→3頁（女性の胴幅）**から。4・5頁は全身の無地/1pxチェック、6・7頁は腰、8・9頁は左右の手、10頁はピクセルの端数、11〜14頁はUV展開、15〜22頁は全336面の寸法・画素数・UV範囲、23頁は出典・原本。
@@ -42,4 +54,4 @@
 
 [v10の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)では原本4点・図版10枚・PDF13頁、独立数値確認496項目・失敗0、保存点 `5ef55fe` の39ファイル再取得を確認した。v10当時の太もも外面を腰に合わせる変更は今回の条件とは区別する。[v09の記録](design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)と以前の版、[成人15案・30頁PDF](design-person/01-01/review.pdf)も比較履歴として保持する。
 
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv13は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。素体候補や固定寸法、関節の採用は未決。今回のv14は01-01の採用前比較であり、関節・動作・実装の採用原本にはしない。
