@@ -15,7 +15,7 @@
 
 左右4手とも親指・掌・前腕を固定したまま、名前とUUIDを保つ4指の箱本体と支点を実際に移動し、上から **親指→人差し指→中指→薬指→小指** に修正。5指の等長・平行、左右鏡像と全身のTポーズを維持する。[修正元と試案](roughs/b-m2-b-f2/v05/source-register.md)。
 
-[独立数値検査324項目](roughs/b-m2-b-f2/v05/numeric-audit.json)が合格。指名・UUIDと実箱移動、v04の不一致、固定部位、腰と脚の接合、女性胸の実中心・正面法線と胸郭との立体交差を確認した。採用確定を意味しない。[測定値](roughs/b-m2-b-f2/v05/metrics.json) ／ [描画記録](roughs/b-m2-b-f2/v05/render-manifest.json) ／ [刊行監査](roughs/b-m2-b-f2/v05/publication-audit.md) ／ [他フェーズの扱い](roughs/b-m2-b-f2/v05/phase-impact.md)。図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。**Blockbench実開き未確認。** v04は比較履歴・指順不一致として下記の確認結果を保持し、v03以前・既存30頁版も上書きしない。
+[独立数値検査324項目](roughs/b-m2-b-f2/v05/numeric-audit.json)が合格。指名・UUIDと実箱移動、v04の不一致、固定部位、腰と脚の接合、女性胸の実中心・正面法線と胸郭との立体交差を確認した。採用確定を意味しない。[測定値](roughs/b-m2-b-f2/v05/metrics.json) ／ [描画記録](roughs/b-m2-b-f2/v05/render-manifest.json) ／ [刊行監査](roughs/b-m2-b-f2/v05/publication-audit.md) ／ [他フェーズの扱い](roughs/b-m2-b-f2/v05/phase-impact.md)。図版7枚・PDF全10頁の目視検版：確認済み。固定コミットからの再取得・読込：確認済み。**Blockbench実開き未確認。** v04は比較履歴・指順不一致として下記の確認結果を保持し、v03以前・既存30頁版も上書きしない。
 
 > **v04の手は不合格（HAND FAIL）。** 男女の左右4手とも、上から親指→小指→薬指→中指→人差し指。要求する「親指の隣が人差し指」を満たしていない。回収原本・画像・PDFはそのまま保存し、合格扱いにしない。[回収と訂正](roughs/b-m2-b-f2/v04/recovery-review.md)。
 

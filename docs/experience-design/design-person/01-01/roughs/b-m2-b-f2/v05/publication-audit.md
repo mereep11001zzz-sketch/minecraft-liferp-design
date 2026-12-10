@@ -11,7 +11,7 @@
 | 女性胸と男女の両手 | 数値検査とは別に追加目視済み | 真横／斜めの胸の中心・向き、4手の名前固定色と実箱中心への引出線、前後10対のカメラ条件を照合 |
 | PDF | A3縦10頁、全10頁を個別に目視検版済み | 文字切れ・図抜け・重なり・表はみ出しなし。7埋込図版は元PNGと画素一致。[頁別検版記録](proof/pdf-visual-review.json) |
 | v04以前の保存 | バイト一致 | 既存419ファイルのうち入口5文書だけを更新。他414ファイルとv04配下30ファイルは不変。[保持照合](preservation-audit.json) |
-| GitHub固定コミットから再取得 | 未実施 | 公開後に新しい取得結果を記録する。ローカルの検査を固定版取得済みとは扱わない |
+| GitHub固定コミットから再取得 | 確認済み | 保存コミット `8e32ca24a12a0c4ffdbcaf4eb9025b052e7d58db` から33ファイルを新規取得。PDF・7画像・男女原本を読込、SHA一致、全10頁を再描画。[取得記録](proof/fixed-commit-reopen.json) |
 | Blockbenchアプリ実開き | 未確認 | JSON読込・形状描画・GitHub取得とは別の確認 |
 | 採用・動作・MOD実装 | 未確定／未実施 | 今回は比較ラフの作成と保存。新01全体や他冊の完了を意味しない |
 
@@ -31,6 +31,17 @@
 - [設計書](design.md)／[修正元](source-register.md)／[他設計の扱い](phase-impact.md)／[成果物SHA台帳](artifact-manifest.json)。
 
 PDF SHA-256：`4c2d58028291801820ca1efa1f5227ac77fd273ca80bde9fabf5963270e19c84`。6,923,836 bytes。
+
+## 固定版の開き直し
+
+保存コミットは [`8e32ca2`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/8e32ca24a12a0c4ffdbcaf4eb9025b052e7d58db)。この版から入口5文書、v05全26ファイル、v04の比較元2原本の計33ファイルを新規HTTP取得した。すべてHTTP 200で、ローカル検版済みファイルとのSHA-256が一致した。公開後の状態記録だけを追記し、提出原本・図版・PDF・描画/組版元のバイト列は変更していない。
+
+- PDFを開き、10頁を再描画した。頁数と全体SHAは全頁検版した版と一致。
+- 7画像をPNGとして展開し、寸法とSHAを確認した。
+- 男女v05原本とv04修正元をJSONとして開き、取得した独立検査器を再実行。324項目合格、失敗0。4手の実移動・指順、腰と脚の接合、女性胸の実中心・前面方向・接続を再確認した。
+- 入口文書、出典、設計、組版元、測定値、検版記録も取得・文字/JSON読込を確認した。
+
+最初は固定版[PDF2頁](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/8e32ca24a12a0c4ffdbcaf4eb9025b052e7d58db/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/review.pdf#page=2)から男性→女性（3頁）を見る。Blockbenchアプリ実開き、採用、MOD実装はこの取得確認に含まない。
 
 ## 再開するとき
 

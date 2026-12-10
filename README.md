@@ -10,7 +10,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 [版別索引・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md) ／ [男性原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/models/LifeRP_B-M2_plain_base_v05.bbmodel) ／ [女性原本](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/models/LifeRP_B-F2_plain_base_v05.bbmodel) ／ [設計書](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/design.md)。
 
-**独立数値検査324項目合格。寸法と素体の採用は未確定。** [数値監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/numeric-audit.json) ／ [描画記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/render-manifest.json) ／ [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)。図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。Blockbench実開き未確認。新01全体・他フェーズの影響照合・MOD実装は完了扱いにしない。
+**独立数値検査324項目合格。寸法と素体の採用は未確定。** [数値監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/numeric-audit.json) ／ [描画記録](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/render-manifest.json) ／ [刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)。図版7枚・PDF全10頁の目視検版：確認済み。固定コミットからの再取得・読込：確認済み。Blockbench実開き未確認。新01全体・他フェーズの影響照合・MOD実装は完了扱いにしない。
 
 [v04は比較履歴・指順不一致](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)として原本・画像・PDFと当時の検版記録を保持する。v03以前と既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)も変更しない。
 

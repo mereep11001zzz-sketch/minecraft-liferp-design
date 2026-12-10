@@ -30,7 +30,7 @@
 
 [v05設計書](design-person/01-01/roughs/b-m2-b-f2/v05/design.md) ／ [男性編集原本](design-person/01-01/roughs/b-m2-b-f2/v05/models/LifeRP_B-M2_plain_base_v05.bbmodel) ／ [女性編集原本](design-person/01-01/roughs/b-m2-b-f2/v05/models/LifeRP_B-F2_plain_base_v05.bbmodel) ／ [比較画像7枚](design-person/01-01/roughs/b-m2-b-f2/README.md)。
 
-[独立数値監査324項目](design-person/01-01/roughs/b-m2-b-f2/v05/numeric-audit.json)が合格。旧v04の指順不一致を検出したうえで、v05の指名・UUIDと実移動、固定部位、腰と脚の接合、女性胸の実中心・法線と立体的な接続を確認した。[描画記録](design-person/01-01/roughs/b-m2-b-f2/v05/render-manifest.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)。図版7枚・PDF全10頁の目視検版：確認済み。固定コミット再取得：未実施。**Blockbench実開き未確認。** 寸法と素体の採用は未確定。[全26設計＋5実装の扱い](design-person/01-01/roughs/b-m2-b-f2/v05/phase-impact.md)は他冊の未照合を残す。
+[独立数値監査324項目](design-person/01-01/roughs/b-m2-b-f2/v05/numeric-audit.json)が合格。旧v04の指順不一致を検出したうえで、v05の指名・UUIDと実移動、固定部位、腰と脚の接合、女性胸の実中心・法線と立体的な接続を確認した。[描画記録](design-person/01-01/roughs/b-m2-b-f2/v05/render-manifest.json) ／ [刊行監査](design-person/01-01/roughs/b-m2-b-f2/v05/publication-audit.md)。図版7枚・PDF全10頁の目視検版：確認済み。固定コミットからの再取得・読込：確認済み。**Blockbench実開き未確認。** 寸法と素体の採用は未確定。[全26設計＋5実装の扱い](design-person/01-01/roughs/b-m2-b-f2/v05/phase-impact.md)は他冊の未照合を残す。
 
 [v04は比較履歴・指順不一致](design-person/01-01/roughs/b-m2-b-f2/v04/recovery-review.md)として保持する。v04の従来390項目検査は指の隣接順を含まず、保存時の要求監査は不合格。一方、当時の6図版・PDF8頁のレイアウト検版と固定コミット再取得は確認済みで、その履歴を変更しない。v03以前、既存の[成人15案・30頁版](design-person/01-01/review.pdf)と旧原本も保持する。
 
