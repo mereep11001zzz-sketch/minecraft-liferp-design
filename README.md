@@ -10,7 +10,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 [v04の設計・編集原本・比較画像](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/README.md)に、今回の修正方針とレビュー待ちの寸法を分けて記録。v03とv04を共通のTポーズ・縮尺・床線・カメラで比較する。胴の高さは男性5.4→4.6u、女性5.2→4.4u。胸の構造、腕の55:45、男女の体格、膝と足裏の高さは維持する。[v03の比較履歴](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v03/design.md)、v02、v01、元B案、既存の[成人15案・30頁PDF](docs/experience-design/design-person/01-01/review.pdf)と旧原本は保持する。
 
-**現在：腰・胴の指定は一致、手の並びが不一致のため要求全体は不合格。採用は未確定。** 2→3頁で腰と胴、4→5頁で手の不合格箇所を見る。従来の数値検査390項目には指の隣接順序が含まれておらず、総合合格の根拠にはしない。[今回の要求監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/requirements-audit.json)。6図版とPDF全8頁のレイアウト目視検版は合格。保存後の固定コミット開き直しは **未実施** として、[v04刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/publication-audit.md)で別々に管理する。[01-01索引](docs/experience-design/design-person/01-01/README.md)。Blockbenchアプリ実開きは未確認。新01全体・他フェーズの影響照合・MOD実装は完了扱いにしない。
+**現在：腰・胴の指定は一致、手の並びが不一致のため要求全体は不合格。採用は未確定。** 2→3頁で腰と胴、4→5頁で手の不合格箇所を見る。従来の数値検査390項目には指の隣接順序が含まれておらず、総合合格の根拠にはしない。[今回の要求監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/requirements-audit.json)。6図版とPDF全8頁のレイアウト目視検版は合格。保存コミットからの固定版開き直しは **確認済み** として、[v04刊行監査](docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v04/publication-audit.md)で別々に管理する。[01-01索引](docs/experience-design/design-person/01-01/README.md)。Blockbenchアプリ実開きは未確認。新01全体・他フェーズの影響照合・MOD実装は完了扱いにしない。
 
 ## 資料
 

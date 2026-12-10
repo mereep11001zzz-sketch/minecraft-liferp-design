@@ -49,6 +49,6 @@ PDFはA3縦8頁、5,886,459 bytes。SHA-256は `96e8c42fa23b47e10b88e656409e7aee
 - **4頁→5頁**：男女左右の手。不合格箇所の確認用であり、手の完成見本として使わない。
 - **6頁**：腰・胴・太ももの接合、膝・足裏の固定。
 
-GitHub固定コミットからのPDF・画像・男女原本の再取得は、公開前のこの記録時点で **未実施**。実施後に[刊行監査](publication-audit.md)と再取得記録で更新する。
+GitHub固定コミット [`bcd5f29`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/bcd5f29eb5a03a98853e98d5fdae5af3877be6e4) からPDF・画像6枚・男女原本を含む36ファイルを再取得し、SHA一致と実ファイルの読込を **確認済み**。PDF全8頁を再描画し、取得した原本にも要求監査を適用して4手の不一致を再確認した。[刊行監査](publication-audit.md)／[再取得記録](proof/fixed-commit-reopen.json)。
 
 **Blockbenchアプリ実開きは未確認。** JSONの再読込、描画、固定コミット取得とは別扱い。採用確定・リグ・アニメーション・MOD実装には進めていない。他フェーズの未照合は[影響整理](phase-impact.md)のまま維持する。

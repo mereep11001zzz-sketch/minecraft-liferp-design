@@ -30,7 +30,7 @@
 
 v03とv04の正面・真横を共通のTポーズ、縮尺、床線、カメラで比較する。胴の高さは男性5.4→4.6u、女性5.2→4.4u。腰の幅・高さ・奥行きは維持し、箱全体を上へ移す。胸と肩、頭、腕と掌・他4指、すねと足、女性胸下の回転2立方体はv03と同じ。太ももの上端と付け根支点だけを腰に合わせ、膝と足裏の高さを保つ。親指は箱本体と支点を動かし、正面で左右とも4指より上に置いた。5指の等長・平行、左右鏡像、腕の55:45を維持する。
 
-従来の数値検査390項目には指の隣接順序が含まれていない。[今回の要求監査](design-person/01-01/roughs/b-m2-b-f2/v04/requirements-audit.json)では腰・胴と固定部位は一致、親指の隣が小指のため**要求全体は不合格**。6図版とPDF全8頁のレイアウト目視検版は合格。保存後のGitHub固定コミット開き直しは **未実施**。[v04刊行監査](design-person/01-01/roughs/b-m2-b-f2/v04/publication-audit.md)で、形状の要求・レイアウト検版・固定版取得・Blockbenchアプリ実開きを別々に管理する。[全26設計＋5実装の扱い](design-person/01-01/roughs/b-m2-b-f2/v04/phase-impact.md)は他冊の未照合を維持し、全体の照合完了を示さない。
+従来の数値検査390項目には指の隣接順序が含まれていない。[今回の要求監査](design-person/01-01/roughs/b-m2-b-f2/v04/requirements-audit.json)では腰・胴と固定部位は一致、親指の隣が小指のため**要求全体は不合格**。6図版とPDF全8頁のレイアウト目視検版は合格。GitHub固定コミットからの再取得・読込は **確認済み**。[v04刊行監査](design-person/01-01/roughs/b-m2-b-f2/v04/publication-audit.md)で、形状の要求・レイアウト検版・固定版取得・Blockbenchアプリ実開きを別々に管理する。[全26設計＋5実装の扱い](design-person/01-01/roughs/b-m2-b-f2/v04/phase-impact.md)は他冊の未照合を維持し、全体の照合完了を示さない。
 
 直前の[v03別冊・原本](design-person/01-01/roughs/b-m2-b-f2/v03/design.md)、v02、v01、既存の[成人15案・30頁版](design-person/01-01/review.pdf)と旧原本は保持する。v03の[固定版再取得記録](design-person/01-01/roughs/b-m2-b-f2/v03/proof/fixed-commit-reopen.json)はv03の確認結果であり、v04へ流用しない。今回のv04は新01全体の完了や標準素体の採用を示さない。**Blockbenchアプリ実開きは未確認。**
 
