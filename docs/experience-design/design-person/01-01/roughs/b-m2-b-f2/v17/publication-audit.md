@@ -33,4 +33,8 @@ Blockbench GUI実開き、動作中の接合、MOD実機は未検証。Codex起�
 
 ## GitHub固定版の再取得
 
-資料の同時保存後、固定コミットのHTTPS URLからPDF・原本・図版・入口を取得して確認し、結果をここへ追記する。
+資料保存点：[`24692b17e841223a566f8294b3f8d77f21bbd05a`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/24692b17e841223a566f8294b3f8d77f21bbd05a)。PDF・図版・編集原本・入口5件を同じコミットへ保存した。
+
+この固定コミットのHTTPS URLから全50ファイルを独立取得し、刊行前のSHA-256、Git blob、バイト数と一致を確認。PDFを開き直して全7頁を描画し、目視検版した最終PNGと全頁一致した。女性6編集原本と18内蔵PNG、外部PNG9枚（図版6・テクスチャ3）、全336面CSVも再読込した。[固定版再取得記録](proof/fixed-reopen.json)。
+
+この結果追記ではPDF・図版・モデル・UVを変更していない。男性参照原本、採用・GUI・可動・MODの確認範囲は上記のまま。
