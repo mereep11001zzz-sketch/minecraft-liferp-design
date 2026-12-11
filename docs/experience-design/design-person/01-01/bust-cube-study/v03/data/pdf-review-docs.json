@@ -1,0 +1,107 @@
+{
+  "edition": "P01-01-BUST-CONNECTION-v03",
+  "record_date_jst": "2026-12-12",
+  "reviewer_role": "reference_review documentation and source cross-check",
+  "scope": "PDF描画6〜8頁の目視と、保存JSON・原本・出典・文書との整合確認。全8頁の完了記録ではない。",
+  "method": "view_imageでPDFの再描画PNGを目視。比較値はdesign-input.json、independent-verification.json、保存bbmodel、render-manifest.json、reference-observations.jsonと照合。",
+  "pdf": {
+    "path": "review.pdf",
+    "sha256": "335ba919c96e030438a83d5e3278be1e48ec77dd738243372cbca4d084f288e5",
+    "bytes": 5525568
+  },
+  "status": "PASS_REVIEWED_PAGES",
+  "pages": [
+    {
+      "page": 6,
+      "status": "PASS",
+      "observations_ja": [
+        "全身4図が揃い、頭・手指・足裏まで画面内にある。現行と候補の正面・真横のラベルと対応が読める。",
+        "胸郭X±3.10/Y18.20〜21.80/Z±1.60、胴X±2.45/Y15.20〜18.20/Z±1.00はdesign-input.jsonの固定値に一致する。",
+        "前面Z=-1.60、最前Z=-2.24、出幅0.64u、候補最下端Y=17.903291uと胴上端18.20uの不一致が明記されている。",
+        "左右from/toと支点の9桁表示は保存原本と丸め精度内で一致。+15度、左右各3.10u、変更なし27要素も記録と一致する。",
+        "日本語、表の桁、見出し、脚注と06/08頁番号に切れ・重なり・文字化けを認めない。"
+      ],
+      "inspected_pdf_render_filename": "page-06.png",
+      "inspected_pdf_render_sha256": "6c166bdfc04c4c2511feca9af88337048d1d001b43f9eab773dd22c81db5294a",
+      "inspected_pdf_render_bytes": 448738
+    },
+    {
+      "page": 7,
+      "status": "PASS",
+      "observations_ja": [
+        "無地正面と斜め下の候補画像があり、中央のくぼみがなく一続きの面になる課題を画像と本文の両方で示している。",
+        "接続面積片側7.936u²、背面余裕0.043291u、最前辺両端Y差0、確認した候補の隙間0は独立数値記録と整合する。",
+        "形状成立・外観・正式採用・動作中の成立を分け、サイズ・離れ型・下がり型は未展開と明記する。",
+        "元の29箱を保つこと、両体に同じ6立体の一時的な正確和集合を使うこと、原本の同一平面の重複面が残ることが説明されている。",
+        "Blockbench GUI、ゲーム上の共面ちらつき、動作・服の接触は未確認で、描画対策を実装の解決済み条件にしないと明記する。",
+        "日本語、表、2画像、注意文と07/08頁番号に切れ・重なり・文字化けを認めない。"
+      ],
+      "inspected_pdf_render_filename": "page-07.png",
+      "inspected_pdf_render_sha256": "b9a8a14a612fbede40355bc33dc7071370645f2507da4995ae5704d8af134e03",
+      "inspected_pdf_render_bytes": 550466
+    },
+    {
+      "page": 8,
+      "status": "PASS",
+      "observations_ja": [
+        "BiNdi_、Halloween-girl、指定Sketchfab URL、添付動画名・15.283333秒・1920×1080・60fpsが出典記録と一致する。",
+        "動画4.0秒の底面・段差と後退した胴、7.5秒の斜面の観察はreference-observations.jsonの内容と整合する。",
+        "腕・髪・衣装で隠れた内部接合を参照動画から断定せず、LifeRPの断面から支点を決めたと説明する。モデル・テクスチャ・動画画面の転載はしていないと明記する。",
+        "起点ebe8e344d66fbc4ab3d2b01587f68d6b03373110、v02比較原本のバイト一致コピー、標準B-F2 v17とR5・v01・v02の保持が各記録と整合する。",
+        "Blender4.3.2/Cycles CPU/32samples/seed0/denoiseなしはrender-manifest.jsonと一致する。",
+        "正式採用・01-02・MOD実装へ進めていないことを表示し、全頁目視や固定版再取得をこのページだけで完了済みとは主張しない。",
+        "日本語、長いURL・コミット文字列、注記と08/08頁番号に切れ・重なり・文字化けを認めない。"
+      ],
+      "inspected_pdf_render_filename": "page-08.png",
+      "inspected_pdf_render_sha256": "6a49ca1238da210459e1237a129729d42d1053d396a69aa37da1fd29d2d90f2c",
+      "inspected_pdf_render_bytes": 568674
+    }
+  ],
+  "cross_checked_records": {
+    "data/design-input.json": "be3d3809bfa45c90c40289a44fd477c367d6c6ca010c34a9e41d8fc6aaa4de37",
+    "data/independent-verification.json": "96f39a0ee9b45bc3897fe5210e96c5c557c201a10f0fbaa762fa700c90db9fd8",
+    "renders/render-manifest.json": "3d86c81b77708bd15646dc7057d719c385da7342e3e72e4965252ed689e5d98a",
+    "data/reference-observations.json": "d56db10f8d4cd7065ac435bff55eaa000fc6b656b2dcd1e1feb90c25caa260d4"
+  },
+  "limitations": [
+    "この記録は6〜8頁だけを対象とし、1〜5頁の検版を代行しない。",
+    "候補の広い一続きの前面は未解決。接続の幾何条件の成立を外観採用にしない。",
+    "Blockbench GUIインポート、編集操作、MOD実機、動作・服の接触の確認ではない。",
+    "固定保存点からの再取得確認は別記録。"
+  ],
+  "original_review_pdf": {
+    "path": "review.pdf",
+    "sha256": "faaf3a51de5bc21a722d22eed7248026bd5021fee0dfc324a83590dc178a31af",
+    "bytes": 5505557
+  },
+  "unchanged_pages_verification": {
+    "record_date_jst": "2026-12-12",
+    "method": "最終PDFの再描画として提示されたpage-06〜08.pngを、実際に目視した旧PDFの同頁PNGの保存ハッシュと照合した。",
+    "previous_pdf_sha256": "faaf3a51de5bc21a722d22eed7248026bd5021fee0dfc324a83590dc178a31af",
+    "final_pdf_sha256": "335ba919c96e030438a83d5e3278be1e48ec77dd738243372cbca4d084f288e5",
+    "status": "PASS_IDENTICAL_REVIEWED_PAGE_RENDERS",
+    "pages": [
+      {
+        "page": 6,
+        "previous_reviewed_render_sha256": "6c166bdfc04c4c2511feca9af88337048d1d001b43f9eab773dd22c81db5294a",
+        "final_pdf_proof_render_sha256": "6c166bdfc04c4c2511feca9af88337048d1d001b43f9eab773dd22c81db5294a",
+        "identical": true
+      },
+      {
+        "page": 7,
+        "previous_reviewed_render_sha256": "b9a8a14a612fbede40355bc33dc7071370645f2507da4995ae5704d8af134e03",
+        "final_pdf_proof_render_sha256": "b9a8a14a612fbede40355bc33dc7071370645f2507da4995ae5704d8af134e03",
+        "identical": true
+      },
+      {
+        "page": 8,
+        "previous_reviewed_render_sha256": "6a49ca1238da210459e1237a129729d42d1053d396a69aa37da1fd29d2d90f2c",
+        "final_pdf_proof_render_sha256": "6a49ca1238da210459e1237a129729d42d1053d396a69aa37da1fd29d2d90f2c",
+        "identical": true
+      }
+    ],
+    "review_notes_preserved": true,
+    "additional_visual_review_performed": false,
+    "reason": "3頁とも描画バイトが完全一致したため、元の目視結果をそのまま引き継ぐ。変更された1・4・5頁の検版は本記録の対象外。"
+  }
+}

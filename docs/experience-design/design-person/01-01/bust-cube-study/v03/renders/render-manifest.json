@@ -1,0 +1,956 @@
+{
+  "edition": "P01-01-BUST-CONNECTION-v03",
+  "source_geometry": "Exact union of six saved torso cube solids for visibility; remaining cubes unchanged. No source edits, added filler, bevel, smoothing, remesh or inferred geometry.",
+  "coordinate_system": {
+    "up": "+Y",
+    "front": "-Z",
+    "unit": "1 block = 1 m = 16 u",
+    "floor_y_u": 0
+  },
+  "renderer": {
+    "application": "Blender",
+    "version": "4.3.2",
+    "engine": "Cycles CPU",
+    "samples": 32,
+    "seed": 0,
+    "denoising": false,
+    "threads": 8,
+    "script_sha256": "04b0d08b285603602ad5738639b6daac907a14cd13fdb2f1ed7508c5adf81a68"
+  },
+  "light_rig": [
+    [
+      "Key",
+      [
+        -35,
+        58,
+        -45
+      ],
+      22000,
+      30
+    ],
+    [
+      "Fill",
+      [
+        45,
+        26,
+        -15
+      ],
+      1800,
+      32
+    ],
+    [
+      "Rim",
+      [
+        10,
+        45,
+        42
+      ],
+      6500,
+      28
+    ]
+  ],
+  "world_strength": 0.25,
+  "texture_filter": "Closest / nearest",
+  "display": "Uniform source textures under common lighting. Ground plane is a marked reference, never a body element.",
+  "uv_corner_indices": {
+    "north": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "south": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "west": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "east": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "down": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "up": [
+      0,
+      3,
+      2,
+      1
+    ]
+  },
+  "models": [
+    {
+      "id": "current",
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-current__measurement.bbmodel",
+      "source_sha256": "05ba72a86cf1520aba66fc40a4ab8426c3f9474f79d1555de0ced4b25b529ced",
+      "configuration_sha256": "e9cfce4b8d017339a1d7207a0faa0e33cd81e87ba4d6f6d7f88f6c7c31a9109f",
+      "element_count": 29,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 1000,
+          "height": 1000,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "current__front.png",
+          "image_sha256": "803030cb98d905c590c931d2212b0f9fd225a62c5651c2882eb0b09df7659b35",
+          "camera_position_u": [
+            0.0,
+            18.200000762939453,
+            -100.0999984741211
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            -3.1415927410125732,
+            -0.0
+          ],
+          "projected_bbox_px": [
+            212.96297179328073,
+            92.59262791386358,
+            787.0370282067192,
+            916.6667549698441
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            500.0,
+            2185.185255827727
+          ],
+          "pixels_per_u_vertical": 92.59259259259258,
+          "render_seconds": 3.741
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 1000,
+          "height": 1000,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "current__side.png",
+          "image_sha256": "f9bd47f87ee78377779458469f9a98887ef94387518a813d5f6c70e0c4777ef4",
+          "camera_position_u": [
+            100.0,
+            18.200000762939453,
+            -0.10000000149011612
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            1.5707963705062866,
+            0.0
+          ],
+          "projected_bbox_px": [
+            342.59258817743375,
+            92.59262791386358,
+            698.1481578614977,
+            916.6667549698441
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            490.740740602767,
+            2185.185255827727
+          ],
+          "pixels_per_u_vertical": 92.59259259259258,
+          "render_seconds": 2.261
+        },
+        "under": {
+          "name": "under",
+          "projection": "orthographic",
+          "width": 1000,
+          "height": 1000,
+          "direction": [
+            0.7,
+            -0.5,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "current__under.png",
+          "image_sha256": "85e880c5ea0a8f5a7808fa3f2b8574b0f877146cb9d5060deee198699141ba6f",
+          "camera_position_u": [
+            53.06686019897461,
+            -19.70490264892578,
+            -75.90980529785156
+          ],
+          "camera_rotation_radians": [
+            0.38876843452453613,
+            2.5308666229248047,
+            -0.0
+          ],
+          "projected_bbox_px": [
+            174.583011203342,
+            69.65852666784217,
+            814.7972954644097,
+            973.4131141945168
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            494.6898001211661,
+            2062.306174525508
+          ],
+          "pixels_per_u_vertical": 92.59259259259258,
+          "render_seconds": 4.219
+        },
+        "oblique": {
+          "name": "oblique",
+          "projection": "orthographic",
+          "width": 1000,
+          "height": 1000,
+          "direction": [
+            0.65,
+            0.18,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "current__oblique.png",
+          "image_sha256": "d7045aba412d1ba199ce27f9411dbc2dc7b9df88e5087f1af88cb73236bc3da4",
+          "camera_position_u": [
+            53.88858413696289,
+            33.12299346923828,
+            -83.00550842285156
+          ],
+          "camera_rotation_radians": [
+            -0.1497894674539566,
+            2.5652172565460205,
+            -0.0
+          ],
+          "projected_bbox_px": [
+            173.55021723994508,
+            74.01288880242247,
+            816.3567295780888,
+            943.5417828736481
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            494.95365001537186,
+            2165.1567264839455
+          ],
+          "pixels_per_u_vertical": 92.59259259259258,
+          "render_seconds": 4.017
+        },
+        "full-front": {
+          "name": "full-front",
+          "projection": "orthographic",
+          "width": 700,
+          "height": 1100,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            14.2,
+            0
+          ],
+          "span": 30.0,
+          "ground": false,
+          "image": "current__full-front.png",
+          "image_sha256": "6c95f034abd58ac98b8bdc28e64145ec6bbc5551f49d79cc96cc161eca06e8fa",
+          "camera_position_u": [
+            0.0,
+            14.199999809265137,
+            -100.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            -3.1415927410125732,
+            -0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            140.89489301045734,
+            29.333340326944978,
+            559.1051069895426,
+            1070.666659673055
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            350.0,
+            1070.666659673055
+          ],
+          "pixels_per_u_vertical": 36.666666666666664,
+          "render_seconds": 2.408
+        },
+        "full-side": {
+          "name": "full-side",
+          "projection": "orthographic",
+          "width": 700,
+          "height": 1100,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            14.2,
+            0
+          ],
+          "span": 30.0,
+          "ground": false,
+          "image": "current__full-side.png",
+          "image_sha256": "875ae2a5821de6b38a28e248a6f5ec35378f6418aa6aa8b5f88473ddf5a3c3a9",
+          "camera_position_u": [
+            100.0,
+            14.199999809265137,
+            0.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            1.5707963705062866,
+            0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            243.6666631698608,
+            29.333340326944978,
+            456.33333683013916,
+            1070.666659673055
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            350.0,
+            1070.666659673055
+          ],
+          "pixels_per_u_vertical": 36.666666666666664,
+          "render_seconds": 1.59
+        }
+      },
+      "seat_helper": null,
+      "seat_helper_role": null,
+      "textures": [
+        {
+          "index": 0,
+          "png_sha256": "11a9c17e791db7537167cab03540b6908b73f6b06374ec52c60af01a20bb02b2",
+          "uv_width": 48,
+          "uv_height": 192
+        }
+      ]
+    },
+    {
+      "id": "candidate",
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "configuration_sha256": "e9cfce4b8d017339a1d7207a0faa0e33cd81e87ba4d6f6d7f88f6c7c31a9109f",
+      "element_count": 29,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 1000,
+          "height": 1000,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "candidate__front.png",
+          "image_sha256": "50b2694f31b6436c479798bfc0dfc3a39f2ded89a3789a51c20d9ef2e6444527",
+          "camera_position_u": [
+            0.0,
+            18.200000762939453,
+            -100.0999984741211
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            -3.1415927410125732,
+            -0.0
+          ],
+          "projected_bbox_px": [
+            212.96297179328073,
+            92.59262791386358,
+            787.0370282067192,
+            916.6667549698441
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            500.0,
+            2185.185255827727
+          ],
+          "pixels_per_u_vertical": 92.59259259259258,
+          "render_seconds": 3.693
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 1000,
+          "height": 1000,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "candidate__side.png",
+          "image_sha256": "17abcddafcc569cc07aebc628b3f054ae13fb616e6c46a7489fca22d09afa603",
+          "camera_position_u": [
+            100.0,
+            18.200000762939453,
+            -0.10000000149011612
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            1.5707963705062866,
+            0.0
+          ],
+          "projected_bbox_px": [
+            342.59258817743375,
+            92.59262791386358,
+            698.148179937292,
+            916.6667549698441
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            490.740740602767,
+            2185.185255827727
+          ],
+          "pixels_per_u_vertical": 92.59259259259258,
+          "render_seconds": 2.46
+        },
+        "under": {
+          "name": "under",
+          "projection": "orthographic",
+          "width": 1000,
+          "height": 1000,
+          "direction": [
+            0.7,
+            -0.5,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "candidate__under.png",
+          "image_sha256": "00fd44956a832f88e1aac6a0148d55e6e08c320a2f68921fa1d19fdc6dcac6bc",
+          "camera_position_u": [
+            53.06686019897461,
+            -19.70490264892578,
+            -75.90980529785156
+          ],
+          "camera_rotation_radians": [
+            0.38876843452453613,
+            2.5308666229248047,
+            -0.0
+          ],
+          "projected_bbox_px": [
+            174.583011203342,
+            69.65852666784217,
+            848.7802434850622,
+            973.4131141945168
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            494.6898001211661,
+            2062.306174525508
+          ],
+          "pixels_per_u_vertical": 92.59259259259258,
+          "render_seconds": 4.08
+        },
+        "oblique": {
+          "name": "oblique",
+          "projection": "orthographic",
+          "width": 1000,
+          "height": 1000,
+          "direction": [
+            0.65,
+            0.18,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "candidate__oblique.png",
+          "image_sha256": "1f9a2d3989ea3a88f35f0d6b6cf4bd56d73f23533789d7b701432227e98fd9c7",
+          "camera_position_u": [
+            53.88858413696289,
+            33.12299346923828,
+            -83.00550842285156
+          ],
+          "camera_rotation_radians": [
+            -0.1497894674539566,
+            2.5652172565460205,
+            -0.0
+          ],
+          "projected_bbox_px": [
+            173.55021723994508,
+            74.01288880242247,
+            848.6523804841217,
+            943.5417828736481
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            494.95365001537186,
+            2165.1567264839455
+          ],
+          "pixels_per_u_vertical": 92.59259259259258,
+          "render_seconds": 3.789
+        },
+        "full-front": {
+          "name": "full-front",
+          "projection": "orthographic",
+          "width": 700,
+          "height": 1100,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            14.2,
+            0
+          ],
+          "span": 30.0,
+          "ground": false,
+          "image": "candidate__full-front.png",
+          "image_sha256": "3c206e835fef336613f6794b9291a09ed7e284d7ddc7fd385d94299d2e79e75d",
+          "camera_position_u": [
+            0.0,
+            14.199999809265137,
+            -100.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            -3.1415927410125732,
+            -0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            140.89489301045734,
+            29.333340326944978,
+            559.1051069895426,
+            1070.666659673055
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            350.0,
+            1070.666659673055
+          ],
+          "pixels_per_u_vertical": 36.666666666666664,
+          "render_seconds": 2.425
+        },
+        "full-side": {
+          "name": "full-side",
+          "projection": "orthographic",
+          "width": 700,
+          "height": 1100,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            14.2,
+            0
+          ],
+          "span": 30.0,
+          "ground": false,
+          "image": "candidate__full-side.png",
+          "image_sha256": "e358698a763df7004f79477403624462183bf056561f1b7ebcb0c314ff219bee",
+          "camera_position_u": [
+            100.0,
+            14.199999809265137,
+            0.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            1.5707963705062866,
+            0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            243.6666631698608,
+            29.333340326944978,
+            456.33333683013916,
+            1070.666659673055
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            350.0,
+            1070.666659673055
+          ],
+          "pixels_per_u_vertical": 36.666666666666664,
+          "render_seconds": 1.646
+        }
+      },
+      "seat_helper": null,
+      "seat_helper_role": null,
+      "textures": [
+        {
+          "index": 0,
+          "png_sha256": "11a9c17e791db7537167cab03540b6908b73f6b06374ec52c60af01a20bb02b2",
+          "uv_width": 48,
+          "uv_height": 192
+        }
+      ]
+    }
+  ],
+  "renderer_source_edition": "P01-01-BODY-R5",
+  "render_surface_operation": [
+    {
+      "model_name": "LifeRP P01-01-BUST-PIVOT-v02 pivot-preserved measurement",
+      "input_solids": [
+        "chest",
+        "abdomen",
+        "pelvis",
+        "neck",
+        "breast_R",
+        "breast_L"
+      ],
+      "operation": "Blender Boolean UNION / EXACT / temporary rendering surface only",
+      "bounds_before_u": [
+        [
+          -3.0999999046325684,
+          13.699999809265137,
+          -2.240000009536743
+        ],
+        [
+          3.0999999046325684,
+          22.600000381469727,
+          1.600000023841858
+        ]
+      ],
+      "bounds_after_u": [
+        [
+          -3.0999999046325684,
+          13.699999809265137,
+          -2.240000009536743
+        ],
+        [
+          3.0999999046325684,
+          22.600000381469727,
+          1.600000023841858
+        ]
+      ],
+      "max_bounds_deviation_u": 0.0,
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "editable_model_modified": false
+    },
+    {
+      "model_name": "LifeRP BUST-CONNECTION v03 attachment candidate / measurement",
+      "input_solids": [
+        "chest",
+        "abdomen",
+        "pelvis",
+        "neck",
+        "breast_R",
+        "breast_L"
+      ],
+      "operation": "Blender Boolean UNION / EXACT / temporary rendering surface only",
+      "bounds_before_u": [
+        [
+          -3.0999999046325684,
+          13.699999809265137,
+          -2.2400002479553223
+        ],
+        [
+          3.0999999046325684,
+          22.600000381469727,
+          1.600000023841858
+        ]
+      ],
+      "bounds_after_u": [
+        [
+          -3.0999999046325684,
+          13.699999809265137,
+          -2.2400002479553223
+        ],
+        [
+          3.0999999046325684,
+          22.600000381469727,
+          1.600000023841858
+        ]
+      ],
+      "max_bounds_deviation_u": 0.0,
+      "mesh_vertices": 63,
+      "mesh_faces": 47,
+      "editable_model_modified": false
+    }
+  ],
+  "render_wrapper_sha256": "889a0967fc7d56e25eefd82a4adfc14981b8b83a693dd08810cb9b42dc2ac49a",
+  "unused_renderer_defaults": {
+    "orthographic": {
+      "vertical_span_u": 36,
+      "center_u": [
+        0,
+        16,
+        0
+      ],
+      "height_px": 900,
+      "pixels_per_u": 25
+    },
+    "perspective": {
+      "horizontal_fov_degrees": 70,
+      "frame_px": [
+        960,
+        540
+      ],
+      "camera_height_m": 1.6,
+      "target_height_m": 1.0,
+      "range": "Horizontal distance 2, 4 and 8 m to target XZ, aiming at Y=16u from Y=25.6u. Framing stays fixed; clipping is reported, never zoomed away."
+    }
+  },
+  "comparison_camera": {
+    "vertical_span_u": 10.8,
+    "center_u": [
+      0,
+      18.2,
+      -0.1
+    ],
+    "frame_px": [
+      1000,
+      1000
+    ],
+    "note": "Same per-view camera for both bodies; neck through pelvis shown. Whole-body views keep all29 source elements."
+  }
+}

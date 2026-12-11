@@ -1,0 +1,292 @@
+{
+  "edition": "P01-01-BUST-CONNECTION-v03",
+  "base_commit": "ebe8e344d66fbc4ab3d2b01587f68d6b03373110",
+  "source": {
+    "path": "docs/experience-design/design-person/01-01/bust-cube-study/v02/models/F-pivot-preserved__measurement.bbmodel",
+    "sha256": "05ba72a86cf1520aba66fc40a4ab8426c3f9474f79d1555de0ced4b25b529ced"
+  },
+  "standard": {
+    "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+    "sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633"
+  },
+  "coordinate_system": {
+    "up": "+Y",
+    "front": "-Z",
+    "unit": "1 block = 1 m = 16 u",
+    "rotation": "Rz @ Ry @ Rx"
+  },
+  "fixed": {
+    "chest": {
+      "name": "chest",
+      "type": "cube",
+      "uuid": "e7422b44-99db-5c08-aee5-a42afb84a567",
+      "from": [
+        -3.1,
+        18.2,
+        -1.6
+      ],
+      "to": [
+        3.1,
+        21.8,
+        1.6
+      ],
+      "origin": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "autouv": 0,
+      "box_uv": false,
+      "color": 0,
+      "inflate": 0,
+      "stretch": [
+        1,
+        1,
+        1
+      ],
+      "rescale": false,
+      "visibility": true,
+      "export": true,
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            167,
+            18,
+            171
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            11,
+            51,
+            14,
+            55
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            23,
+            167,
+            29,
+            171
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            58,
+            4,
+            62
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            40,
+            170,
+            34,
+            167
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            167,
+            1,
+            170
+          ],
+          "texture": 0
+        }
+      }
+    },
+    "abdomen": {
+      "name": "abdomen",
+      "type": "cube",
+      "uuid": "e95d8783-c76e-5ab1-875d-6b85cbe641b7",
+      "from": [
+        -2.45,
+        15.2,
+        -1.0
+      ],
+      "to": [
+        2.45,
+        18.2,
+        1.0
+      ],
+      "origin": [
+        0.0,
+        16.5,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "autouv": 0,
+      "box_uv": false,
+      "color": 0,
+      "inflate": 0,
+      "stretch": [
+        1,
+        1,
+        1
+      ],
+      "rescale": false,
+      "visibility": true,
+      "export": true,
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            161,
+            21,
+            164
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            10,
+            177,
+            12,
+            180
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            25,
+            161,
+            30,
+            164
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            177,
+            28,
+            180
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            22,
+            179,
+            17,
+            177
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            177,
+            1,
+            179
+          ],
+          "texture": 0
+        }
+      }
+    },
+    "projection_u": 0.64,
+    "pose": "measurement upright",
+    "non_breast_elements": 27
+  },
+  "candidate_design": {
+    "cube_size_u": 3.1,
+    "rotation_degrees": [
+      15.0,
+      0,
+      0
+    ],
+    "global_y_max_u": 21.7,
+    "global_z_min_u": -2.24,
+    "centers_u": [
+      [
+        1.55,
+        19.801645449343034,
+        -0.3416454493430372
+      ],
+      [
+        -1.55,
+        19.801645449343034,
+        -0.3416454493430372
+      ]
+    ],
+    "pivots_u": {
+      "breast_R": [
+        1.55,
+        19.870351074423674,
+        -0.21709679711458008
+      ],
+      "breast_L": [
+        -1.55,
+        19.870351074423674,
+        -0.21709679711458008
+      ]
+    },
+    "pivot_rule": "centroid of actual cube/chest intersection in YZ; cube mid-X",
+    "chest_intersection_polygon_yz_u": [
+      [
+        21.094142455347967,
+        -1.6
+      ],
+      [
+        21.699999999999996,
+        -1.437660960182186
+      ],
+      [
+        20.897660960182183,
+        1.5567091013139258
+      ],
+      [
+        18.2,
+        0.8338730255801422
+      ],
+      [
+        18.2,
+        -0.3529633796755638
+      ],
+      [
+        18.53414245534797,
+        -1.6
+      ]
+    ],
+    "chest_intersection_area_u2": 8.614727418394953,
+    "chest_intersection_volume_per_side_u3": 26.705654997024354,
+    "changed_elements": [
+      "breast_R",
+      "breast_L"
+    ],
+    "center_seam": "Two separate editable cubes touch at X=0; no center gap.",
+    "scope": "Single standard chest; no size, spacing, yaw, or droop variants."
+  },
+  "models": [
+    {
+      "id": "current",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-current__measurement.bbmodel",
+      "sha256": "05ba72a86cf1520aba66fc40a4ab8426c3f9474f79d1555de0ced4b25b529ced"
+    },
+    {
+      "id": "candidate",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a"
+    }
+  ]
+}

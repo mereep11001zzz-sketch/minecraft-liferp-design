@@ -1,0 +1,1345 @@
+{
+  "edition": "P01-01-BUST-CONNECTION-v03",
+  "method": "Independent saved-JSON calculation; build_pair.py and design-input metrics are not imported.",
+  "base_commit": "ebe8e344d66fbc4ab3d2b01587f68d6b03373110",
+  "epsilon_u": 1e-09,
+  "status": "PASS",
+  "geometry_status_by_model": {
+    "current": "REFERENCE_FAIL_LOCAL_LOWER_TIP_SLIT",
+    "candidate": "PASS"
+  },
+  "sources": {
+    "current_source": {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v02/models/F-pivot-preserved__measurement.bbmodel",
+      "sha256": "05ba72a86cf1520aba66fc40a4ab8426c3f9474f79d1555de0ced4b25b529ced"
+    },
+    "standard": {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633"
+    }
+  },
+  "models": {
+    "current": {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-current__measurement.bbmodel",
+      "sha256": "05ba72a86cf1520aba66fc40a4ab8426c3f9474f79d1555de0ced4b25b529ced"
+    },
+    "candidate": {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a"
+    }
+  },
+  "conditions": [
+    {
+      "condition": "current_is_byte_identical_to_saved_v02",
+      "status": "PASS",
+      "evidence": {
+        "sha256": "05ba72a86cf1520aba66fc40a4ab8426c3f9474f79d1555de0ced4b25b529ced"
+      }
+    },
+    {
+      "condition": "v02_source_matches_fixed_base_commit",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "current: 27_non_bust_elements_unchanged",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "current: textures_outliner_groups_unchanged",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "current: standard_v17_chest_and_abdomen_geometry",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "current: exactly_two_unprocessed_bust_cubes",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidate: 27_non_bust_elements_unchanged",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidate: textures_outliner_groups_unchanged",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidate: standard_v17_chest_and_abdomen_geometry",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidate: exactly_two_unprocessed_bust_cubes",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentR: equal_sided_cube_and_pitch_only",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentR: true_frontmost_edge_is_horizontal",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentR: projection_0.64_and_no_rear_escape",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentR: positive_chest_contact_and_pivot_inside_both",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentR: no_interval_gap_to_body",
+      "status": "REFERENCE_FAIL",
+      "evidence": "Convex polygon endpoints are piecewise affine; all breakpoints evaluated, not a sampling-only conclusion."
+    },
+    {
+      "condition": "currentL: equal_sided_cube_and_pitch_only",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentL: true_frontmost_edge_is_horizontal",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentL: projection_0.64_and_no_rear_escape",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentL: positive_chest_contact_and_pivot_inside_both",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "currentL: no_interval_gap_to_body",
+      "status": "REFERENCE_FAIL",
+      "evidence": "Convex polygon endpoints are piecewise affine; all breakpoints evaluated, not a sampling-only conclusion."
+    },
+    {
+      "condition": "candidateR: equal_sided_cube_and_pitch_only",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateR: true_frontmost_edge_is_horizontal",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateR: projection_0.64_and_no_rear_escape",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateR: positive_chest_contact_and_pivot_inside_both",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateR: no_interval_gap_to_body",
+      "status": "PASS",
+      "evidence": "Convex polygon endpoints are piecewise affine; all breakpoints evaluated, not a sampling-only conclusion."
+    },
+    {
+      "condition": "candidateR: section_centroid_pivot_rule",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateR: half_chest_width_without_side_margin",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateL: equal_sided_cube_and_pitch_only",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateL: true_frontmost_edge_is_horizontal",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateL: projection_0.64_and_no_rear_escape",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateL: positive_chest_contact_and_pivot_inside_both",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateL: no_interval_gap_to_body",
+      "status": "PASS",
+      "evidence": "Convex polygon endpoints are piecewise affine; all breakpoints evaluated, not a sampling-only conclusion."
+    },
+    {
+      "condition": "candidateL: section_centroid_pivot_rule",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "candidateL: half_chest_width_without_side_margin",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "existing_R5_v17_v01_v02_preserved_in_worktree",
+      "status": "PASS",
+      "evidence": {
+        "modified": [],
+        "untracked_artifacts": [],
+        "excluded_generated_runtime_cache": [
+          "docs/experience-design/design-person/01-01/body-r5/tools/__pycache__/render_models.cpython-313.pyc"
+        ],
+        "base_commit": "ebe8e344d66fbc4ab3d2b01587f68d6b03373110"
+      }
+    },
+    {
+      "condition": "candidate_has_no_center_gap_or_geometric_center_crease",
+      "status": "PASS",
+      "evidence": "Two editable cubes touch at X=0; their external union is identical to one 6.2u-wide rotated prism."
+    },
+    {
+      "condition": "paired_render_cameras_match_for_all_views",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "all_rendered_source_vertices_inside_frame",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "render_manifest_source_models_match_saved_pair",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "render_images_match_manifest",
+      "status": "PASS",
+      "evidence": null
+    },
+    {
+      "condition": "temporary_union_did_not_change_bounds_or_editable_models",
+      "status": "PASS",
+      "evidence": null
+    }
+  ],
+  "measurements": {
+    "current_R": {
+      "element": "breast_R",
+      "size_u": [
+        2.4,
+        2.400000000000002,
+        2.4000000000000004
+      ],
+      "rotation_degrees": [
+        -15.0,
+        0.0,
+        0.0
+      ],
+      "pivot_u": [
+        1.4,
+        20.2,
+        -1.3500000000000005
+      ],
+      "world_vertices_u": [
+        [
+          0.19999999999999996,
+          18.301778016906233,
+          -1.6188342917539498
+        ],
+        [
+          0.19999999999999996,
+          18.922943725152283,
+          0.6993876913398145
+        ],
+        [
+          0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          0.19999999999999996,
+          21.24116570824605,
+          0.07822198309376405
+        ],
+        [
+          2.6,
+          18.301778016906233,
+          -1.6188342917539498
+        ],
+        [
+          2.6,
+          18.922943725152283,
+          0.6993876913398145
+        ],
+        [
+          2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          2.6,
+          21.24116570824605,
+          0.07822198309376405
+        ]
+      ],
+      "section_yz_u": [
+        [
+          18.301778016906233,
+          -1.6188342917539498
+        ],
+        [
+          20.62,
+          -2.24
+        ],
+        [
+          21.24116570824605,
+          0.07822198309376405
+        ],
+        [
+          18.922943725152283,
+          0.6993876913398145
+        ]
+      ],
+      "world_bounds_u": {
+        "min": [
+          0.19999999999999996,
+          18.301778016906233,
+          -2.24
+        ],
+        "max": [
+          2.6,
+          21.24116570824605,
+          0.6993876913398145
+        ]
+      },
+      "projection_u": 0.6400000000000001,
+      "true_min_z_vertices_u": [
+        [
+          0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          2.6,
+          20.62,
+          -2.24
+        ]
+      ],
+      "front_edge_delta_y_u": 0.0,
+      "back_margin_u": 0.9006123086601856,
+      "chest_top_margin_u": 0.5588342917539499,
+      "chest_front_contact_y_u": [
+        18.306824650171716,
+        20.79148748315592
+      ],
+      "chest_front_contact_area_u2": 5.963190799162086,
+      "chest_overlap_polygon_yz_u": [
+        [
+          20.79148748315592,
+          -1.6
+        ],
+        [
+          21.24116570824605,
+          0.07822198309376405
+        ],
+        [
+          18.922943725152283,
+          0.6993876913398145
+        ],
+        [
+          18.306824650171716,
+          -1.6
+        ]
+      ],
+      "chest_overlap_area_yz_u2": 4.941509461091756,
+      "chest_overlap_volume_u3": 11.859622706620213,
+      "overlap_centroid_pivot_u": [
+        1.4,
+        19.75310161863284,
+        -0.5975138563095778
+      ],
+      "pivot_centroid_max_error_u": 0.7524861436904228,
+      "under_chest_polygon_yz_u": [],
+      "under_chest_z_bounds_u": null,
+      "under_chest_inside_abdomen_depth": true,
+      "under_chest_front_depth_margin_u": null,
+      "under_chest_back_depth_margin_u": null,
+      "exact_horizontal_interval_breakpoints": [
+        {
+          "body": "chest",
+          "y_u": 18.301778016906233,
+          "cube_z_interval_u": [
+            -1.6188342917539498,
+            -1.6188342917539496
+          ],
+          "gap_behind_cube_u": 0.01883429175394946,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 18.922943725152283,
+          "cube_z_interval_u": [
+            -1.785275141644385,
+            0.6993876913398145
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 20.62,
+          "cube_z_interval_u": [
+            -2.24,
+            0.24466283298419936
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 21.24116570824605,
+          "cube_z_interval_u": [
+            0.07822198309376382,
+            0.07822198309376405
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        }
+      ],
+      "exact_lateral_vertical_breakpoints": [],
+      "maximum_gap_behind_bust_u": 0.01883429175394946,
+      "maximum_rear_escape_u": 0.0,
+      "lower_tip_slit_y_range_u": [
+        18.301778016906233,
+        18.306824650171716
+      ],
+      "lower_tip_slit_height_u": 0.005046633265482825,
+      "lower_tip_slit_note": "A tiny exterior undercut behind the lowest corner. The existing cube still intersects the chest broadly; this local slit was not excluded by the older overlap-only test."
+    },
+    "current_L": {
+      "element": "breast_L",
+      "size_u": [
+        2.4,
+        2.400000000000002,
+        2.4000000000000004
+      ],
+      "rotation_degrees": [
+        -15.0,
+        -0.0,
+        0.0
+      ],
+      "pivot_u": [
+        -1.4,
+        20.2,
+        -1.3500000000000005
+      ],
+      "world_vertices_u": [
+        [
+          -2.6,
+          18.301778016906233,
+          -1.6188342917539498
+        ],
+        [
+          -2.6,
+          18.922943725152283,
+          0.6993876913398145
+        ],
+        [
+          -2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          -2.6,
+          21.24116570824605,
+          0.07822198309376405
+        ],
+        [
+          -0.19999999999999996,
+          18.301778016906233,
+          -1.6188342917539498
+        ],
+        [
+          -0.19999999999999996,
+          18.922943725152283,
+          0.6993876913398145
+        ],
+        [
+          -0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          -0.19999999999999996,
+          21.24116570824605,
+          0.07822198309376405
+        ]
+      ],
+      "section_yz_u": [
+        [
+          18.301778016906233,
+          -1.6188342917539498
+        ],
+        [
+          20.62,
+          -2.24
+        ],
+        [
+          21.24116570824605,
+          0.07822198309376405
+        ],
+        [
+          18.922943725152283,
+          0.6993876913398145
+        ]
+      ],
+      "world_bounds_u": {
+        "min": [
+          -2.6,
+          18.301778016906233,
+          -2.24
+        ],
+        "max": [
+          -0.19999999999999996,
+          21.24116570824605,
+          0.6993876913398145
+        ]
+      },
+      "projection_u": 0.6400000000000001,
+      "true_min_z_vertices_u": [
+        [
+          -2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          -0.19999999999999996,
+          20.62,
+          -2.24
+        ]
+      ],
+      "front_edge_delta_y_u": 0.0,
+      "back_margin_u": 0.9006123086601856,
+      "chest_top_margin_u": 0.5588342917539499,
+      "chest_front_contact_y_u": [
+        18.306824650171716,
+        20.79148748315592
+      ],
+      "chest_front_contact_area_u2": 5.963190799162086,
+      "chest_overlap_polygon_yz_u": [
+        [
+          20.79148748315592,
+          -1.6
+        ],
+        [
+          21.24116570824605,
+          0.07822198309376405
+        ],
+        [
+          18.922943725152283,
+          0.6993876913398145
+        ],
+        [
+          18.306824650171716,
+          -1.6
+        ]
+      ],
+      "chest_overlap_area_yz_u2": 4.941509461091756,
+      "chest_overlap_volume_u3": 11.859622706620213,
+      "overlap_centroid_pivot_u": [
+        -1.4,
+        19.75310161863284,
+        -0.5975138563095778
+      ],
+      "pivot_centroid_max_error_u": 0.7524861436904228,
+      "under_chest_polygon_yz_u": [],
+      "under_chest_z_bounds_u": null,
+      "under_chest_inside_abdomen_depth": true,
+      "under_chest_front_depth_margin_u": null,
+      "under_chest_back_depth_margin_u": null,
+      "exact_horizontal_interval_breakpoints": [
+        {
+          "body": "chest",
+          "y_u": 18.301778016906233,
+          "cube_z_interval_u": [
+            -1.6188342917539498,
+            -1.6188342917539496
+          ],
+          "gap_behind_cube_u": 0.01883429175394946,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 18.922943725152283,
+          "cube_z_interval_u": [
+            -1.785275141644385,
+            0.6993876913398145
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 20.62,
+          "cube_z_interval_u": [
+            -2.24,
+            0.24466283298419936
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 21.24116570824605,
+          "cube_z_interval_u": [
+            0.07822198309376382,
+            0.07822198309376405
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        }
+      ],
+      "exact_lateral_vertical_breakpoints": [],
+      "maximum_gap_behind_bust_u": 0.01883429175394946,
+      "maximum_rear_escape_u": 0.0,
+      "lower_tip_slit_y_range_u": [
+        18.301778016906233,
+        18.306824650171716
+      ],
+      "lower_tip_slit_height_u": 0.005046633265482825,
+      "lower_tip_slit_note": "A tiny exterior undercut behind the lowest corner. The existing cube still intersects the chest broadly; this local slit was not excluded by the older overlap-only test."
+    },
+    "candidate_R": {
+      "element": "breast_R",
+      "size_u": [
+        3.1,
+        3.1000000000000014,
+        3.1
+      ],
+      "rotation_degrees": [
+        15.0,
+        0.0,
+        0.0
+      ],
+      "pivot_u": [
+        1.55,
+        19.870351074423674,
+        -0.21709679711458008
+      ],
+      "world_vertices_u": [
+        [
+          0.0,
+          18.705629938503886,
+          -2.24
+        ],
+        [
+          0.0,
+          17.90329089868607,
+          0.7543700614961115
+        ],
+        [
+          0.0,
+          21.7,
+          -1.4376609601821857
+        ],
+        [
+          0.0,
+          20.897660960182183,
+          1.5567091013139263
+        ],
+        [
+          3.1,
+          18.705629938503886,
+          -2.24
+        ],
+        [
+          3.1,
+          17.90329089868607,
+          0.7543700614961115
+        ],
+        [
+          3.1,
+          21.7,
+          -1.4376609601821857
+        ],
+        [
+          3.1,
+          20.897660960182183,
+          1.5567091013139263
+        ]
+      ],
+      "section_yz_u": [
+        [
+          18.705629938503886,
+          -2.24
+        ],
+        [
+          21.7,
+          -1.4376609601821857
+        ],
+        [
+          20.897660960182183,
+          1.5567091013139263
+        ],
+        [
+          17.90329089868607,
+          0.7543700614961115
+        ]
+      ],
+      "world_bounds_u": {
+        "min": [
+          0.0,
+          17.90329089868607,
+          -2.24
+        ],
+        "max": [
+          3.1,
+          21.7,
+          1.5567091013139263
+        ]
+      },
+      "projection_u": 0.6400000000000001,
+      "true_min_z_vertices_u": [
+        [
+          0.0,
+          18.705629938503886,
+          -2.24
+        ],
+        [
+          3.1,
+          18.705629938503886,
+          -2.24
+        ]
+      ],
+      "front_edge_delta_y_u": 0.0,
+      "back_margin_u": 0.04329089868607383,
+      "chest_top_margin_u": 0.10000000000000142,
+      "chest_front_contact_y_u": [
+        18.53414245534797,
+        21.09414245534797
+      ],
+      "chest_front_contact_area_u2": 7.936000000000007,
+      "chest_overlap_polygon_yz_u": [
+        [
+          21.09414245534797,
+          -1.6
+        ],
+        [
+          21.7,
+          -1.4376609601821857
+        ],
+        [
+          20.897660960182183,
+          1.5567091013139263
+        ],
+        [
+          18.2,
+          0.8338730255801431
+        ],
+        [
+          18.2,
+          -0.35296337967557223
+        ],
+        [
+          18.53414245534797,
+          -1.6
+        ]
+      ],
+      "chest_overlap_area_yz_u2": 8.614727418394965,
+      "chest_overlap_volume_u3": 26.705654997024393,
+      "overlap_centroid_pivot_u": [
+        1.55,
+        19.87035107442367,
+        -0.21709679711458021
+      ],
+      "pivot_centroid_max_error_u": 3.552713678800501e-15,
+      "under_chest_polygon_yz_u": [
+        [
+          18.2,
+          0.8338730255801431
+        ],
+        [
+          17.90329089868607,
+          0.7543700614961115
+        ],
+        [
+          18.2,
+          -0.35296337967557223
+        ]
+      ],
+      "under_chest_z_bounds_u": [
+        -0.35296337967557223,
+        0.8338730255801431
+      ],
+      "under_chest_inside_abdomen_depth": true,
+      "under_chest_front_depth_margin_u": 0.6470366203244278,
+      "under_chest_back_depth_margin_u": 0.1661269744198569,
+      "exact_horizontal_interval_breakpoints": [
+        {
+          "body": "chest",
+          "y_u": 18.2,
+          "cube_z_interval_u": [
+            -0.35296337967557223,
+            0.8338730255801431
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 18.705629938503886,
+          "cube_z_interval_u": [
+            -2.24,
+            0.9693561592712578
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 20.897660960182183,
+          "cube_z_interval_u": [
+            -1.6526470579573318,
+            1.5567091013139265
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 21.7,
+          "cube_z_interval_u": [
+            -1.4376609601821857,
+            -1.4376609601821857
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "abdomen",
+          "y_u": 17.90329089868607,
+          "cube_z_interval_u": [
+            0.7543700614961115,
+            0.7543700614961115
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "abdomen",
+          "y_u": 18.2,
+          "cube_z_interval_u": [
+            -0.35296337967557223,
+            0.8338730255801431
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        }
+      ],
+      "exact_lateral_vertical_breakpoints": [
+        {
+          "z_u": -0.35296337967557223,
+          "cube_y_interval_u": [
+            18.2,
+            21.40935615927126
+          ],
+          "overlap_above_chest_bottom_u": 3.209356159271259
+        },
+        {
+          "z_u": 0.7543700614961115,
+          "cube_y_interval_u": [
+            17.90329089868607,
+            21.11264705795733
+          ],
+          "overlap_above_chest_bottom_u": 2.9126470579573294
+        },
+        {
+          "z_u": 0.8338730255801431,
+          "cube_y_interval_u": [
+            18.2,
+            21.091344302935134
+          ],
+          "overlap_above_chest_bottom_u": 2.891344302935135
+        }
+      ],
+      "maximum_gap_behind_bust_u": 0.0,
+      "maximum_rear_escape_u": 0.0
+    },
+    "candidate_L": {
+      "element": "breast_L",
+      "size_u": [
+        3.1,
+        3.1000000000000014,
+        3.1
+      ],
+      "rotation_degrees": [
+        15.0,
+        0.0,
+        0.0
+      ],
+      "pivot_u": [
+        -1.55,
+        19.870351074423674,
+        -0.21709679711458008
+      ],
+      "world_vertices_u": [
+        [
+          -3.1,
+          18.705629938503886,
+          -2.24
+        ],
+        [
+          -3.1,
+          17.90329089868607,
+          0.7543700614961115
+        ],
+        [
+          -3.1,
+          21.7,
+          -1.4376609601821857
+        ],
+        [
+          -3.1,
+          20.897660960182183,
+          1.5567091013139263
+        ],
+        [
+          0.0,
+          18.705629938503886,
+          -2.24
+        ],
+        [
+          0.0,
+          17.90329089868607,
+          0.7543700614961115
+        ],
+        [
+          0.0,
+          21.7,
+          -1.4376609601821857
+        ],
+        [
+          0.0,
+          20.897660960182183,
+          1.5567091013139263
+        ]
+      ],
+      "section_yz_u": [
+        [
+          18.705629938503886,
+          -2.24
+        ],
+        [
+          21.7,
+          -1.4376609601821857
+        ],
+        [
+          20.897660960182183,
+          1.5567091013139263
+        ],
+        [
+          17.90329089868607,
+          0.7543700614961115
+        ]
+      ],
+      "world_bounds_u": {
+        "min": [
+          -3.1,
+          17.90329089868607,
+          -2.24
+        ],
+        "max": [
+          0.0,
+          21.7,
+          1.5567091013139263
+        ]
+      },
+      "projection_u": 0.6400000000000001,
+      "true_min_z_vertices_u": [
+        [
+          -3.1,
+          18.705629938503886,
+          -2.24
+        ],
+        [
+          0.0,
+          18.705629938503886,
+          -2.24
+        ]
+      ],
+      "front_edge_delta_y_u": 0.0,
+      "back_margin_u": 0.04329089868607383,
+      "chest_top_margin_u": 0.10000000000000142,
+      "chest_front_contact_y_u": [
+        18.53414245534797,
+        21.09414245534797
+      ],
+      "chest_front_contact_area_u2": 7.936000000000007,
+      "chest_overlap_polygon_yz_u": [
+        [
+          21.09414245534797,
+          -1.6
+        ],
+        [
+          21.7,
+          -1.4376609601821857
+        ],
+        [
+          20.897660960182183,
+          1.5567091013139263
+        ],
+        [
+          18.2,
+          0.8338730255801431
+        ],
+        [
+          18.2,
+          -0.35296337967557223
+        ],
+        [
+          18.53414245534797,
+          -1.6
+        ]
+      ],
+      "chest_overlap_area_yz_u2": 8.614727418394965,
+      "chest_overlap_volume_u3": 26.705654997024393,
+      "overlap_centroid_pivot_u": [
+        -1.55,
+        19.87035107442367,
+        -0.21709679711458021
+      ],
+      "pivot_centroid_max_error_u": 3.552713678800501e-15,
+      "under_chest_polygon_yz_u": [
+        [
+          18.2,
+          0.8338730255801431
+        ],
+        [
+          17.90329089868607,
+          0.7543700614961115
+        ],
+        [
+          18.2,
+          -0.35296337967557223
+        ]
+      ],
+      "under_chest_z_bounds_u": [
+        -0.35296337967557223,
+        0.8338730255801431
+      ],
+      "under_chest_inside_abdomen_depth": true,
+      "under_chest_front_depth_margin_u": 0.6470366203244278,
+      "under_chest_back_depth_margin_u": 0.1661269744198569,
+      "exact_horizontal_interval_breakpoints": [
+        {
+          "body": "chest",
+          "y_u": 18.2,
+          "cube_z_interval_u": [
+            -0.35296337967557223,
+            0.8338730255801431
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 18.705629938503886,
+          "cube_z_interval_u": [
+            -2.24,
+            0.9693561592712578
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 20.897660960182183,
+          "cube_z_interval_u": [
+            -1.6526470579573318,
+            1.5567091013139265
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "chest",
+          "y_u": 21.7,
+          "cube_z_interval_u": [
+            -1.4376609601821857,
+            -1.4376609601821857
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "abdomen",
+          "y_u": 17.90329089868607,
+          "cube_z_interval_u": [
+            0.7543700614961115,
+            0.7543700614961115
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        },
+        {
+          "body": "abdomen",
+          "y_u": 18.2,
+          "cube_z_interval_u": [
+            -0.35296337967557223,
+            0.8338730255801431
+          ],
+          "gap_behind_cube_u": 0.0,
+          "rear_escape_u": 0.0
+        }
+      ],
+      "exact_lateral_vertical_breakpoints": [
+        {
+          "z_u": -0.35296337967557223,
+          "cube_y_interval_u": [
+            18.2,
+            21.40935615927126
+          ],
+          "overlap_above_chest_bottom_u": 3.209356159271259
+        },
+        {
+          "z_u": 0.7543700614961115,
+          "cube_y_interval_u": [
+            17.90329089868607,
+            21.11264705795733
+          ],
+          "overlap_above_chest_bottom_u": 2.9126470579573294
+        },
+        {
+          "z_u": 0.8338730255801431,
+          "cube_y_interval_u": [
+            18.2,
+            21.091344302935134
+          ],
+          "overlap_above_chest_bottom_u": 2.891344302935135
+        }
+      ],
+      "maximum_gap_behind_bust_u": 0.0,
+      "maximum_rear_escape_u": 0.0
+    }
+  },
+  "proof_scope": {
+    "central_section": "Below the chest bottom, all vertices of the convex bust section lie within abdomen Z limits. The whole lower section is therefore contained in abdomen depth for |X|<=2.45u.",
+    "lateral_section": "For 2.45<|X|<=3.1u, the exposed lower step has an uninterrupted vertical interval into the chest. It is exposed bottom geometry, not a rear slit. All piecewise-affine breakpoints are evaluated.",
+    "body_rays": "For chest/abdomen Y ranges, every breakpoint of the bust's Z interval is checked against the corresponding body's front/back planes.",
+    "not_required": "Bust minimum Y is not required to equal chest bottom or abdomen start. Visible bottoms and steps are allowed in the current request."
+  },
+  "limitations": [
+    "The candidate has no central crease in the shared plain material: its two cubes form the same outside surface as one 6.2u-wide prism.",
+    "Candidate bust outer faces and chest outer faces overlap in the same X planes. The saved geometry retains these coplanar faces; this must be handled explicitly in rendering and later implementation.",
+    "Back clearance is only about0.04329u for this single standard torso. Size, yaw, spacing, droop and thinner torso variants are not validated.",
+    "Geometry PASS does not constitute aesthetic acceptance, Blockbench GUI import verification, deformation validation, or adoption."
+  ],
+  "rendering": {
+    "manifest_sha256": "3d86c81b77708bd15646dc7057d719c385da7342e3e72e4965252ed689e5d98a",
+    "shared_light_rig": [
+      [
+        "Key",
+        [
+          -35,
+          58,
+          -45
+        ],
+        22000,
+        30
+      ],
+      [
+        "Fill",
+        [
+          45,
+          26,
+          -15
+        ],
+        1800,
+        32
+      ],
+      [
+        "Rim",
+        [
+          10,
+          45,
+          42
+        ],
+        6500,
+        28
+      ]
+    ],
+    "renderer": {
+      "application": "Blender",
+      "version": "4.3.2",
+      "engine": "Cycles CPU",
+      "samples": 32,
+      "seed": 0,
+      "denoising": false,
+      "threads": 8,
+      "script_sha256": "04b0d08b285603602ad5738639b6daac907a14cd13fdb2f1ed7508c5adf81a68"
+    },
+    "render_surface_operation": [
+      {
+        "model_name": "LifeRP P01-01-BUST-PIVOT-v02 pivot-preserved measurement",
+        "input_solids": [
+          "chest",
+          "abdomen",
+          "pelvis",
+          "neck",
+          "breast_R",
+          "breast_L"
+        ],
+        "operation": "Blender Boolean UNION / EXACT / temporary rendering surface only",
+        "bounds_before_u": [
+          [
+            -3.0999999046325684,
+            13.699999809265137,
+            -2.240000009536743
+          ],
+          [
+            3.0999999046325684,
+            22.600000381469727,
+            1.600000023841858
+          ]
+        ],
+        "bounds_after_u": [
+          [
+            -3.0999999046325684,
+            13.699999809265137,
+            -2.240000009536743
+          ],
+          [
+            3.0999999046325684,
+            22.600000381469727,
+            1.600000023841858
+          ]
+        ],
+        "max_bounds_deviation_u": 0.0,
+        "mesh_vertices": 48,
+        "mesh_faces": 36,
+        "editable_model_modified": false
+      },
+      {
+        "model_name": "LifeRP BUST-CONNECTION v03 attachment candidate / measurement",
+        "input_solids": [
+          "chest",
+          "abdomen",
+          "pelvis",
+          "neck",
+          "breast_R",
+          "breast_L"
+        ],
+        "operation": "Blender Boolean UNION / EXACT / temporary rendering surface only",
+        "bounds_before_u": [
+          [
+            -3.0999999046325684,
+            13.699999809265137,
+            -2.2400002479553223
+          ],
+          [
+            3.0999999046325684,
+            22.600000381469727,
+            1.600000023841858
+          ]
+        ],
+        "bounds_after_u": [
+          [
+            -3.0999999046325684,
+            13.699999809265137,
+            -2.2400002479553223
+          ],
+          [
+            3.0999999046325684,
+            22.600000381469727,
+            1.600000023841858
+          ]
+        ],
+        "max_bounds_deviation_u": 0.0,
+        "mesh_vertices": 63,
+        "mesh_faces": 47,
+        "editable_model_modified": false
+      }
+    ],
+    "interpretation": "Temporary exact UNION removes duplicate coplanar/interior rendering faces. Saved bbmodels retain all original cubes and coplanar faces. Unchanged bounds do not by themselves prove all surface topology; JSON sections provide the independent geometry evidence."
+  },
+  "visual_review": {
+    "status": "CONNECTION_REVIEW_COMPLETED_APPEARANCE_UNRESOLVED",
+    "reviewer": "independent geometry_review agent",
+    "reviewed_images": [
+      {
+        "path": "renders/current__front.png",
+        "sha256": "803030cb98d905c590c931d2212b0f9fd225a62c5651c2882eb0b09df7659b35"
+      },
+      {
+        "path": "renders/current__side.png",
+        "sha256": "f9bd47f87ee78377779458469f9a98887ef94387518a813d5f6c70e0c4777ef4"
+      },
+      {
+        "path": "renders/current__under.png",
+        "sha256": "85e880c5ea0a8f5a7808fa3f2b8574b0f877146cb9d5060deee198699141ba6f"
+      },
+      {
+        "path": "renders/candidate__front.png",
+        "sha256": "50b2694f31b6436c479798bfc0dfc3a39f2ded89a3789a51c20d9ef2e6444527"
+      },
+      {
+        "path": "renders/candidate__side.png",
+        "sha256": "17abcddafcc569cc07aebc628b3f054ae13fb616e6c46a7489fca22d09afa603"
+      },
+      {
+        "path": "renders/candidate__under.png",
+        "sha256": "00fd44956a832f88e1aac6a0148d55e6e08c320a2f68921fa1d19fdc6dcac6bc"
+      },
+      {
+        "path": "renders/candidate__oblique.png",
+        "sha256": "1f9a2d3989ea3a88f35f0d6b6cf4bd56d73f23533789d7b701432227e98fd9c7"
+      },
+      {
+        "path": "renders/candidate__full-side.png",
+        "sha256": "e358698a763df7004f79477403624462183bf056561f1b7ebcb0c314ff219bee"
+      }
+    ],
+    "candidate_connection_observations_ja": [
+      "真横では胸郭上側の付け根から最前辺へ下る斜面が読み取れる。前への出幅は現行と同じ。",
+      "斜め下では下面と段差が見えるが、胸郭とバストの接合の奥へ抜ける空洞は見えない。中央断面と外側断面の解析でも接続が連続する。",
+      "胴は胸の張り出しから奥へ入り、腰まで続く。胸の下端と胴の開始高さを同じ線に揃えていない。",
+      "正面の最前辺は水平。左右は中央で接するため、無地では左右を分ける中央の稜線がなく、幅全体に続く帯として見える。",
+      "左右の胴幅より外にある下側の角は露出した段差で、胸郭につながっている。段差の見た目の採否は未判定。"
+    ],
+    "current_observations_ja": [
+      "現行は左右の矩形が胸郭前面へ別々に貼られた印象を残す。外側の胸郭の余白と下側の細い境界が読み取れる。",
+      "現行下端の微小な空きは数値断面で確認した。最大0.0188343uの局所形状であり、別パーツ感全体の原因をこの微小な空きだけに帰していない。"
+    ],
+    "render_correction_ja": "初回の候補の真横・斜め下には、胸郭と胸の側面が同じX平面に重なることによる大きな黒い表示があった。最終比較は両モデルに同じ一時的な正確なUNIONを適用し、同一面・内部面の描画だけを整理した。編集原本は変更せず、図版の表示問題を幾何学的な空洞として扱っていない。",
+    "render_final_checks_ja": "最終画像で黒い重複面表示は解消。比較用の四方向は両者とも縦10.8uの同一画角で、切れた頂点は0。",
+    "limitations_ja": [
+      "接合条件の確認は、自然さや左右のふくらみの表現の採用を意味しない。中央が一枚の帯に見える点は未解決。",
+      "保存bbmodelには重なる同一平面が残る。Blockbench GUIやゲーム実装での表示、動作時の接触は未検証。",
+      "寸法3.10uとX回転15度を他のサイズ・離れ型・下がり型へ展開していない。"
+    ],
+    "adoption": "NOT_ADOPTED",
+    "variant_expansion": "NOT_STARTED"
+  }
+}

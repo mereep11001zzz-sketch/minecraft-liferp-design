@@ -1,0 +1,159 @@
+{
+  "record_type": "reference_observation_only",
+  "record_date_jst": "2026-12-12",
+  "scope": "LifeRP 01-01 胸郭・バスト・胴の接続比較 v03",
+  "baseline": {
+    "repository": "mereep11001zzz-sketch/minecraft-liferp-design",
+    "commit": "ebe8e344d66fbc4ab3d2b01587f68d6b03373110",
+    "comparison_version": "P01-01-BUST-PIVOT-v02",
+    "current_model": "../v02/models/F-pivot-preserved__measurement.bbmodel",
+    "fixed_standard": "B-F2 v17",
+    "fixed_components": [
+      "胸郭",
+      "胴"
+    ],
+    "standard_index": "../../roughs/b-m2-b-f2/v17/models/README.md",
+    "preserved_versions": [
+      "標準B-M2 v16",
+      "標準B-F2 v17",
+      "BODY-R5",
+      "bust-cube-study v01",
+      "bust-cube-study v02"
+    ],
+    "baseline_visual_status": "v02は自然な付け根が未解決、外観合格0件と記録。採用へ変更しない。"
+  },
+  "user_instruction_supersession": {
+    "revoked": "バストの下端を胸郭の底辺と同じ高さに揃える",
+    "retained": "胸の底辺より小さなバスト案は却下",
+    "retained_interpretation": "箱の縮小で横・下に余白を作らず、前への出幅で小さめを扱う。下端高さの一致を指定しない。",
+    "required_cube_count_per_side": 1,
+    "permitted_appearance": [
+      "見える底面",
+      "見える段差"
+    ],
+    "rejected_geometry": [
+      "付け根の脇・下に見える空洞",
+      "背面への突き抜け"
+    ],
+    "frontmost_edge_constraint": "正面で水平",
+    "pivot_rule": "作例から推測で写さず、固定胸郭に対する試作断面で接合を確認して決める。",
+    "first_comparison_count": 2,
+    "first_comparison_fixed": [
+      "胸郭",
+      "胴",
+      "出幅",
+      "姿勢",
+      "照明"
+    ],
+    "required_views": [
+      "正面",
+      "真横",
+      "斜め下",
+      "断面"
+    ],
+    "expansion_gate": "2体の接続確認が通ってからサイズ差・離れ型・下がり型を扱う。"
+  },
+  "public_reference": {
+    "source_id": "R-SF",
+    "title": "Halloween-girl",
+    "author": "BiNdi_",
+    "author_handle": "binndi999",
+    "url": "https://sketchfab.com/3d-models/halloween-girl-def384fa5f564903bc6646b6126509ef",
+    "published_date_from_page": "2024-11-02",
+    "uploader_tool_from_page": "Blockbench",
+    "retrieval": "検索結果で指定URL・題名・作者・ページメタデータを確認。直接openは取得エラー。立体の目視はユーザー添付動画で実施。",
+    "reference_model_downloaded": false,
+    "reference_textures_downloaded": false,
+    "reference_model_imported": false,
+    "reference_textures_imported": false
+  },
+  "supplied_video": {
+    "source_id": "R-VIDEO",
+    "original_filename": "2026-12-12 00-30-50.mp4",
+    "library_file_id": "libfile_53b0cfe1c8c08191b0d91d64bae69c83",
+    "sha256": "077d64ed8115eb940f035c93cfb4acc2b30cdaf3467792c0111cd21a638f55f1",
+    "size_bytes": 17222251,
+    "format_duration_seconds": 15.283333,
+    "video_codec": "h264",
+    "width_px": 1920,
+    "height_px": 1080,
+    "average_frame_rate": "60/1",
+    "video_frame_count": 917,
+    "audio_codec": "aac",
+    "audio_used_for_judgment": false,
+    "metadata_method": "sha256sum and ffprobe",
+    "frame_extraction_method": "ffmpeg accurate seek at listed seconds, one original-resolution PNG per time; local temporary inspection only",
+    "time_origin": "動画開始を0秒とする相対時刻",
+    "recording_datetime_verified": false,
+    "video_copied_to_repository": false,
+    "frames_copied_to_repository": false,
+    "observations": [
+      {
+        "time_seconds": 0.0,
+        "view": "前斜め",
+        "observed": "上胸部から前の辺へ幅のある斜面が続いて見える。",
+        "limits": "テクスチャの境目を立体の辺と同一視しない。"
+      },
+      {
+        "time_seconds": 2.5,
+        "view": "ほぼ正面",
+        "observed": "左右の前側の辺はおおむね水平に読める。肩側の土台、胸、奥の胴を区別できる。",
+        "limits": "透視・姿勢のある画像から厳密な水平角度を測定しない。"
+      },
+      {
+        "time_seconds": 4.0,
+        "view": "斜め下",
+        "observed": "底面と段差が見え、露出した付け根の奥には背景色の細い抜けが見られない。胴は胸より奥へ引かれ、腰へ続く。",
+        "limits": "腕で隠れた接続や内部の空洞まで確認した結果ではない。"
+      },
+      {
+        "time_seconds": 7.0,
+        "view": "斜め上",
+        "observed": "上側の斜面が狭い線だけで接して見えず、上胸部につながる幅を持つ。",
+        "limits": "実際の接触面積、箱数、回転支点は確定しない。"
+      },
+      {
+        "time_seconds": 7.5,
+        "view": "ほぼ真横・右向き",
+        "observed": "付け根から前端へ下る上側の斜面、下側の折り返し、後退した胴が読める。",
+        "limits": "腕・髪が接続の一部を覆い、背面全体は見えない。"
+      },
+      {
+        "time_seconds": 9.5,
+        "view": "反対側のほぼ真横",
+        "observed": "反対側でも胸の張り出しと胴の後退が読める。",
+        "limits": "完全な正投影側面ではなく、左右の寸法一致を証明しない。"
+      }
+    ]
+  },
+  "distinctions": {
+    "visually_supported": [
+      "広い上側の斜面",
+      "見えている底面・段差",
+      "後退して腰へ続く胴",
+      "確認できた露出範囲で付け根に背景の抜けが見られない"
+    ],
+    "not_established_from_reference": [
+      "正確な寸法",
+      "等辺立方体であること",
+      "箱数",
+      "支点",
+      "内部接合の深さと面積",
+      "隠れた空洞の不在",
+      "背面全体の非貫通",
+      "厳密な水平性",
+      "バスト下端と胸郭底辺・胴上端の正確な高さ関係"
+    ],
+    "requires_liferp_saved_model_check": [
+      "胸郭内の接合",
+      "脇・下の空洞",
+      "背面余裕",
+      "実頂点の最前辺水平性",
+      "現行と候補の同じ出幅"
+    ],
+    "candidate_geometry_pass_asserted": false,
+    "candidate_visual_pass_asserted": false,
+    "independent_validation_asserted": false,
+    "formal_adoption_asserted": false
+  }
+}

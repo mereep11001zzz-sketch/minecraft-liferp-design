@@ -1,0 +1,133 @@
+{
+  "edition": "P01-01-BUST-CONNECTION-v03",
+  "reviewer": "independent geometry_review agent",
+  "scope": "Rendered PDF pages1–5 only; no regeneration.",
+  "reviewed_pdf_sha256": "335ba919c96e030438a83d5e3278be1e48ec77dd738243372cbca4d084f288e5",
+  "status": "PASS",
+  "pages": [
+    {
+      "page": 1,
+      "rendered_path": "/workspace/scratch/d4c1bdaf935f/tmp/pdf-proof-v03/page-01.png",
+      "sha256": "252baed8febd1dc14ad3ca6139be58e638ca5bbc34fcc939aa10a96c0efb0a9f",
+      "status": "PASS",
+      "notes_ja": [
+        "現行と候補の正面・真横・斜め下・中央断面が全てある。同じ胸郭・胴・出幅の比較として揃っている。",
+        "色凡例、前方−Zの矢印、胸郭下端の破線、支点Pが読める。候補の下端が破線より下へ出る形と中央の胴への重なりが図示される。",
+        "現行の0.018834uの微小隙間と、候補の中央が一続きの帯に見える限界を説明している。",
+        "修正後、凡例の下地が白く確保され、胴の下部省略を明記。現行の支点は断面上の点ではなく投影Pと表示される。"
+      ],
+      "verification_method": "Reinspected revised rendering"
+    },
+    {
+      "page": 2,
+      "rendered_path": "/workspace/scratch/d4c1bdaf935f/tmp/pdf-proof-v03/page-02.png",
+      "sha256": "d84e53a8c1e95656ac043ddede3cfc603abc85fcc17d64132d1aa6cb1fcc26ca",
+      "status": "PASS",
+      "notes_ja": [
+        "全四図があり、切れやラベル重なりはない。現行2.40u/-15度と候補3.10u/+15度、双方出幅0.640uの表が保存原本と整合する。",
+        "最前辺Y、胸の最下端Y、胸郭下端Yは独立検証値の表示丸めと一致する。",
+        "最前辺の高さと面の向きが変わること、下端を揃える条件を撤回したことを本文で明示している。"
+      ],
+      "verification_method": "Prior visual inspection retained; final rendered page hash unchanged"
+    },
+    {
+      "page": 3,
+      "rendered_path": "/workspace/scratch/d4c1bdaf935f/tmp/pdf-proof-v03/page-03.png",
+      "sha256": "9308676afce9e960aff8563e461d2ea8f810f625a610afd66d594839f185f57c",
+      "status": "PASS",
+      "notes_ja": [
+        "両モデルの斜め下・斜め前が揃い、下面と奥の隙間を分けて説明している。",
+        "接合3.10×2.56u、左右の外側幅0.65u、下への露出0.296709uは計算結果と整合する。",
+        "中央がつながる帯として見えることを、外観の未解決事項として目立つ枠内に記録している。"
+      ],
+      "verification_method": "Prior visual inspection retained; final rendered page hash unchanged"
+    },
+    {
+      "page": 4,
+      "rendered_path": "/workspace/scratch/d4c1bdaf935f/tmp/pdf-proof-v03/page-04.png",
+      "sha256": "04ef50401fe23b1a2f4f7a5fd7c1e25b49dab47a3265bfa9526181a4d06deb4d",
+      "status": "PASS",
+      "notes_ja": [
+        "中央X=1.55uと外側X=2.80uの四断面の形状は保存原本と整合する。現行X=2.80uには胸がなく、候補には下側の角があるという比較も正しい。",
+        "前方−Zは右、Y破線18.20、色凡例、Pの位置は読み取れる。候補の背面余裕0.043291uと下部Z範囲の記載は独立検証に一致。",
+        "支点座標は独立した行になり、19.870351を途中で分割せず読める。外側X=2.80uの図に、このX断面には胴がないことを明記。現行Pは投影Pとして表示。"
+      ],
+      "verification_method": "Reinspected revised rendering"
+    },
+    {
+      "page": 5,
+      "rendered_path": "/workspace/scratch/d4c1bdaf935f/tmp/pdf-proof-v03/page-05.png",
+      "sha256": "adbd6d9cbb5332e1654eff9be07f32c6374d65f7a58f2d818ae8dc4f61754a85",
+      "status": "PASS",
+      "notes_ja": [
+        "拡大図内に微小隙間の赤線が収まり、色領域と最大前後隙間0.018834uが読める。拡大図が他の断面と異なる縮尺であることは明記される。",
+        "Y18.301778〜18.306825u、区間高さ0.005047u、約1.18mm/0.32mmは保存原本の計算に一致する。",
+        "水平断面Y=18.05uで現行の胸が存在しないこと、候補の中央が胴内・外側が露出下面であることは正しい。",
+        "下段見出しが各図の上に配置され、現行・候補の対応が明確になった。",
+        "微小隙間拡大図も前方−Zを右へ揃え、方向矢印を明記。赤線は図内に収まり、最大隙間と対応する。"
+      ],
+      "verification_method": "Reinspected revised rendering"
+    }
+  ],
+  "required_corrections": [],
+  "numeric_geometry_status": "PASS",
+  "missing_figures": false,
+  "red_gap_outside_zoom_frame": false,
+  "not_checked": "Pages6–8 are outside this geometry-review assignment. Final pages1–5 are verified.",
+  "review_history": [
+    {
+      "pdf_sha256": "faaf3a51de5bc21a722d22eed7248026bd5021fee0dfc324a83590dc178a31af",
+      "status": "CORRECTIONS_REQUESTED",
+      "issues": [
+        {
+          "page": 4,
+          "issue": "Coordinate decimal split across line break",
+          "requested_fix": "Keep 19.870351 unbroken; preferably put pivot coordinates on their own line."
+        },
+        {
+          "page": 5,
+          "issue": "Candidate heading offset from right-hand horizontal section",
+          "requested_fix": "Align heading over candidate/right figure."
+        },
+        {
+          "page": 5,
+          "issue": "Slit zoom direction opposite other sections without explicit label",
+          "requested_fix": "Add explicit front(-Z)left arrow or use the same direction as the other sections."
+        }
+      ]
+    },
+    {
+      "pdf_sha256": "335ba919c96e030438a83d5e3278be1e48ec77dd738243372cbca4d084f288e5",
+      "status": "PASS",
+      "reinspected_pages": [
+        1,
+        4,
+        5
+      ],
+      "unchanged_page_hashes_confirmed": [
+        2,
+        3
+      ]
+    }
+  ],
+  "resolved_corrections": [
+    {
+      "page": 4,
+      "issue": "Coordinate decimal split across line break",
+      "requested_fix": "Keep 19.870351 unbroken; preferably put pivot coordinates on their own line.",
+      "resolution": "Corrected and visually confirmed in final PDF"
+    },
+    {
+      "page": 5,
+      "issue": "Candidate heading offset from right-hand horizontal section",
+      "requested_fix": "Align heading over candidate/right figure.",
+      "resolution": "Corrected and visually confirmed in final PDF"
+    },
+    {
+      "page": 5,
+      "issue": "Slit zoom direction opposite other sections without explicit label",
+      "requested_fix": "Add explicit front(-Z)left arrow or use the same direction as the other sections.",
+      "resolution": "Corrected and visually confirmed in final PDF"
+    }
+  ]
+}
