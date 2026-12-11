@@ -47,4 +47,16 @@ Blockbench GUIへの手動インポート、動作・服の接触、MOD実機は
 
 ## 6. GitHub固定版の再取得
 
-刊行コミットの保存後に、固定URLからPDF・原本・ZIP・図版・台帳を別の取得先へ読み直し、ハッシュとPDF全頁の描画一致を記録する。この段落は再取得完了後に結果へ置き換える。未取得の段階で照合済みとは扱わない。
+**再取得照合を完了した。** 刊行コミットは **`2ceb3565ffc0dc4b88139c0903f8c164953020bf`**、保存ブランチは `work/bust-shape-pivot-v02`。GitHubへ保存したツリーはローカル検版ツリー `f567efcc279e8b4e3f13df674ffbeee7d8ee1bb5` と一致した。
+
+- [固定刊行版の索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/2ceb3565ffc0dc4b88139c0903f8c164953020bf/docs/experience-design/design-person/01-01/bust-cube-study/v02/README.md)
+- [固定24頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/2ceb3565ffc0dc4b88139c0903f8c164953020bf/docs/experience-design/design-person/01-01/bust-cube-study/v02/review.pdf)
+- [固定27原本の索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/2ceb3565ffc0dc4b88139c0903f8c164953020bf/docs/experience-design/design-person/01-01/bust-cube-study/v02/models/README.md)
+- [固定編集原本ZIP](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/2ceb3565ffc0dc4b88139c0903f8c164953020bf/docs/experience-design/design-person/01-01/bust-cube-study/v02/editable-models.zip)
+- [固定配布物一覧](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/2ceb3565ffc0dc4b88139c0903f8c164953020bf/docs/experience-design/design-person/01-01/bust-cube-study/v02/data/artifact-manifest.json)
+
+固定コミットのraw URLから、一覧ファイルと**配布物86点・計33,353,304 bytes**を作業コピーとは別の取得先へHTTPで取得した。86点すべてのSHA-256とbytesが検版版の一覧に一致。PDFは10,463,317 bytes、SHA-256 `00811971fa31aac8ef409b11ec33a5e450edf008dc5fa8c6437e5392eed336c4` で一致した。
+
+取り直したPDFをPyMuPDF 1.26.6・倍率1.1で**全24頁描画**し、全頁のPNGハッシュが目視検版したPDFの描画と一致した。取得した27原本はすべてJSONとして開き、各29要素が立方体であることを確認。取得したZIPも開き、各原本が個別配布の27ファイルとバイト単位で一致した。
+
+詳細は [再取得記録](data/retrieval-audit.json)。この第6節と再取得記録は、図版・原本・PDFを変えずに後続コミットへ追記する。配布物一覧は循環参照を避け、この刊行記録・一覧自身・再取得記録を対象外と明示している。同じ後続コミットから開いても、配布物は上の固定刊行版と同一である。
