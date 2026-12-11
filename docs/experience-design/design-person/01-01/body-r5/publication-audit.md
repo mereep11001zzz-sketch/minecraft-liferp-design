@@ -57,4 +57,34 @@ BODY-R5の設計書、入力・寸法台帳、75新原本、比較図、119頁PD
 
 ## 6. 固定コミットからの再取得
 
-**資料コミット作成後に実施する。現時点で再取得の完了を主張しない。** 固定PDF、全原本、同版の台帳を新しい取得先へ保存し直し、SHA-256・Git blob・モデルJSONの読込、119頁のPNGとRGB画素を最終目視版と照合する。この欄を実結果と固定リンクで更新する際は、設計・モデル・図・PDFを再生成しない。
+**完了：PASS。** 照合完了日時：2026-12-11T22:57:21+09:00（JST）。
+
+再開時の `main` は `495d2918afa94d94121449c887861a70cd4ad9da`、作業ブランチ `work/body-r5-publication-upload` は `c14208aa01f7cb6314442915c5580e397d585b83`。後者の設計・75新原本・図版・検版記録と4つの案内入口は保存済みで、PDFだけが未保存だった。
+
+前の作業環境に残っていた最終119頁PDFを、サイズ・SHA-256・Git blobで特定してそのまま回収した。17・18・26・27頁は実寸追記後の最終描画台帳とPNG・RGB画素が一致することも確認した。旧回収版を混ぜず、設計・モデル・図版・PDFの再生成は行っていない。
+
+PDFを同じ作業ブランチへ追加した資料保存点は [`c773713`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/c77371389bc48177cde40c7052e8b2f46a6444c5)。資料ツリーは `b83c75f98f25ba35d86ffcfccdf9d2ac074182c7` で、前回準備された刊行物のツリーと完全一致した。案内はすでに同版へ揃っていたため重ねて変更せず、資料保存点を `main` へfast-forwardで反映した。
+
+取得期間：2026-12-11T22:50:19+09:00 〜 2026-12-11T22:56:53+09:00。GitHubの固定コミットURLから、作業原本とは別の新規ディレクトリへ各ファイルをHTTPS GETし、保存後にディスクから読み直した。同じ固定ツリーをGitHub連携と独立したHTTPS取得の双方で取得し、全3001エントリの一致・省略なしを確認した。
+
+| 照合対象 | 実結果 |
+|---|---|
+| 最終PDF | 119頁、17,369,544 bytes、SHA-256 `ab8f53954a87d078a343b75dd6b07475e12d55d5ae0df08b2a70a8f092ba64f5`、Git blob `35c35e96a73640d094c71bbedd0ae542a9c6d1c2`。すべて一致 |
+| 再取得した資料 | 台帳・刊行記録を含む676ファイル。サイズ・SHA-256・Git blob・固定ツリーの値が一致。不一致0 |
+| 編集原本 | 547点すべてJSONとして読込成功。原本索引535点＋保存PDFのUV・表示違い用12点。新規75点・標準4点はこの547点に含む |
+| 全119頁の描画 | 保存済みスクリプトで再取得PDFを120dpi・RGB・alpha=falseに描画。119/119頁でPNGハッシュ・RGB画素ハッシュ・画像寸法が最終目視版と完全一致 |
+| 描画環境 | PyMuPDF 1.26.6 / MuPDF 1.26.11。最終検版台帳と一致 |
+| 実寸追記頁 | 17・18・26・27頁を含む最終版で一致。追記前のPDFへの差し戻しなし |
+
+実ファイルごとの固定URL・取得結果・ハッシュと全頁の描画結果は [再取得照合記録](proof/fixed-redownload.json) に残した。これは既存の全頁目視検版を引き継いだ同一性確認であり、全119頁をもう一度目視したという記録ではない。モデルの不許容姿勢も変更していない。
+
+固定リンク：
+
+- [最終119頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/c77371389bc48177cde40c7052e8b2f46a6444c5/docs/experience-design/design-person/01-01/body-r5/review.pdf)
+- [編集原本の索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/c77371389bc48177cde40c7052e8b2f46a6444c5/docs/experience-design/design-person/01-01/body-r5/models/README.md)
+- [原本のパスとハッシュ台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/c77371389bc48177cde40c7052e8b2f46a6444c5/docs/experience-design/design-person/01-01/body-r5/data/source-register.json)
+- [同版の刊行物台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/c77371389bc48177cde40c7052e8b2f46a6444c5/docs/experience-design/design-person/01-01/body-r5/proof/publication-artifacts.json)
+- [最終目視台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/c77371389bc48177cde40c7052e8b2f46a6444c5/docs/experience-design/design-person/01-01/body-r5/proof/pdf-visual-review.json)
+- [最終描画台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/c77371389bc48177cde40c7052e8b2f46a6444c5/docs/experience-design/design-person/01-01/body-r5/proof/pdf-raster-manifest.json)
+
+この第6節と再取得照合記録だけを監査用の後続コミットで保存する。資料保存点のPDF・設計・編集原本・図版は保持する。正式採用・01-02・MOD実装・Codex起動は行わず、レビュー用の資料を渡したところで停止する。
