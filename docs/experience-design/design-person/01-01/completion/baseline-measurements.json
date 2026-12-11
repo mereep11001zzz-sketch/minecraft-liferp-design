@@ -1,0 +1,565 @@
+{
+  "edition": "P01-01-COMP-R1",
+  "source_commit": "6aca0dd13cce3ab33e78db01f42ec98c4db11be8",
+  "scope": "Existing adult candidates only, no geometry changes or adoption decision.",
+  "units": {
+    "u_per_m": 16,
+    "block_per_m": 1,
+    "axes": "+Y up, -Z front; side labels inherited from source"
+  },
+  "tolerance_u": 1e-08,
+  "rotation_rule": "Rz @ Ry @ Rx about each saved element origin; groups empty",
+  "measurement_policy": "Whole height/world bounds are measured; raw source anchors are labeled explicitly. Missing approved landmarks remain null. Source origins do not approve joint axes or motion ranges.",
+  "models": [
+    {
+      "candidate": "B-M2",
+      "version": "v16",
+      "pose": "open",
+      "source_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel",
+      "source_commit": "6aca0dd13cce3ab33e78db01f42ec98c4db11be8",
+      "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+      "matches_commit_bytes": true,
+      "box_count": 27,
+      "face_count": 162,
+      "world_bounds": {
+        "min_xyz_u": [
+          -15.667907004009,
+          0.0,
+          -3.0
+        ],
+        "max_xyz_u": [
+          15.667907004009,
+          29.6,
+          3.0
+        ],
+        "extent_xyz_u": [
+          31.335814008018,
+          29.6,
+          6.0
+        ]
+      },
+      "whole_height_u": 29.6,
+      "whole_height_m": 1.85,
+      "foot_floor_y_u": {
+        "R": 0.0,
+        "L": 0.0
+      },
+      "bilateral_vertex_error_u": 0.0,
+      "head_top_y_u": 29.6,
+      "pelvis_top_y_u": 15.8,
+      "pelvis_bottom_y_u": 14.3,
+      "source_origins_u": {
+        "arm_R_upper": [
+          3.8,
+          22.2,
+          0.0
+        ],
+        "arm_L_upper": [
+          -3.8,
+          22.2,
+          0.0
+        ],
+        "arm_R_lower": [
+          8.05,
+          22.2,
+          0.0
+        ],
+        "arm_L_lower": [
+          -8.05,
+          22.2,
+          0.0
+        ],
+        "hand_R_palm": [
+          12.3,
+          22.2,
+          0.0
+        ],
+        "hand_L_palm": [
+          -12.3,
+          22.2,
+          0.0
+        ]
+      },
+      "palms_world_centers_u": {
+        "R": [
+          12.925,
+          22.2,
+          0.0
+        ],
+        "L": [
+          -12.925,
+          22.2,
+          0.0
+        ]
+      },
+      "eye_height_u": null,
+      "sitting_height_u": null,
+      "waist_height_u": null,
+      "inseam_u": null,
+      "static_mass_center_u": null,
+      "missing_landmarks_note": "No named eye/sitting/waist/inseam/mass landmark or accepted measurement pose is stored. Pelvis boundaries and arm/palm origins above are raw source geometry, not approved anatomical or joint landmarks.",
+      "uv": {
+        "face_count": 162,
+        "atlas_px": [
+          48,
+          96
+        ],
+        "all_uv_integer_nonempty_inside": true,
+        "face_uv": [
+          8,
+          8,
+          16,
+          16
+        ],
+        "face_frame_is_8x8": true,
+        "face_frame_plain_rgba_colors": [
+          [
+            160,
+            160,
+            160,
+            255
+          ]
+        ],
+        "overlapping_face_pairs": 0,
+        "minimum_axis_separation_px": 1,
+        "assigned_pixel_count": 1270,
+        "minimum_assigned_alpha": 255,
+        "embedded_plain_png_sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+        "errors": [],
+        "limits": "Atlas coordinates and existing plain pixels only; mip/filter/color-bleed behavior in Blockbench/MOD and future size variants is not verified."
+      }
+    },
+    {
+      "candidate": "B-M2",
+      "version": "v16",
+      "pose": "relaxed_down",
+      "source_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "source_commit": "6aca0dd13cce3ab33e78db01f42ec98c4db11be8",
+      "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+      "matches_commit_bytes": true,
+      "box_count": 27,
+      "face_count": 162,
+      "world_bounds": {
+        "min_xyz_u": [
+          -6.428637097645,
+          0.0,
+          -3.0
+        ],
+        "max_xyz_u": [
+          6.428637097645,
+          29.6,
+          3.0
+        ],
+        "extent_xyz_u": [
+          12.857274195291,
+          29.6,
+          6.0
+        ]
+      },
+      "whole_height_u": 29.6,
+      "whole_height_m": 1.85,
+      "foot_floor_y_u": {
+        "R": 0.0,
+        "L": 0.0
+      },
+      "bilateral_vertex_error_u": 0.0,
+      "head_top_y_u": 29.6,
+      "pelvis_top_y_u": 15.8,
+      "pelvis_bottom_y_u": 14.3,
+      "source_origins_u": {
+        "arm_R_upper": [
+          3.8,
+          22.2,
+          0.0
+        ],
+        "arm_L_upper": [
+          -3.8,
+          22.2,
+          0.0
+        ],
+        "arm_R_lower": [
+          4.5380047551,
+          18.0145670497,
+          0.0
+        ],
+        "arm_L_lower": [
+          -4.5380047551,
+          18.0145670497,
+          0.0
+        ],
+        "hand_R_palm": [
+          5.2760095102,
+          13.8291340994,
+          0.0
+        ],
+        "hand_L_palm": [
+          -5.2760095102,
+          13.8291340994,
+          0.0
+        ]
+      },
+      "palms_world_centers_u": {
+        "R": [
+          5.384539621242,
+          13.213629253767,
+          0.0
+        ],
+        "L": [
+          -5.384539621242,
+          13.213629253767,
+          0.0
+        ]
+      },
+      "eye_height_u": null,
+      "sitting_height_u": null,
+      "waist_height_u": null,
+      "inseam_u": null,
+      "static_mass_center_u": null,
+      "missing_landmarks_note": "No named eye/sitting/waist/inseam/mass landmark or accepted measurement pose is stored. Pelvis boundaries and arm/palm origins above are raw source geometry, not approved anatomical or joint landmarks.",
+      "uv": {
+        "face_count": 162,
+        "atlas_px": [
+          48,
+          96
+        ],
+        "all_uv_integer_nonempty_inside": true,
+        "face_uv": [
+          8,
+          8,
+          16,
+          16
+        ],
+        "face_frame_is_8x8": true,
+        "face_frame_plain_rgba_colors": [
+          [
+            160,
+            160,
+            160,
+            255
+          ]
+        ],
+        "overlapping_face_pairs": 0,
+        "minimum_axis_separation_px": 1,
+        "assigned_pixel_count": 1270,
+        "minimum_assigned_alpha": 255,
+        "embedded_plain_png_sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+        "errors": [],
+        "limits": "Atlas coordinates and existing plain pixels only; mip/filter/color-bleed behavior in Blockbench/MOD and future size variants is not verified."
+      }
+    },
+    {
+      "candidate": "B-F2",
+      "version": "v17",
+      "pose": "open",
+      "source_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_open_plain_v17.bbmodel",
+      "source_commit": "6aca0dd13cce3ab33e78db01f42ec98c4db11be8",
+      "source_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+      "matches_commit_bytes": true,
+      "box_count": 29,
+      "face_count": 174,
+      "world_bounds": {
+        "min_xyz_u": [
+          -14.566997331408,
+          0.0,
+          -3.02841481364
+        ],
+        "max_xyz_u": [
+          14.566997331408,
+          28.4,
+          2.9
+        ],
+        "extent_xyz_u": [
+          29.133994662817,
+          28.4,
+          5.92841481364
+        ]
+      },
+      "whole_height_u": 28.4,
+      "whole_height_m": 1.775,
+      "foot_floor_y_u": {
+        "R": 0.0,
+        "L": 0.0
+      },
+      "bilateral_vertex_error_u": 0.0,
+      "head_top_y_u": 28.4,
+      "pelvis_top_y_u": 15.2,
+      "pelvis_bottom_y_u": 13.7,
+      "source_origins_u": {
+        "arm_R_upper": [
+          3.4,
+          21.3,
+          0.0
+        ],
+        "arm_L_upper": [
+          -3.4,
+          21.3,
+          0.0
+        ],
+        "arm_R_lower": [
+          7.4,
+          21.3,
+          0.0
+        ],
+        "arm_L_lower": [
+          -7.4,
+          21.3,
+          0.0
+        ],
+        "hand_R_palm": [
+          11.4,
+          21.3,
+          0.0
+        ],
+        "hand_L_palm": [
+          -11.4,
+          21.3,
+          0.0
+        ]
+      },
+      "palms_world_centers_u": {
+        "R": [
+          11.975,
+          21.3,
+          0.0
+        ],
+        "L": [
+          -11.975,
+          21.3,
+          0.0
+        ]
+      },
+      "eye_height_u": null,
+      "sitting_height_u": null,
+      "waist_height_u": null,
+      "inseam_u": null,
+      "static_mass_center_u": null,
+      "missing_landmarks_note": "No named eye/sitting/waist/inseam/mass landmark or accepted measurement pose is stored. Pelvis boundaries and arm/palm origins above are raw source geometry, not approved anatomical or joint landmarks.",
+      "uv": {
+        "face_count": 174,
+        "atlas_px": [
+          48,
+          96
+        ],
+        "all_uv_integer_nonempty_inside": true,
+        "face_uv": [
+          8,
+          8,
+          16,
+          16
+        ],
+        "face_frame_is_8x8": true,
+        "face_frame_plain_rgba_colors": [
+          [
+            160,
+            160,
+            160,
+            255
+          ]
+        ],
+        "overlapping_face_pairs": 0,
+        "minimum_axis_separation_px": 1,
+        "assigned_pixel_count": 1238,
+        "minimum_assigned_alpha": 255,
+        "embedded_plain_png_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+        "errors": [],
+        "limits": "Atlas coordinates and existing plain pixels only; mip/filter/color-bleed behavior in Blockbench/MOD and future size variants is not verified."
+      }
+    },
+    {
+      "candidate": "B-F2",
+      "version": "v17",
+      "pose": "relaxed_down",
+      "source_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "source_commit": "6aca0dd13cce3ab33e78db01f42ec98c4db11be8",
+      "source_sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+      "matches_commit_bytes": true,
+      "box_count": 29,
+      "face_count": 174,
+      "world_bounds": {
+        "min_xyz_u": [
+          -5.702866446551,
+          0.0,
+          -3.02841481364
+        ],
+        "max_xyz_u": [
+          5.702866446551,
+          28.4,
+          2.9
+        ],
+        "extent_xyz_u": [
+          11.405732893102,
+          28.4,
+          5.92841481364
+        ]
+      },
+      "whole_height_u": 28.4,
+      "whole_height_m": 1.775,
+      "foot_floor_y_u": {
+        "R": 0.0,
+        "L": 0.0
+      },
+      "bilateral_vertex_error_u": 0.0,
+      "head_top_y_u": 28.4,
+      "pelvis_top_y_u": 15.2,
+      "pelvis_bottom_y_u": 13.7,
+      "source_origins_u": {
+        "arm_R_upper": [
+          3.4,
+          21.3,
+          0.0
+        ],
+        "arm_L_upper": [
+          -3.4,
+          21.3,
+          0.0
+        ],
+        "arm_R_lower": [
+          4.0945927106,
+          17.3607689879,
+          0.0
+        ],
+        "arm_L_lower": [
+          -4.0945927106,
+          17.3607689879,
+          0.0
+        ],
+        "hand_R_palm": [
+          4.7891854213,
+          13.4215379759,
+          0.0
+        ],
+        "hand_L_palm": [
+          -4.7891854213,
+          13.4215379759,
+          0.0
+        ]
+      },
+      "palms_world_centers_u": {
+        "R": [
+          4.889033123458,
+          12.855273517918,
+          0.0
+        ],
+        "L": [
+          -4.889033123458,
+          12.855273517918,
+          0.0
+        ]
+      },
+      "eye_height_u": null,
+      "sitting_height_u": null,
+      "waist_height_u": null,
+      "inseam_u": null,
+      "static_mass_center_u": null,
+      "missing_landmarks_note": "No named eye/sitting/waist/inseam/mass landmark or accepted measurement pose is stored. Pelvis boundaries and arm/palm origins above are raw source geometry, not approved anatomical or joint landmarks.",
+      "uv": {
+        "face_count": 174,
+        "atlas_px": [
+          48,
+          96
+        ],
+        "all_uv_integer_nonempty_inside": true,
+        "face_uv": [
+          8,
+          8,
+          16,
+          16
+        ],
+        "face_frame_is_8x8": true,
+        "face_frame_plain_rgba_colors": [
+          [
+            160,
+            160,
+            160,
+            255
+          ]
+        ],
+        "overlapping_face_pairs": 0,
+        "minimum_axis_separation_px": 1,
+        "assigned_pixel_count": 1238,
+        "minimum_assigned_alpha": 255,
+        "embedded_plain_png_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+        "errors": [],
+        "limits": "Atlas coordinates and existing plain pixels only; mip/filter/color-bleed behavior in Blockbench/MOD and future size variants is not verified."
+      }
+    }
+  ],
+  "pose_consistency": [
+    {
+      "candidate": "B-M2",
+      "same_part_names": true,
+      "maximum_local_extent_difference_u": 0.0,
+      "local_extents_equal_with_tolerance": true,
+      "uv_equal": true,
+      "plain_texture_equal": true
+    },
+    {
+      "candidate": "B-F2",
+      "same_part_names": true,
+      "maximum_local_extent_difference_u": 0.0,
+      "local_extents_equal_with_tolerance": true,
+      "uv_equal": true,
+      "plain_texture_equal": true
+    }
+  ],
+  "checks": [
+    {
+      "candidate": "B-M2",
+      "pose": "open",
+      "matches_fixed_source": true,
+      "all_local_extents_positive": true,
+      "both_feet_y0": true,
+      "bilateral_geometry_matches": true,
+      "empty_group_and_animation_data": true,
+      "uv_audit_pass": true
+    },
+    {
+      "candidate": "B-M2",
+      "pose": "relaxed_down",
+      "matches_fixed_source": true,
+      "all_local_extents_positive": true,
+      "both_feet_y0": true,
+      "bilateral_geometry_matches": true,
+      "empty_group_and_animation_data": true,
+      "uv_audit_pass": true
+    },
+    {
+      "candidate": "B-F2",
+      "pose": "open",
+      "matches_fixed_source": true,
+      "all_local_extents_positive": true,
+      "both_feet_y0": true,
+      "bilateral_geometry_matches": true,
+      "empty_group_and_animation_data": true,
+      "uv_audit_pass": true
+    },
+    {
+      "candidate": "B-F2",
+      "pose": "relaxed_down",
+      "matches_fixed_source": true,
+      "all_local_extents_positive": true,
+      "both_feet_y0": true,
+      "bilateral_geometry_matches": true,
+      "empty_group_and_animation_data": true,
+      "uv_audit_pass": true
+    }
+  ],
+  "counts": {
+    "distinct_body_candidates": 2,
+    "pose_files": 4,
+    "unique_boxes_without_pose_duplicates": 56,
+    "unique_faces_without_pose_duplicates": 336,
+    "csv_box_pose_rows": 112
+  },
+  "not_verified": [
+    "adoption",
+    "formal measurement standing pose",
+    "eye and sitting-height reference",
+    "age/height/body-composition variants",
+    "joint and dynamic contacts",
+    "all visible self-intersections",
+    "Blockbench GUI",
+    "MOD",
+    "runtime color bleeding"
+  ]
+}

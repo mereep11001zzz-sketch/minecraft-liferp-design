@@ -1,0 +1,3558 @@
+{
+  "schema": "liferp-01-01-adult-inventory-v1",
+  "edition": "P01-01-COMP-R1",
+  "status": "棚卸し。形状/寸法の採用未決。最新標準での差分再検証は未実施。",
+  "extracted_at_jst": "2026-12-11T14:00:56+09:00",
+  "source_commit": "6aca0dd13cce3ab33e78db01f42ec98c4db11be8",
+  "unit": "1 block = 1 m = 16 u",
+  "candidate_count": 15,
+  "classification_counts": {
+    "参考だけ": 4,
+    "最新素体で再検証する寸法差": 11
+  },
+  "classification_rule": "分類は差分規則を引き継ぐか旧複合輪郭として参考にするか。全15案の絶対寸法/原本/UVは旧比較履歴。足りない項目は別表。",
+  "current_standard_candidates": {
+    "male": "B-M2 v16",
+    "female": "B-F2 v17",
+    "adoption": "未確定"
+  },
+  "candidates": [
+    {
+      "candidate_id": "N0",
+      "title": "比較の基準",
+      "legacy_group": "reference",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "参考だけ",
+      "numeric_summary": "全高28、肩中心7.2、胸6×3.6、胴4.6×3.2、腰5.6×3.8、股高13、膝高6.5uの旧比較基準。",
+      "held_conditions": "全15案の差分基準。無地、共通床、カメラ、照明。",
+      "transfer_condition": "旧案の差分を読む基準として残す。B-M2 v16/B-F2 v17の標準寸法や形状へ代入しない。",
+      "missing": "最新標準との部位対応、採用身長、最新原本での派生検証。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {},
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "chest_width",
+        "chest_depth",
+        "pelvis_width",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/N0-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/N0-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/N0.json"
+      }
+    },
+    {
+      "candidate_id": "A1",
+      "title": "肩幅だけ広げる",
+      "legacy_group": "axis",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "肩中心間隔7.2→8.4u。肩・肘・手首Xが左右各0.6u移動。",
+      "held_conditions": "全高、胸の幅/奥行、腰、四肢長、肉付き入力。",
+      "transfer_condition": "肩幅軸と腕取付の従属移動を定義する。旧胴メッシュの肩リングも変わるため、最新箱接合を再検証。",
+      "missing": "狭肩の単独例、最新の下限/上限、肩接合の保証。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 8.4,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": 1.2
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "chest_width",
+        "chest_depth",
+        "pelvis_width",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 8.4,
+        "shoulder_outer_width": 10.8,
+        "shoulder_joint_plane_outer_width": 10.608,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -4.2,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          4.2,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -4.2,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          4.2,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -4.2,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          4.2,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/A1-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/A1-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/A1.json"
+      }
+    },
+    {
+      "candidate_id": "A2",
+      "title": "胸の奥行きだけ増す",
+      "legacy_group": "axis",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "胸郭奥行3.6→4.8u。",
+      "held_conditions": "全高、幅、高さ、肩中心、腰、四肢。",
+      "transfer_condition": "胸郭奥行を独立軸として残す。前後への配分と最新の胸/胴/胸パーツの接合を再定義。",
+      "missing": "薄胸郭の単独例、胸パーツとの連動、上限/下限。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 4.8,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "chest_depth": 1.2
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "chest_width",
+        "pelvis_width",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 4.8,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/A2-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/A2-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/A2.json"
+      }
+    },
+    {
+      "candidate_id": "A3",
+      "title": "骨盤幅だけ広げる",
+      "legacy_group": "axis",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "腰外幅5.6→6.8u。股中心間隔2.9u固定。",
+      "held_conditions": "全高、肩、胸、股中心、脚取付位置、太腿寸法。",
+      "transfer_condition": "腰外幅と脚中心間隔を別項目にする。最新腰箱/太腿へ同じ加算を適用する前に接合を確認。",
+      "missing": "狭腰の単独例、脚接合と外張りの許容限界。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "pelvis_width": 1.2
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "chest_width",
+        "chest_depth",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 978,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/A3-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/A3-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/A3.json"
+      }
+    },
+    {
+      "candidate_id": "A4",
+      "title": "脚の配分を長くする",
+      "legacy_group": "axis",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "全高28u固定。股高13→14.5u、膝高6.5→7.25u。",
+      "held_conditions": "全高、頭/手/足の寸法、幅/奥行、肩/腕。",
+      "transfer_condition": "同身長の胴脚配分軸を残す。旧例の膝移動を最新標準の胴短縮履歴と同一操作にしない。",
+      "missing": "長胴/短脚側、太腿とすねの配分、上下限。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 14.5,
+        "knee_y": 7.25,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "hip_y": 1.5,
+        "knee_y": 0.75
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "chest_width",
+        "chest_depth",
+        "pelvis_width",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 14.5,
+        "knee_y": 7.25,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 7.25,
+        "thigh_center_length": 7.25,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          14.5,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          14.5,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          7.25,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          7.25,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 14.0,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 14.0,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/A4-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/A4-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/A4.json"
+      }
+    },
+    {
+      "candidate_id": "E1",
+      "title": "男性的に読む例",
+      "legacy_group": "combined",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "参考だけ",
+      "numeric_summary": "肩8.2、胸6.4×4.0、腰幅5.2uへ複合変更。",
+      "held_conditions": "全高28u、姿勢、表面、基本の四肢量感、関節Y。",
+      "transfer_condition": "肩優位の旧シルエット比較として保存。男性の必須骨格や新標準にしない。",
+      "missing": "各軸単独での根拠、最新B-M2との対応、採否。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 8.2,
+        "chest_width": 6.4,
+        "chest_depth": 4.0,
+        "pelvis_width": 5.2,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": 1.0,
+        "chest_width": 0.4,
+        "chest_depth": 0.4,
+        "pelvis_width": -0.4
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 8.2,
+        "shoulder_outer_width": 10.6,
+        "shoulder_joint_plane_outer_width": 10.408,
+        "chest_width": 6.4,
+        "chest_depth": 4.0,
+        "pelvis_width": 5.2,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -4.1,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          4.1,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -4.1,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          4.1,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -4.1,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          4.1,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/E1-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/E1-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/E1.json"
+      }
+    },
+    {
+      "candidate_id": "E2",
+      "title": "女性的に読む例",
+      "legacy_group": "combined",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "参考だけ",
+      "numeric_summary": "肩6.6、胸5.8×4.2、腰幅6.4、胴幅4.3uへ複合変更。",
+      "held_conditions": "全高28u、姿勢、表面、基本の四肢量感、関節Y。",
+      "transfer_condition": "腰優位の旧シルエット比較として保存。女性の必須骨格や新標準にしない。",
+      "missing": "各軸単独での根拠、最新B-F2の箱/胸パーツとの対応、採否。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 6.6,
+        "chest_width": 5.8,
+        "chest_depth": 4.2,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.3,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": -0.6,
+        "chest_width": -0.2,
+        "chest_depth": 0.6,
+        "pelvis_width": 0.8,
+        "waist_width": -0.3
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "pelvis_depth",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 6.6,
+        "shoulder_outer_width": 9.0,
+        "shoulder_joint_plane_outer_width": 8.808,
+        "chest_width": 5.8,
+        "chest_depth": 4.2,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.3,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.3,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.3,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.3,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.3,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.3,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.3,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/E2-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/E2-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/E2.json"
+      }
+    },
+    {
+      "candidate_id": "E3",
+      "title": "肩も骨盤も広い例",
+      "legacy_group": "combined",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "参考だけ",
+      "numeric_summary": "肩8.2、胸幅6.4、腰幅6.8uへ複合変更。",
+      "held_conditions": "全高28u、姿勢、表面、基本の四肢量感、関節Y。",
+      "transfer_condition": "肩と腰の両方が広い旧輪郭として保存。最大同時入力の合格例にしない。",
+      "missing": "独立軸の対応、同時最大の上限と接合、最新原本での確認。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 8.2,
+        "chest_width": 6.4,
+        "chest_depth": 3.6,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": 1.0,
+        "chest_width": 0.4,
+        "pelvis_width": 1.2
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "chest_depth",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 8.2,
+        "shoulder_outer_width": 10.6,
+        "shoulder_joint_plane_outer_width": 10.408,
+        "chest_width": 6.4,
+        "chest_depth": 3.6,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -4.1,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          4.1,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -4.1,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          4.1,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -4.1,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          4.1,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/E3-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/E3-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/E3.json"
+      }
+    },
+    {
+      "candidate_id": "V1",
+      "title": "細身",
+      "legacy_group": "volume",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "胸5.6×3.2、胴4.2×2.8、上腕1.8×2.0、前腕1.7×1.8、太腿2.1×2.6、すね1.8×1.9u。",
+      "held_conditions": "N0の全高、関節基準点、部位間長、頭/手/足、腰。",
+      "transfer_condition": "骨長と外表面の量感を分離する考え方を残す。旧骨格固定は内部骨/胸郭容積の固定ではない。",
+      "missing": "最新箱への部位別差分、細身の下限、筋肉/肉付きの入力分離。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 5.6,
+        "chest_depth": 3.2,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.2,
+        "waist_depth": 2.8,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 1.8,
+        "upper_arm_depth": 2.0,
+        "forearm_width": 1.7,
+        "forearm_depth": 1.8,
+        "thigh_width": 2.1,
+        "thigh_depth": 2.6,
+        "calf_width": 1.8,
+        "calf_depth": 1.9,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "chest_width": -0.4,
+        "chest_depth": -0.4,
+        "waist_width": -0.4,
+        "waist_depth": -0.4,
+        "upper_arm_width": -0.6,
+        "upper_arm_depth": -0.5,
+        "forearm_width": -0.3,
+        "forearm_depth": -0.2,
+        "thigh_width": -0.4,
+        "thigh_depth": -0.5,
+        "calf_width": -0.2,
+        "calf_depth": -0.3
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "pelvis_width",
+        "pelvis_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.0,
+        "shoulder_joint_plane_outer_width": 8.856,
+        "chest_width": 5.6,
+        "chest_depth": 3.2,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.2,
+        "waist_depth": 2.8,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 1.8,
+        "thigh_width": 2.1
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 994,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.5,
+          "x_max_u": -0.4,
+          "z_min_u": -1.3,
+          "z_max_u": 1.3,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.4,
+          "x_max_u": 2.5,
+          "z_min_u": -1.3,
+          "z_max_u": 1.3,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.8,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/V1-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/V1-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/V1.json"
+      }
+    },
+    {
+      "candidate_id": "V2",
+      "title": "引き締まった量感",
+      "legacy_group": "volume",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "胸6.5×4.1、上腕2.9×3.0、前腕2.2×2.3、太腿2.9×3.5、すね2.3×2.5u。胴/腰はN0。",
+      "held_conditions": "N0の全高、関節基準点、部位間長、頭/手/足、胴/腰。",
+      "transfer_condition": "筋肉の張りを部位別差分で扱う。旧近位太腿は左右接触0uで、許容限界の確認が必要。",
+      "missing": "筋肉軸の上下限、最新接合、筋肉と肉付きを同時に増した端。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.5,
+        "chest_depth": 4.1,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.9,
+        "upper_arm_depth": 3.0,
+        "forearm_width": 2.2,
+        "forearm_depth": 2.3,
+        "thigh_width": 2.9,
+        "thigh_depth": 3.5,
+        "calf_width": 2.3,
+        "calf_depth": 2.5,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "chest_width": 0.5,
+        "chest_depth": 0.5,
+        "upper_arm_width": 0.5,
+        "upper_arm_depth": 0.5,
+        "forearm_width": 0.2,
+        "forearm_depth": 0.3,
+        "thigh_width": 0.4,
+        "thigh_depth": 0.4,
+        "calf_width": 0.3,
+        "calf_depth": 0.3
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "pelvis_width",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 10.1,
+        "shoulder_joint_plane_outer_width": 9.868,
+        "chest_width": 6.5,
+        "chest_depth": 4.1,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.9,
+        "thigh_width": 2.9
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 958,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.9,
+          "x_max_u": 0.0,
+          "z_min_u": -1.75,
+          "z_max_u": 1.75,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.0,
+          "x_max_u": 2.9,
+          "z_min_u": -1.75,
+          "z_max_u": 1.75,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.0,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/V2-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/V2-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/V2.json"
+      }
+    },
+    {
+      "candidate_id": "V3",
+      "title": "肉付きの量感",
+      "legacy_group": "volume",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "胸6.5×4.4、胴6.3×4.6、腰6.8×4.6、上腕3×3.1、前腕2.4×2.5、太腿3.4×3.8、すね2.4×2.6u。",
+      "held_conditions": "N0の全高、関節基準点、部位間長、頭/手/足。",
+      "transfer_condition": "肉付きの部位別差分を参考にする。Y=12.5uの左右太腿断面は0.5u重なるため、接触限界を必ず再設定。",
+      "missing": "肉付きの上限、骨格差との入力分離、重なり許容/禁止条件。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.5,
+        "chest_depth": 4.4,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 4.6,
+        "waist_width": 6.3,
+        "waist_depth": 4.6,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 3.0,
+        "upper_arm_depth": 3.1,
+        "forearm_width": 2.4,
+        "forearm_depth": 2.5,
+        "thigh_width": 3.4,
+        "thigh_depth": 3.8,
+        "calf_width": 2.4,
+        "calf_depth": 2.6,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "chest_width": 0.5,
+        "chest_depth": 0.8,
+        "pelvis_width": 1.2,
+        "pelvis_depth": 0.8,
+        "waist_width": 1.7,
+        "waist_depth": 1.4,
+        "upper_arm_width": 0.6,
+        "upper_arm_depth": 0.6,
+        "forearm_width": 0.4,
+        "forearm_depth": 0.5,
+        "thigh_width": 0.9,
+        "thigh_depth": 0.7,
+        "calf_width": 0.4,
+        "calf_depth": 0.4
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 10.2,
+        "shoulder_joint_plane_outer_width": 9.96,
+        "chest_width": 6.5,
+        "chest_depth": 4.4,
+        "pelvis_width": 6.8,
+        "pelvis_depth": 4.6,
+        "waist_width": 6.3,
+        "waist_depth": 4.6,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 3.0,
+        "thigh_width": 3.4
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -3.15,
+          "x_max_u": 0.25,
+          "z_min_u": -1.9,
+          "z_max_u": 1.9,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": -0.25,
+          "x_max_u": 3.15,
+          "z_min_u": -1.9,
+          "z_max_u": 1.9,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": -0.5,
+        "overlap_u": 0.5,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/V3-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/V3-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/V3.json"
+      }
+    },
+    {
+      "candidate_id": "X1",
+      "title": "E2骨格 × 筋肉量",
+      "legacy_group": "cross",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "E2+(V2−N0)。肩6.6、胸6.3×4.7、腰6.4×3.8、胴4.3×3.2u。四肢量感はV2。",
+      "held_conditions": "E2の全高/関節基準点/骨長。",
+      "transfer_condition": "骨格側の基準へ筋肉差分を加算する規則を残す。旧太腿は接触0u。最新B-F2の胸/腕/腰/UVで再検証。",
+      "missing": "最新原本への対応、加算後の上限/接触、反対の骨格と筋肉の組合せ。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 6.6,
+        "chest_width": 6.3,
+        "chest_depth": 4.699999999999999,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.3,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.9,
+        "upper_arm_depth": 3.0,
+        "forearm_width": 2.2,
+        "forearm_depth": 2.3,
+        "thigh_width": 2.9,
+        "thigh_depth": 3.5,
+        "calf_width": 2.3,
+        "calf_depth": 2.5,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": -0.6,
+        "chest_width": 0.3,
+        "chest_depth": 1.1,
+        "pelvis_width": 0.8,
+        "waist_width": -0.3,
+        "upper_arm_width": 0.5,
+        "upper_arm_depth": 0.5,
+        "forearm_width": 0.2,
+        "forearm_depth": 0.3,
+        "thigh_width": 0.4,
+        "thigh_depth": 0.4,
+        "calf_width": 0.3,
+        "calf_depth": 0.3
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "pelvis_depth",
+        "waist_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 6.6,
+        "shoulder_outer_width": 9.5,
+        "shoulder_joint_plane_outer_width": 9.268,
+        "chest_width": 6.3,
+        "chest_depth": 4.699999999999999,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.3,
+        "waist_depth": 3.2,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 2.9,
+        "thigh_width": 2.9
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -3.3,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          3.3,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -3.3,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          3.3,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -3.3,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          3.3,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 962,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -2.9,
+          "x_max_u": 0.0,
+          "z_min_u": -1.75,
+          "z_max_u": 1.75,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": 0.0,
+          "x_max_u": 2.9,
+          "z_min_u": -1.75,
+          "z_max_u": 1.75,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.0,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/X1-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/X1-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/X1.json"
+      }
+    },
+    {
+      "candidate_id": "X2",
+      "title": "E1骨格 × 肉付き",
+      "legacy_group": "cross",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "E1+(V3−N0)。肩8.2、胸6.9×4.8、腰6.4×4.6、胴6.3×4.6u。四肢量感はV3。",
+      "held_conditions": "E1の全高/関節基準点/骨長。",
+      "transfer_condition": "骨格側の基準へ肉付き差分を加算する規則を残す。旧太腿0.5u重なりを合格扱いしない。",
+      "missing": "最新原本への対応、加算後の上限/接触、狭骨格と肉付きの組合せ。",
+      "parameters_u": {
+        "height": 28.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 8.2,
+        "chest_width": 6.9,
+        "chest_depth": 4.800000000000001,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 4.6,
+        "waist_width": 6.3,
+        "waist_depth": 4.6,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "shoulder_y": 20.5,
+        "elbow_y": 16.3,
+        "wrist_y": 12.2,
+        "hip_span": 2.9,
+        "upper_arm_width": 3.0,
+        "upper_arm_depth": 3.1,
+        "forearm_width": 2.4,
+        "forearm_depth": 2.5,
+        "thigh_width": 3.4,
+        "thigh_depth": 3.8,
+        "calf_width": 2.4,
+        "calf_depth": 2.6,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "shoulder_span": 1.0,
+        "chest_width": 0.9,
+        "chest_depth": 1.2,
+        "pelvis_width": 0.8,
+        "pelvis_depth": 0.8,
+        "waist_width": 1.7,
+        "waist_depth": 1.4,
+        "upper_arm_width": 0.6,
+        "upper_arm_depth": 0.6,
+        "forearm_width": 0.4,
+        "forearm_depth": 0.5,
+        "thigh_width": 0.9,
+        "thigh_depth": 0.7,
+        "calf_width": 0.4,
+        "calf_depth": 0.4
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "height",
+        "head_width",
+        "head_height",
+        "head_depth",
+        "hip_y",
+        "knee_y",
+        "ankle_y",
+        "shoulder_y",
+        "elbow_y",
+        "wrist_y",
+        "hip_span",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 28.0,
+        "eye_height": 25.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 8.2,
+        "shoulder_outer_width": 11.2,
+        "shoulder_joint_plane_outer_width": 10.959999999999999,
+        "chest_width": 6.9,
+        "chest_depth": 4.800000000000001,
+        "pelvis_width": 6.4,
+        "pelvis_depth": 4.6,
+        "waist_width": 6.3,
+        "waist_depth": 4.6,
+        "hip_y": 13.0,
+        "knee_y": 6.5,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.199999999999999,
+        "forearm_length": 4.100000000000001,
+        "arm_to_fingertip": 10.0,
+        "standing_hand_tip_y": 10.5,
+        "geometric_overhead_tip_y": 30.5,
+        "seated_lower_leg_to_sole": 6.5,
+        "thigh_center_length": 6.5,
+        "upper_arm_width": 3.0,
+        "thigh_width": 3.4
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          25.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          13.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          13.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.5,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.5,
+          0
+        ],
+        "shoulder_L": [
+          -4.1,
+          20.5,
+          0
+        ],
+        "shoulder_R": [
+          4.1,
+          20.5,
+          0
+        ],
+        "elbow_L": [
+          -4.1,
+          16.3,
+          0
+        ],
+        "elbow_R": [
+          4.1,
+          16.3,
+          0
+        ],
+        "wrist_L": [
+          -4.1,
+          12.2,
+          0
+        ],
+        "wrist_R": [
+          4.1,
+          12.2,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 980,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 12.5,
+          "x_min_u": -3.15,
+          "x_max_u": 0.25,
+          "z_min_u": -1.9,
+          "z_max_u": 1.9,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 12.5,
+          "x_min_u": -0.25,
+          "x_max_u": 3.15,
+          "z_min_u": -1.9,
+          "z_max_u": 1.9,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": -0.5,
+        "overlap_u": 0.5,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/X2-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/X2-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/X2.json"
+      }
+    },
+    {
+      "candidate_id": "H1",
+      "title": "低い身長の成人例",
+      "legacy_group": "height",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "全高26、股高12、膝6、肩高18.5、肘14.9、手首11.3u。",
+      "held_conditions": "N0の頭/手/足の寸法、全幅/奥行の入力。",
+      "transfer_condition": "部位長へ配分する身長差を残す。26uは旧成人比較値で、子どもや採用下限にしない。",
+      "missing": "最新原本からの配分、採用下限、年齢別範囲、低身長と体格の複合。",
+      "parameters_u": {
+        "height": 26.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 12.0,
+        "knee_y": 6.0,
+        "ankle_y": 1.5,
+        "shoulder_y": 18.5,
+        "elbow_y": 14.9,
+        "wrist_y": 11.3,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "height": -2.0,
+        "hip_y": -1.0,
+        "knee_y": -0.5,
+        "shoulder_y": -2.0,
+        "elbow_y": -1.4,
+        "wrist_y": -0.9
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "chest_width",
+        "chest_depth",
+        "pelvis_width",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "ankle_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 26.0,
+        "eye_height": 23.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 12.0,
+        "knee_y": 6.0,
+        "ankle_y": 1.5,
+        "upper_arm_length": 3.5999999999999996,
+        "forearm_length": 3.5999999999999996,
+        "arm_to_fingertip": 8.899999999999999,
+        "standing_hand_tip_y": 9.600000000000001,
+        "geometric_overhead_tip_y": 27.4,
+        "seated_lower_leg_to_sole": 6.0,
+        "thigh_center_length": 6.0,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          23.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          12.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          12.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          6.0,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          6.0,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          18.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          18.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          14.9,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          14.9,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          11.3,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          11.3,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 11.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 11.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/H1-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/H1-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/H1.json"
+      }
+    },
+    {
+      "candidate_id": "H2",
+      "title": "高い身長の成人例",
+      "legacy_group": "height",
+      "legacy_status": "比較提案・未採用・Blockbench未確認",
+      "inventory_status": "差分の再利用候補または比較履歴。最新素体の合格・採用を意味しない。",
+      "classification": "最新素体で再検証する寸法差",
+      "numeric_summary": "全高30、股高14、膝7、肩高22.5、肘17.7、手首13.1u。",
+      "held_conditions": "N0の頭/手/足の寸法、全幅/奥行の入力。",
+      "transfer_condition": "部位長へ配分する身長差を残す。30uは旧成人比較値で、採用上限にしない。",
+      "missing": "最新原本からの配分、採用上限、年齢別範囲、高身長と体格の複合。",
+      "parameters_u": {
+        "height": 30.0,
+        "head_width": 6.0,
+        "head_height": 6.0,
+        "head_depth": 5.5,
+        "shoulder_span": 7.2,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 14.0,
+        "knee_y": 7.0,
+        "ankle_y": 1.5,
+        "shoulder_y": 22.5,
+        "elbow_y": 17.7,
+        "wrist_y": 13.1,
+        "hip_span": 2.9,
+        "upper_arm_width": 2.4,
+        "upper_arm_depth": 2.5,
+        "forearm_width": 2.0,
+        "forearm_depth": 2.0,
+        "thigh_width": 2.5,
+        "thigh_depth": 3.1,
+        "calf_width": 2.0,
+        "calf_depth": 2.2,
+        "hand_width": 1.8,
+        "hand_height": 1.7,
+        "hand_depth": 1.8,
+        "foot_width": 2.4,
+        "foot_height": 1.5,
+        "foot_depth": 4.2
+      },
+      "delta_from_N0_u": {
+        "height": 2.0,
+        "hip_y": 1.0,
+        "knee_y": 0.5,
+        "shoulder_y": 2.0,
+        "elbow_y": 1.4,
+        "wrist_y": 0.9
+      },
+      "unchanged_parameter_keys_from_N0": [
+        "head_width",
+        "head_height",
+        "head_depth",
+        "shoulder_span",
+        "chest_width",
+        "chest_depth",
+        "pelvis_width",
+        "pelvis_depth",
+        "waist_width",
+        "waist_depth",
+        "ankle_y",
+        "hip_span",
+        "upper_arm_width",
+        "upper_arm_depth",
+        "forearm_width",
+        "forearm_depth",
+        "thigh_width",
+        "thigh_depth",
+        "calf_width",
+        "calf_depth",
+        "hand_width",
+        "hand_height",
+        "hand_depth",
+        "foot_width",
+        "foot_height",
+        "foot_depth"
+      ],
+      "metrics_u": {
+        "height": 30.0,
+        "eye_height": 27.8,
+        "sole_y": 0.0,
+        "head_width": 6.0,
+        "head_depth": 5.5,
+        "shoulder_center_span": 7.2,
+        "shoulder_outer_width": 9.6,
+        "shoulder_joint_plane_outer_width": 9.408000000000001,
+        "chest_width": 6.0,
+        "chest_depth": 3.6,
+        "pelvis_width": 5.6,
+        "pelvis_depth": 3.8,
+        "waist_width": 4.6,
+        "waist_depth": 3.2,
+        "hip_y": 14.0,
+        "knee_y": 7.0,
+        "ankle_y": 1.5,
+        "upper_arm_length": 4.800000000000001,
+        "forearm_length": 4.6,
+        "arm_to_fingertip": 11.1,
+        "standing_hand_tip_y": 11.4,
+        "geometric_overhead_tip_y": 33.6,
+        "seated_lower_leg_to_sole": 7.0,
+        "thigh_center_length": 7.0,
+        "upper_arm_width": 2.4,
+        "thigh_width": 2.5
+      },
+      "anchors_u": {
+        "floor": [
+          0,
+          0,
+          0
+        ],
+        "eye": [
+          0,
+          27.8,
+          -2.75
+        ],
+        "hip_L": [
+          -1.45,
+          14.0,
+          0
+        ],
+        "hip_R": [
+          1.45,
+          14.0,
+          0
+        ],
+        "knee_L": [
+          -1.45,
+          7.0,
+          0
+        ],
+        "knee_R": [
+          1.45,
+          7.0,
+          0
+        ],
+        "shoulder_L": [
+          -3.6,
+          22.5,
+          0
+        ],
+        "shoulder_R": [
+          3.6,
+          22.5,
+          0
+        ],
+        "elbow_L": [
+          -3.6,
+          17.7,
+          0
+        ],
+        "elbow_R": [
+          3.6,
+          17.7,
+          0
+        ],
+        "wrist_L": [
+          -3.6,
+          13.1,
+          0
+        ],
+        "wrist_R": [
+          3.6,
+          13.1,
+          0
+        ],
+        "sole_L": [
+          -1.45,
+          0,
+          -0.7
+        ],
+        "sole_R": [
+          1.45,
+          0,
+          -0.7
+        ]
+      },
+      "legacy_mesh_check": {
+        "element_count": 15,
+        "element_types": {
+          "mesh": 15
+        },
+        "face_count": 130,
+        "plain_textured_elements_equal": true
+      },
+      "legacy_uv_check": {
+        "resolution": {
+          "width": 256,
+          "height": 256
+        },
+        "scalar_count": 1040,
+        "non_integer_scalar_count": 976,
+        "integer_tolerance": 1e-08,
+        "compatible_with_current_integer_uv_without_migration": false,
+        "note": "旧の面内1u=1texelの条件と、現行の整数UV/顔8×8条件は異なる。"
+      },
+      "proximal_thigh_section": {
+        "left": {
+          "y_u": 13.5,
+          "x_min_u": -2.7,
+          "x_max_u": -0.2,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "right": {
+          "y_u": 13.5,
+          "x_min_u": 0.2,
+          "x_max_u": 2.7,
+          "z_min_u": -1.55,
+          "z_max_u": 1.55,
+          "saved_vertex_count": 4
+        },
+        "signed_gap_u": 0.4,
+        "overlap_u": 0.0,
+        "interpretation": "正=間隔、0=接触、負=断面重なり。見た目採否・動作判定は未実施。"
+      },
+      "source_paths": {
+        "candidate_register": "docs/experience-design/design-person/01-01/candidates.json",
+        "plain_model": "docs/experience-design/design-person/01-01/models/H2-plain.bbmodel",
+        "texture_model": "docs/experience-design/design-person/01-01/models/H2-texture.bbmodel",
+        "geometry": "docs/experience-design/design-person/01-01/models/H2.json"
+      }
+    }
+  ],
+  "missing_coverage": [
+    {
+      "axis": "年齢",
+      "existing": "成人15案のみ",
+      "missing": "小学生/高校生/高齢者の代表。乳幼児/中学生の独立見本要否。年齢別の範囲/成長規則。"
+    },
+    {
+      "axis": "身長",
+      "existing": "H1/N0/H2の26/28/30u",
+      "missing": "最新原本からの配分、採用上下限、各年齢の低め/基準/高め。"
+    },
+    {
+      "axis": "肩幅",
+      "existing": "A1の広げる側",
+      "missing": "狭める単独例、下限/上限、最新肩接合。"
+    },
+    {
+      "axis": "胸郭奥行",
+      "existing": "A2の厚くする側",
+      "missing": "薄くする単独例、胸パーツとの連動、上下限。"
+    },
+    {
+      "axis": "胸郭幅",
+      "existing": "E/V群の複合変更",
+      "missing": "幅だけを変える単独比較。"
+    },
+    {
+      "axis": "腰幅",
+      "existing": "A3の広げる側",
+      "missing": "狭める単独例、脚接合の上下限。"
+    },
+    {
+      "axis": "腰奥行",
+      "existing": "V3の肉付きとして増加",
+      "missing": "骨格奥行と肉付きの分離、奥行だけの比較。"
+    },
+    {
+      "axis": "胴脚比",
+      "existing": "A4の脚長/胴短側",
+      "missing": "胴長/脚短側、太腿とすねへの配分、上下限。"
+    },
+    {
+      "axis": "筋肉/肉付き",
+      "existing": "V1/V2/V3、X1/X2",
+      "missing": "独立入力と最終外寸の分離、各上下限、同時入力制限。"
+    },
+    {
+      "axis": "複合端",
+      "existing": "E2+V2、E1+V3のみ",
+      "missing": "高身長+細身、低身長+広骨格+筋肉、狭骨格+肉付き、筋肉+肉付き、太腿接触限界。"
+    },
+    {
+      "axis": "共通測定",
+      "existing": "旧全高/目線/肩中心/股高/膝高/手先等",
+      "missing": "最新の肩高/腰高/股下/座高/手基準位置/最終外寸の測定定義。"
+    },
+    {
+      "axis": "UVと接合",
+      "existing": "旧メッシュの小数UVと数値監査",
+      "missing": "最新箱の顔8×8/整数UV/余白/変形後の接合と色漏れの検証。"
+    }
+  ],
+  "cautions": [
+    "15案は成人だけ。26/28/30uを本編身長・上下限・年齢代表にしない。",
+    "旧15メッシュ130面を現行の箱/掌/5本指/胸パーツ構成として流用しない。",
+    "旧骨格固定は関節基準点と骨長が固定という意味で、内部骨/胸郭容積の固定ではない。",
+    "V3/X2の近位太腿に0.5u断面重なり。視覚的な採否は未判定。",
+    "旧座位目線高は床基準であり、座高とは異なる。旧接点図は家具適合/把持成立を証明しない。",
+    "本抽出はファイル数値の読取。Blockbench GUI、Minecraft実機、動作、ユーザー採用は検証しない。"
+  ],
+  "source_sha256": {
+    "candidates.json": "234f9beb5324895ed823d6d24123ee4c727e33127fb62f70b9c1d085b1e1c731",
+    "models/N0-plain.bbmodel": "9159c82789ef84ab4da6d08a0183f0d442e96862ac59871c2b6a0e416b9bbe50",
+    "models/N0-texture.bbmodel": "a5f85a98c27d05f0bf8a08594e677cd26df357d2656fb6d66ffc3b6752ace15e",
+    "models/N0.json": "2d28038f4d3c58c846d62651240860b9b5fe7a48110854b7659581847eb787fa",
+    "models/A1-plain.bbmodel": "ff5a2e7db08a2408a447bae2987e769fed2e15373f9eb799efd185042c5d55b0",
+    "models/A1-texture.bbmodel": "bd850dfba3e8da4c83a774138f66341294e69bdee05eed3b5264866f4e9e1706",
+    "models/A1.json": "ea7e76c91a0fd7469dc74e1ac3be6de9cbac5ead50fa2c113d4dc844c392c8a1",
+    "models/A2-plain.bbmodel": "024ed9c74b0f0e2e026ed48da8da9e60a51aedb578c30de59c8fa0642b57b3cc",
+    "models/A2-texture.bbmodel": "6b6e9193979d2c44209f2d47f291c6293e61e4b3de5545ba91bc580be332d995",
+    "models/A2.json": "786337b4dcd4ffd66e72e436ee9916590ca8d7c7392b02884c447ef5f580f71b",
+    "models/A3-plain.bbmodel": "1269e5b285833158e9843e7c479ffd5b6021eb9bd9709444a9c088a966092080",
+    "models/A3-texture.bbmodel": "9c6a6c83f59dcca2cfbb42285ce86a912ad9faa00c377fc64d5a2128e9f0c4f7",
+    "models/A3.json": "295836c7f8cc86a20b9a1c7dbaf151d937f7bec78445acb8f62c7908d71fca23",
+    "models/A4-plain.bbmodel": "b0e50fc74eb9e37ba31d2a4b89df3b7baf9aa980f629b959c6cc5b1f943cd0bb",
+    "models/A4-texture.bbmodel": "650e9a1b2699dd7f6ead04445ce0e106baeac8930f981d95cdba7a3257339294",
+    "models/A4.json": "a752ceebe712b0b92de4a0c76c044100d328323e703f4dfc8e88b824cdccfdf6",
+    "models/E1-plain.bbmodel": "5a70d7dab398a4abcabba723d9105e5f71edad00a2884f2b32094d17014c769c",
+    "models/E1-texture.bbmodel": "de71ee7c4be6add1f37e73e06090cfd030687571e43442f07c9d8c5063ffb266",
+    "models/E1.json": "ff5e74599e357903c886d6a4c892e213acc5a85c524beedd1c77e97e28dffa34",
+    "models/E2-plain.bbmodel": "fb23236da4a6629a1297bbfc9a14f09011b4017faa2fb3abe5068964db7348a6",
+    "models/E2-texture.bbmodel": "405d2f8a4680a6adb67bedca6de9681952a740938a7cee08316a8e524470e511",
+    "models/E2.json": "66895d897e49cc8977ee16c47045017b4cb510c378a75af17ae4485dc2d724a8",
+    "models/E3-plain.bbmodel": "571aef80ccc608e18d7f63a29e89f5aca4f9b9e454ab9798db2b97b221a319d1",
+    "models/E3-texture.bbmodel": "426ce5d47b7621914695139238eae112b1af3d9533d2152d805e70f77a0cb28d",
+    "models/E3.json": "61edacf09bcfce10d9ebe2898e38407f3770f2e89a9df2e8741df17340ddc80a",
+    "models/V1-plain.bbmodel": "c1006599b499a5f28a9e5a654f14e82cb327d93d7065a94ef0e114266ef22574",
+    "models/V1-texture.bbmodel": "fe1a2a6dc37e8a7a635610eb03ae55c517c706e8c370d73fdca7e2d408613070",
+    "models/V1.json": "1bce957c307364b96a61c35f3215886a91a91f5007ad6128271d3191f1714d4e",
+    "models/V2-plain.bbmodel": "c3a99ad389ad7fda92d9026158496890d750c62da082797948d7f5c0a2f5372b",
+    "models/V2-texture.bbmodel": "366d824671e6c1eae208780ec017b4aeadaf07f87da6c736e6f5e8c075af0dcf",
+    "models/V2.json": "0463971d94f787fbdcd6521dc569a14e21fa2006df72736f026e62b5604fc044",
+    "models/V3-plain.bbmodel": "d93debfe7d5c36e2814161c23162877777e8e7848e39d9d84e4bb61f46371e0d",
+    "models/V3-texture.bbmodel": "9b5c3bb4a9f04b5f6ea0fde8eb773f3bbeac32c4bfc42943b596de037ccb19e2",
+    "models/V3.json": "55d3057343c160bbb3a9e4ecda88f2ee98b15b8ba8d85d5f45973d3eacf58612",
+    "models/X1-plain.bbmodel": "29f4a9c5850eeec08c17893aad39ea5c4322be8a3d60bb4a3de3d9c51d9bceea",
+    "models/X1-texture.bbmodel": "f783ee1460162779923ba4897fecf86d0bd6a92ccc2e0451f7800347c2d81ab6",
+    "models/X1.json": "3ca9a60a94216775f03deece453f769367741e1667b1fbe272e2737313fc1960",
+    "models/X2-plain.bbmodel": "0309cbb7ea2e5f320d50e64578e472e1073aee302a1d1af0ef4ce060cfd1c2e1",
+    "models/X2-texture.bbmodel": "f11c88809e6b93d3af67edace1130fe5c0f5c679e8839a0c1b62e63d0f1f19b9",
+    "models/X2.json": "b1afa0d8a7d41a3bca95ca8d13caade8e9dd96d9f1d3a4888ab876270cdb7a86",
+    "models/H1-plain.bbmodel": "4978920b6c63fb3d93eba44084f48616154ba64220ef7bc468776503aecc6346",
+    "models/H1-texture.bbmodel": "a4f9553f5d108ab8d2992faf33241ecac5d56fc492f26632d3b123100704c4ce",
+    "models/H1.json": "028f5d6c48dfde843540f0a1b0669f2ab5d9e787d0461fc237b1a569be1b933f",
+    "models/H2-plain.bbmodel": "8ae1a2da9431999b33aae2a9539773f4326e1d32dfb2e58db01aab573ea6e919",
+    "models/H2-texture.bbmodel": "d97aab04acd59ad97142df4018dc5bc03f1076fe4fd4ca54727c073b2054c81d",
+    "models/H2.json": "d4186a23c4d2abc7d130efa4d65dbbe8bd39e8ece6e38ca2b3e1c4afc8bae7c0"
+  }
+}
