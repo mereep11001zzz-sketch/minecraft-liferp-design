@@ -43,7 +43,7 @@
 | [UV面台帳](data/uv-faces.csv) ／ [アトラス配置](data/atlas-layout.json) | 面ごとの実寸・整数px・密度・領域。顔正面8×8 |
 | [出典台帳](data/source-register.json) ／ [参考資料](references.md) | 固定原本4点のハッシュ、人口統計とLifeRP設計値の区別 |
 
-入力原本の固定版は `1475ccd6198ae43c02f816faca284fc6b1ed46e9`。56ケースの保存点は `7fe3635ce96db3f743768e6eb87127bd74962722`。本版は、その保存モデルと寸法表から未保存だった図版・設計書・PDFを引き継いで仕上げる。旧成人15案と[COMP-R1の棚卸し](../completion/README.md)は履歴であり、形状入力には使わない。
+入力原本の固定版は `1475ccd6198ae43c02f816faca284fc6b1ed46e9`。56ケースの保存点は `7fe3635ce96db3f743768e6eb87127bd74962722`。本版は、その保存モデルと寸法表から未保存だった図版・設計書・PDFを引き継いで仕上げ、`5ba6b9af4c26aaf9858ffacb151005c5c5f18d7a`へ保存した。[固定版からの再取得も完了](proof/fixed-commit-reopen.json)。旧成人15案と[COMP-R1の棚卸し](../completion/README.md)は履歴であり、形状入力には使わない。
 
 ## 検版と採否
 

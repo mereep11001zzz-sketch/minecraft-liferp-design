@@ -4,11 +4,12 @@
 
 ## 現在の状態
 
-**原本・寸法との照合、掲載図版82枚、PDF全44頁の検版は完了。正式採否はレビュー待ち。** GitHubの固定コミットからの再取得は、この資料を保存した後に本記録へ追記する。
+**原本・寸法との照合、掲載図版82枚、PDF全44頁の検版、GitHub保存と固定コミットからの再取得まで完了。正式採否はレビュー待ち。** 成果本体の保存点は `5ba6b9af4c26aaf9858ffacb151005c5c5f18d7a`。本記録への再取得結果の追記では、PDF・図版・モデル・寸法表を変更していない。
 
 - [設計書](design.md) ／ [測定契約](measurement-contract.md) ／ [比較PDF](review.pdf)
 - [56ケース・178編集ファイルの索引](models/README.md) ／ [頁と図版の対応](page-map.json)
 - [数値・ファイル同一性の確認](proof/publication-verification.json) ／ [全44頁の目視記録](proof/pdf-visual-review.json)
+- [固定コミットからの再取得・読込み記録](proof/fixed-commit-reopen.json)
 - [再開時の回収記録](proof/recovery-record.json) ／ [全26設計＋5実装への参照条件](phase-impact.md)
 
 最初に見る頁は **1頁 → 2・3頁 → 4・5頁**。1頁は現行標準男女の四方向、2・3頁は同身長の体格差、4・5頁は身長入力だけの上下限。年齢の全体差は19・20頁、年齢別の四方向と同年齢の身長差は21〜29頁。座高は31・32頁、後工程へ渡す静的寸法は41頁。
@@ -66,4 +67,13 @@ Blockbench形式の構造・内蔵PNG・UUID・面別UVは保存ファイルと�
 
 01-01索引、フェーズ01正本、ルートREADME、進捗表は、BODY-R1の設計書・測定契約・44頁PDF・原本索引へ揃えた。旧資料は履歴として保持する。他フェーズの旧冊・背景・実装受入は[影響表](phase-impact.md)で未照合を分け、全プロジェクトの設計や移行を完成扱いにしない。
 
-固定コミットのPDFと編集原本を別取得先へ取り直し、同一性と読込みを確認した結果は、保存後にここへ追記する。
+成果本体の[固定コミット `5ba6b9a`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/5ba6b9af4c26aaf9858ffacb151005c5c5f18d7a)から、既存の作業リポジトリとGitオブジェクトを共有しない新しい取得先へ、編集原本・データ・設計書・入口4件を取り直した。PDFは同じ固定コミットのraw URLから別に取得した。
+
+| 再取得対象 | 確認結果 |
+|---|---|
+| 44頁PDF | 6,470,093 bytes。SHA-256が上記検版版と一致。全44頁を開いて描画し、文字と全頁のRGB画素が最終検版画像と一致 |
+| 178編集原本 | 全ファイルの内容が刊行した版と一致。JSON読込み、箱構成、内蔵PNGの読込みを確認 |
+| 入力の標準原本4点 | 男性v16・女性v17の出典台帳のSHA-256と一致 |
+| 設計書・測定表・入口4件 | 刊行版の内容と一致。設計書・PDF・編集原本索引への参照を確認 |
+
+取得方法、対象ファイル、各ハッシュ、頁ごとの比較は[固定版の再取得記録](proof/fixed-commit-reopen.json)に保存した。[固定版PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/5ba6b9af4c26aaf9858ffacb151005c5c5f18d7a/docs/experience-design/design-person/01-01/body-r1/review.pdf)と[固定版の原本索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/5ba6b9af4c26aaf9858ffacb151005c5c5f18d7a/docs/experience-design/design-person/01-01/body-r1/models/README.md)から、同じ成果を再確認できる。
