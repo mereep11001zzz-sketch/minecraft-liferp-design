@@ -1,9 +1,24 @@
 # P01-01 BUST-TOP-FACE v04｜面の向き3案・外観不合格記録
 
-**先に[無地の比較図](figures/01-orientation-comparison.png)を開く。今回は3案とも外観不合格。間隔比較・大小比較・比較PDF・合格候補の編集原本には進めていない。**
+**[レビュー用PDF（全4頁）](review.pdf) — 全案不採用・正式採用なし。** v03とA・B・Cの既存図・断面・不合格理由を日本語でまとめた。2026-12-12の追加依頼によりPDFだけを作成し、モデル・図の再生成、派生案の追加は行っていない。
 
 版ID：`P01-01-BUST-TOP-FACE-v04`。2026-12-12 JST。
 起点は[v03固定版 `67b4e385`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/67b4e385270d310d88acd1ab9a346d53a76868f8/docs/experience-design/design-person/01-01/bust-cube-study/v03/README.md)。開始時の `main` は `7d661358c497f54c7fb5433826ce6929d6701178` でv03より6コミット前。v03ブランチに後続保存はなかったため、指定固定版を比較元とした。
+
+## レビュー用PDF
+
+図版の原本はv04固定版 `a35f93b6b3de3c6bf850d7d71b8ec27d7ec8ed13`。保存先は同じ作業ブランチ `work/bust-top-face-v04`。A3横・4頁を全頁描画して検版し、PDFに埋め込まれた3図の画素が原図と一致することを確認した。
+
+| 頁 | 内容 |
+|---|---|
+| 1 | v03・A正面向き・B左右8°外向き・C15°下向きの正面比較と比較条件 |
+| 2 | 同じ4案の真横・斜め下。脇の四角い側面と横一続きの下の段 |
+| 3 | 真横断面・水平断面。接続の成立と外観不合格を分けて確認 |
+| 4 | 既存の不合格箇所図と、v03を含む各案の不採用理由 |
+
+全頁に **「全案不採用・正式採用なし」** と明記。図中の「PDFへ進まない」は初回判定時の記録をそのまま残し、4頁の注記で今回のPDFだけの追加依頼を説明した。間隔比較・大小比較・合格候補の編集原本には進めていない。
+
+検版：[PDF刊行確認](data/pdf-publication-verification.json)／[組版・文字・配置台帳](data/pdf-layout-audit.json)／[検版記録第7節](review-audit.md#7-レビュー用pdfだけの追加刊行)。
 
 ## 最初に見る図
 
@@ -46,7 +61,17 @@
 - [出典と観察](sources.md)／[今回の指示](request.md)
 - [検版・保存記録](review-audit.md)
 
-今回は不合格の比較図・測定・再現手順を保存する。試作用の3モデルは `working-models/` に生成する作業中データで、合格原本として刊行しない。合格候補がないため、PDF・編集原本ZIPは作成しない。標準B-F2 v17・BODY-R5・v03は上書きしない。
+初回は不合格の比較図・測定・再現手順を保存した。試作用の3モデルは `working-models/` の作業中データで、合格原本として刊行しない。追加依頼でレビュー用PDFだけを作成した。編集原本ZIP、間隔・大小の派生は作成していない。標準B-F2 v17・BODY-R5・v03は上書きしない。
+
+### PDFだけを再出力する場合
+
+既存の3図を読み、PDF内の表示範囲と文字を配置する。モデル生成器や描画器は実行しない。Python、PyMuPDF、fontTools、Pillow、Noto Sans CJKが必要。
+
+```bash
+python docs/experience-design/design-person/01-01/bust-cube-study/v04/tools/compose_review_pdf.py
+```
+
+### 初回試作の再現手順（今回のPDF作成では実行していない）
 
 再現はリポジトリルートで次を順に実行する。既存版を書き換えず、v04の作業中データと図だけを作る。Python、NumPy、SciPy、Pillow、Noto Sans CJKが必要。
 
