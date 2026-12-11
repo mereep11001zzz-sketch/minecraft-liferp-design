@@ -89,7 +89,35 @@ BODY-R3の76頁PDF・図版・原本・刊行記録はそのまま保持する�
 
 ## 6. 保存後の固定コミットからの再取得
 
-**保存後確認待ち。** 検版済み成果をGitHubへ保存した後、その固定コミットからPDF・現行と比較の編集原本・姿勢・標準4原本を別の新規取得先へ取り直し、SHA-256、Git blob、全119頁の描画を照合する。この節は実際の再取得結果を確認してから追記する。
+**PASS — 保存後の再取得・照合完了。** 刊行成果の固定コミットは **`bcf91246b5e41d3c6d3ed902cb3c41c0ad93e369`**、tree は `f5c443793b4fdb095838e7b2901125dcdcd73000`。この保存で追加・更新した523ファイルのGit blob・サイズ・モードはローカルの保存予定と一致した。対象外の既存2,125ファイルも保存前のtreeと一致し、BODY-R3と標準原本を含む既存成果は保持されている。
+
+2026-12-11 **20:52:24〜20:58:04 JST**、固定コミットのraw URLを使い、別の新規ディレクトリ `/workspace/scratch/9def171a801a/r4-retrieved-bcf91246b5e4/repository` へ実ファイルを再取得した。取得済みファイルをディスクから開き直し、検版時の台帳と、保存コミットのtreeに対して照合した。PDFとモデルの再生成はしていない。
+
+| 再取得した対象 | 件数 | 結果 |
+|---|---:|---|
+| 現行72体格の原本参照 | 216 | SHA-256・Git blob・サイズ一致、bbmodelのJSONを再読取り |
+| 追加56比較の原本参照 | 168 | 同上。保存R3小さめ3ケースの比較参照を含む |
+| 保存済みの静止姿勢 | 36 | 同上。旧36原本を保持 |
+| 変更体格での姿勢再確認 | 36 | 同上。不許容3件も診断原本のまま取得 |
+| B-M2 v16・B-F2 v17の標準原本 | 4 | 同上。標準の形状を保持 |
+| PDFで追加参照する保存原本 | 12 | 同上 |
+| **編集原本の合計** | **472** | **全件一致** |
+| PDF、台帳、設計・案内文書、組版元などを含む取得総数 | **545** | **全件PASS、取得・照合失敗0** |
+
+再取得したPDFは **119頁・17,776,732 bytes**、SHA-256は検版版と同じ **`2f6dd9b34055975d4ae4c1cded81d4d9e13e91950942696ecd84f09ea217798f`**。Git blobは `abf4ca760b7b2245ed4d5bdfe26ee7ffd0e39b13`。
+
+取得したPDF全119頁を120dpi・RGBで再描画し、**119/119頁でPNGのハッシュと復号後の画素ハッシュが、全頁目視検版済みの最終版と一致**した。描画条件はPyMuPDF 1.26.6／MuPDF 1.26.11、透過なし。これは保存前の全頁目視検版と、保存後の全頁描画一致を組み合わせた確認であり、保存後に別の全頁目視検版を実施したという意味ではない。
+
+[再取得545件と全119頁の照合記録](proof/fixed-redownload.json)には、取得URL、応答URL、時刻、各ファイルのSHA-256・Git blob、原本の再読取り結果、頁ごとのPNG・画素一致を記録した。この第6節と再取得記録だけを後続の保存に追記し、刊行成果本体のハッシュは維持する。
+
+### 照合済み刊行成果の固定リンク
+
+- [119頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bcf91246b5e41d3c6d3ed902cb3c41c0ad93e369/docs/experience-design/design-person/01-01/body-r4/review.pdf)
+- [BODY-R4の資料索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bcf91246b5e41d3c6d3ed902cb3c41c0ad93e369/docs/experience-design/design-person/01-01/body-r4/README.md)
+- [Blockbench編集原本索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bcf91246b5e41d3c6d3ed902cb3c41c0ad93e369/docs/experience-design/design-person/01-01/body-r4/models/README.md)
+- [設計書](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bcf91246b5e41d3c6d3ed902cb3c41c0ad93e369/docs/experience-design/design-person/01-01/body-r4/design.md)
+
+保存と再取得の確認は完了。設計候補の正式採用はレビュー待ち。
 
 ## レビューで最初に見る頁
 
