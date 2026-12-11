@@ -1,0 +1,4567 @@
+{
+  "version": "P01-01-BODY-R1",
+  "status": "PASS",
+  "scope": "Deterministic finite in-memory probes plus 56 stored-case exact geometry regressions. No exhaustive continuous-domain, animation or engine approval claim. Rejected arbitrary inputs are classified, never silently clamped.",
+  "probe_count": 182,
+  "stored_case_count": 56,
+  "total_sample_requests": 238,
+  "result_counts": {
+    "ACCEPTED": 164,
+    "INPUT_REJECTED": 14,
+    "DIMENSIONAL_REJECTED": 4,
+    "GEOMETRY_REJECTED": 0
+  },
+  "continuity_check_count": 36,
+  "immutable_sources_unchanged": true,
+  "source_sha256": {
+    "M/open": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+    "M/relaxed_down": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+    "F/open": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+    "F/relaxed_down": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633"
+  },
+  "tool_sha256": {
+    "body_rules.py": "bd8937a3f01d4e12a549894a1c78a529354ba84f8b0a9ebd96369d99cd1519d4",
+    "build_models.py": "c6c6b05e70fef0d9ed9cfe0d1c83e9293933a49be6a7e70c5e111f1e99eb6222",
+    "verify_geometry.py": "ab5a86ac4dcfa8da40a3272fa362fa29e4fa33cd948522980d217987fd679715",
+    "verify_boundaries.py": "ac712714ce6dcf29aade88295e0008cb077c68b7470e13160535587055ac3643"
+  },
+  "failures": [],
+  "age_continuity": [
+    {
+      "sex": "M",
+      "age_knot": 0,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 5.713142742905288e-05,
+      "max_vertex_delta_2epsilon_u": 0.00011426285485636458,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 0.5,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 5.713142742905288e-05,
+      "max_vertex_delta_2epsilon_u": 0.00011426285485810576,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 0.5,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.782582396376142e-05,
+      "max_vertex_delta_2epsilon_u": 3.565164792752284e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 3,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.7825823963711594e-05,
+      "max_vertex_delta_2epsilon_u": 3.565164792752284e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 3,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.392825424082023e-05,
+      "max_vertex_delta_2epsilon_u": 2.7856508480784346e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 6,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.3928255115933812e-05,
+      "max_vertex_delta_2epsilon_u": 2.7856509353913487e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 6,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 8.331383049858929e-06,
+      "max_vertex_delta_2epsilon_u": 1.6662765553120243e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 10,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 8.331383884990357e-06,
+      "max_vertex_delta_2epsilon_u": 1.666276639025384e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 10,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.0854093919970643e-05,
+      "max_vertex_delta_2epsilon_u": 2.1708188697514953e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 13,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.0854094776623334e-05,
+      "max_vertex_delta_2epsilon_u": 2.1708189551129875e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 13,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.0854094777544314e-05,
+      "max_vertex_delta_2epsilon_u": 2.170818955508817e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 16,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.0854094780582091e-05,
+      "max_vertex_delta_2epsilon_u": 2.1708188700552267e-05,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 16,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.4401567973877563e-06,
+      "max_vertex_delta_2epsilon_u": 2.8803127324805156e-06,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 25,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.4401559359807578e-06,
+      "max_vertex_delta_2epsilon_u": 2.880312733368471e-06,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 25,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 0.0,
+      "max_vertex_delta_2epsilon_u": 0.0,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 70,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 0.0,
+      "max_vertex_delta_2epsilon_u": 0.0,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 70,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 0.0,
+      "max_vertex_delta_2epsilon_u": 0.0,
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "age_knot": 100,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 0.0,
+      "max_vertex_delta_2epsilon_u": 0.0,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 0,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 5.6347493289661195e-05,
+      "max_vertex_delta_2epsilon_u": 0.00011269498657932239,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 0.5,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 5.6347493289661195e-05,
+      "max_vertex_delta_2epsilon_u": 0.00011269498657932239,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 0.5,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.7783138080432344e-05,
+      "max_vertex_delta_2epsilon_u": 3.5566276162577796e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 3,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.7783138080432344e-05,
+      "max_vertex_delta_2epsilon_u": 3.556627616077478e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 3,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.3828642192287069e-05,
+      "max_vertex_delta_2epsilon_u": 2.76572843402343e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 6,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 1.3828642928713537e-05,
+      "max_vertex_delta_2epsilon_u": 2.765728522213238e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 6,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 8.725342246115737e-06,
+      "max_vertex_delta_2epsilon_u": 1.7450684493748927e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 10,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 8.725341726293047e-06,
+      "max_vertex_delta_2epsilon_u": 1.7450683972408764e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 10,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 9.489282744024364e-06,
+      "max_vertex_delta_2epsilon_u": 1.8978564972778932e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 13,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 9.489282226633402e-06,
+      "max_vertex_delta_2epsilon_u": 1.8978564452347815e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 13,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 9.489281891856813e-06,
+      "max_vertex_delta_2epsilon_u": 1.8978564118490168e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 16,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 9.489282228754588e-06,
+      "max_vertex_delta_2epsilon_u": 1.897856445538799e-05,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 16,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 9.110770154678945e-07,
+      "max_vertex_delta_2epsilon_u": 1.8221548980401885e-06,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 25,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 9.339644225089639e-07,
+      "max_vertex_delta_2epsilon_u": 1.8679290698765663e-06,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 25,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 0.0,
+      "max_vertex_delta_2epsilon_u": 0.0,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 70,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 0.0,
+      "max_vertex_delta_2epsilon_u": 0.0,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 70,
+      "side": 1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 0.0,
+      "max_vertex_delta_2epsilon_u": 0.0,
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "age_knot": 100,
+      "side": -1,
+      "epsilon_years": 1e-05,
+      "max_vertex_delta_epsilon_u": 0.0,
+      "max_vertex_delta_2epsilon_u": 0.0,
+      "pass": true
+    }
+  ],
+  "uv_threshold_geometry": [
+    {
+      "sex": "M",
+      "widths_u": [
+        7.499992,
+        7.5,
+        7.500008
+      ],
+      "pixel_widths": [
+        7,
+        8,
+        8
+      ],
+      "geometry_unsnapped": true
+    },
+    {
+      "sex": "F",
+      "widths_u": [
+        6.499992,
+        6.5,
+        6.500008
+      ],
+      "pixel_widths": [
+        6,
+        7,
+        7
+      ],
+      "geometry_unsnapped": true
+    }
+  ],
+  "samples": [
+    {
+      "id": "M-age-0-step-0",
+      "sex": "M",
+      "age": 0.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 8.0,
+        "expected_height_u": 8.0,
+        "minimum_box_dimension_u": 0.12599999999999945,
+        "minimum_joint_sat_u": -1.000310945187266e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-0-step-1",
+      "sex": "M",
+      "age": 1e-05,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 8.000056,
+        "expected_height_u": 8.000056,
+        "minimum_box_dimension_u": 0.12600083999999967,
+        "minimum_joint_sat_u": -4.440892098500626e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-0-step-2",
+      "sex": "M",
+      "age": 2e-05,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 8.000112,
+        "expected_height_u": 8.000112,
+        "minimum_box_dimension_u": 0.1260016799999999,
+        "minimum_joint_sat_u": -4.440892098500626e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-0.5-step--2",
+      "sex": "M",
+      "age": 0.49998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.799888,
+        "expected_height_u": 10.799888000000001,
+        "minimum_box_dimension_u": 0.1679983199999997,
+        "minimum_joint_sat_u": 0.0,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-0.5-step--1",
+      "sex": "M",
+      "age": 0.49999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.799944,
+        "expected_height_u": 10.799944,
+        "minimum_box_dimension_u": 0.16799915999999993,
+        "minimum_joint_sat_u": -1.0004219674897286e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-0.5-step-0",
+      "sex": "M",
+      "age": 0.5,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.8,
+        "expected_height_u": 10.8,
+        "minimum_box_dimension_u": 0.16800000000000015,
+        "minimum_joint_sat_u": -4.440892098500626e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-0.5-step-1",
+      "sex": "M",
+      "age": 0.50001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.8000176,
+        "expected_height_u": 10.8000176,
+        "minimum_box_dimension_u": 0.1680002687999993,
+        "minimum_joint_sat_u": -7.771561172376096e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-0.5-step-2",
+      "sex": "M",
+      "age": 0.50002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.8000352,
+        "expected_height_u": 10.8000352,
+        "minimum_box_dimension_u": 0.16800053759999933,
+        "minimum_joint_sat_u": -1.3322676295501878e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-3-step--2",
+      "sex": "M",
+      "age": 2.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.1999648,
+        "expected_height_u": 15.1999648,
+        "minimum_box_dimension_u": 0.2351994623999989,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-3-step--1",
+      "sex": "M",
+      "age": 2.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.1999824,
+        "expected_height_u": 15.1999824,
+        "minimum_box_dimension_u": 0.23519973119999982,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-3-step-0",
+      "sex": "M",
+      "age": 3.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.2,
+        "expected_height_u": 15.2,
+        "minimum_box_dimension_u": 0.23519999999999897,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-3-step-1",
+      "sex": "M",
+      "age": 3.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.200013333333,
+        "expected_height_u": 15.200013333333333,
+        "minimum_box_dimension_u": 0.23520015399999927,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-3-step-2",
+      "sex": "M",
+      "age": 3.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.200026666667,
+        "expected_height_u": 15.200026666666666,
+        "minimum_box_dimension_u": 0.23520030799999958,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-6-step--2",
+      "sex": "M",
+      "age": 5.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 19.199973333333,
+        "expected_height_u": 19.199973333333332,
+        "minimum_box_dimension_u": 0.28139969199999904,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-6-step--1",
+      "sex": "M",
+      "age": 5.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 19.199986666667,
+        "expected_height_u": 19.199986666666668,
+        "minimum_box_dimension_u": 0.28139984599999934,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-6-step-0",
+      "sex": "M",
+      "age": 6.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 19.2,
+        "expected_height_u": 19.2,
+        "minimum_box_dimension_u": 0.28139999999999965,
+        "minimum_joint_sat_u": -1.3322676295501878e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-6-step-1",
+      "sex": "M",
+      "age": 6.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 19.200008,
+        "expected_height_u": 19.200007999999997,
+        "minimum_box_dimension_u": 0.2814001259999994,
+        "minimum_joint_sat_u": -1.5543122344752192e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-6-step-2",
+      "sex": "M",
+      "age": 6.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 19.200016,
+        "expected_height_u": 19.200016,
+        "minimum_box_dimension_u": 0.28140025200000096,
+        "minimum_joint_sat_u": -4.440892098500626e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-10-step--2",
+      "sex": "M",
+      "age": 9.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.399984,
+        "expected_height_u": 22.399984,
+        "minimum_box_dimension_u": 0.3317997479999999,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-10-step--1",
+      "sex": "M",
+      "age": 9.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.399992,
+        "expected_height_u": 22.399992,
+        "minimum_box_dimension_u": 0.33179987399999966,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-10-step-0",
+      "sex": "M",
+      "age": 10.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.4,
+        "expected_height_u": 22.4,
+        "minimum_box_dimension_u": 0.33179999999999943,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-10-step-1",
+      "sex": "M",
+      "age": 10.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.40001,
+        "expected_height_u": 22.400009999999998,
+        "minimum_box_dimension_u": 0.3318001259999992,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-10-step-2",
+      "sex": "M",
+      "age": 10.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.40002,
+        "expected_height_u": 22.400019999999998,
+        "minimum_box_dimension_u": 0.3318002519999972,
+        "minimum_joint_sat_u": -1.0009770790020411e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-13-step--2",
+      "sex": "M",
+      "age": 12.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.39998,
+        "expected_height_u": 25.39998,
+        "minimum_box_dimension_u": 0.3695997480000024,
+        "minimum_joint_sat_u": -9.983125437429408e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-13-step--1",
+      "sex": "M",
+      "age": 12.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.39999,
+        "expected_height_u": 25.39999,
+        "minimum_box_dimension_u": 0.3695998739999986,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-13-step-0",
+      "sex": "M",
+      "age": 13.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.4,
+        "expected_height_u": 25.4,
+        "minimum_box_dimension_u": 0.3695999999999984,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-13-step-1",
+      "sex": "M",
+      "age": 13.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.40001,
+        "expected_height_u": 25.400009999999998,
+        "minimum_box_dimension_u": 0.36960012599999814,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-13-step-2",
+      "sex": "M",
+      "age": 13.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.40002,
+        "expected_height_u": 25.400019999999998,
+        "minimum_box_dimension_u": 0.3696002519999979,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-16-step--2",
+      "sex": "M",
+      "age": 15.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.39998,
+        "expected_height_u": 28.39998,
+        "minimum_box_dimension_u": 0.40739974799999956,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-16-step--1",
+      "sex": "M",
+      "age": 15.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.39999,
+        "expected_height_u": 28.39999,
+        "minimum_box_dimension_u": 0.40739987399999933,
+        "minimum_joint_sat_u": -4.440892098500626e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-16-step-0",
+      "sex": "M",
+      "age": 16.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.4073999999999991,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-16-step-1",
+      "sex": "M",
+      "age": 16.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.400001333333,
+        "expected_height_u": 28.400001333333332,
+        "minimum_box_dimension_u": 0.40740001400000025,
+        "minimum_joint_sat_u": -4.440892098500626e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-16-step-2",
+      "sex": "M",
+      "age": 16.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.400002666667,
+        "expected_height_u": 28.400002666666666,
+        "minimum_box_dimension_u": 0.40740002799999786,
+        "minimum_joint_sat_u": -1.0009770790020411e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-25-step--2",
+      "sex": "M",
+      "age": 24.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.599997333333,
+        "expected_height_u": 29.599997333333334,
+        "minimum_box_dimension_u": 0.4199999719999994,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-25-step--1",
+      "sex": "M",
+      "age": 24.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.599998666667,
+        "expected_height_u": 29.599998666666668,
+        "minimum_box_dimension_u": 0.419999985999997,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-25-step-0",
+      "sex": "M",
+      "age": 25.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-25-step-1",
+      "sex": "M",
+      "age": 25.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.600000000000005,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-25-step-2",
+      "sex": "M",
+      "age": 25.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.599999999999998,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-70-step--2",
+      "sex": "M",
+      "age": 69.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-70-step--1",
+      "sex": "M",
+      "age": 69.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-70-step-0",
+      "sex": "M",
+      "age": 70.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-70-step-1",
+      "sex": "M",
+      "age": 70.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.599999999999998,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-70-step-2",
+      "sex": "M",
+      "age": 70.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-100-step--2",
+      "sex": "M",
+      "age": 99.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-100-step--1",
+      "sex": "M",
+      "age": 99.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-age-100-step-0",
+      "sex": "M",
+      "age": 100.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-0",
+      "sex": "M",
+      "age": 0,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 7.4,
+        "expected_height_u": 7.4,
+        "minimum_box_dimension_u": 0.12599999999999945,
+        "minimum_joint_sat_u": -1.000310945187266e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-0",
+      "sex": "M",
+      "age": 0,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 8.6,
+        "expected_height_u": 8.6,
+        "minimum_box_dimension_u": 0.12599999999999945,
+        "minimum_joint_sat_u": -1.000532989792191e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-0.5",
+      "sex": "M",
+      "age": 0.5,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.0,
+        "expected_height_u": 10.0,
+        "minimum_box_dimension_u": 0.16799999999999926,
+        "minimum_joint_sat_u": -1.3322676295501878e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-0.5",
+      "sex": "M",
+      "age": 0.5,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 11.6,
+        "expected_height_u": 11.600000000000001,
+        "minimum_box_dimension_u": 0.16799999999999926,
+        "minimum_joint_sat_u": -4.440892098500626e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-3",
+      "sex": "M",
+      "age": 3,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 14.0,
+        "expected_height_u": 14.0,
+        "minimum_box_dimension_u": 0.23519999999999897,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-3",
+      "sex": "M",
+      "age": 3,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 16.4,
+        "expected_height_u": 16.4,
+        "minimum_box_dimension_u": 0.23519999999999897,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-6",
+      "sex": "M",
+      "age": 6,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 17.6,
+        "expected_height_u": 17.599999999999998,
+        "minimum_box_dimension_u": 0.28139999999999965,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-6",
+      "sex": "M",
+      "age": 6,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 20.8,
+        "expected_height_u": 20.8,
+        "minimum_box_dimension_u": 0.28139999999999965,
+        "minimum_joint_sat_u": -2.220446049250313e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-10",
+      "sex": "M",
+      "age": 10,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 20.4,
+        "expected_height_u": 20.4,
+        "minimum_box_dimension_u": 0.33179999999999943,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-10",
+      "sex": "M",
+      "age": 10,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 24.4,
+        "expected_height_u": 24.4,
+        "minimum_box_dimension_u": 0.33179999999999765,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-13",
+      "sex": "M",
+      "age": 13,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 23.0,
+        "expected_height_u": 23.0,
+        "minimum_box_dimension_u": 0.3695999999999984,
+        "minimum_joint_sat_u": -1.0018652574217413e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-13",
+      "sex": "M",
+      "age": 13,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 27.6,
+        "expected_height_u": 27.599999999999998,
+        "minimum_box_dimension_u": 0.3695999999999984,
+        "minimum_joint_sat_u": -9.974243653232406e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-16",
+      "sex": "M",
+      "age": 16,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.6,
+        "expected_height_u": 25.599999999999998,
+        "minimum_box_dimension_u": 0.4073999999999991,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-16",
+      "sex": "M",
+      "age": 16,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 30.8,
+        "expected_height_u": 30.799999999999997,
+        "minimum_box_dimension_u": 0.4073999999999991,
+        "minimum_joint_sat_u": -4.440892098500626e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-25",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 26.4,
+        "expected_height_u": 26.400000000000002,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-25",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 32.0,
+        "expected_height_u": 32.0,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-70",
+      "sex": "M",
+      "age": 70,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 26.4,
+        "expected_height_u": 26.400000000000002,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-70",
+      "sex": "M",
+      "age": 70,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 32.0,
+        "expected_height_u": 32.0,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height--1-age-100",
+      "sex": "M",
+      "age": 100,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 26.4,
+        "expected_height_u": 26.400000000000002,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-height-1-age-100",
+      "sex": "M",
+      "age": 100,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 32.0,
+        "expected_height_u": 32.0,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-tall-lean-age-3",
+      "sex": "M",
+      "age": 3,
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 16.4,
+        "expected_height_u": 16.4,
+        "minimum_box_dimension_u": 0.23519999999999897,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-short-strong-age-3",
+      "sex": "M",
+      "age": 3,
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 14.0,
+        "expected_height_u": 14.0,
+        "minimum_box_dimension_u": 0.23519999999999897,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-mixed-edge-age-3",
+      "sex": "M",
+      "age": 3,
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.2,
+        "expected_height_u": 15.2,
+        "minimum_box_dimension_u": 0.23519999999999897,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-tall-lean-age-10",
+      "sex": "M",
+      "age": 10,
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 24.4,
+        "expected_height_u": 24.4,
+        "minimum_box_dimension_u": 0.33179999999999765,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-short-strong-age-10",
+      "sex": "M",
+      "age": 10,
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 20.4,
+        "expected_height_u": 20.4,
+        "minimum_box_dimension_u": 0.33179999999999943,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-mixed-edge-age-10",
+      "sex": "M",
+      "age": 10,
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.4,
+        "expected_height_u": 22.4,
+        "minimum_box_dimension_u": 0.33179999999999943,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-tall-lean-age-25",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 32.0,
+        "expected_height_u": 32.0,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-short-strong-age-25",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 26.4,
+        "expected_height_u": 26.400000000000002,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-mixed-edge-age-25",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-M10-policy-2.99999",
+      "sex": "M",
+      "age": 2.99999,
+      "parameters": {},
+      "pose": "relaxed_down",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "M10 starts at age3; younger axial/supine measurement uses the actual open source"
+      ]
+    },
+    {
+      "id": "M-M10-policy-3",
+      "sex": "M",
+      "age": 3,
+      "parameters": {},
+      "pose": "relaxed_down",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.2,
+        "expected_height_u": 15.2,
+        "minimum_box_dimension_u": 0.23519999999999985,
+        "minimum_joint_sat_u": -3.8613556796462944e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-M10-policy-3.00001",
+      "sex": "M",
+      "age": 3.00001,
+      "parameters": {},
+      "pose": "relaxed_down",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.200013333333,
+        "expected_height_u": 15.200013333333333,
+        "minimum_box_dimension_u": 0.23520015400000016,
+        "minimum_joint_sat_u": -9.670042544485113e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-UV-threshold--1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "shoulder": 0.37499
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-UV-threshold-0",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "shoulder": 0.375
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-UV-threshold-1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "shoulder": 0.37501
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-unknown-axis",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "unknown": 0
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "unknown independent axis"
+      ]
+    },
+    {
+      "id": "M-nonfinite",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": "nan"
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "axis outside [-1,1]; no silent clamping"
+      ]
+    },
+    {
+      "id": "M-below-axis",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": -1.000001
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "axis outside [-1,1]; no silent clamping"
+      ]
+    },
+    {
+      "id": "M-above-axis",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": 1.000001
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "axis outside [-1,1]; no silent clamping"
+      ]
+    },
+    {
+      "id": "M-below-age",
+      "sex": "M",
+      "age": -1e-05,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "age outside design domain [0,100]"
+      ]
+    },
+    {
+      "id": "M-above-age",
+      "sex": "M",
+      "age": 100.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "age outside design domain [0,100]"
+      ]
+    },
+    {
+      "id": "M-positive-sum-over",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.75,
+        "flesh": 0.600001
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "dimensional_constraint_errors": [
+        "positive muscle + positive flesh > 1.35"
+      ],
+      "result": "DIMENSIONAL_REJECTED",
+      "reasons": [
+        "positive muscle + positive flesh > 1.35"
+      ]
+    },
+    {
+      "id": "M-positive-sum-on",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "M-thin-narrow",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "hip": -1,
+        "muscle": -1,
+        "flesh": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [
+        "shin exceeds thigh width margin"
+      ],
+      "result": "DIMENSIONAL_REJECTED",
+      "reasons": [
+        "shin exceeds thigh width margin"
+      ]
+    },
+    {
+      "id": "M-thick-narrow",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "hip": -1,
+        "muscle": 1,
+        "flesh": 0.35
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 29.6,
+        "expected_height_u": 29.6,
+        "minimum_box_dimension_u": 0.41999999999999815,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-0-step-0",
+      "sex": "F",
+      "age": 0.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 7.84,
+        "expected_height_u": 7.84,
+        "minimum_box_dimension_u": 0.03200000000000003,
+        "minimum_joint_sat_u": -9.99422766767566e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-0-step-1",
+      "sex": "F",
+      "age": 1e-05,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 7.8400552,
+        "expected_height_u": 7.8400552,
+        "minimum_box_dimension_u": 0.03200014399999995,
+        "minimum_joint_sat_u": -1.000310945187266e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-0-step-2",
+      "sex": "F",
+      "age": 2e-05,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 7.8401104,
+        "expected_height_u": 7.8401103999999995,
+        "minimum_box_dimension_u": 0.03200028799999999,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-0.5-step--2",
+      "sex": "F",
+      "age": 0.49998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.5998896,
+        "expected_height_u": 10.5998896,
+        "minimum_box_dimension_u": 0.03919971200000005,
+        "minimum_joint_sat_u": -1.000532989792191e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-0.5-step--1",
+      "sex": "F",
+      "age": 0.49999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.5999448,
+        "expected_height_u": 10.599944800000001,
+        "minimum_box_dimension_u": 0.03919985599999998,
+        "minimum_joint_sat_u": -9.992007221626409e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-0.5-step-0",
+      "sex": "F",
+      "age": 0.5,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.6,
+        "expected_height_u": 10.6,
+        "minimum_box_dimension_u": 0.03920000000000001,
+        "minimum_joint_sat_u": -9.987566329527908e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-0.5-step-1",
+      "sex": "F",
+      "age": 0.50001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.6000176,
+        "expected_height_u": 10.6000176,
+        "minimum_box_dimension_u": 0.039200031999999996,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-0.5-step-2",
+      "sex": "F",
+      "age": 0.50002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 10.6000352,
+        "expected_height_u": 10.6000352,
+        "minimum_box_dimension_u": 0.03920006399999998,
+        "minimum_joint_sat_u": -6.661338147750939e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-3-step--2",
+      "sex": "F",
+      "age": 2.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 14.9999648,
+        "expected_height_u": 14.999964799999999,
+        "minimum_box_dimension_u": 0.04719993599999994,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-3-step--1",
+      "sex": "F",
+      "age": 2.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 14.9999824,
+        "expected_height_u": 14.9999824,
+        "minimum_box_dimension_u": 0.04719996800000004,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-3-step-0",
+      "sex": "F",
+      "age": 3.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.0,
+        "expected_height_u": 15.0,
+        "minimum_box_dimension_u": 0.04720000000000002,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-3-step-1",
+      "sex": "F",
+      "age": 3.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.000013333333,
+        "expected_height_u": 15.000013333333333,
+        "minimum_box_dimension_u": 0.04720002133300005,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-3-step-2",
+      "sex": "F",
+      "age": 3.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.000026666667,
+        "expected_height_u": 15.000026666666667,
+        "minimum_box_dimension_u": 0.04720004266699995,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-6-step--2",
+      "sex": "F",
+      "age": 5.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 18.999973333333,
+        "expected_height_u": 18.999973333333333,
+        "minimum_box_dimension_u": 0.05359995733299994,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-6-step--1",
+      "sex": "F",
+      "age": 5.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 18.999986666667,
+        "expected_height_u": 18.999986666666665,
+        "minimum_box_dimension_u": 0.05359997866699995,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-6-step-0",
+      "sex": "F",
+      "age": 6.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 19.0,
+        "expected_height_u": 19.0,
+        "minimum_box_dimension_u": 0.05359999999999987,
+        "minimum_joint_sat_u": -9.983125437429408e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-6-step-1",
+      "sex": "F",
+      "age": 6.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 19.0000085,
+        "expected_height_u": 19.0000085,
+        "minimum_box_dimension_u": 0.053600022000000136,
+        "minimum_joint_sat_u": -1.0014211682118912e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-6-step-2",
+      "sex": "F",
+      "age": 6.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 19.000017,
+        "expected_height_u": 19.000017,
+        "minimum_box_dimension_u": 0.05360004400000007,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-10-step--2",
+      "sex": "F",
+      "age": 9.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.399983,
+        "expected_height_u": 22.399983,
+        "minimum_box_dimension_u": 0.06239995599999992,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-10-step--1",
+      "sex": "F",
+      "age": 9.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.3999915,
+        "expected_height_u": 22.3999915,
+        "minimum_box_dimension_u": 0.06239997799999997,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-10-step-0",
+      "sex": "F",
+      "age": 10.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.4,
+        "expected_height_u": 22.4,
+        "minimum_box_dimension_u": 0.06240000000000001,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-10-step-1",
+      "sex": "F",
+      "age": 10.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.400008666667,
+        "expected_height_u": 22.400008666666665,
+        "minimum_box_dimension_u": 0.0624032446549998,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-10-step-2",
+      "sex": "F",
+      "age": 10.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.400017333333,
+        "expected_height_u": 22.40001733333333,
+        "minimum_box_dimension_u": 0.06240648931199999,
+        "minimum_joint_sat_u": -1.0018652574217413e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-13-step--2",
+      "sex": "F",
+      "age": 12.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 24.999982666667,
+        "expected_height_u": 24.999982666666668,
+        "minimum_box_dimension_u": 0.3381997719999994,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-13-step--1",
+      "sex": "F",
+      "age": 12.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 24.999991333333,
+        "expected_height_u": 24.999991333333334,
+        "minimum_box_dimension_u": 0.3381998859999982,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-13-step-0",
+      "sex": "F",
+      "age": 13.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.0,
+        "expected_height_u": 25.0,
+        "minimum_box_dimension_u": 0.33819999999999695,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-13-step-1",
+      "sex": "F",
+      "age": 13.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.000008666667,
+        "expected_height_u": 25.000008666666666,
+        "minimum_box_dimension_u": 0.3382001139999993,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-13-step-2",
+      "sex": "F",
+      "age": 13.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.000017333333,
+        "expected_height_u": 25.000017333333332,
+        "minimum_box_dimension_u": 0.33820022799999805,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-16-step--2",
+      "sex": "F",
+      "age": 15.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 27.599982666667,
+        "expected_height_u": 27.59998266666667,
+        "minimum_box_dimension_u": 0.37239977199999785,
+        "minimum_joint_sat_u": -9.992007221626409e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-16-step--1",
+      "sex": "F",
+      "age": 15.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 27.599991333333,
+        "expected_height_u": 27.599991333333335,
+        "minimum_box_dimension_u": 0.3723998859999966,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-16-step-0",
+      "sex": "F",
+      "age": 16.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 27.6,
+        "expected_height_u": 27.6,
+        "minimum_box_dimension_u": 0.37239999999999895,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-16-step-1",
+      "sex": "F",
+      "age": 16.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 27.600000888889,
+        "expected_height_u": 27.60000088888889,
+        "minimum_box_dimension_u": 0.372400008444,
+        "minimum_joint_sat_u": -9.983125437429408e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-16-step-2",
+      "sex": "F",
+      "age": 16.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 27.600001777778,
+        "expected_height_u": 27.60000177777778,
+        "minimum_box_dimension_u": 0.3724000168889994,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-25-step--2",
+      "sex": "F",
+      "age": 24.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.399998222222,
+        "expected_height_u": 28.399998222222223,
+        "minimum_box_dimension_u": 0.3799999831109986,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-25-step--1",
+      "sex": "F",
+      "age": 24.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.399999111111,
+        "expected_height_u": 28.39999911111111,
+        "minimum_box_dimension_u": 0.37999999155499964,
+        "minimum_joint_sat_u": -9.983125437429408e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-25-step-0",
+      "sex": "F",
+      "age": 25.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-25-step-1",
+      "sex": "F",
+      "age": 25.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-25-step-2",
+      "sex": "F",
+      "age": 25.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-70-step--2",
+      "sex": "F",
+      "age": 69.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-70-step--1",
+      "sex": "F",
+      "age": 69.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-70-step-0",
+      "sex": "F",
+      "age": 70.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-70-step-1",
+      "sex": "F",
+      "age": 70.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.399999999999995,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-70-step-2",
+      "sex": "F",
+      "age": 70.00002,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-100-step--2",
+      "sex": "F",
+      "age": 99.99998,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-100-step--1",
+      "sex": "F",
+      "age": 99.99999,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-age-100-step-0",
+      "sex": "F",
+      "age": 100.0,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-0",
+      "sex": "F",
+      "age": 0,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 7.24,
+        "expected_height_u": 7.24,
+        "minimum_box_dimension_u": 0.03200000000000003,
+        "minimum_joint_sat_u": -9.99866855977416e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-0",
+      "sex": "F",
+      "age": 0,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 8.44,
+        "expected_height_u": 8.44,
+        "minimum_box_dimension_u": 0.03200000000000003,
+        "minimum_joint_sat_u": -1.000088900582341e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-0.5",
+      "sex": "F",
+      "age": 0.5,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 9.8,
+        "expected_height_u": 9.799999999999999,
+        "minimum_box_dimension_u": 0.03920000000000001,
+        "minimum_joint_sat_u": -1.000532989792191e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-0.5",
+      "sex": "F",
+      "age": 0.5,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 11.4,
+        "expected_height_u": 11.4,
+        "minimum_box_dimension_u": 0.03920000000000001,
+        "minimum_joint_sat_u": -1.000532989792191e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-3",
+      "sex": "F",
+      "age": 3,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 13.8,
+        "expected_height_u": 13.8,
+        "minimum_box_dimension_u": 0.04720000000000002,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-3",
+      "sex": "F",
+      "age": 3,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 16.2,
+        "expected_height_u": 16.2,
+        "minimum_box_dimension_u": 0.04720000000000002,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-6",
+      "sex": "F",
+      "age": 6,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 17.4,
+        "expected_height_u": 17.4,
+        "minimum_box_dimension_u": 0.05359999999999987,
+        "minimum_joint_sat_u": -1.0009770790020411e-12,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-6",
+      "sex": "F",
+      "age": 6,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 20.6,
+        "expected_height_u": 20.6,
+        "minimum_box_dimension_u": 0.05359999999999987,
+        "minimum_joint_sat_u": -9.99644811372491e-13,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-10",
+      "sex": "F",
+      "age": 10,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 20.4,
+        "expected_height_u": 20.4,
+        "minimum_box_dimension_u": 0.06240000000000001,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-10",
+      "sex": "F",
+      "age": 10,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 24.4,
+        "expected_height_u": 24.4,
+        "minimum_box_dimension_u": 0.06240000000000001,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-13",
+      "sex": "F",
+      "age": 13,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.6,
+        "expected_height_u": 22.6,
+        "minimum_box_dimension_u": 0.3382000000000005,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-13",
+      "sex": "F",
+      "age": 13,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 27.2,
+        "expected_height_u": 27.2,
+        "minimum_box_dimension_u": 0.3382000000000005,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-16",
+      "sex": "F",
+      "age": 16,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 24.8,
+        "expected_height_u": 24.8,
+        "minimum_box_dimension_u": 0.37239999999999895,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-16",
+      "sex": "F",
+      "age": 16,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 30.0,
+        "expected_height_u": 30.0,
+        "minimum_box_dimension_u": 0.37239999999999895,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-25",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.2,
+        "expected_height_u": 25.2,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-25",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 30.8,
+        "expected_height_u": 30.799999999999997,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-70",
+      "sex": "F",
+      "age": 70,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.2,
+        "expected_height_u": 25.2,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-70",
+      "sex": "F",
+      "age": 70,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 30.8,
+        "expected_height_u": 30.799999999999997,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height--1-age-100",
+      "sex": "F",
+      "age": 100,
+      "parameters": {
+        "height": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.2,
+        "expected_height_u": 25.2,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-height-1-age-100",
+      "sex": "F",
+      "age": 100,
+      "parameters": {
+        "height": 1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 30.8,
+        "expected_height_u": 30.799999999999997,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-tall-lean-age-3",
+      "sex": "F",
+      "age": 3,
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 16.2,
+        "expected_height_u": 16.2,
+        "minimum_box_dimension_u": 0.04719999999999991,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-short-strong-age-3",
+      "sex": "F",
+      "age": 3,
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 13.8,
+        "expected_height_u": 13.8,
+        "minimum_box_dimension_u": 0.04720000000000002,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-mixed-edge-age-3",
+      "sex": "F",
+      "age": 3,
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.0,
+        "expected_height_u": 15.0,
+        "minimum_box_dimension_u": 0.04720000000000002,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-tall-lean-age-10",
+      "sex": "F",
+      "age": 10,
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 24.4,
+        "expected_height_u": 24.4,
+        "minimum_box_dimension_u": 0.0623999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-short-strong-age-10",
+      "sex": "F",
+      "age": 10,
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 20.4,
+        "expected_height_u": 20.4,
+        "minimum_box_dimension_u": 0.06240000000000001,
+        "minimum_joint_sat_u": -8.881784197001252e-16,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-mixed-edge-age-10",
+      "sex": "F",
+      "age": 10,
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 22.4,
+        "expected_height_u": 22.4,
+        "minimum_box_dimension_u": 0.06240000000000001,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-tall-lean-age-25",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 30.8,
+        "expected_height_u": 30.799999999999997,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-short-strong-age-25",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 25.2,
+        "expected_height_u": 25.2,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-mixed-edge-age-25",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-M10-policy-2.99999",
+      "sex": "F",
+      "age": 2.99999,
+      "parameters": {},
+      "pose": "relaxed_down",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "M10 starts at age3; younger axial/supine measurement uses the actual open source"
+      ]
+    },
+    {
+      "id": "F-M10-policy-3",
+      "sex": "F",
+      "age": 3,
+      "parameters": {},
+      "pose": "relaxed_down",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.0,
+        "expected_height_u": 15.0,
+        "minimum_box_dimension_u": 0.04720000000000002,
+        "minimum_joint_sat_u": -1.752775702357212e-11,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-M10-policy-3.00001",
+      "sex": "F",
+      "age": 3.00001,
+      "parameters": {},
+      "pose": "relaxed_down",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 15.000013333333,
+        "expected_height_u": 15.000013333333333,
+        "minimum_box_dimension_u": 0.04720002133300005,
+        "minimum_joint_sat_u": -1.73820957627413e-11,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": true,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-UV-threshold--1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "shoulder": 0.37499
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-UV-threshold-0",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "shoulder": 0.375
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -2.6645352591003757e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-UV-threshold-1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "shoulder": 0.37501
+      },
+      "pose": "open",
+      "expectation": "accept",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -3.552713678800501e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-unknown-axis",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "unknown": 0
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "unknown independent axis"
+      ]
+    },
+    {
+      "id": "F-nonfinite",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": "nan"
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "axis outside [-1,1]; no silent clamping"
+      ]
+    },
+    {
+      "id": "F-below-axis",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": -1.000001
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "axis outside [-1,1]; no silent clamping"
+      ]
+    },
+    {
+      "id": "F-above-axis",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": 1.000001
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "axis outside [-1,1]; no silent clamping"
+      ]
+    },
+    {
+      "id": "F-below-age",
+      "sex": "F",
+      "age": -1e-05,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "age outside design domain [0,100]"
+      ]
+    },
+    {
+      "id": "F-above-age",
+      "sex": "F",
+      "age": 100.00001,
+      "parameters": {},
+      "pose": "open",
+      "expectation": "reject",
+      "result": "INPUT_REJECTED",
+      "reasons": [
+        "age outside design domain [0,100]"
+      ]
+    },
+    {
+      "id": "F-positive-sum-over",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.75,
+        "flesh": 0.600001
+      },
+      "pose": "open",
+      "expectation": "reject",
+      "dimensional_constraint_errors": [
+        "positive muscle + positive flesh > 1.35"
+      ],
+      "result": "DIMENSIONAL_REJECTED",
+      "reasons": [
+        "positive muscle + positive flesh > 1.35"
+      ]
+    },
+    {
+      "id": "F-positive-sum-on",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    },
+    {
+      "id": "F-thin-narrow",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "hip": -1,
+        "muscle": -1,
+        "flesh": -1
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [
+        "shin exceeds thigh width margin"
+      ],
+      "result": "DIMENSIONAL_REJECTED",
+      "reasons": [
+        "shin exceeds thigh width margin"
+      ]
+    },
+    {
+      "id": "F-thick-narrow",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "hip": -1,
+        "muscle": 1,
+        "flesh": 0.35
+      },
+      "pose": "open",
+      "expectation": "classify",
+      "dimensional_constraint_errors": [],
+      "geometry": {
+        "errors": [],
+        "height_u": 28.4,
+        "expected_height_u": 28.4,
+        "minimum_box_dimension_u": 0.379999999999999,
+        "minimum_joint_sat_u": -1.7763568394002505e-15,
+        "uv_capacity_pass": true,
+        "child_adjunct_contained": null,
+        "unexpected_overlaps": []
+      },
+      "result": "ACCEPTED",
+      "reasons": []
+    }
+  ],
+  "stored_case_regression": [
+    {
+      "id": "M-standard",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-lean",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-muscle-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-flesh-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-height-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-height-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-shoulder-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-shoulder-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-thorax-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-thorax-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-hip-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-hip-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-leg-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-leg-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-muscle-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-flesh-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-tall-lean",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-short-strong",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-mixed-edge",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-0p5",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-3",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-6",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-10",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-13",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-16",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-70",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-10-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "M-age-10-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-standard",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-lean",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-muscle-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-flesh-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-height-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-height-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-shoulder-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-shoulder-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-thorax-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-thorax-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-hip-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-hip-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-leg-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-leg-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-muscle-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-flesh-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-tall-lean",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-short-strong",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-mixed-edge",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-0p5",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-3",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-6",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-10",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-13",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-16",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-70",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-10-low",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F-age-10-high",
+      "exact_geometry_max_error_u": 0.0,
+      "pass": true
+    }
+  ]
+}

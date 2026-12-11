@@ -1,0 +1,68 @@
+{
+  "pdf_sha256": "924b9e7d9cc9661d00d78c21707f10c4be32cc314a5021153a6af2abdaacd3df",
+  "pdf_pages": 44,
+  "inspected_pages": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "method": "Re-rendered revised pages with Poppler at 90 dpi, explicitly opened all four PNGs via view_image; checked corrected claims against saved bbmodel actual pelvis dimensions",
+  "supersedes_pages": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "initial_report": "visual-review-1-22.json",
+  "initial_report_qualification": "Initial review covered visual layout and source figure hashes; it missed the textual ±14% vs actual ±12% inconsistency subsequently found by root. This corrected review explicitly checks those dimensions. Other initial pages require root pixel-equality confirmation for carry-forward.",
+  "numeric_checks": [
+    {
+      "case_id": "M-hip-low",
+      "pelvis_width_u": 4.84,
+      "standard_width_u": 5.5,
+      "relative_percent": -12.0
+    },
+    {
+      "case_id": "M-hip-high",
+      "pelvis_width_u": 6.16,
+      "standard_width_u": 5.5,
+      "relative_percent": 12.0
+    },
+    {
+      "case_id": "M-leg-low",
+      "pelvis_height_u": 1.5,
+      "pelvis_top_y_u": 15.0
+    },
+    {
+      "case_id": "M-leg-high",
+      "pelvis_height_u": 1.5000000000000018,
+      "pelvis_top_y_u": 16.6
+    },
+    {
+      "case_id": "F-hip-low",
+      "pelvis_width_u": 4.664,
+      "standard_width_u": 5.3,
+      "relative_percent": -12.0
+    },
+    {
+      "case_id": "F-hip-high",
+      "pelvis_width_u": 5.936,
+      "standard_width_u": 5.3,
+      "relative_percent": 12.0
+    },
+    {
+      "case_id": "F-leg-low",
+      "pelvis_height_u": 1.5,
+      "pelvis_top_y_u": 14.4
+    },
+    {
+      "case_id": "F-leg-high",
+      "pelvis_height_u": 1.5,
+      "pelvis_top_y_u": 16.0
+    }
+  ],
+  "findings": [],
+  "result": "Corrected ±12% notes and invariant pelvis box-height wording are visibly legible; no clipping, glyph corruption, or figure loss on changed pages.",
+  "adoption": false
+}

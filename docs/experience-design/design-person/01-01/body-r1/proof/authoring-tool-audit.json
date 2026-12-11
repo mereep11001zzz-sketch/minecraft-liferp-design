@@ -1,0 +1,202 @@
+{
+  "version": "P01-01-BODY-R1",
+  "status": "PASS",
+  "tool": "tools/create_case.py",
+  "tool_sha256": "76149adc493b4003253c22c50143be9b5274dc1b7eac7d3ecc6c7513e42d7531",
+  "test_count": 7,
+  "scope": "CLI-generated adolescent and infant cases, independent geometry recheck after export, saved file hash evidence, explicit rejection of invalid combinations/range/collision and existing output. Temporary test models are not part of the edition. No GUI/MOD/animation or user-adoption claim.",
+  "tests": [
+    {
+      "test": "valid-adolescent",
+      "arguments": {
+        "sex": "M",
+        "age": 13,
+        "params": {
+          "height": 0.25,
+          "muscle": 0.2
+        }
+      },
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "response": {
+        "status": "PASS",
+        "case_id": "custom-M-0502e1d4b91e",
+        "output": "<temporary test directory>",
+        "model_count": 3,
+        "manifest": "cases.json",
+        "record": "creation-record.json",
+        "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+        "technical_status_is_not_user_adoption": true
+      },
+      "output_exists": true,
+      "pass": true,
+      "exported_files_hashes_match": true,
+      "exported_manifest_reaudit": "PASS",
+      "model_poses": [
+        "T",
+        "measurement",
+        "seat"
+      ],
+      "whole_height_u": 25.95,
+      "expected_height_u": 25.95,
+      "sitting_height_u": 15.455328125,
+      "source_hashes_match": true
+    },
+    {
+      "test": "valid-infant",
+      "arguments": {
+        "sex": "F",
+        "age": 0.75,
+        "params": {
+          "height": -0.2
+        }
+      },
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "response": {
+        "status": "PASS",
+        "case_id": "custom-F-f3eb585768e2",
+        "output": "<temporary test directory>",
+        "model_count": 3,
+        "manifest": "cases.json",
+        "record": "creation-record.json",
+        "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+        "technical_status_is_not_user_adoption": true
+      },
+      "output_exists": true,
+      "pass": true,
+      "exported_files_hashes_match": true,
+      "exported_manifest_reaudit": "PASS",
+      "model_poses": [
+        "T",
+        "measurement",
+        "supine"
+      ],
+      "whole_height_u": 10.872,
+      "expected_height_u": 10.872,
+      "sitting_height_u": null,
+      "source_hashes_match": true
+    },
+    {
+      "test": "reject-positive-sum",
+      "arguments": {
+        "sex": "M",
+        "age": 25,
+        "params": {
+          "muscle": 0.8,
+          "flesh": 0.8
+        }
+      },
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "response": {
+        "status": "REJECTED",
+        "stage": "dimensional_constraints",
+        "reasons": [
+          "positive muscle + positive flesh > 1.35"
+        ]
+      },
+      "output_exists": false,
+      "pass": true
+    },
+    {
+      "test": "reject-thin-hip",
+      "arguments": {
+        "sex": "F",
+        "age": 25,
+        "params": {
+          "hip": -1,
+          "muscle": -1,
+          "flesh": -1
+        }
+      },
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "response": {
+        "status": "REJECTED",
+        "stage": "dimensional_constraints",
+        "reasons": [
+          "shin exceeds thigh width margin"
+        ]
+      },
+      "output_exists": false,
+      "pass": true
+    },
+    {
+      "test": "reject-single-axis",
+      "arguments": {
+        "sex": "M",
+        "age": 25,
+        "params": {
+          "height": 1.01
+        }
+      },
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "response": {
+        "status": "REJECTED",
+        "stage": "input",
+        "reasons": [
+          "each axis must be a finite JSON number in [-1,1]; no silent clamping"
+        ]
+      },
+      "output_exists": false,
+      "pass": true
+    },
+    {
+      "test": "reject-new-collision",
+      "arguments": {
+        "sex": "F",
+        "age": 25,
+        "params": {
+          "height": -1,
+          "shoulder": -1,
+          "thorax": -1,
+          "muscle": 1,
+          "flesh": 0.35
+        }
+      },
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "response": {
+        "status": "REJECTED",
+        "stage": "independent_geometry",
+        "reasons": [
+          {
+            "pose": "measurement",
+            "status": "FAIL",
+            "failures": [
+              "new nonadjacent overlap abdomen / arm_R_upper: 0.47375u",
+              "new nonadjacent overlap abdomen / arm_R_lower: 0.0969027u",
+              "new nonadjacent overlap abdomen / arm_L_upper: 0.47375u",
+              "new nonadjacent overlap abdomen / arm_L_lower: 0.0969027u",
+              "new nonadjacent overlap arm_R_lower / leg_R_thigh: 0.323713u",
+              "new nonadjacent overlap hand_R_palm / leg_R_thigh: 0.0538536u",
+              "new nonadjacent overlap hand_R_little / leg_R_thigh: 0.0236085u",
+              "new nonadjacent overlap arm_L_lower / leg_L_thigh: 0.323713u",
+              "new nonadjacent overlap hand_L_palm / leg_L_thigh: 0.0538536u",
+              "new nonadjacent overlap hand_L_little / leg_L_thigh: 0.0236085u"
+            ],
+            "review_required": []
+          }
+        ]
+      },
+      "output_exists": false,
+      "pass": true
+    },
+    {
+      "test": "reject-existing-output",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "response": {
+        "status": "REJECTED",
+        "stage": "output",
+        "reasons": [
+          "output path already exists; no files were overwritten"
+        ]
+      },
+      "existing_output_unchanged": true,
+      "pass": true
+    }
+  ]
+}
