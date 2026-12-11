@@ -1,0 +1,372 @@
+{
+  "edition": "P01-01-BUST-DEFORMATION-v05",
+  "reviewer": "Independent render_comparisons agent",
+  "renderer": "pdftoppm version 26.05.0",
+  "render_dpi": 100,
+  "method_ja": "Popplerで全16頁をPNGへ描画し、頁ごとに日本語・図抜け・文字/表/画像の切れ・重なり・各頁の判定文言を目視検版。数値条件と外観の判定を照合。最終16頁修正後も全16頁をPopplerで再描画し、1〜15頁の画素が前版の検版画像に一致することを確認、16頁を改めて目視確認。",
+  "pdf": {
+    "path": "review.pdf",
+    "page_count": 16,
+    "size_bytes": 3217458,
+    "sha256": "4174d73c53284fafbd6a5c3d474e3aab5fc5112cd79d074cde0f1dffd8043aca"
+  },
+  "previous_review_pdf_sha256": "6500927e1141a0320c94eb5ca93db047034cbc5a57c9df8fc6bd9919eca81ef0",
+  "pages_1_to_15_final_pixel_identical_to_reviewed_version": true,
+  "all_pages_visually_inspected": true,
+  "overall_layout_pass": true,
+  "unresolved_issues": [],
+  "pages": [
+    {
+      "page": 1,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "5c1bf3df3f9c97885740fff72dc255114251a1219ad548ee220cd28a05133a19",
+      "pixel_sha256": "56fe2d9629b69bc2cad1f39aafae7a6a78a30c93a76654efb3a3dc66c228c780",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 0,
+      "notes_ja": "独立入力、25点中9点の静止数値成立、全25点外観不合格、試作幅縮小と固定部位、読む頁を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 2,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "59c45036246a977a5e8095dfd53210d889a1f227e1a1bc594223b72a95801185",
+      "pixel_sha256": "d586aeab1556fef5531d17693549650f6ec61b5d80c49c8f4918a356744ec45b",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 0,
+      "notes_ja": "配置式、支点の重なり内定義、中心/面/露出/正面外端の区別を確認。上端ヘッダも原PNG拡大で確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 3,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "a6eab360c6f8ffad1be888d93b55c291aaf9dee679b06e9c6fca9bd04f10740f",
+      "pixel_sha256": "91ddaaeef88abd174b67aeb7a5566a577775c72efa918703c9e765fa29f9aa16",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "外向き固定5点の入力、正面・真横・斜め下の15図を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 4,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "2d62e710296fb8fde2b2ea0144fee5082b38d51da81cd46cb45930822c999c0b",
+      "pixel_sha256": "f771caee7b60391498329410ecf4c0a963feade7fd29005bd705e8f88736b03d",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "外向き5点の実断面と入力/実測表。小出幅outward-01も正面張出0.281uで数値成立する修正を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 5,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "b5c365b6d88e0de2efb3741f727d098675f47791bf201ae5b079104f85158135",
+      "pixel_sha256": "f113cd55fdda057987d280d4837e1a99f0d8a372529e8b6f25c43ee1af78ec3b",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "下向き固定5点の15図と入力表示を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 6,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "b7f88725a5e20a54013dae31e349bf753fe56e06eb89dca605314d11ba106c95",
+      "pixel_sha256": "4da8b2e6b419a661c8a9f0a60e061dabdc07c2cc1be3dc5df5294f125b12c892",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "下向き断面と実測表。出幅0.960/1.280uの下空き0.235/0.555uを確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 7,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "4a6ae7a98c8fb8a530f9a453c06f203d16420d21be76fda2269291e8f9362e46",
+      "pixel_sha256": "8c0b3c4a0e4a30ce338d85ed0a9129f8e05fbc5f0d8b28c8e867f3e278c3ee55",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "混合p0.320uの5間隔と15図を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 8,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "8e2d3db23bab12632d660c20bb1e15e0c89af2f5d68933ec198144eb60f73f38",
+      "pixel_sha256": "b84093fcef45946af5ab0fc07fc6bcc3c46fcafad957098c7750221f40ea0667",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "同条件の断面と実測。全5点の背面余裕が負で不成立と記載されることを確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 9,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "2eac88555b2591b7df8fd4b4716d828c05e61429e84dd29ca3add0bed8c4c9a6",
+      "pixel_sha256": "3d591e0908e565873dbc1d159f0a62822302cb7b26c20d88502ff2badf2d07a9",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "混合p0.640uの5間隔と15図を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 10,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "225a186f91310b751f383230c1e1fada39fb5db6bb9fa91e7b472cc01d9f0412",
+      "pixel_sha256": "e34f0734a48331801520bb99122f6a253861a59822a874c57407063ebd5d6444",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "同条件の断面・実測。中間D2.700だけ数値成立、D2.600の前/下空き、D2.800以降の脇空きを確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 11,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "2c10d95c90f8bfc8aa4e8c0797cbae6fea5c9b07a8a47acb2d998ba4c64b53ba",
+      "pixel_sha256": "2b2df1ea76fe81cb2fb8a69be41d83fcaaff11f8e9567ae0acdb5d493684ff3d",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "混合p0.960uの5間隔と15図を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 12,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "eee4b892b658da6ce6d897ac6c556eabf9332185dd0b7efb0fd167c560a7ea79",
+      "pixel_sha256": "a5792fd6939356f417b0e42834941d6509fef284acf3f14a1c8d2872d0e3c209",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 1,
+      "notes_ja": "同条件の断面・実測。前/下の空きと広い間隔の脇空きを確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 13,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "f6556c0e53bfdce39a2880102db4f3871c4c789e7dbc9b660a2c588f9f98e655",
+      "pixel_sha256": "5995ddf545abb46edbe89e6f0a1e93c96634b3a0eab0b88f1fc558e6b5acfc65",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 0,
+      "notes_ja": "成立区間、先に破れる条件、探索端/近似境界/未検出区間の限界、角度中間30点の記述を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 14,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "fac88e28f1b0fcfbeb324a875cd373f834905cf1ac8a9e87697221148fad0bb3",
+      "pixel_sha256": "17d80384f1bc2bfd85f462b2573031e4a6472fb3a2307c5a2ced205e498c2d24",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 0,
+      "notes_ja": "標準/薄い胸郭/Lean寸法と18条件中7条件の数値転用。外観未判定と派生モデル制作停止を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 15,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "0132cc33be45d22df6df6aa58ceab40a53a8f26f6ae31dba4005042fcfdb661b",
+      "pixel_sha256": "1e16c69b30671aef3b20de4bff8c22cfe9fa1ee79785d4703b2c78a97e8e97c6",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 2,
+      "notes_ja": "2枚の代表図、全5系列の外観不合格理由、底面段差自体は許容、2立方体全体の不可能性ではない旨を確認。",
+      "unchanged_from_first_visually_inspected_version": true
+    },
+    {
+      "page": 16,
+      "page_size_pt": [
+        0.0,
+        0.0,
+        1190.5511474609375,
+        841.8897705078125
+      ],
+      "png_size_px": [
+        1654,
+        1170
+      ],
+      "png_sha256": "a2e341c3f6cfe6a643948ad635488138f4607da2ca18de3a46eb2ee5a2154855",
+      "pixel_sha256": "247f3ce7b84868c3c81f37b06dec876009848f2e3b54f5ef6280639661c54c42",
+      "visual_inspected": true,
+      "text_in_bounds": true,
+      "replacement_character": false,
+      "non_adoption_label_present": true,
+      "image_resource_count": 0,
+      "notes_ja": "保存物の相対パス、design.md/data/ranges.jsonの案内、v04固定資料リンク、確認範囲と制限、非採用表示を確認。",
+      "unchanged_from_first_visually_inspected_version": null
+    }
+  ]
+}

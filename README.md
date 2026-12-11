@@ -4,6 +4,14 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
+**追加比較 BUST-DEFORMATION v05：出幅・左右間隔・面の外向き／下向きを分け、ひとつの連続配置式で25点を比較。接続の数値条件は9点成立、全25点外観不合格・正式採用なし。** v04の後続保存と不採用判定を引き継ぎ、A・B・Cの選択にはしていない。小さめでも左右各1個の立方体は縮めず、位置と埋め込みを変える。0.64uは比較点であり標準値・上限ではない。
+
+[レビューPDF・A3横16頁](docs/experience-design/design-person/01-01/bust-cube-study/v05/review.pdf) ／ [索引・結果と成立範囲](docs/experience-design/design-person/01-01/bust-cube-study/v05/README.md) ／ [編集原本25点](docs/experience-design/design-person/01-01/bust-cube-study/v05/models/README.md) ／ [編集原本ZIP](docs/experience-design/design-person/01-01/bust-cube-study/v05/editable-models.zip) ／ [刊行記録](docs/experience-design/design-person/01-01/bust-cube-study/v05/publication-audit.md)。最初は **3〜6頁 → 9・10頁 → 13〜15頁**。Lean・薄い胸郭への同一入力転用は数値診断まで記録し、標準の外観合格範囲がないため、その編集モデル派生と正式採用は停止。標準B-F2 v17・R5・過去版は保持。
+
+前の[v04・面の向き3例と4頁の不採用記録](docs/experience-design/design-person/01-01/bust-cube-study/v04/README.md)は比較履歴として保持する。
+
+### 前の追加比較｜BUST-CONNECTION v03
+
 **追加比較 BUST-CONNECTION v03：現行と候補の2体で、胸郭・バスト・胴の接続を比較。** B-F2 v17の胸郭・胴、出幅0.64u、測定直立と照明を固定した。候補は接続の幾何条件を満たすが、左右一続きの広い前面が残り、外観は未採用。下端を胸郭底辺へ揃える指定は撤回し、底面・段差と奥の隙間を分けて確認する。
 
 [比較PDF・A3横8頁](docs/experience-design/design-person/01-01/bust-cube-study/v03/review.pdf) ／ [索引・結果と限界](docs/experience-design/design-person/01-01/bust-cube-study/v03/README.md) ／ [編集原本2体](docs/experience-design/design-person/01-01/bust-cube-study/v03/models/README.md) ／ [刊行記録](docs/experience-design/design-person/01-01/bust-cube-study/v03/publication-audit.md)。最初は **1頁 → 3頁 → 4・5頁**。現行の下端には微小な隙間を追加検出し、候補の断面と並べた。PDF検版結果は刊行記録参照。標準原本・BODY-R5・v02を保持し、サイズ差・離れ型・下がり型は外観レビュー前に展開しない。
@@ -28,7 +36,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ### 作業履歴｜P01-01-COMP-R1の棚卸し
 
-以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。設計基盤はBODY-R5、現在の追加比較は冒頭のBUST-CONNECTION v03を参照する。
+以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。設計基盤はBODY-R5、現在の追加比較は冒頭のBUST-DEFORMATION v05を参照する。
 
 **P01-01-COMP-R1：完成条件7項目と成人15案の棚卸しを整理。01-01全体は未完成。** 最新の標準候補は男性B-M2 v16・女性B-F2 v17で、採用未判定。旧成人15案は別系列の比較履歴として、11案を差分規則の再検証候補、4案を参考に分類した。最新2体の56箱×2姿勢＝112行の寸法と、336面の整数UVを読み取り照合した。
 

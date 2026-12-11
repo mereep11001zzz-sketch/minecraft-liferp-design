@@ -2,7 +2,7 @@
 
 [現行の進行順](phase-sequence.md#design-order) ／ [従来の人物仕様](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/people.md) ／ [旧D06・人物生成](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-06.md) ／ [旧D07・身体と動作](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-07.md)
 
-**範囲は合意済み。01-01の設計基盤はBODY-R5、現在の追加比較はBUST-CONNECTION v03。正式採用と実装は未実施。** 立つ・歩く・座るは素体を確かめる最初の比較であって、01の上限ではない。『01-01』〜『01-09』は一つの設計フェーズの項目ID。独立したフェーズやCodexへの個別発注にはしない。旧「設計01・地形」と旧「01.0・素体照合」の番号は変更しない。
+**範囲は合意済み。01-01の設計基盤はBODY-R5、現在の追加比較はBUST-DEFORMATION v05。全25点外観不合格・正式採用なし。実装は未実施。** 立つ・歩く・座るは素体を確かめる最初の比較であって、01の上限ではない。『01-01』〜『01-09』は一つの設計フェーズの項目ID。独立したフェーズやCodexへの個別発注にはしない。旧「設計01・地形」と旧「01.0・素体照合」の番号は変更しない。
 
 | ID | 項目 | ここで決めること・渡すもの |
 |---|---|---|
@@ -36,7 +36,15 @@
 
 静的測定点・寸法・比較用の静止姿勢は01-01、動作の関節軸・可動域・動作中の接触と姿勢間のつなぎは01-02、視線・表情の動きは01-03、肌色・描き込み・顔立ち・髪・服は02。静的座高の基準・値が未設定の間は01-01の条件5は未達。部位質量を置かず物理重心の合格を主張しない。
 
-## 01-01の追加比較｜BUST-CONNECTION v03
+## 01-01の追加比較｜BUST-DEFORMATION v05
+
+**出幅・左右間隔・面の外向き／下向きを分け、ひとつの連続配置式で25点を比較。接続の数値条件は9点成立、全25点外観不合格・正式採用なし。** v04の後続保存を引き継ぎ、外向き・下向きを選択式の別案にしない。左右各1立方体を保ち、小さめは出幅を抑えて表す。胸郭幅の変更は女性試作だけ。胴と標準原本を保持し、胸郭とバストの下端は揃えない。
+
+[レビューPDF・A3横16頁](design-person/01-01/bust-cube-study/v05/review.pdf) ／ [索引・成立範囲](design-person/01-01/bust-cube-study/v05/README.md) ／ [編集原本25点](design-person/01-01/bust-cube-study/v05/models/README.md) ／ [配置式](design-person/01-01/bust-cube-study/v05/design.md) ／ [刊行記録](design-person/01-01/bust-cube-study/v05/publication-audit.md)。最初は **3〜6頁 → 9・10頁 → 13〜15頁**。標準の外観合格範囲がないため、Lean・薄い胸郭の編集モデル派生と正式採用は停止。同一入力の数値診断18件と成立境界を保存した。0.64uは比較点であり、標準値・上限ではない。
+
+[v04の外観不合格と4頁PDF](design-person/01-01/bust-cube-study/v04/README.md)は比較履歴として保持する。
+
+## 01-01の前の追加比較｜BUST-CONNECTION v03
 
 **追加比較 BUST-CONNECTION v03：現行と候補の2体で、胸郭・バスト・胴の接続を比較。** B-F2 v17の胸郭・胴、出幅0.64u、測定直立と照明を固定した。候補は接続の幾何条件を満たすが、左右一続きの広い前面が残り、外観は未採用。下端を胸郭底辺へ揃える指定は撤回し、底面・段差と奥の隙間を分けて確認する。
 

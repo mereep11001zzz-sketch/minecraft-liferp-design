@@ -1,0 +1,2023 @@
+{
+  "edition": "P01-01-BUST-DEFORMATION-v05",
+  "base_commit": "f037350fad0d687cdefddcbc3e91003799f75673",
+  "coordinate_system": "+Y up, -Z front; 1 block = 1 m = 16 u",
+  "status": "comparison only; no formal adoption",
+  "cube_edge_u": 2.8,
+  "chest_width_narrowing_u": 0.4,
+  "size_points_are_not_defaults_or_limits": [
+    0.32,
+    0.48,
+    0.64,
+    0.96,
+    1.28
+  ],
+  "cases": [
+    {
+      "id": "outward-01",
+      "body": "standard",
+      "series": "outward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/outward-01.bbmodel",
+      "sha256": "7b2dab19d6a7cab407cd5319f990b31f61221e095eb898a0fe3fcdc035cf1f39",
+      "input": {
+        "projection_u": 0.32,
+        "center_spacing_u": 3.2,
+        "outward_deg": 8.0,
+        "downward_deg": 0.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.3387823624177102
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.2625118804458225
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.074976239108355
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.3387823624177102
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.2625118804458225
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.074976239108355
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "outward-02",
+      "body": "standard",
+      "series": "outward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/outward-02.bbmodel",
+      "sha256": "9713e6e534f0e424a91f053d9323e894fa0c00194bf8e55d238b290f5e1b3aa5",
+      "input": {
+        "projection_u": 0.48,
+        "center_spacing_u": 3.2,
+        "outward_deg": 8.0,
+        "downward_deg": 0.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.4987823624177101
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.3425118804458225
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.9149762391083551
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.4987823624177101
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.3425118804458225
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.9149762391083551
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "outward-03",
+      "body": "standard",
+      "series": "outward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/outward-03.bbmodel",
+      "sha256": "3fb833204f3efba4515af6f409150caec26e71d63b0193253dc728f8eeb29265",
+      "input": {
+        "projection_u": 0.64,
+        "center_spacing_u": 3.2,
+        "outward_deg": 8.0,
+        "downward_deg": 0.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.6587823624177103
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.42251188044582255
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.754976239108355
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.6587823624177103
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.42251188044582255
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.754976239108355
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "outward-04",
+      "body": "standard",
+      "series": "outward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/outward-04.bbmodel",
+      "sha256": "c00586fb70b12614fcf1354d474516aec791c623e10e88e263e53dec0959f619",
+      "input": {
+        "projection_u": 0.96,
+        "center_spacing_u": 3.2,
+        "outward_deg": 8.0,
+        "downward_deg": 0.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.9787823624177101
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.5825118804458225
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.43497623910835514
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.9787823624177101
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.5825118804458225
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.43497623910835514
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "outward-05",
+      "body": "standard",
+      "series": "outward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/outward-05.bbmodel",
+      "sha256": "a564d7ac6b50f536e8cebf065212bf27fe49bcbdd8e98e82484c13562ea89589",
+      "input": {
+        "projection_u": 1.28,
+        "center_spacing_u": 3.2,
+        "outward_deg": 8.0,
+        "downward_deg": 0.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -1.29878236241771
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.7425118804458224
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.1149762391083553
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -1.29878236241771
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.7425118804458224
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.1149762391083553
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "downward-01",
+      "body": "standard",
+      "series": "downward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/downward-01.bbmodel",
+      "sha256": "0904ed3bb23bec2836097638c2554ac3c1ab48fdb0f9ce948fbc95af87e1274d",
+      "input": {
+        "projection_u": 0.32,
+        "center_spacing_u": 3.2,
+        "outward_deg": 0.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.20535718005177572
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.17798526373882984
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.2440294725223404
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.20535718005177572
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.17798526373882984
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.2440294725223404
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "downward-02",
+      "body": "standard",
+      "series": "downward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/downward-02.bbmodel",
+      "sha256": "255033ad69e10b118ca8f37a18ab36c3b54d1e3714fa9dac09053f8b6c56dcc6",
+      "input": {
+        "projection_u": 0.48,
+        "center_spacing_u": 3.2,
+        "outward_deg": 0.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.36535718005177564
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.2579852637388298
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.0840294725223405
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.36535718005177564
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.2579852637388298
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.0840294725223405
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "downward-03",
+      "body": "standard",
+      "series": "downward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/downward-03.bbmodel",
+      "sha256": "a14e68fcea3172319e8dd4cfe224bd10d344e82ecc40758650c1993ca50d3d23",
+      "input": {
+        "projection_u": 0.64,
+        "center_spacing_u": 3.2,
+        "outward_deg": 0.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.5253571800517758
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.33798526373882987
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.9240294725223404
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.5253571800517758
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.33798526373882987
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.9240294725223404
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "downward-04",
+      "body": "standard",
+      "series": "downward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/downward-04.bbmodel",
+      "sha256": "781f342299408ba9ee0b726fc4b8d0b7271bb14b44a01bcc93ba8adb55be1af9",
+      "input": {
+        "projection_u": 0.96,
+        "center_spacing_u": 3.2,
+        "outward_deg": 0.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.8453571800517756
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.4979852637388298
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.6040294725223405
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.8453571800517756
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.4979852637388298
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.6040294725223405
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "downward-05",
+      "body": "standard",
+      "series": "downward",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/downward-05.bbmodel",
+      "sha256": "6b1258e351f8cdc6c7ab2ab8b5716c6f40fbb84f13befe0d368eeacdedea2748",
+      "input": {
+        "projection_u": 1.28,
+        "center_spacing_u": 3.2,
+        "outward_deg": 0.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -1.1653571800517755
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.6579852637388297
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.2840294725223407
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -1.1653571800517755
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.6579852637388297
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.2840294725223407
+          ],
+          "root_valid": true,
+          "normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-1-01",
+      "body": "standard",
+      "series": "mixed-1",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-1-01.bbmodel",
+      "sha256": "1377b3514373d70839a3b8abe8c84480d4896a7461d90a1abd83e20e7c8a74a4",
+      "input": {
+        "projection_u": 0.32,
+        "center_spacing_u": 2.4,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.2,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            1.2,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.2,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            -1.2,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-1-02",
+      "body": "standard",
+      "series": "mixed-1",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-1-02.bbmodel",
+      "sha256": "b01bd62fbe23007f19f026da30b377da91672276ee7fcfa5c6651ba067ae9b00",
+      "input": {
+        "projection_u": 0.32,
+        "center_spacing_u": 2.6,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.3,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            1.3,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.3,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            -1.3,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-1-03",
+      "body": "standard",
+      "series": "mixed-1",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-1-03.bbmodel",
+      "sha256": "0131f5a5e4d71f8277786aca3a06c4a87bb4b0b51ed462e77a044a704c770091",
+      "input": {
+        "projection_u": 0.32,
+        "center_spacing_u": 2.7,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.35,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            1.35,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.35,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            -1.35,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-1-04",
+      "body": "standard",
+      "series": "mixed-1",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-1-04.bbmodel",
+      "sha256": "8d71bc821c9e6f2d05356348e13393012c00fd2007f5c28495aee3ed2e47f321",
+      "input": {
+        "projection_u": 0.32,
+        "center_spacing_u": 2.8,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.4,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            1.4,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.4,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            -1.4,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-1-05",
+      "body": "standard",
+      "series": "mixed-1",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-1-05.bbmodel",
+      "sha256": "3d6f90f7ddb0b936826e2fe690c015d753912712ac3a7d129ec04b08150107a6",
+      "input": {
+        "projection_u": 0.32,
+        "center_spacing_u": 3.2,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.027201624764179977
+          ],
+          "root_centerline_overlap_u": [
+            -1.4908322297739853,
+            1.4364289802456254
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-2-01",
+      "body": "standard",
+      "series": "mixed-2",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-2-01.bbmodel",
+      "sha256": "fe79bbba4f3813476468fc1a94525113226f016e73e2280602a3fb9de9e4a8b7",
+      "input": {
+        "projection_u": 0.64,
+        "center_spacing_u": 2.4,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.2,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            1.2,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.2,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            -1.2,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-2-02",
+      "body": "standard",
+      "series": "mixed-2",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-2-02.bbmodel",
+      "sha256": "42ae06371c38fdbeea0ae48ef211d182739738f6d03f6935ebb135d0793b7d0f",
+      "input": {
+        "projection_u": 0.64,
+        "center_spacing_u": 2.6,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.3,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            1.3,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.3,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            -1.3,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-2-03",
+      "body": "standard",
+      "series": "mixed-2",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-2-03.bbmodel",
+      "sha256": "db77fd5cfecb8fff490d89aec0d3b14190a210e8449140a418610d7c5665d437",
+      "input": {
+        "projection_u": 0.64,
+        "center_spacing_u": 2.7,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.35,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            1.35,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.35,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            -1.35,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-2-04",
+      "body": "standard",
+      "series": "mixed-2",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-2-04.bbmodel",
+      "sha256": "2de8d0ff61a2fc0d1fb787891e2bc9ef691c9f232b501ed5462f1174b40d7c14",
+      "input": {
+        "projection_u": 0.64,
+        "center_spacing_u": 2.8,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.4,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            1.4,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.4,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            -1.4,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-2-05",
+      "body": "standard",
+      "series": "mixed-2",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-2-05.bbmodel",
+      "sha256": "dc332e4904b4c854242fe53aa481d9a24feb92f5b57e9977e220ae1b66bc0d63",
+      "input": {
+        "projection_u": 0.64,
+        "center_spacing_u": 3.2,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.34720162476418004
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.2417855098771874
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            1.1164289802456253
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-3-01",
+      "body": "standard",
+      "series": "mixed-3",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-3-01.bbmodel",
+      "sha256": "8cbd4fcc98e9dfe1a3202871bba95747306feb95e373a7942581506e252e0d0a",
+      "input": {
+        "projection_u": 0.96,
+        "center_spacing_u": 2.4,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.2,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            1.2,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.2,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            -1.2,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-3-02",
+      "body": "standard",
+      "series": "mixed-3",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-3-02.bbmodel",
+      "sha256": "2e7c64aaab17a8e723a157451f1dcdf44b71880331a74c1ef3af2c6052e7a1aa",
+      "input": {
+        "projection_u": 0.96,
+        "center_spacing_u": 2.6,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.3,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            1.3,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.3,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            -1.3,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-3-03",
+      "body": "standard",
+      "series": "mixed-3",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-3-03.bbmodel",
+      "sha256": "bf6596cef196c6da954fa5198a528ad604737f783493150f74f442fac11793cb",
+      "input": {
+        "projection_u": 0.96,
+        "center_spacing_u": 2.7,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.35,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            1.35,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.35,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            -1.35,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-3-04",
+      "body": "standard",
+      "series": "mixed-3",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-3-04.bbmodel",
+      "sha256": "53c558c4b82af51934cc22efeff92b378716ace9797f659d035f45702a98cab2",
+      "input": {
+        "projection_u": 0.96,
+        "center_spacing_u": 2.8,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.4,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            1.4,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.4,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            -1.4,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "mixed-3-05",
+      "body": "standard",
+      "series": "mixed-3",
+      "purpose": "standard-comparison",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v05/models/mixed-3-05.bbmodel",
+      "sha256": "71eb42a6c203eea2033f76e25f0bd610c9f02fc52064d4fe2cc5d3a251956d23",
+      "input": {
+        "projection_u": 0.96,
+        "center_spacing_u": 3.2,
+        "outward_deg": 8.0,
+        "downward_deg": 15.0
+      },
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            1.6,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6,
+            20.0,
+            -0.6672016247641799
+          ],
+          "root_u": [
+            -1.6,
+            20.0,
+            -0.4017855098771873
+          ],
+          "root_centerline_overlap_u": [
+            -1.6,
+            0.7964289802456255
+          ],
+          "root_valid": true,
+          "normal": [
+            -0.13443089254206314,
+            -0.25881904510252074,
+            -0.9565255025468813
+          ]
+        }
+      },
+      "cube_edge_u": 2.8,
+      "chest_width_narrowing_u": 0.4,
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "chest_bounds_u": [
+        [
+          -2.9,
+          18.2,
+          -1.6
+        ],
+        [
+          2.9,
+          21.8,
+          1.6
+        ]
+      ]
+    }
+  ],
+  "input_independence_probes": [
+    {
+      "projection_u": 0.32,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 0.0
+    },
+    {
+      "projection_u": 0.32,
+      "center_spacing_u": 3.2,
+      "outward_deg": 0.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 0.32,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 0.48,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 0.0
+    },
+    {
+      "projection_u": 0.48,
+      "center_spacing_u": 3.2,
+      "outward_deg": 0.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 0.48,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 0.64,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 0.0
+    },
+    {
+      "projection_u": 0.64,
+      "center_spacing_u": 3.2,
+      "outward_deg": 0.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 0.64,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 0.96,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 0.0
+    },
+    {
+      "projection_u": 0.96,
+      "center_spacing_u": 3.2,
+      "outward_deg": 0.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 0.96,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 1.28,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 0.0
+    },
+    {
+      "projection_u": 1.28,
+      "center_spacing_u": 3.2,
+      "outward_deg": 0.0,
+      "downward_deg": 15.0
+    },
+    {
+      "projection_u": 1.28,
+      "center_spacing_u": 3.2,
+      "outward_deg": 8.0,
+      "downward_deg": 15.0
+    }
+  ],
+  "source_register": {
+    "standard": {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a"
+    },
+    "lean": {
+      "path": "docs/experience-design/design-person/01-01/body-r5/models/F-lean-bust-small__measurement.bbmodel",
+      "sha256": "6469f448b10b72380509bb01a8aaa41f2bd032d5531b6b447d328b94b495c1e9"
+    },
+    "thin": {
+      "path": "docs/experience-design/design-person/01-01/body-r5/models/F-thin-bust-small__measurement.bbmodel",
+      "sha256": "68127e755161774f6c1ed108282819e429db150bcdacacef30a86437bad05271"
+    }
+  }
+}
