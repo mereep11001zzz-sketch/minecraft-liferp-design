@@ -1,0 +1,1152 @@
+{
+  "version": "P01-01-BODY-R1",
+  "case_count": 56,
+  "cases": [
+    {
+      "id": "M-standard",
+      "sex": "M",
+      "age": 25,
+      "label": "成人標準",
+      "parameters": {},
+      "models": {
+        "measurement": "models/M-standard__measurement.bbmodel",
+        "T": "models/M-standard__T.bbmodel",
+        "seat": "models/M-standard__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-lean",
+      "sex": "M",
+      "age": 25,
+      "label": "細身",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "models/M-lean__measurement.bbmodel",
+        "T": "models/M-lean__T.bbmodel",
+        "seat": "models/M-lean__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-muscle-high",
+      "sex": "M",
+      "age": 25,
+      "label": "筋肉の張り",
+      "parameters": {
+        "muscle": 1
+      },
+      "models": {
+        "measurement": "models/M-muscle-high__measurement.bbmodel",
+        "T": "models/M-muscle-high__T.bbmodel",
+        "seat": "models/M-muscle-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-flesh-high",
+      "sex": "M",
+      "age": 25,
+      "label": "肉付き",
+      "parameters": {
+        "flesh": 1
+      },
+      "models": {
+        "measurement": "models/M-flesh-high__measurement.bbmodel",
+        "T": "models/M-flesh-high__T.bbmodel",
+        "seat": "models/M-flesh-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-height-low",
+      "sex": "M",
+      "age": 25,
+      "label": "低身長",
+      "parameters": {
+        "height": -1
+      },
+      "models": {
+        "measurement": "models/M-height-low__measurement.bbmodel",
+        "T": "models/M-height-low__T.bbmodel",
+        "seat": "models/M-height-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-height-high",
+      "sex": "M",
+      "age": 25,
+      "label": "高身長",
+      "parameters": {
+        "height": 1
+      },
+      "models": {
+        "measurement": "models/M-height-high__measurement.bbmodel",
+        "T": "models/M-height-high__T.bbmodel",
+        "seat": "models/M-height-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-shoulder-low",
+      "sex": "M",
+      "age": 25,
+      "label": "肩・胸郭幅 下限",
+      "parameters": {
+        "shoulder": -1
+      },
+      "models": {
+        "measurement": "models/M-shoulder-low__measurement.bbmodel",
+        "T": "models/M-shoulder-low__T.bbmodel",
+        "seat": "models/M-shoulder-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-shoulder-high",
+      "sex": "M",
+      "age": 25,
+      "label": "肩・胸郭幅 上限",
+      "parameters": {
+        "shoulder": 1
+      },
+      "models": {
+        "measurement": "models/M-shoulder-high__measurement.bbmodel",
+        "T": "models/M-shoulder-high__T.bbmodel",
+        "seat": "models/M-shoulder-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-thorax-low",
+      "sex": "M",
+      "age": 25,
+      "label": "胸郭奥行き 下限",
+      "parameters": {
+        "thorax": -1
+      },
+      "models": {
+        "measurement": "models/M-thorax-low__measurement.bbmodel",
+        "T": "models/M-thorax-low__T.bbmodel",
+        "seat": "models/M-thorax-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-thorax-high",
+      "sex": "M",
+      "age": 25,
+      "label": "胸郭奥行き 上限",
+      "parameters": {
+        "thorax": 1
+      },
+      "models": {
+        "measurement": "models/M-thorax-high__measurement.bbmodel",
+        "T": "models/M-thorax-high__T.bbmodel",
+        "seat": "models/M-thorax-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-hip-low",
+      "sex": "M",
+      "age": 25,
+      "label": "腰骨格幅 下限",
+      "parameters": {
+        "hip": -1
+      },
+      "models": {
+        "measurement": "models/M-hip-low__measurement.bbmodel",
+        "T": "models/M-hip-low__T.bbmodel",
+        "seat": "models/M-hip-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-hip-high",
+      "sex": "M",
+      "age": 25,
+      "label": "腰骨格幅 上限",
+      "parameters": {
+        "hip": 1
+      },
+      "models": {
+        "measurement": "models/M-hip-high__measurement.bbmodel",
+        "T": "models/M-hip-high__T.bbmodel",
+        "seat": "models/M-hip-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-leg-low",
+      "sex": "M",
+      "age": 25,
+      "label": "胴長側",
+      "parameters": {
+        "leg_ratio": -1
+      },
+      "models": {
+        "measurement": "models/M-leg-low__measurement.bbmodel",
+        "T": "models/M-leg-low__T.bbmodel",
+        "seat": "models/M-leg-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-leg-high",
+      "sex": "M",
+      "age": 25,
+      "label": "脚長側",
+      "parameters": {
+        "leg_ratio": 1
+      },
+      "models": {
+        "measurement": "models/M-leg-high__measurement.bbmodel",
+        "T": "models/M-leg-high__T.bbmodel",
+        "seat": "models/M-leg-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-muscle-low",
+      "sex": "M",
+      "age": 25,
+      "label": "筋肉量 下限",
+      "parameters": {
+        "muscle": -1
+      },
+      "models": {
+        "measurement": "models/M-muscle-low__measurement.bbmodel",
+        "T": "models/M-muscle-low__T.bbmodel",
+        "seat": "models/M-muscle-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-flesh-low",
+      "sex": "M",
+      "age": 25,
+      "label": "肉付き 下限",
+      "parameters": {
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "models/M-flesh-low__measurement.bbmodel",
+        "T": "models/M-flesh-low__T.bbmodel",
+        "seat": "models/M-flesh-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-tall-lean",
+      "sex": "M",
+      "age": 25,
+      "label": "高身長＋細身",
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "models/M-tall-lean__measurement.bbmodel",
+        "T": "models/M-tall-lean__T.bbmodel",
+        "seat": "models/M-tall-lean__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-short-strong",
+      "sex": "M",
+      "age": 25,
+      "label": "低身長＋がっしり",
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "models": {
+        "measurement": "models/M-short-strong__measurement.bbmodel",
+        "T": "models/M-short-strong__T.bbmodel",
+        "seat": "models/M-short-strong__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-mixed-edge",
+      "sex": "M",
+      "age": 25,
+      "label": "骨格＋量感の境界",
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "models": {
+        "measurement": "models/M-mixed-edge__measurement.bbmodel",
+        "T": "models/M-mixed-edge__T.bbmodel",
+        "seat": "models/M-mixed-edge__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-0p5",
+      "sex": "M",
+      "age": 0.5,
+      "label": "乳児",
+      "parameters": {},
+      "models": {
+        "measurement": "models/M-age-0p5__measurement.bbmodel",
+        "T": "models/M-age-0p5__T.bbmodel",
+        "supine": "models/M-age-0p5__supine.bbmodel"
+      },
+      "measurement_source_pose": "open",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-3",
+      "sex": "M",
+      "age": 3,
+      "label": "歩行幼児",
+      "parameters": {},
+      "models": {
+        "measurement": "models/M-age-3__measurement.bbmodel",
+        "T": "models/M-age-3__T.bbmodel",
+        "seat": "models/M-age-3__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-6",
+      "sex": "M",
+      "age": 6,
+      "label": "学童入口",
+      "parameters": {},
+      "models": {
+        "measurement": "models/M-age-6__measurement.bbmodel",
+        "T": "models/M-age-6__T.bbmodel",
+        "seat": "models/M-age-6__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-10",
+      "sex": "M",
+      "age": 10,
+      "label": "小学生",
+      "parameters": {},
+      "models": {
+        "measurement": "models/M-age-10__measurement.bbmodel",
+        "T": "models/M-age-10__T.bbmodel",
+        "seat": "models/M-age-10__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-13",
+      "sex": "M",
+      "age": 13,
+      "label": "中学生・補間",
+      "parameters": {},
+      "models": {
+        "measurement": "models/M-age-13__measurement.bbmodel",
+        "T": "models/M-age-13__T.bbmodel",
+        "seat": "models/M-age-13__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-16",
+      "sex": "M",
+      "age": 16,
+      "label": "高校生",
+      "parameters": {},
+      "models": {
+        "measurement": "models/M-age-16__measurement.bbmodel",
+        "T": "models/M-age-16__T.bbmodel",
+        "seat": "models/M-age-16__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-70",
+      "sex": "M",
+      "age": 70,
+      "label": "高齢者",
+      "parameters": {
+        "muscle": -0.35,
+        "flesh": 0.15
+      },
+      "models": {
+        "measurement": "models/M-age-70__measurement.bbmodel",
+        "T": "models/M-age-70__T.bbmodel",
+        "seat": "models/M-age-70__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-10-low",
+      "sex": "M",
+      "age": 10,
+      "label": "10歳・低身長端",
+      "parameters": {
+        "height": -1
+      },
+      "models": {
+        "measurement": "models/M-age-10-low__measurement.bbmodel",
+        "T": "models/M-age-10-low__T.bbmodel",
+        "seat": "models/M-age-10-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "M-age-10-high",
+      "sex": "M",
+      "age": 10,
+      "label": "10歳・高身長端",
+      "parameters": {
+        "height": 1
+      },
+      "models": {
+        "measurement": "models/M-age-10-high__measurement.bbmodel",
+        "T": "models/M-age-10-high__T.bbmodel",
+        "seat": "models/M-age-10-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-standard",
+      "sex": "F",
+      "age": 25,
+      "label": "成人標準",
+      "parameters": {},
+      "models": {
+        "measurement": "models/F-standard__measurement.bbmodel",
+        "T": "models/F-standard__T.bbmodel",
+        "seat": "models/F-standard__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-lean",
+      "sex": "F",
+      "age": 25,
+      "label": "細身",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "models/F-lean__measurement.bbmodel",
+        "T": "models/F-lean__T.bbmodel",
+        "seat": "models/F-lean__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-muscle-high",
+      "sex": "F",
+      "age": 25,
+      "label": "筋肉の張り",
+      "parameters": {
+        "muscle": 1
+      },
+      "models": {
+        "measurement": "models/F-muscle-high__measurement.bbmodel",
+        "T": "models/F-muscle-high__T.bbmodel",
+        "seat": "models/F-muscle-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-flesh-high",
+      "sex": "F",
+      "age": 25,
+      "label": "肉付き",
+      "parameters": {
+        "flesh": 1
+      },
+      "models": {
+        "measurement": "models/F-flesh-high__measurement.bbmodel",
+        "T": "models/F-flesh-high__T.bbmodel",
+        "seat": "models/F-flesh-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-height-low",
+      "sex": "F",
+      "age": 25,
+      "label": "低身長",
+      "parameters": {
+        "height": -1
+      },
+      "models": {
+        "measurement": "models/F-height-low__measurement.bbmodel",
+        "T": "models/F-height-low__T.bbmodel",
+        "seat": "models/F-height-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-height-high",
+      "sex": "F",
+      "age": 25,
+      "label": "高身長",
+      "parameters": {
+        "height": 1
+      },
+      "models": {
+        "measurement": "models/F-height-high__measurement.bbmodel",
+        "T": "models/F-height-high__T.bbmodel",
+        "seat": "models/F-height-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-shoulder-low",
+      "sex": "F",
+      "age": 25,
+      "label": "肩・胸郭幅 下限",
+      "parameters": {
+        "shoulder": -1
+      },
+      "models": {
+        "measurement": "models/F-shoulder-low__measurement.bbmodel",
+        "T": "models/F-shoulder-low__T.bbmodel",
+        "seat": "models/F-shoulder-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-shoulder-high",
+      "sex": "F",
+      "age": 25,
+      "label": "肩・胸郭幅 上限",
+      "parameters": {
+        "shoulder": 1
+      },
+      "models": {
+        "measurement": "models/F-shoulder-high__measurement.bbmodel",
+        "T": "models/F-shoulder-high__T.bbmodel",
+        "seat": "models/F-shoulder-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-thorax-low",
+      "sex": "F",
+      "age": 25,
+      "label": "胸郭奥行き 下限",
+      "parameters": {
+        "thorax": -1
+      },
+      "models": {
+        "measurement": "models/F-thorax-low__measurement.bbmodel",
+        "T": "models/F-thorax-low__T.bbmodel",
+        "seat": "models/F-thorax-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-thorax-high",
+      "sex": "F",
+      "age": 25,
+      "label": "胸郭奥行き 上限",
+      "parameters": {
+        "thorax": 1
+      },
+      "models": {
+        "measurement": "models/F-thorax-high__measurement.bbmodel",
+        "T": "models/F-thorax-high__T.bbmodel",
+        "seat": "models/F-thorax-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-hip-low",
+      "sex": "F",
+      "age": 25,
+      "label": "腰骨格幅 下限",
+      "parameters": {
+        "hip": -1
+      },
+      "models": {
+        "measurement": "models/F-hip-low__measurement.bbmodel",
+        "T": "models/F-hip-low__T.bbmodel",
+        "seat": "models/F-hip-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-hip-high",
+      "sex": "F",
+      "age": 25,
+      "label": "腰骨格幅 上限",
+      "parameters": {
+        "hip": 1
+      },
+      "models": {
+        "measurement": "models/F-hip-high__measurement.bbmodel",
+        "T": "models/F-hip-high__T.bbmodel",
+        "seat": "models/F-hip-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-leg-low",
+      "sex": "F",
+      "age": 25,
+      "label": "胴長側",
+      "parameters": {
+        "leg_ratio": -1
+      },
+      "models": {
+        "measurement": "models/F-leg-low__measurement.bbmodel",
+        "T": "models/F-leg-low__T.bbmodel",
+        "seat": "models/F-leg-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-leg-high",
+      "sex": "F",
+      "age": 25,
+      "label": "脚長側",
+      "parameters": {
+        "leg_ratio": 1
+      },
+      "models": {
+        "measurement": "models/F-leg-high__measurement.bbmodel",
+        "T": "models/F-leg-high__T.bbmodel",
+        "seat": "models/F-leg-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-muscle-low",
+      "sex": "F",
+      "age": 25,
+      "label": "筋肉量 下限",
+      "parameters": {
+        "muscle": -1
+      },
+      "models": {
+        "measurement": "models/F-muscle-low__measurement.bbmodel",
+        "T": "models/F-muscle-low__T.bbmodel",
+        "seat": "models/F-muscle-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-flesh-low",
+      "sex": "F",
+      "age": 25,
+      "label": "肉付き 下限",
+      "parameters": {
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "models/F-flesh-low__measurement.bbmodel",
+        "T": "models/F-flesh-low__T.bbmodel",
+        "seat": "models/F-flesh-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-tall-lean",
+      "sex": "F",
+      "age": 25,
+      "label": "高身長＋細身",
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "models/F-tall-lean__measurement.bbmodel",
+        "T": "models/F-tall-lean__T.bbmodel",
+        "seat": "models/F-tall-lean__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-short-strong",
+      "sex": "F",
+      "age": 25,
+      "label": "低身長＋がっしり",
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "models": {
+        "measurement": "models/F-short-strong__measurement.bbmodel",
+        "T": "models/F-short-strong__T.bbmodel",
+        "seat": "models/F-short-strong__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-mixed-edge",
+      "sex": "F",
+      "age": 25,
+      "label": "骨格＋量感の境界",
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "models": {
+        "measurement": "models/F-mixed-edge__measurement.bbmodel",
+        "T": "models/F-mixed-edge__T.bbmodel",
+        "seat": "models/F-mixed-edge__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-0p5",
+      "sex": "F",
+      "age": 0.5,
+      "label": "乳児",
+      "parameters": {},
+      "models": {
+        "measurement": "models/F-age-0p5__measurement.bbmodel",
+        "T": "models/F-age-0p5__T.bbmodel",
+        "supine": "models/F-age-0p5__supine.bbmodel"
+      },
+      "measurement_source_pose": "open",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-3",
+      "sex": "F",
+      "age": 3,
+      "label": "歩行幼児",
+      "parameters": {},
+      "models": {
+        "measurement": "models/F-age-3__measurement.bbmodel",
+        "T": "models/F-age-3__T.bbmodel",
+        "seat": "models/F-age-3__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-6",
+      "sex": "F",
+      "age": 6,
+      "label": "学童入口",
+      "parameters": {},
+      "models": {
+        "measurement": "models/F-age-6__measurement.bbmodel",
+        "T": "models/F-age-6__T.bbmodel",
+        "seat": "models/F-age-6__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-10",
+      "sex": "F",
+      "age": 10,
+      "label": "小学生",
+      "parameters": {},
+      "models": {
+        "measurement": "models/F-age-10__measurement.bbmodel",
+        "T": "models/F-age-10__T.bbmodel",
+        "seat": "models/F-age-10__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-13",
+      "sex": "F",
+      "age": 13,
+      "label": "中学生・補間",
+      "parameters": {},
+      "models": {
+        "measurement": "models/F-age-13__measurement.bbmodel",
+        "T": "models/F-age-13__T.bbmodel",
+        "seat": "models/F-age-13__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-16",
+      "sex": "F",
+      "age": 16,
+      "label": "高校生",
+      "parameters": {},
+      "models": {
+        "measurement": "models/F-age-16__measurement.bbmodel",
+        "T": "models/F-age-16__T.bbmodel",
+        "seat": "models/F-age-16__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-70",
+      "sex": "F",
+      "age": 70,
+      "label": "高齢者",
+      "parameters": {
+        "muscle": -0.35,
+        "flesh": 0.15
+      },
+      "models": {
+        "measurement": "models/F-age-70__measurement.bbmodel",
+        "T": "models/F-age-70__T.bbmodel",
+        "seat": "models/F-age-70__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-10-low",
+      "sex": "F",
+      "age": 10,
+      "label": "10歳・低身長端",
+      "parameters": {
+        "height": -1
+      },
+      "models": {
+        "measurement": "models/F-age-10-low__measurement.bbmodel",
+        "T": "models/F-age-10-low__T.bbmodel",
+        "seat": "models/F-age-10-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    },
+    {
+      "id": "F-age-10-high",
+      "sex": "F",
+      "age": 10,
+      "label": "10歳・高身長端",
+      "parameters": {
+        "height": 1
+      },
+      "models": {
+        "measurement": "models/F-age-10-high__measurement.bbmodel",
+        "T": "models/F-age-10-high__T.bbmodel",
+        "seat": "models/F-age-10-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      }
+    }
+  ],
+  "collision_allowances": [
+    {
+      "sex": "F",
+      "pairs": [
+        [
+          "breast_R",
+          "abdomen"
+        ],
+        [
+          "breast_L",
+          "abdomen"
+        ]
+      ],
+      "max_sat_overlap_u": 0.95,
+      "reason": "Inherited and reviewed tilted chest-to-abdomen mounting intersection, max normalized SAT projection; not duplicate UV faces."
+    },
+    {
+      "sex": "F",
+      "pairs": [
+        [
+          "breast_R",
+          "arm_R_upper"
+        ],
+        [
+          "breast_L",
+          "arm_L_upper"
+        ]
+      ],
+      "max_sat_overlap_u": 1.25,
+      "reason": "Inherited chest-to-shoulder mounting intersection; bounded additions individually reviewed, source overlap and delta retained."
+    }
+  ]
+}

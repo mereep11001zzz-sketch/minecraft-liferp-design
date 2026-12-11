@@ -1,0 +1,430 @@
+{
+  "checked": "2026-12-11",
+  "classification": "参考統計値。LifeRPのモデル入力・人口全体の限界値・健康判定ではない。",
+  "sources": [
+    {
+      "id": "MEXT2015",
+      "title": "平成27年度 学校保健統計 全国表1",
+      "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000031399257",
+      "download": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031399257&fileKind=0",
+      "published": "2016-03-28",
+      "local_sha256": "e8904ca7a637d6c78638465d98b3de0d9acf387872e239f693aec777b6c2d992",
+      "format": "Office Open XML spreadsheet (.xlsx)",
+      "retrieved_on": "2026-12-11",
+      "extraction": "openpyxl: 01-001 男計 / 01-006 女計, Excel rows 8–20, age F, stature H, stature SD I, sitting height L, sitting height SD M."
+    },
+    {
+      "id": "MEXT2025",
+      "title": "令和7年度 学校保健統計 調査結果のポイント",
+      "url": "https://www.mext.go.jp/content/20260213-mxt_chousa01-000046876_1.pdf",
+      "published": "2026-02-13",
+      "read": "PDF physical page 4 / printed page 3",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "id": "AIST9192",
+      "title": "AIST人体寸法データベース1991-92",
+      "url": "https://www.airc.aist.go.jp/dhrt/91-92/",
+      "height": "https://www.airc.aist.go.jp/dhrt/91-92/data/gif/B1.gif",
+      "sitting_height": "https://www.airc.aist.go.jp/dhrt/91-92/data/gif/I1.gif",
+      "manual": "https://www.airc.aist.go.jp/dhrt/91-92/fig/91-92_anthrop_manual.pdf",
+      "read": "B1/I1 GIF visual inspection; manual printed pp37-38 for group mean comparisons",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "id": "CFA2023",
+      "title": "令和5年 乳幼児身体発育調査",
+      "url": "https://www.cfa.go.jp/policies/boshihoken/r5-nyuuyoujityousa",
+      "table": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/b32105e4-fa26-42eb-97d0-2e5cbaef703a/011205f8/20241225_policies_boshihoken_r5-nyuuyoujityousa_09.pdf",
+      "published": "2024-12-25",
+      "read": "table 2: height/length percentile values; table values smoothed with LMS, not raw individual measures",
+      "retrieved_on": "2026-12-11"
+    }
+  ],
+  "school_2015": [
+    {
+      "sex": "M",
+      "age": 6,
+      "height_mean_cm": 116.5,
+      "height_sd_cm": 4.87,
+      "sitting_height_mean_cm": 64.8,
+      "sitting_height_sd_cm": 2.86,
+      "ratio_of_means": 0.556223,
+      "source_id": "MEXT2015",
+      "sheet": "01-001",
+      "excel_row": 9
+    },
+    {
+      "sex": "M",
+      "age": 10,
+      "height_mean_cm": 138.9,
+      "height_sd_cm": 6.16,
+      "sitting_height_mean_cm": 74.9,
+      "sitting_height_sd_cm": 3.31,
+      "ratio_of_means": 0.539237,
+      "source_id": "MEXT2015",
+      "sheet": "01-001",
+      "excel_row": 13
+    },
+    {
+      "sex": "M",
+      "age": 13,
+      "height_mean_cm": 159.8,
+      "height_sd_cm": 7.68,
+      "sitting_height_mean_cm": 85.1,
+      "sitting_height_sd_cm": 4.52,
+      "ratio_of_means": 0.532541,
+      "source_id": "MEXT2015",
+      "sheet": "01-001",
+      "excel_row": 16
+    },
+    {
+      "sex": "M",
+      "age": 16,
+      "height_mean_cm": 169.8,
+      "height_sd_cm": 5.82,
+      "sitting_height_mean_cm": 91.4,
+      "sitting_height_sd_cm": 3.25,
+      "ratio_of_means": 0.53828,
+      "source_id": "MEXT2015",
+      "sheet": "01-001",
+      "excel_row": 19
+    },
+    {
+      "sex": "M",
+      "age": 17,
+      "height_mean_cm": 170.7,
+      "height_sd_cm": 5.78,
+      "sitting_height_mean_cm": 92.1,
+      "sitting_height_sd_cm": 3.19,
+      "ratio_of_means": 0.539543,
+      "source_id": "MEXT2015",
+      "sheet": "01-001",
+      "excel_row": 20
+    },
+    {
+      "sex": "F",
+      "age": 6,
+      "height_mean_cm": 115.5,
+      "height_sd_cm": 4.83,
+      "sitting_height_mean_cm": 64.4,
+      "sitting_height_sd_cm": 2.79,
+      "ratio_of_means": 0.557576,
+      "source_id": "MEXT2015",
+      "sheet": "01-006",
+      "excel_row": 9
+    },
+    {
+      "sex": "F",
+      "age": 10,
+      "height_mean_cm": 140.1,
+      "height_sd_cm": 6.77,
+      "sitting_height_mean_cm": 75.8,
+      "sitting_height_sd_cm": 3.8,
+      "ratio_of_means": 0.541042,
+      "source_id": "MEXT2015",
+      "sheet": "01-006",
+      "excel_row": 13
+    },
+    {
+      "sex": "F",
+      "age": 13,
+      "height_mean_cm": 154.9,
+      "height_sd_cm": 5.44,
+      "sitting_height_mean_cm": 83.9,
+      "sitting_height_sd_cm": 3.23,
+      "ratio_of_means": 0.54164,
+      "source_id": "MEXT2015",
+      "sheet": "01-006",
+      "excel_row": 16
+    },
+    {
+      "sex": "F",
+      "age": 16,
+      "height_mean_cm": 157.6,
+      "height_sd_cm": 5.32,
+      "sitting_height_mean_cm": 85.7,
+      "sitting_height_sd_cm": 2.97,
+      "ratio_of_means": 0.543782,
+      "source_id": "MEXT2015",
+      "sheet": "01-006",
+      "excel_row": 19
+    },
+    {
+      "sex": "F",
+      "age": 17,
+      "height_mean_cm": 157.9,
+      "height_sd_cm": 5.38,
+      "sitting_height_mean_cm": 85.9,
+      "sitting_height_sd_cm": 2.98,
+      "ratio_of_means": 0.544015,
+      "source_id": "MEXT2015",
+      "sheet": "01-006",
+      "excel_row": 20
+    }
+  ],
+  "school_2025": [
+    {
+      "sex": "M",
+      "age": 6,
+      "height_mean_cm": 116.6,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "M",
+      "age": 10,
+      "height_mean_cm": 139.5,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "M",
+      "age": 13,
+      "height_mean_cm": 161.1,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "M",
+      "age": 16,
+      "height_mean_cm": 169.9,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "M",
+      "age": 17,
+      "height_mean_cm": 170.6,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "F",
+      "age": 6,
+      "height_mean_cm": 115.6,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "F",
+      "age": 10,
+      "height_mean_cm": 140.9,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "F",
+      "age": 13,
+      "height_mean_cm": 155,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "F",
+      "age": 16,
+      "height_mean_cm": 157.5,
+      "source_id": "MEXT2025"
+    },
+    {
+      "sex": "F",
+      "age": 17,
+      "height_mean_cm": 157.9,
+      "source_id": "MEXT2025"
+    }
+  ],
+  "aist_1991_1992": [
+    {
+      "sex": "M",
+      "group": "18-29 years",
+      "height_mean_mm": 1714,
+      "height_sd_mm": 62.55,
+      "height_n": 217,
+      "height_p5_mm": 1611.8,
+      "height_p95_mm": 1819.6,
+      "sitting_height_mean_mm": 926,
+      "sitting_height_sd_mm": 33.93,
+      "sitting_height_n": 217,
+      "sitting_height_p5_mm": 873,
+      "sitting_height_p95_mm": 985.2,
+      "source_id": "AIST9192",
+      "ratio_of_means": 0.540257
+    },
+    {
+      "sex": "F",
+      "group": "18-29 years",
+      "height_mean_mm": 1591.3,
+      "height_sd_mm": 53.63,
+      "height_n": 203,
+      "height_p5_mm": 1511.2,
+      "height_p95_mm": 1695.1,
+      "sitting_height_mean_mm": 867.6,
+      "sitting_height_sd_mm": 27.36,
+      "sitting_height_n": 203,
+      "sitting_height_p5_mm": 824.1,
+      "sitting_height_p95_mm": 918.9,
+      "source_id": "AIST9192",
+      "ratio_of_means": 0.545215
+    },
+    {
+      "sex": "M",
+      "group": "60+ years",
+      "height_mean_mm": 1589,
+      "height_sd_mm": 41.96,
+      "height_n": 46,
+      "height_p5_mm": 1527.3,
+      "height_p95_mm": 1651.8,
+      "sitting_height_mean_mm": 861.8,
+      "sitting_height_sd_mm": 26.01,
+      "sitting_height_n": 47,
+      "sitting_height_p5_mm": 812.6,
+      "sitting_height_p95_mm": 896.5,
+      "source_id": "AIST9192",
+      "ratio_of_means": 0.542354
+    },
+    {
+      "sex": "F",
+      "group": "60+ years",
+      "height_mean_mm": 1467.8,
+      "height_sd_mm": 53.63,
+      "height_n": 49,
+      "height_p5_mm": 1367.4,
+      "height_p95_mm": 1555.6,
+      "sitting_height_mean_mm": 794.7,
+      "sitting_height_sd_mm": 35.32,
+      "sitting_height_n": 50,
+      "sitting_height_p5_mm": 737.8,
+      "sitting_height_p95_mm": 852.8,
+      "source_id": "AIST9192",
+      "ratio_of_means": 0.541423
+    }
+  ],
+  "infant_toddler_2023": [
+    {
+      "sex": "M",
+      "age_band": "6 to <7 months",
+      "length_p3_cm": 63.2,
+      "length_p50_cm": 67.6,
+      "length_p97_cm": 71.6,
+      "source_id": "CFA2023"
+    },
+    {
+      "sex": "F",
+      "age_band": "6 to <7 months",
+      "length_p3_cm": 61.9,
+      "length_p50_cm": 66.3,
+      "length_p97_cm": 70.3,
+      "source_id": "CFA2023"
+    },
+    {
+      "sex": "M",
+      "age_band": "3 to <3.5 years",
+      "height_p3_cm": 87.8,
+      "height_p50_cm": 94.3,
+      "height_p97_cm": 100.8,
+      "source_id": "CFA2023"
+    },
+    {
+      "sex": "F",
+      "age_band": "3 to <3.5 years",
+      "height_p3_cm": 86.8,
+      "height_p50_cm": 93.2,
+      "height_p97_cm": 99.7,
+      "source_id": "CFA2023"
+    }
+  ],
+  "version": "P01-01-BODY-R1",
+  "reference_only": true,
+  "schema_notes": {
+    "school_2015": "文科省2015年度全国表1。平均値と標準偏差。年齢は4月1日現在。",
+    "school_2025": "文科省2025年度全国平均身長。2015年座高とは別集団。",
+    "aist_1991_1992": "AIST 1991–92の青年18–29歳と高齢60歳以上の標本。各項目のnは欠測等により異なる。",
+    "infant_toddler_2023": "こども家庭庁2023年調査の区間別LMS平滑化済み百分位。0.5歳/3歳ちょうどの実測値ではない。",
+    "ratio_of_means": "本版の計算値。座高平均÷身長平均。個人ごとの比率の平均ではない。",
+    "sd": "標準偏差。ゲーム入力の上下限またはパーセンタイル値とは異なる。",
+    "reference_only": "変形生成ツールはこのファイルの統計平均を原本形状の入力として使わない。"
+  },
+  "model_observations": [
+    {
+      "type": "model_observation",
+      "id": "B-M2 v16",
+      "pose": "open",
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel",
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+      "height_u": 29.6,
+      "height_m": 1.85,
+      "height_cm": 185.0,
+      "measurement": "Y=0の足底から無回転の頭箱上面まで。人口統計値ではない。"
+    },
+    {
+      "type": "model_observation",
+      "id": "B-M2 v16",
+      "pose": "relaxed_down",
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+      "height_u": 29.6,
+      "height_m": 1.85,
+      "height_cm": 185.0,
+      "measurement": "Y=0の足底から無回転の頭箱上面まで。人口統計値ではない。"
+    },
+    {
+      "type": "model_observation",
+      "id": "B-F2 v17",
+      "pose": "open",
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_open_plain_v17.bbmodel",
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+      "height_u": 28.4,
+      "height_m": 1.775,
+      "height_cm": 177.5,
+      "measurement": "Y=0の足底から無回転の頭箱上面まで。人口統計値ではない。"
+    },
+    {
+      "type": "model_observation",
+      "id": "B-F2 v17",
+      "pose": "relaxed_down",
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+      "height_u": 28.4,
+      "height_m": 1.775,
+      "height_cm": 177.5,
+      "measurement": "Y=0の足底から無回転の頭箱上面まで。人口統計値ではない。"
+    }
+  ],
+  "requirements_sources": [
+    {
+      "id": "REQ01",
+      "repo": "mereep11001zzz-sketch/minecraft-liferp-design",
+      "commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "path": "docs/experience-design/phase-01-person.md",
+      "purpose": "01-01完成条件、身体形状と後工程の分担",
+      "url": "https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1475ccd6198ae43c02f816faca284fc6b1ed46e9/docs/experience-design/phase-01-person.md",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "id": "REQ02",
+      "repo": "mereep11001zzz-sketch/minecraft-liferp",
+      "commit": "331593bb841b015bcc249a1de96d0fb460a58c5b",
+      "path": "docs/experience-design/people.md",
+      "git_blob": "13580031c6612c51436c0ee447d7f65d9212be5e",
+      "purpose": "小学生・高校生・大人の開始区分、NPC/手動の共通身体辞書",
+      "url": "https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/people.md",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "id": "REQ03",
+      "repo": "mereep11001zzz-sketch/minecraft-liferp",
+      "commit": "331593bb841b015bcc249a1de96d0fb460a58c5b",
+      "path": "docs/development-order.md",
+      "git_blob": "5509446473857282fb3aefc01c85948da8788b33",
+      "purpose": "04.7子育て・04.3開始候補",
+      "url": "https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/development-order.md",
+      "retrieved_on": "2026-12-11"
+    },
+    {
+      "id": "REQ04",
+      "repo": "mereep11001zzz-sketch/minecraft-liferp",
+      "commit": "331593bb841b015bcc249a1de96d0fb460a58c5b",
+      "path": "docs/experience-design/phase-26.md",
+      "git_blob": "12dbca7880b5a9a12c3ca80d2ac42cfd3e5f6b67",
+      "purpose": "出生、加齢、引退・世代継承。時間換算は身体形状の担当外",
+      "url": "https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-26.md",
+      "retrieved_on": "2026-12-11"
+    }
+  ]
+}

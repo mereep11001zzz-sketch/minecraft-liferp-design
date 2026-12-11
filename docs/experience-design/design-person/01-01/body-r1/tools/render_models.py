@@ -152,6 +152,21 @@ def add_ground():
     bpy.context.collection.objects.link(ob); mesh.materials.append(mat)
     return ob
 
+def add_seat_helper(spec):
+    """Separate reference seat; never added to body geometry or box counts."""
+    y=float(spec['y']); width=float(spec['half_width'])
+    z0=float(spec['z_min']); z1=float(spec['z_max'])
+    assert width>0 and z1>z0
+    mat=bpy.data.materials.new('Seat measurement reference'); mat.use_nodes=True
+    bsdf=mat.node_tree.nodes.get('Principled BSDF')
+    bsdf.inputs['Base Color'].default_value=(.28,.45,.52,1)
+    bsdf.inputs['Roughness'].default_value=1; bsdf.inputs['Specular IOR Level'].default_value=0
+    mesh=bpy.data.meshes.new('Reference seat surface')
+    mesh.from_pydata([(-width,y,z0),(-width,y,z1),(width,y,z1),(width,y,z0)],[],[(0,1,2,3)])
+    mesh.update(); ob=bpy.data.objects.new('Reference seat (not a body element)',mesh)
+    bpy.context.collection.objects.link(ob); mesh.materials.append(mat)
+    return ob
+
 def project_point(point,camera,spec):
     rel=Vector(point)-camera.location; right,up,normal=basis(camera.location-Vector(spec['center']))
     cx=rel.dot(right); cy=rel.dot(up); depth=-rel.dot(normal)
@@ -167,10 +182,11 @@ def render_job(job,args,out,cache,previous):
     data=json.loads(path.read_text()); digest=sha256(path)
     specs=[view_spec(v,job) for v in job.get('views',['front','side','back','oblique'])]
     config_digest=hashlib.sha256(json.dumps({'specs':specs,'samples':args.samples,
-        'script_sha256':sha256(__file__)},sort_keys=True).encode()).hexdigest()
+        'script_sha256':sha256(__file__),'seat_helper':job.get('seat_helper')},sort_keys=True).encode()).hexdigest()
     row={'id':job['id'],'model_path':str(path.relative_to(REPO)) if path.is_relative_to(REPO) else str(path),
          'source_sha256':digest,'configuration_sha256':config_digest,'element_count':len(data['elements']),
-         'views':{}}
+         'views':{},'seat_helper':job.get('seat_helper'),
+         'seat_helper_role':'separate measurement reference, excluded from body geometry and element count' if job.get('seat_helper') else None}
     old=previous.get(job['id'],{})
     reusable=old.get('source_sha256')==digest and old.get('configuration_sha256')==config_digest
     to_render=[]
@@ -183,6 +199,7 @@ def render_job(job,args,out,cache,previous):
         row['textures']=old.get('textures',[]); return row
     scene,camera,objects,all_vertices,textures=scene_for(data,args,cache)
     row['textures']=textures; ground=add_ground()
+    seat_reference=add_seat_helper(job['seat_helper']) if job.get('seat_helper') else None
     for spec in to_render:
         name=spec['name']; selected=spec.get('selected_names',list(objects))
         if not set(selected)<=set(objects): raise ValueError('Unknown selected_names')

@@ -20,3 +20,5 @@ blender -b --python tools/render_models.py -- --input render-jobs.json --output 
 `render-manifest.json` は入力モデルSHA-256、内蔵PNGハッシュ、実際のカメラ位置・角度・画像寸法・画角、描画画像ハッシュ、画面外の頂点数を記録する。`--resume` はモデルと描画条件とスクリプトのハッシュがすべて一致した画像だけを再利用する。
 
 細部用view辞書は`name, direction, center, span, width, height, selected_names`を持つ。`selected_names`を与えた図は部品を非表示にした構造図であり、全身比較には使わない。原本ファイル自体は変更しない。
+
+座高の検査図はjobの`seat_helper`で指定した支持面を別オブジェクトとして描画する。`y`が座面高、`half_width`が半幅、`z_min/z_max`が座面の前後端。青灰色の平面は測定用基準面で、人体の箱・当たり判定・家具製品には数えない。台帳に値と用途を記録する。人体の頂点・UVは変更しない。

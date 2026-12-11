@@ -122,9 +122,9 @@ def physical_parameters(sex,age,values):
   chestD=size(b['chest'])[2]*skeletal+.5*skeletal*p['thorax']+g*(.4*m+.3*f),
   abdomenW=size(b['abdomen'])[0]*skeletal+g*.7*f,
   abdomenD=size(b['abdomen'])[2]*skeletal+g*.75*f,
-  pelvisW=size(b['pelvis'])[0]*skeletal*(1+.14*p['hip'])+g*.35*f,
+  pelvisW=size(b['pelvis'])[0]*skeletal*(1+.12*p['hip'])+g*.35*f,
   pelvisD=size(b['pelvis'])[2]*skeletal+g*.4*f,
-  hip_scale=skeletal*(1+.14*p['hip']),
+  hip_scale=skeletal*(1+.12*p['hip']),
   upperW=size(b['arm_R_upper'])[0]*g+g*(asym(m,.25,.45)+asym(f,.1,.18)),
   upperD=size(b['arm_R_upper'])[2]*g+g*(asym(m,.25,.45)+asym(f,.15,.25)),
   lowerW=size(b['arm_R_lower'])[0]*g+g*(.25*m+.1*f),
@@ -136,6 +136,7 @@ def physical_parameters(sex,age,values):
 
 def derive(sex,pose,age=25,**axes):
  """Read the actual pose file and change only documented dimensions/anchors."""
+ if pose=='relaxed_down' and age<3:raise ValueError('M10 starts at age3; younger axial/supine measurement uses the actual open source')
  src=source(sex,pose);j=copy.deepcopy(src);b=elems(src);e=elems(j)
  v=physical_parameters(sex,age,axes);a=v['a'];p=v['p']
  if age==25 and not any(p.values()):return j,v
@@ -188,7 +189,7 @@ def derive(sex,pose,age=25,**axes):
     adult_new=copy.deepcopy(old)
     oy=chest_bottom+(old['origin'][1]-b['chest']['from'][1])*(v['chestH']/size(b['chest'])[1])
     oz=old['origin'][2]-(v['chestD']-size(b['chest'])[2])/2
-    relocate(adult_new,[old['origin'][0]*chest_scale,oy,oz],[chest_scale,a['frame'],a['frame']])
+    relocate(adult_new,[old['origin'][0]*chest_scale,oy,oz],[chest_scale,v['chestH']/size(b['chest'])[1],a['frame']])
     w0=v['chestW']/2-.10*a['frame'];h0=min(v['chestH']*.8,1.8*a['frame']);d0=.08*a['frame']
     c0=np.array([sign*v['chestW']/4,chest_bottom+v['chestH']*.55,-v['chestD']/2+d0]);s0=np.array([w0,h0,d0])
     c1=(np.array(adult_new['from'])+adult_new['to'])/2;s1=size(adult_new)
@@ -209,6 +210,12 @@ def seat_fixture(standing):
    for k in ('from','to','origin'):ob[k]=clean(np.array(ob[k])+delta)
  for ob in j['elements']:
   for k in ('from','to','origin'):ob[k]=clean(np.array(ob[k])-[0,shift,0])
+ # Static seating fit: keep lower limbs and foot support fixed. A deep thigh
+ # needs the torso/pelvis lifted to avoid an abdomen-thigh intersection.
+ lift=max(0.,size(e['leg_R_thigh'])[2]/2-size(e['pelvis'])[1])
+ for ob in j['elements']:
+  if not ob['name'].startswith('leg_'):
+   for k in ('from','to','origin'):ob[k]=clean(np.array(ob[k])+[0,lift,0])
  j['name']+=' seated measurement fixture';return j
 
 def supine_fixture(standing):
@@ -293,11 +300,13 @@ def cases():
  ('muscle-low','筋肉量 下限',{'muscle':-1}),('flesh-low','肉付き 下限',{'flesh':-1}),
  ('tall-lean','高身長＋細身',{'height':1,'muscle':-.7,'flesh':-1}),
  ('short-strong','低身長＋がっしり',{'height':-1,'shoulder':1,'hip':1,'muscle':1,'flesh':.25}),
- ('mixed-edge','骨格＋量感の境界',{'thorax':-1,'hip':-.4,'muscle':.4,'flesh':.6})]
+ ('mixed-edge','骨格＋量感の境界',{'thorax':-1,'hip':-.4,'muscle':.75,'flesh':.6})]
  for sex in ('M','F'):
   for key,label,params in defs:out.append({'id':sex+'-'+key,'sex':sex,'age':25,'label':label,'parameters':params,'role':'adult'})
   for age,label in [(.5,'乳児'),(3,'歩行幼児'),(6,'学童入口'),(10,'小学生'),(13,'中学生・補間'),(16,'高校生'),(70,'高齢者')]:
    params={'muscle':-.35,'flesh':.15} if age==70 else {}
    out.append({'id':sex+'-age-'+str(age).replace('.','p'),'sex':sex,'age':age,'label':label,'parameters':params,'role':'age'})
+  for key,h,label in [('low',-1,'10歳・低身長端'),('high',1,'10歳・高身長端')]:
+   out.append({'id':sex+'-age-10-'+key,'sex':sex,'age':10,'label':label,'parameters':{'height':h},'role':'age-height'})
  return out
 

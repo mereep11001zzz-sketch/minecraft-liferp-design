@@ -1,0 +1,1822 @@
+{
+  "jobs": [
+    {
+      "id": "M-standard",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-standard-T",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__T.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-standard-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 6.092,
+        "half_width": 4.8,
+        "z_min": -6.208000000000001,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "M-standard-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-standard-checker",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__T_checker.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-standard-lines",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__T_lines.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-lean",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-lean__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-lean-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-lean__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-muscle-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-muscle-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-muscle-high-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-muscle-high__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-flesh-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-flesh-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-flesh-high-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-flesh-high__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-height-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-height-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-height-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-height-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-shoulder-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-shoulder-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-shoulder-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-shoulder-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-thorax-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-thorax-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-thorax-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-thorax-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-hip-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-hip-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-hip-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-hip-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-leg-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-leg-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-leg-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-leg-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-muscle-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-muscle-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-flesh-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-flesh-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-tall-lean",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-tall-lean__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-tall-lean-T",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-tall-lean__T.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-tall-lean-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-tall-lean__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-tall-lean-checker",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-tall-lean__T_checker.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-tall-lean-lines",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-tall-lean__T_lines.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-short-strong",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-short-strong__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-short-strong-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-short-strong__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 4.876063740457999,
+        "half_width": 4.8,
+        "z_min": -5.210186259542001,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "M-short-strong-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-short-strong__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-mixed-edge",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-mixed-edge__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-0p5",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-0p5__supine.bbmodel",
+      "pose": "supine",
+      "views": [
+        {
+          "name": "front",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "center": [
+            0,
+            2,
+            6
+          ],
+          "span": 36,
+          "width": 600,
+          "height": 900
+        },
+        {
+          "name": "side",
+          "direction": [
+            1,
+            0.12,
+            0
+          ],
+          "center": [
+            0,
+            2,
+            6
+          ],
+          "span": 36,
+          "width": 600,
+          "height": 900
+        },
+        {
+          "name": "back",
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "center": [
+            0,
+            2,
+            6
+          ],
+          "span": 36,
+          "width": 600,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "direction": [
+            0.7,
+            0.8,
+            -0.3
+          ],
+          "center": [
+            0,
+            2,
+            6
+          ],
+          "span": 36,
+          "width": 600,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "M-age-3",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-3__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-3-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-3__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 1.9753587786259996,
+        "half_width": 4.8,
+        "z_min": -1.7126412213739997,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "M-age-6",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-6__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-6-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-6__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 3.1440458015269996,
+        "half_width": 4.8,
+        "z_min": -2.8819541984729997,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "M-age-10",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-10__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-10-T",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-10__T.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-10-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-10__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 3.9305801526719994,
+        "half_width": 4.8,
+        "z_min": -3.7914198473280005,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "M-age-10-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-10__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-age-13",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-13__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-13-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-13__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 4.810160305344,
+        "half_width": 4.8,
+        "z_min": -4.778839694656001,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "M-age-16",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-16__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-16-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-16__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 5.689740458015,
+        "half_width": 4.8,
+        "z_min": -5.766259541985001,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "M-age-16-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-16__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-age-70",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-70__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-70-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-70__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 6.0945,
+        "half_width": 4.8,
+        "z_min": -6.208000000000001,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "M-age-70-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-70__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "M-age-10-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-10-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-age-10-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-age-10-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-standard",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-standard-T",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__T.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-standard-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 5.831999999999999,
+        "half_width": 4.8,
+        "z_min": -5.968,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "F-standard-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-standard-checker",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__T_checker.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-standard-lines",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__T_lines.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-lean",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-lean__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-lean-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-lean__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-muscle-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-muscle-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-muscle-high-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-muscle-high__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-flesh-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-flesh-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-flesh-high-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-flesh-high__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-height-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-height-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-height-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-height-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-shoulder-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-shoulder-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-shoulder-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-shoulder-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-thorax-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-thorax-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-thorax-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-thorax-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-hip-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-hip-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-hip-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-hip-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-leg-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-leg-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-leg-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-leg-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-muscle-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-muscle-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-flesh-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-flesh-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-tall-lean",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-tall-lean__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-tall-lean-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-tall-lean__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-short-strong",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-short-strong__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-short-strong-T",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-short-strong__T.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-short-strong-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-short-strong__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 4.619088095238,
+        "half_width": 4.8,
+        "z_min": -4.9671619047619995,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "F-short-strong-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-short-strong__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-short-strong-checker",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-short-strong__T_checker.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-short-strong-lines",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-short-strong__T_lines.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-mixed-edge",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-mixed-edge__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-0p5",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-0p5__supine.bbmodel",
+      "pose": "supine",
+      "views": [
+        {
+          "name": "front",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "center": [
+            0,
+            2,
+            6
+          ],
+          "span": 36,
+          "width": 600,
+          "height": 900
+        },
+        {
+          "name": "side",
+          "direction": [
+            1,
+            0.12,
+            0
+          ],
+          "center": [
+            0,
+            2,
+            6
+          ],
+          "span": 36,
+          "width": 600,
+          "height": 900
+        },
+        {
+          "name": "back",
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "center": [
+            0,
+            2,
+            6
+          ],
+          "span": 36,
+          "width": 600,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "direction": [
+            0.7,
+            0.8,
+            -0.3
+          ],
+          "center": [
+            0,
+            2,
+            6
+          ],
+          "span": 36,
+          "width": 600,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "F-age-0p5-checker",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-0p5__T_checker.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-0p5-lines",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-0p5__T_lines.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-3",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-3__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-3-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-3__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 1.9894126984129998,
+        "half_width": 4.8,
+        "z_min": -1.6935873015869998,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "F-age-6",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-6__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-6-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-6__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 3.1604285714289997,
+        "half_width": 4.8,
+        "z_min": -2.9185714285709996,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "F-age-10",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-10__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-10-T",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-10__T.bbmodel",
+      "pose": "open",
+      "views": [
+        "front",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-10-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-10__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 4.077015873015999,
+        "half_width": 4.8,
+        "z_min": -3.908984126984,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "F-age-10-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-10__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-age-13",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-13__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-13-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-13__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 4.8173571428569995,
+        "half_width": 4.8,
+        "z_min": -4.795142857143,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "F-age-16",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-16__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-16-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-16__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 5.557698412698,
+        "half_width": 4.8,
+        "z_min": -5.681301587302,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "F-age-16-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-16__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-age-70",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-70__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-70-seat",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-70__seat.bbmodel",
+      "pose": "seat",
+      "views": [
+        {
+          "name": "side",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        },
+        {
+          "name": "oblique",
+          "center": [
+            0,
+            12,
+            -4
+          ],
+          "span": 30,
+          "width": 1080,
+          "height": 900
+        }
+      ],
+      "seat_helper": {
+        "y": 5.834499999999999,
+        "half_width": 4.8,
+        "z_min": -5.968,
+        "z_max": 1.8
+      }
+    },
+    {
+      "id": "F-age-70-play",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-70__measurement.bbmodel",
+      "views": [
+        "play2",
+        "play4",
+        "play8"
+      ]
+    },
+    {
+      "id": "F-age-10-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-10-low__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "F-age-10-high",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-age-10-high__measurement.bbmodel",
+      "pose": "measurement",
+      "views": [
+        "front",
+        "side",
+        "back",
+        "oblique"
+      ]
+    },
+    {
+      "id": "M-hand-R",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__T.bbmodel",
+      "views": [
+        {
+          "name": "front",
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "selected_names": [
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb"
+          ],
+          "center": [
+            13.5,
+            21.75,
+            0
+          ],
+          "span": 5.8,
+          "width": 800,
+          "height": 700
+        },
+        {
+          "name": "oblique",
+          "direction": [
+            0.45,
+            0.25,
+            -1
+          ],
+          "selected_names": [
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb"
+          ],
+          "center": [
+            13.5,
+            21.75,
+            0
+          ],
+          "span": 5.8,
+          "width": 800,
+          "height": 700
+        }
+      ]
+    },
+    {
+      "id": "M-hand-L",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__T.bbmodel",
+      "views": [
+        {
+          "name": "front",
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "selected_names": [
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb"
+          ],
+          "center": [
+            -13.5,
+            21.75,
+            0
+          ],
+          "span": 5.8,
+          "width": 800,
+          "height": 700
+        },
+        {
+          "name": "oblique",
+          "direction": [
+            -0.45,
+            0.25,
+            -1
+          ],
+          "selected_names": [
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb"
+          ],
+          "center": [
+            -13.5,
+            21.75,
+            0
+          ],
+          "span": 5.8,
+          "width": 800,
+          "height": 700
+        }
+      ]
+    },
+    {
+      "id": "F-hand-R",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__T.bbmodel",
+      "views": [
+        {
+          "name": "front",
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "selected_names": [
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb"
+          ],
+          "center": [
+            13.5,
+            21.75,
+            0
+          ],
+          "span": 5.8,
+          "width": 800,
+          "height": 700
+        },
+        {
+          "name": "oblique",
+          "direction": [
+            0.45,
+            0.25,
+            -1
+          ],
+          "selected_names": [
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb"
+          ],
+          "center": [
+            13.5,
+            21.75,
+            0
+          ],
+          "span": 5.8,
+          "width": 800,
+          "height": 700
+        }
+      ]
+    },
+    {
+      "id": "F-hand-L",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__T.bbmodel",
+      "views": [
+        {
+          "name": "front",
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "selected_names": [
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb"
+          ],
+          "center": [
+            -13.5,
+            21.75,
+            0
+          ],
+          "span": 5.8,
+          "width": 800,
+          "height": 700
+        },
+        {
+          "name": "oblique",
+          "direction": [
+            -0.45,
+            0.25,
+            -1
+          ],
+          "selected_names": [
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb"
+          ],
+          "center": [
+            -13.5,
+            21.75,
+            0
+          ],
+          "span": 5.8,
+          "width": 800,
+          "height": 700
+        }
+      ]
+    }
+  ]
+}
