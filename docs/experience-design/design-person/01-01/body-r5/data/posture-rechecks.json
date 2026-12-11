@@ -1,0 +1,968 @@
+{
+  "version": "P01-01-BODY-R5",
+  "preserved_saved_postures": true,
+  "affected_body_case": "F-thinlean-edge-positive",
+  "new_original_count": 6,
+  "poses": [
+    {
+      "id": "posture-F-thinlean-edge-positive-natural",
+      "sex": "F",
+      "body_case": "thinlean-edge-positive",
+      "posture_key": "natural",
+      "label_ja": "自然立ち",
+      "parameters": {
+        "label": "自然立ち",
+        "pelvis": [
+          0,
+          -0.1,
+          0.1
+        ],
+        "pelvis_roll": 0,
+        "abdomen_pitch": -1.0,
+        "chest_pitch": -1.0,
+        "torso_roll": 0,
+        "stance": 0.1,
+        "step": [
+          0,
+          0
+        ],
+        "toe": 0,
+        "arm_spread": 0,
+        "arm_forward": 0,
+        "elbow": 3,
+        "shoulder_drop": 0.06,
+        "shoulder_back": 0,
+        "support": "両足で支える"
+      },
+      "source_body_case": "F-thinlean-edge-positive",
+      "explanation_ja": {
+        "状態": "肩と膝を少し緩め、足の上で立つ。",
+        "変えたもの": "骨盤を少し下げ、膝・肩・肘に小さな緩みをつけた。",
+        "揃えたもの": "同じ変更後の体格と入力・箱寸法・無地。BODY-R3の6姿勢定義を保持。",
+        "見るところ": "膝の緩み、肩の高さ、両足の接地と水平の目線を見る。"
+      },
+      "support_label_ja": "両足で支える",
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          24.754806543005,
+          -0.015185882486
+        ],
+        "chest_center_u": [
+          0.0,
+          19.315080691723,
+          0.016228449101
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          20.554882695426,
+          -0.006459679267
+        ],
+        "R_shoulder_u": [
+          3.359999999997,
+          20.554882695426,
+          -0.006459679267
+        ],
+        "L_shoulder_u": [
+          -3.359999999997,
+          20.554882695426,
+          -0.006459679267
+        ],
+        "pelvis_center_u": [
+          0.0,
+          13.805811754972,
+          0.1
+        ],
+        "eye_origin_u": [
+          0.0,
+          25.508806543005,
+          -2.925185882486
+        ],
+        "eye_forward_vector": [
+          0,
+          0,
+          -1
+        ],
+        "R_hip_u": [
+          1.65,
+          13.190392292356,
+          0.1
+        ],
+        "R_knee_u": [
+          1.701061513125,
+          6.942392350331,
+          -0.723760577216
+        ],
+        "R_ankle_u": [
+          1.75,
+          0.954170606661,
+          0.0
+        ],
+        "R_knee_bend_degrees": 14.40187326,
+        "R_knee_attachment_inset_u": 0.2657232651807101,
+        "R_ankle_attachment_inset_u": 0.1458293933393949,
+        "L_hip_u": [
+          -1.65,
+          13.190392292356,
+          0.1
+        ],
+        "L_knee_u": [
+          -1.701061513125,
+          6.942392350331,
+          -0.723760577216
+        ],
+        "L_ankle_u": [
+          -1.75,
+          0.954170606661,
+          0.0
+        ],
+        "L_knee_bend_degrees": 14.40187326,
+        "L_knee_attachment_inset_u": 0.2657232651807094,
+        "L_ankle_attachment_inset_u": 0.14582939333939468
+      },
+      "r3_authoring_geometry_status_before_bridge_attachment": "PASS",
+      "input_body_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "formal_adoption": false,
+      "inherited_pose_definition": "body-r3/tools/posture_rules.py::POSES[natural]",
+      "shoulder_bridge_motion": "Rigid chest-relative transform; original local dimensions and UV kept.",
+      "case_id": "F-thinlean-edge-positive",
+      "original_label_ja": "自然立ち",
+      "source_model": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_path": "models/posture-F-thinlean-edge-positive-natural.bbmodel",
+      "source_model_path": "../body-r4/models/posture-F-thinlean-fit-strong-natural.bbmodel",
+      "source_body_path": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_sha256": "1f97a49ca523ef045584e53426b4d47e77ff7cd2a75c6ef51e8ca0876c2a1ed6",
+      "source_model_sha256": "7812e82b0c4e848b87d89232d127b17ea65c3403e31c9c40cb7fbb38058ee5c5",
+      "source_body_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_r4_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "status": "PASS",
+      "edit_scope": "Only breast_R/breast_L replaced with rigid chest-relative R5 meshes; all saved posture body parts unchanged.",
+      "allowed": true,
+      "classification": "ACCEPTED_STATIC_SAMPLE",
+      "independent_audit": "proof/revision-geometry-audit.json",
+      "audit_errors": []
+    },
+    {
+      "id": "posture-F-thinlean-edge-positive-upright",
+      "sex": "F",
+      "body_case": "thinlean-edge-positive",
+      "posture_key": "upright",
+      "label_ja": "背筋を伸ばす",
+      "parameters": {
+        "label": "背筋を伸ばす",
+        "pelvis": [
+          0,
+          0,
+          0
+        ],
+        "pelvis_roll": 0,
+        "abdomen_pitch": 0,
+        "chest_pitch": 0,
+        "torso_roll": 0,
+        "stance": 0,
+        "step": [
+          0,
+          0
+        ],
+        "toe": 0,
+        "arm_spread": 0,
+        "arm_forward": 0,
+        "elbow": 0,
+        "shoulder_drop": 0,
+        "shoulder_back": 0,
+        "support": "両足で均等に支える"
+      },
+      "source_body_case": "F-thinlean-edge-positive",
+      "explanation_ja": {
+        "状態": "頭と胸を骨盤の上にそろえて立つ。胸は前へ突き出さない。",
+        "変えたもの": "頭・胸・骨盤を縦にそろえ、膝を伸ばした。",
+        "揃えたもの": "同じ変更後の体格と入力・箱寸法・無地。BODY-R3の6姿勢定義を保持。",
+        "見るところ": "真横で頭・胸・骨盤が重なること、胸を張る姿勢との違いを見る。"
+      },
+      "support_label_ja": "両足で均等に支える",
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          25.5,
+          0.0
+        ],
+        "chest_center_u": [
+          0.0,
+          20.0,
+          0.0
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          21.3,
+          0.0
+        ],
+        "R_shoulder_u": [
+          3.329999999997,
+          21.3,
+          0.0
+        ],
+        "L_shoulder_u": [
+          -3.329999999997,
+          21.3,
+          0.0
+        ],
+        "pelvis_center_u": [
+          0.0,
+          14.45,
+          0.0
+        ],
+        "eye_origin_u": [
+          0.0,
+          26.254,
+          -2.91
+        ],
+        "eye_forward_vector": [
+          0,
+          0,
+          -1
+        ],
+        "R_hip_u": [
+          1.65,
+          13.7,
+          0.0
+        ],
+        "R_knee_u": [
+          1.65,
+          7.132,
+          0.0
+        ],
+        "R_ankle_u": [
+          1.65,
+          1.1,
+          0.0
+        ],
+        "R_knee_bend_degrees": 0.0,
+        "R_knee_attachment_inset_u": 0.0,
+        "R_ankle_attachment_inset_u": 0.0,
+        "L_hip_u": [
+          -1.65,
+          13.7,
+          0.0
+        ],
+        "L_knee_u": [
+          -1.65,
+          7.132,
+          0.0
+        ],
+        "L_ankle_u": [
+          -1.65,
+          1.1,
+          0.0
+        ],
+        "L_knee_bend_degrees": 0.0,
+        "L_knee_attachment_inset_u": 0.0,
+        "L_ankle_attachment_inset_u": 0.0
+      },
+      "r3_authoring_geometry_status_before_bridge_attachment": "PASS",
+      "input_body_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "formal_adoption": false,
+      "inherited_pose_definition": "body-r3/tools/posture_rules.py::POSES[upright]",
+      "shoulder_bridge_motion": "Rigid chest-relative transform; original local dimensions and UV kept.",
+      "case_id": "F-thinlean-edge-positive",
+      "original_label_ja": "背筋を伸ばす",
+      "source_model": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_path": "models/posture-F-thinlean-edge-positive-upright.bbmodel",
+      "source_model_path": "../body-r4/models/posture-F-thinlean-fit-strong-upright.bbmodel",
+      "source_body_path": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_sha256": "47b8a554f03bec038ffec3e335617321c1355fffa4e425f92cc563c818cc698e",
+      "source_model_sha256": "acbb9c70360c5c8cda86aae37393e90f0795c97ba20f774fc04868d1c085324f",
+      "source_body_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_r4_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "status": "PASS",
+      "edit_scope": "Only breast_R/breast_L replaced with rigid chest-relative R5 meshes; all saved posture body parts unchanged.",
+      "allowed": true,
+      "classification": "ACCEPTED_STATIC_SAMPLE",
+      "independent_audit": "proof/revision-geometry-audit.json",
+      "audit_errors": []
+    },
+    {
+      "id": "posture-F-thinlean-edge-positive-forward",
+      "sex": "F",
+      "body_case": "thinlean-edge-positive",
+      "posture_key": "forward",
+      "label_ja": "少し前かがみ（不許容）",
+      "parameters": {
+        "label": "少し前かがみ",
+        "pelvis": [
+          0,
+          -0.14,
+          0.52
+        ],
+        "pelvis_roll": 0,
+        "abdomen_pitch": -11,
+        "chest_pitch": -11,
+        "torso_roll": 0,
+        "stance": 0.15,
+        "step": [
+          0,
+          0
+        ],
+        "toe": 0,
+        "arm_spread": 0,
+        "arm_forward": 8,
+        "elbow": 5,
+        "shoulder_drop": 0.04,
+        "shoulder_back": 0,
+        "support": "両足で支える"
+      },
+      "source_body_case": "F-thinlean-edge-positive",
+      "explanation_ja": {
+        "状態": "上体を少し前へ倒し、骨盤を後ろへ寄せて両足で支える。",
+        "変えたもの": "上体・骨盤・膝を連動させ、首と頭は上体から独立して配置した。",
+        "揃えたもの": "同じ変更後の体格と入力・箱寸法・無地。BODY-R3の6姿勢定義を保持。",
+        "見るところ": "真横の前傾と骨盤の後退、床を見ない水平の目線を見る。"
+      },
+      "support_label_ja": "両足で支える",
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          24.280382216366,
+          -0.739339369485
+        ],
+        "chest_center_u": [
+          0.0,
+          19.025710821259,
+          -0.395883177807
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          20.261826159741,
+          -0.643934871797
+        ],
+        "R_shoulder_u": [
+          3.359999999997,
+          20.261826159741,
+          -0.643934871797
+        ],
+        "L_shoulder_u": [
+          -3.359999999997,
+          20.261826159741,
+          -0.643934871797
+        ],
+        "pelvis_center_u": [
+          0.0,
+          13.695523603005,
+          0.52
+        ],
+        "eye_origin_u": [
+          0.0,
+          25.034382216366,
+          -3.649339369485
+        ],
+        "eye_forward_vector": [
+          0,
+          0,
+          -1
+        ],
+        "R_hip_u": [
+          1.65,
+          13.131329474048,
+          0.52
+        ],
+        "R_knee_u": [
+          1.726016025717,
+          6.96696158224,
+          -0.620126891095
+        ],
+        "R_ankle_u": [
+          1.8,
+          0.967378845875,
+          0.0
+        ],
+        "R_knee_bend_degrees": 16.37869823,
+        "R_knee_attachment_inset_u": 0.29862209868309264,
+        "R_ankle_attachment_inset_u": 0.13262115412514347,
+        "L_hip_u": [
+          -1.65,
+          13.131329474048,
+          0.52
+        ],
+        "L_knee_u": [
+          -1.726016025717,
+          6.96696158224,
+          -0.620126891095
+        ],
+        "L_ankle_u": [
+          -1.8,
+          0.967378845875,
+          0.0
+        ],
+        "L_knee_bend_degrees": 16.37869823,
+        "L_knee_attachment_inset_u": 0.2986220986830919,
+        "L_ankle_attachment_inset_u": 0.132621154125143
+      },
+      "r3_authoring_geometry_status_before_bridge_attachment": "FAIL",
+      "input_body_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "formal_adoption": false,
+      "inherited_pose_definition": "body-r3/tools/posture_rules.py::POSES[forward]",
+      "shoulder_bridge_motion": "Rigid chest-relative transform; original local dimensions and UV kept.",
+      "case_id": "F-thinlean-edge-positive",
+      "original_label_ja": "少し前かがみ",
+      "source_model": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_path": "diagnostics/posture-F-thinlean-edge-positive-forward.bbmodel",
+      "source_model_path": "../body-r4/models/posture-F-thinlean-fit-strong-forward.bbmodel",
+      "source_body_path": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_sha256": "542b830d2602cc79ba0a77f90c6e79e9dbc0c191b3a6177522238ac4d6229336",
+      "source_model_sha256": "093aa254cfd345b1677e73d0598a8fe55b14889103bf1588af04c048c805b351",
+      "source_body_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_r4_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "status": "FAIL",
+      "edit_scope": "Only breast_R/breast_L replaced with rigid chest-relative R5 meshes; all saved posture body parts unchanged.",
+      "allowed": false,
+      "classification": "DOCUMENTED_REJECTED_COMBINATION",
+      "rejection": {
+        "reason_ja": "同側上腕が新しい胸の付け根へ入り込む。保存姿勢と腕を変えず、この組み合わせは不許容とする。",
+        "pairs": [
+          [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          [
+            "breast_L",
+            "arm_L_upper"
+          ]
+        ]
+      },
+      "independent_audit": "proof/revision-geometry-audit.json",
+      "audit_errors": [
+        "new mesh intersects breast_R/arm_R_upper",
+        "new mesh intersects breast_L/arm_L_upper"
+      ]
+    },
+    {
+      "id": "posture-F-thinlean-edge-positive-imposing",
+      "sex": "F",
+      "body_case": "thinlean-edge-positive",
+      "posture_key": "imposing",
+      "label_ja": "胸を張って威圧感のある立ち方",
+      "parameters": {
+        "label": "胸を張って威圧感のある立ち方",
+        "pelvis": [
+          0,
+          -0.1,
+          0.08
+        ],
+        "pelvis_roll": 0,
+        "abdomen_pitch": -10,
+        "chest_pitch": 0,
+        "torso_roll": 0,
+        "stance": 1.1,
+        "step": [
+          0,
+          0
+        ],
+        "toe": 6,
+        "arm_spread": 8,
+        "arm_forward": -3,
+        "elbow": 0,
+        "shoulder_drop": 0,
+        "shoulder_back": 0.14,
+        "support": "幅を広げた両足で支える"
+      },
+      "source_body_case": "F-thinlean-edge-positive",
+      "explanation_ja": {
+        "状態": "同じ体格で胸を張り、肩と足幅を開いて両足で支える。",
+        "変えたもの": "胴から胸を前へ送り、肩を開いて足幅を広げた。顎は上げない。",
+        "揃えたもの": "同じ変更後の体格と入力・箱寸法・無地。BODY-R3の6姿勢定義を保持。",
+        "見るところ": "胸の前後位置と開いた肩・足幅、「背筋を伸ばす」との違いを見る。"
+      },
+      "support_label_ja": "幅を広げた両足で支える",
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          24.484138073152,
+          -0.840944533001
+        ],
+        "chest_center_u": [
+          0.0,
+          19.044138073152,
+          -0.840944533001
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          20.344138073152,
+          -0.700944533001
+        ],
+        "R_shoulder_u": [
+          3.359999999997,
+          20.344138073152,
+          -0.700944533001
+        ],
+        "L_shoulder_u": [
+          -3.359999999997,
+          20.344138073152,
+          -0.700944533001
+        ],
+        "pelvis_center_u": [
+          0.0,
+          13.765937254878,
+          0.08
+        ],
+        "eye_origin_u": [
+          0.0,
+          25.238138073152,
+          -3.750944533001
+        ],
+        "eye_forward_vector": [
+          0,
+          0,
+          -1
+        ],
+        "R_hip_u": [
+          1.65,
+          13.216059453776,
+          0.08
+        ],
+        "R_knee_u": [
+          2.21477519567,
+          6.90000449347,
+          -0.520907469211
+        ],
+        "R_ankle_u": [
+          2.75,
+          0.914420660848,
+          0.0
+        ],
+        "R_knee_bend_degrees": 10.36735633,
+        "R_knee_attachment_inset_u": 0.19833665961860789,
+        "R_ankle_attachment_inset_u": 0.18557933915202493,
+        "L_hip_u": [
+          -1.65,
+          13.216059453776,
+          0.08
+        ],
+        "L_knee_u": [
+          -2.21477519567,
+          6.90000449347,
+          -0.520907469211
+        ],
+        "L_ankle_u": [
+          -2.75,
+          0.914420660848,
+          0.0
+        ],
+        "L_knee_bend_degrees": 10.36735633,
+        "L_knee_attachment_inset_u": 0.19833665961860922,
+        "L_ankle_attachment_inset_u": 0.18557933915202574
+      },
+      "r3_authoring_geometry_status_before_bridge_attachment": "PASS",
+      "input_body_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "formal_adoption": false,
+      "inherited_pose_definition": "body-r3/tools/posture_rules.py::POSES[imposing]",
+      "shoulder_bridge_motion": "Rigid chest-relative transform; original local dimensions and UV kept.",
+      "case_id": "F-thinlean-edge-positive",
+      "original_label_ja": "胸を張って威圧感のある立ち方",
+      "source_model": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_path": "models/posture-F-thinlean-edge-positive-imposing.bbmodel",
+      "source_model_path": "../body-r4/models/posture-F-thinlean-fit-strong-imposing.bbmodel",
+      "source_body_path": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_sha256": "21c2bebbc625c68f9236fded32202be06f7d5961a916f6e14a1bb3a64a141ae9",
+      "source_model_sha256": "0dabd96ca1bf5850ece9ce94f69de1590d581acd5ce1b033f23186f38c087fca",
+      "source_body_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_r4_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "status": "PASS",
+      "edit_scope": "Only breast_R/breast_L replaced with rigid chest-relative R5 meshes; all saved posture body parts unchanged.",
+      "allowed": true,
+      "classification": "ACCEPTED_STATIC_SAMPLE",
+      "independent_audit": "proof/revision-geometry-audit.json",
+      "audit_errors": []
+    },
+    {
+      "id": "posture-F-thinlean-edge-positive-weight_shift",
+      "sex": "F",
+      "body_case": "thinlean-edge-positive",
+      "posture_key": "weight_shift",
+      "label_ja": "片足に重さを預ける",
+      "parameters": {
+        "label": "片足に重さを預ける",
+        "pelvis": [
+          1.05,
+          -0.1,
+          0
+        ],
+        "pelvis_roll": 1.5,
+        "abdomen_pitch": 0,
+        "chest_pitch": 0,
+        "torso_roll": -3,
+        "stance": 0.12,
+        "step": [
+          0,
+          -0.2
+        ],
+        "toe": 0,
+        "arm_spread": 0,
+        "arm_forward": 0,
+        "elbow": 4,
+        "shoulder_drop": 0,
+        "shoulder_back": 0,
+        "support": "右足を主にして支え、左膝を緩める"
+      },
+      "source_body_case": "F-thinlean-edge-positive",
+      "explanation_ja": {
+        "状態": "骨盤を右足側へ寄せ、左膝と肩の左右差をつける。",
+        "変えたもの": "右側へ骨盤を移し、左右の膝の緩みと肩の傾きを変えた。",
+        "揃えたもの": "同じ変更後の体格と入力・箱寸法・無地。BODY-R3の6姿勢定義を保持。",
+        "見るところ": "正面の骨盤の寄り、主に支える右足、緩めた左膝を見る。"
+      },
+      "support_label_ja": "右足を主にして支え、左膝を緩める",
+      "landmarks": {
+        "head_center_u": [
+          1.358658911503,
+          24.309790762216,
+          0.0
+        ],
+        "chest_center_u": [
+          1.264454190266,
+          18.882526545833,
+          0.0
+        ],
+        "shoulder_midpoint_u": [
+          1.332490933381,
+          20.180744941014,
+          0.0
+        ],
+        "R_shoulder_u": [
+          4.687927284111,
+          20.006466206725,
+          0.0
+        ],
+        "L_shoulder_u": [
+          -2.022945417348,
+          20.355023675303,
+          0.0
+        ],
+        "pelvis_center_u": [
+          1.05,
+          13.63140875622,
+          0.0
+        ],
+        "eye_origin_u": [
+          1.358658911503,
+          25.063790762216,
+          -2.91
+        ],
+        "eye_forward_vector": [
+          0,
+          0,
+          -1
+        ],
+        "R_hip_u": [
+          2.754744908029,
+          13.357234301963,
+          0.0
+        ],
+        "R_knee_u": [
+          2.246416011586,
+          6.952607387668,
+          -0.357087632067
+        ],
+        "R_ankle_u": [
+          1.77,
+          0.950062909955,
+          0.0
+        ],
+        "R_knee_bend_degrees": 6.57504782,
+        "R_knee_attachment_inset_u": 0.13331618840249165,
+        "R_ankle_attachment_inset_u": 0.14993709004505065,
+        "L_hip_u": [
+          -0.534663819315,
+          13.093055906791,
+          0.0
+        ],
+        "L_knee_u": [
+          -1.165744087028,
+          6.858184022131,
+          -0.817025442569
+        ],
+        "L_ankle_u": [
+          -1.77,
+          0.888328211907,
+          -0.2
+        ],
+        "L_knee_bend_degrees": 13.29921636,
+        "L_knee_attachment_inset_u": 0.24823574045483518,
+        "L_ankle_attachment_inset_u": 0.21167178809283266
+      },
+      "r3_authoring_geometry_status_before_bridge_attachment": "PASS",
+      "input_body_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "formal_adoption": false,
+      "inherited_pose_definition": "body-r3/tools/posture_rules.py::POSES[weight_shift]",
+      "shoulder_bridge_motion": "Rigid chest-relative transform; original local dimensions and UV kept.",
+      "case_id": "F-thinlean-edge-positive",
+      "original_label_ja": "片足に重さを預ける",
+      "source_model": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_path": "models/posture-F-thinlean-edge-positive-weight_shift.bbmodel",
+      "source_model_path": "../body-r4/models/posture-F-thinlean-fit-strong-weight_shift.bbmodel",
+      "source_body_path": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_sha256": "b8f4be9b55b92ad8b7b9254b512aeacce66b0d1ae508b07764f441c06a427054",
+      "source_model_sha256": "1055a71bb8eaf678fd316b1b4c85ad2764ed2c85039165a0df293c79294b4dc9",
+      "source_body_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_r4_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "status": "PASS",
+      "edit_scope": "Only breast_R/breast_L replaced with rigid chest-relative R5 meshes; all saved posture body parts unchanged.",
+      "allowed": true,
+      "classification": "ACCEPTED_STATIC_SAMPLE",
+      "independent_audit": "proof/revision-geometry-audit.json",
+      "audit_errors": []
+    },
+    {
+      "id": "posture-F-thinlean-edge-positive-braced",
+      "sex": "F",
+      "body_case": "thinlean-edge-positive",
+      "posture_key": "braced",
+      "label_ja": "身構える（不許容）",
+      "parameters": {
+        "label": "身構える",
+        "pelvis": [
+          0,
+          -0.3,
+          0.35
+        ],
+        "pelvis_roll": 0,
+        "abdomen_pitch": 0,
+        "chest_pitch": 0,
+        "torso_roll": 0,
+        "stance": 0.65,
+        "step": [
+          -0.45,
+          1.35
+        ],
+        "toe": 3,
+        "arm_spread": 5,
+        "arm_forward": 12,
+        "elbow": 22,
+        "shoulder_drop": 0.02,
+        "shoulder_back": 0,
+        "support": "左足を引き、前後の両足で支える"
+      },
+      "source_body_case": "F-thinlean-edge-positive",
+      "explanation_ja": {
+        "状態": "左足を少し引き、膝を曲げて腰を落として構える。",
+        "変えたもの": "前後の足位置と膝・骨盤・腕の置き方を連動させた。",
+        "揃えたもの": "同じ変更後の体格と入力・箱寸法・無地。BODY-R3の6姿勢定義を保持。",
+        "見るところ": "低い腰と前後の足、胸を張って大きく見せる姿勢との違いを見る。"
+      },
+      "support_label_ja": "左足を引き、前後の両足で支える",
+      "landmarks": {
+        "head_center_u": [
+          -0.027016617841,
+          24.098485491482,
+          0.35
+        ],
+        "chest_center_u": [
+          -0.027016617841,
+          18.658485491482,
+          0.35
+        ],
+        "shoulder_midpoint_u": [
+          -0.027016617841,
+          19.938485491482,
+          0.35
+        ],
+        "R_shoulder_u": [
+          3.332983382156,
+          19.938485491482,
+          0.35
+        ],
+        "L_shoulder_u": [
+          -3.387016617838,
+          19.938485491482,
+          0.35
+        ],
+        "pelvis_center_u": [
+          0.0,
+          13.21505255116,
+          0.35
+        ],
+        "eye_origin_u": [
+          -0.027016617841,
+          24.852485491482,
+          -2.56
+        ],
+        "eye_forward_vector": [
+          0,
+          0,
+          -1
+        ],
+        "R_hip_u": [
+          1.680010893402,
+          12.795751581973,
+          0.35
+        ],
+        "R_knee_u": [
+          1.989064504485,
+          6.864916545328,
+          -1.27696005284
+        ],
+        "R_ankle_u": [
+          2.3,
+          0.897967560408,
+          -0.45
+        ],
+        "R_knee_bend_degrees": 23.20014552,
+        "R_knee_attachment_inset_u": 0.4102960951376575,
+        "R_ankle_attachment_inset_u": 0.20203243959219394,
+        "L_hip_u": [
+          -1.617083976836,
+          12.657312365526,
+          0.35
+        ],
+        "L_knee_u": [
+          -1.968169218948,
+          6.538337662014,
+          -0.331448892454
+        ],
+        "L_ankle_u": [
+          -2.3,
+          0.754944025506,
+          1.35
+        ],
+        "L_knee_bend_degrees": 22.53019818,
+        "L_knee_attachment_inset_u": 0.4011949226136986,
+        "L_ankle_attachment_inset_u": 0.3450559744944656
+      },
+      "r3_authoring_geometry_status_before_bridge_attachment": "FAIL",
+      "input_body_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "formal_adoption": false,
+      "inherited_pose_definition": "body-r3/tools/posture_rules.py::POSES[braced]",
+      "shoulder_bridge_motion": "Rigid chest-relative transform; original local dimensions and UV kept.",
+      "case_id": "F-thinlean-edge-positive",
+      "original_label_ja": "身構える",
+      "source_model": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_path": "diagnostics/posture-F-thinlean-edge-positive-braced.bbmodel",
+      "source_model_path": "../body-r4/models/posture-F-thinlean-fit-strong-braced.bbmodel",
+      "source_body_path": "models/F-thinlean-edge-positive__measurement.bbmodel",
+      "model_sha256": "8aeaa6dfdc2263a51f21b647a5582b743855f57e579194f3b28764f441c5048f",
+      "source_model_sha256": "779804c3062e170a76e6e1163136c3b13da763c29adad33f797261ca1e5b29f2",
+      "source_body_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8",
+      "source_r4_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "status": "FAIL",
+      "edit_scope": "Only breast_R/breast_L replaced with rigid chest-relative R5 meshes; all saved posture body parts unchanged.",
+      "allowed": false,
+      "classification": "DOCUMENTED_REJECTED_COMBINATION",
+      "rejection": {
+        "reason_ja": "同側上腕が新しい胸の付け根へ入り込む。保存姿勢と腕を変えず、この組み合わせは不許容とする。",
+        "pairs": [
+          [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          [
+            "breast_L",
+            "arm_L_upper"
+          ]
+        ]
+      },
+      "independent_audit": "proof/revision-geometry-audit.json",
+      "audit_errors": [
+        "new mesh intersects breast_R/arm_R_upper",
+        "new mesh intersects breast_L/arm_L_upper"
+      ]
+    }
+  ],
+  "accepted_count": 4,
+  "rejected_count": 2,
+  "status": "PASS_WITH_DOCUMENTED_REJECTIONS",
+  "unexpected_failure_count": 0
+}

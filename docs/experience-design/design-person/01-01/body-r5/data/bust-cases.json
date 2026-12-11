@@ -1,0 +1,844 @@
+{
+  "version": "P01-01-BODY-R5",
+  "base_commit": "495d2918afa94d94121449c887861a70cd4ad9da",
+  "case_count": 17,
+  "new_original_count": 51,
+  "cases": [
+    {
+      "id": "F-bust-small-edge-negative",
+      "sex": "F",
+      "age": 25,
+      "label": "標準胸郭・外下がり15度",
+      "source_case_id": "F-bust-small",
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": -15
+      },
+      "fixed_body_inputs": {},
+      "source_models": {
+        "measurement": "../body-r4/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-bust-small-edge-negative__measurement.bbmodel",
+        "T": "models/F-bust-small-edge-negative__T.bbmodel",
+        "seat": "models/F-bust-small-edge-negative__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-small-edge-negative__measurement.bbmodel",
+          "sha256": "15b3ab7bd4778841b53e3a0df390062debcafee0acf9bdd7ffa1f5bb872ffb2d"
+        },
+        "T": {
+          "path": "models/F-bust-small-edge-negative__T.bbmodel",
+          "sha256": "33760197d3dde65b0e07eb183f158d8bc010708f8879720dbccc24a6db9f1408"
+        },
+        "seat": {
+          "path": "models/F-bust-small-edge-negative__seat.bbmodel",
+          "sha256": "c9f03d46864771cadbedd3ae4aeb3bcd9fe16a312dc64d664db907ca1fd9028b"
+        }
+      },
+      "description": {
+        "state": "標準胸郭・外下がり15度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-bust-small-edge-zero",
+      "sex": "F",
+      "age": 25,
+      "label": "標準胸郭・水平",
+      "source_case_id": "F-bust-small",
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 0
+      },
+      "fixed_body_inputs": {},
+      "source_models": {
+        "measurement": "../body-r4/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-bust-small-edge-zero__measurement.bbmodel",
+        "T": "models/F-bust-small-edge-zero__T.bbmodel",
+        "seat": "models/F-bust-small-edge-zero__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-small-edge-zero__measurement.bbmodel",
+          "sha256": "4cff2ad21812f1a9d18347b9cc7c326662ba04c2d7f4b19113e6490857b1f0e7"
+        },
+        "T": {
+          "path": "models/F-bust-small-edge-zero__T.bbmodel",
+          "sha256": "ff9ce88408b02095c2769c87ed0a8157769a63348e8c4e6830cf587613518e11"
+        },
+        "seat": {
+          "path": "models/F-bust-small-edge-zero__seat.bbmodel",
+          "sha256": "f180b5d4e28687bc4c0f43d5ef26632526632216bfc64a2fb76b936f982d639d"
+        }
+      },
+      "description": {
+        "state": "標準胸郭・水平の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "標準胸郭・外上がり15度",
+      "source_case_id": "F-bust-small",
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "fixed_body_inputs": {},
+      "source_models": {
+        "measurement": "../body-r4/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-bust-small__measurement.bbmodel",
+        "T": "models/F-bust-small__T.bbmodel",
+        "seat": "models/F-bust-small__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-small__measurement.bbmodel",
+          "sha256": "d4b1d098386311edc0f8689dfacd1f462a9783f8c011873eff0e0481128f6f7f"
+        },
+        "T": {
+          "path": "models/F-bust-small__T.bbmodel",
+          "sha256": "9e86af44b3b2f0bb77153689550488a19739b70feaea6edcf5efb2d7868eccdc"
+        },
+        "seat": {
+          "path": "models/F-bust-small__seat.bbmodel",
+          "sha256": "50d76ddd678000c50c42b4e74b3caf5a7455bb0477bf4daf40d2ba0fb9d298ec"
+        }
+      },
+      "description": {
+        "state": "標準胸郭・外上がり15度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-thin-bust-small-edge-negative",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い胸郭・外下がり15度",
+      "source_case_id": "F-thin-bust-small",
+      "source_parameters": {
+        "thorax": -1,
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": -15
+      },
+      "fixed_body_inputs": {
+        "thorax": -1
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-thin-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-thin-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-thin-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-thin-bust-small-edge-negative__measurement.bbmodel",
+        "T": "models/F-thin-bust-small-edge-negative__T.bbmodel",
+        "seat": "models/F-thin-bust-small-edge-negative__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thin-bust-small-edge-negative__measurement.bbmodel",
+          "sha256": "f0a4915b0f26c4731e1fcd891b2f8bb8dfa61b00bbfab03ad76991c21d77c763"
+        },
+        "T": {
+          "path": "models/F-thin-bust-small-edge-negative__T.bbmodel",
+          "sha256": "a0ed43d24da153742433ec9a79c94737db26394fb05da9edfb4284a27b374cbe"
+        },
+        "seat": {
+          "path": "models/F-thin-bust-small-edge-negative__seat.bbmodel",
+          "sha256": "ba6b438f1ead48c2f644e7fb859ab01ac1e80a7d0c18d37b99d96b32912e7a89"
+        }
+      },
+      "description": {
+        "state": "薄い胸郭・外下がり15度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-thin-bust-small-edge-zero",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い胸郭・水平",
+      "source_case_id": "F-thin-bust-small",
+      "source_parameters": {
+        "thorax": -1,
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 0
+      },
+      "fixed_body_inputs": {
+        "thorax": -1
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-thin-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-thin-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-thin-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-thin-bust-small-edge-zero__measurement.bbmodel",
+        "T": "models/F-thin-bust-small-edge-zero__T.bbmodel",
+        "seat": "models/F-thin-bust-small-edge-zero__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thin-bust-small-edge-zero__measurement.bbmodel",
+          "sha256": "cec36f489efdc0e5864c2b4dfbdd8668d31626fdf0a7f1a8f9459459542ea807"
+        },
+        "T": {
+          "path": "models/F-thin-bust-small-edge-zero__T.bbmodel",
+          "sha256": "d95d3a42ef65ea26aeab64822be73175eaa28474da22986bfc9d94befe1d1a3f"
+        },
+        "seat": {
+          "path": "models/F-thin-bust-small-edge-zero__seat.bbmodel",
+          "sha256": "631be01d75ddabc27ab22a1c00d4c514a504da41501ad7e45b79ef5c126eb532"
+        }
+      },
+      "description": {
+        "state": "薄い胸郭・水平の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-thin-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い胸郭・外上がり15度",
+      "source_case_id": "F-thin-bust-small",
+      "source_parameters": {
+        "thorax": -1,
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "fixed_body_inputs": {
+        "thorax": -1
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-thin-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-thin-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-thin-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-thin-bust-small__measurement.bbmodel",
+        "T": "models/F-thin-bust-small__T.bbmodel",
+        "seat": "models/F-thin-bust-small__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thin-bust-small__measurement.bbmodel",
+          "sha256": "68127e755161774f6c1ed108282819e429db150bcdacacef30a86437bad05271"
+        },
+        "T": {
+          "path": "models/F-thin-bust-small__T.bbmodel",
+          "sha256": "17c08f9d636b3b5b01f595680747b2eecf4f95f3002d9ab6d4e77f7e982d5ea8"
+        },
+        "seat": {
+          "path": "models/F-thin-bust-small__seat.bbmodel",
+          "sha256": "0f218464df8dc532478050c3d59e95e69eaef599203ac4eb845ced4243c9f07a"
+        }
+      },
+      "description": {
+        "state": "薄い胸郭・外上がり15度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-lean-bust-small-edge-negative",
+      "sex": "F",
+      "age": 25,
+      "label": "細身・外下がり15度",
+      "source_case_id": "F-lean-bust-small",
+      "source_parameters": {
+        "muscle": -0.7,
+        "flesh": -1,
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": -15
+      },
+      "fixed_body_inputs": {
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-lean-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-lean-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-lean-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-lean-bust-small-edge-negative__measurement.bbmodel",
+        "T": "models/F-lean-bust-small-edge-negative__T.bbmodel",
+        "seat": "models/F-lean-bust-small-edge-negative__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-lean-bust-small-edge-negative__measurement.bbmodel",
+          "sha256": "911b769eab42be5567fc683556856a8d613121f0904883267a3afd8900769712"
+        },
+        "T": {
+          "path": "models/F-lean-bust-small-edge-negative__T.bbmodel",
+          "sha256": "50df2fdcebe93aad6cae511b52ee49026432615b29f4ffa6e4634610c9677fde"
+        },
+        "seat": {
+          "path": "models/F-lean-bust-small-edge-negative__seat.bbmodel",
+          "sha256": "8969e7e9258a45f205b733349b16d639a69e32f33aa22cafa4282322b98685bf"
+        }
+      },
+      "description": {
+        "state": "細身・外下がり15度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-lean-bust-small-edge-zero",
+      "sex": "F",
+      "age": 25,
+      "label": "細身・水平",
+      "source_case_id": "F-lean-bust-small",
+      "source_parameters": {
+        "muscle": -0.7,
+        "flesh": -1,
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 0
+      },
+      "fixed_body_inputs": {
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-lean-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-lean-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-lean-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-lean-bust-small-edge-zero__measurement.bbmodel",
+        "T": "models/F-lean-bust-small-edge-zero__T.bbmodel",
+        "seat": "models/F-lean-bust-small-edge-zero__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-lean-bust-small-edge-zero__measurement.bbmodel",
+          "sha256": "56109ff5b3e84483b50237f42c79ca1d230bff97885727b6eae7c5c834f42bc8"
+        },
+        "T": {
+          "path": "models/F-lean-bust-small-edge-zero__T.bbmodel",
+          "sha256": "6ae52067ab2d71393e0e7ecc95a943132a2924575ca3e3b601ae0d0aa475d671"
+        },
+        "seat": {
+          "path": "models/F-lean-bust-small-edge-zero__seat.bbmodel",
+          "sha256": "03261053e9a3460f2b6bbed62e4df862c575f9e1769450c6839d4d790b8dc646"
+        }
+      },
+      "description": {
+        "state": "細身・水平の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-lean-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "細身・外上がり15度",
+      "source_case_id": "F-lean-bust-small",
+      "source_parameters": {
+        "muscle": -0.7,
+        "flesh": -1,
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "fixed_body_inputs": {
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-lean-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-lean-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-lean-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-lean-bust-small__measurement.bbmodel",
+        "T": "models/F-lean-bust-small__T.bbmodel",
+        "seat": "models/F-lean-bust-small__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-lean-bust-small__measurement.bbmodel",
+          "sha256": "6469f448b10b72380509bb01a8aaa41f2bd032d5531b6b447d328b94b495c1e9"
+        },
+        "T": {
+          "path": "models/F-lean-bust-small__T.bbmodel",
+          "sha256": "0018d785c20f38015729923d0ffdd6a3b1ffadb3cce115658778f27b276d4a8e"
+        },
+        "seat": {
+          "path": "models/F-lean-bust-small__seat.bbmodel",
+          "sha256": "5d24e95fa45daae51d34ec2841e48f422121a4e4d204891ee36c5838ade2048a"
+        }
+      },
+      "description": {
+        "state": "細身・外上がり15度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-thinlean-edge-negative",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い細身・外下がり15度",
+      "source_case_id": "F-thinlean-fit-strong",
+      "source_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": -15
+      },
+      "fixed_body_inputs": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-thinlean-fit-strong__measurement.bbmodel",
+        "T": "../body-r4/models/F-thinlean-fit-strong__T.bbmodel",
+        "seat": "../body-r4/models/F-thinlean-fit-strong__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-thinlean-edge-negative__measurement.bbmodel",
+        "T": "models/F-thinlean-edge-negative__T.bbmodel",
+        "seat": "models/F-thinlean-edge-negative__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thinlean-edge-negative__measurement.bbmodel",
+          "sha256": "889311baa2b00cbfd3cef4cae269c5d8684301ada5392ebe52f079d085047157"
+        },
+        "T": {
+          "path": "models/F-thinlean-edge-negative__T.bbmodel",
+          "sha256": "60a0adddc7031e7634a17daa7aca0e86bbc7d5f553257164032e8de79ebb7719"
+        },
+        "seat": {
+          "path": "models/F-thinlean-edge-negative__seat.bbmodel",
+          "sha256": "c65d27ea9c47583dd6568e420621b84b8a6235df9a2707abfaa45822711dba30"
+        }
+      },
+      "description": {
+        "state": "薄い細身・外下がり15度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-thinlean-edge-zero",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い細身・水平",
+      "source_case_id": "F-thinlean-fit-strong",
+      "source_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 0
+      },
+      "fixed_body_inputs": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-thinlean-fit-strong__measurement.bbmodel",
+        "T": "../body-r4/models/F-thinlean-fit-strong__T.bbmodel",
+        "seat": "../body-r4/models/F-thinlean-fit-strong__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-thinlean-edge-zero__measurement.bbmodel",
+        "T": "models/F-thinlean-edge-zero__T.bbmodel",
+        "seat": "models/F-thinlean-edge-zero__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thinlean-edge-zero__measurement.bbmodel",
+          "sha256": "e38f8800dc33aa02b12452a1c8c0e7b9b882bcb3bd2696b2bea42856ac898632"
+        },
+        "T": {
+          "path": "models/F-thinlean-edge-zero__T.bbmodel",
+          "sha256": "0aca486547c8e9de29793437c6701ae56e12e21399e1bf9e13320872574c38cf"
+        },
+        "seat": {
+          "path": "models/F-thinlean-edge-zero__seat.bbmodel",
+          "sha256": "d596250e7b861c2cd7ffc3eaf9790f487e3f24a3f52322b53f1d87ec75051574"
+        }
+      },
+      "description": {
+        "state": "薄い細身・水平の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-thinlean-edge-positive",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い細身・外上がり15度",
+      "source_case_id": "F-thinlean-fit-strong",
+      "source_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "fixed_body_inputs": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0
+      },
+      "source_models": {
+        "measurement": "../body-r4/models/F-thinlean-fit-strong__measurement.bbmodel",
+        "T": "../body-r4/models/F-thinlean-fit-strong__T.bbmodel",
+        "seat": "../body-r4/models/F-thinlean-fit-strong__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-thinlean-edge-positive__measurement.bbmodel",
+        "T": "models/F-thinlean-edge-positive__T.bbmodel",
+        "seat": "models/F-thinlean-edge-positive__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thinlean-edge-positive__measurement.bbmodel",
+          "sha256": "b4d9f4e6bfa9e037b6cc1ab7c3536e388dcd0378ec1af12dcc2c2316210933d8"
+        },
+        "T": {
+          "path": "models/F-thinlean-edge-positive__T.bbmodel",
+          "sha256": "8d4aef62e7ede5d00ca5771420da93d4dc27929d5208d9eb4265b2180f38d475"
+        },
+        "seat": {
+          "path": "models/F-thinlean-edge-positive__seat.bbmodel",
+          "sha256": "32aadd23ffb18947475231996b01f4604af79f7bbf9a3b5cf832d5e08b40734e"
+        }
+      },
+      "description": {
+        "state": "薄い細身・外上がり15度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-small-projection-low",
+      "sex": "F",
+      "age": 25,
+      "label": "出幅 0.32u",
+      "source_case_id": "F-bust-small",
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.32,
+        "bust_edge_degrees": 15
+      },
+      "fixed_body_inputs": {},
+      "source_models": {
+        "measurement": "../body-r4/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-small-projection-low__measurement.bbmodel",
+        "T": "models/F-small-projection-low__T.bbmodel",
+        "seat": "models/F-small-projection-low__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-small-projection-low__measurement.bbmodel",
+          "sha256": "ce891dd85aca0829f1879a6ffeb971483e9e318c807118f3b9fd4e8a16aa8469"
+        },
+        "T": {
+          "path": "models/F-small-projection-low__T.bbmodel",
+          "sha256": "b49990fca383c75a733d1b3febbd360082f0ec552d4fa0db194b71be9d813298"
+        },
+        "seat": {
+          "path": "models/F-small-projection-low__seat.bbmodel",
+          "sha256": "e888f409892dc2b90a561ab5fa231ad14a5b9daa96c4b0e202202129e6e95823"
+        }
+      },
+      "description": {
+        "state": "出幅 0.32uの小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-small-projection-mid",
+      "sex": "F",
+      "age": 25,
+      "label": "出幅 0.48u",
+      "source_case_id": "F-bust-small",
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.48,
+        "bust_edge_degrees": 15
+      },
+      "fixed_body_inputs": {},
+      "source_models": {
+        "measurement": "../body-r4/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-small-projection-mid__measurement.bbmodel",
+        "T": "models/F-small-projection-mid__T.bbmodel",
+        "seat": "models/F-small-projection-mid__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-small-projection-mid__measurement.bbmodel",
+          "sha256": "186decc45bf12fb7aff6be42cd483f09cf4f4cca38c6587d27bfb31d779a7fcf"
+        },
+        "T": {
+          "path": "models/F-small-projection-mid__T.bbmodel",
+          "sha256": "2777ddc23bf7cda399831e8f812882acfb34ad28be2c66b56b606bc1f8114439"
+        },
+        "seat": {
+          "path": "models/F-small-projection-mid__seat.bbmodel",
+          "sha256": "c2eea392fc9c799330c8cd60ce38f2d4d6da044e2fa460fd9501e16cf136d03d"
+        }
+      },
+      "description": {
+        "state": "出幅 0.48uの小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-small-mid-edge-negative",
+      "sex": "F",
+      "age": 25,
+      "label": "出幅0.48u・辺 -7.5度",
+      "source_case_id": "F-bust-small",
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.48,
+        "bust_edge_degrees": -7.5
+      },
+      "fixed_body_inputs": {},
+      "source_models": {
+        "measurement": "../body-r4/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-small-mid-edge-negative__measurement.bbmodel",
+        "T": "models/F-small-mid-edge-negative__T.bbmodel",
+        "seat": "models/F-small-mid-edge-negative__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-small-mid-edge-negative__measurement.bbmodel",
+          "sha256": "d180e769a8feec9485a32c857daa8b74e382efd68ed70081b1e7540bd5e97c9e"
+        },
+        "T": {
+          "path": "models/F-small-mid-edge-negative__T.bbmodel",
+          "sha256": "8a85e9bddaafc97f8edda7919499c6272e568235432ec1e14ec5990f0e072a6f"
+        },
+        "seat": {
+          "path": "models/F-small-mid-edge-negative__seat.bbmodel",
+          "sha256": "1f3b94b899df40c3cab595d5b6065dd8252273fddcc7ea422890ba918b171c14"
+        }
+      },
+      "description": {
+        "state": "出幅0.48u・辺 -7.5度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-small-mid-edge-zero",
+      "sex": "F",
+      "age": 25,
+      "label": "出幅0.48u・辺 0度",
+      "source_case_id": "F-bust-small",
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.48,
+        "bust_edge_degrees": 0
+      },
+      "fixed_body_inputs": {},
+      "source_models": {
+        "measurement": "../body-r4/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-small-mid-edge-zero__measurement.bbmodel",
+        "T": "models/F-small-mid-edge-zero__T.bbmodel",
+        "seat": "models/F-small-mid-edge-zero__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-small-mid-edge-zero__measurement.bbmodel",
+          "sha256": "dacb98e7230e6f6980866f8ea41e6f74f7e48de02429624ae50e740dce587012"
+        },
+        "T": {
+          "path": "models/F-small-mid-edge-zero__T.bbmodel",
+          "sha256": "3685252c03fe4ed0fb22434736774ff975ac1cab39ee1f80c85231db5ac30b15"
+        },
+        "seat": {
+          "path": "models/F-small-mid-edge-zero__seat.bbmodel",
+          "sha256": "1dce2530977cc4fb5f9cf1d9c03e7de560198d04684f1c41d7f0dd461eb36158"
+        }
+      },
+      "description": {
+        "state": "出幅0.48u・辺 0度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    },
+    {
+      "id": "F-small-mid-edge-positive",
+      "sex": "F",
+      "age": 25,
+      "label": "出幅0.48u・辺 7.5度",
+      "source_case_id": "F-bust-small",
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "parameters": {
+        "bust_projection_u": 0.48,
+        "bust_edge_degrees": 7.5
+      },
+      "fixed_body_inputs": {},
+      "source_models": {
+        "measurement": "../body-r4/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r4/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r4/models/F-bust-small__seat.bbmodel"
+      },
+      "models": {
+        "measurement": "models/F-small-mid-edge-positive__measurement.bbmodel",
+        "T": "models/F-small-mid-edge-positive__T.bbmodel",
+        "seat": "models/F-small-mid-edge-positive__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-small-mid-edge-positive__measurement.bbmodel",
+          "sha256": "c2ae26450d24e7c5e7082aebc5b80324ee29c39836d3db315f8acbbf7ec245a4"
+        },
+        "T": {
+          "path": "models/F-small-mid-edge-positive__T.bbmodel",
+          "sha256": "a52704eaa6f676a08509850f4506cb4c8cab276039534f3ce4e63308d92b89e5"
+        },
+        "seat": {
+          "path": "models/F-small-mid-edge-positive__seat.bbmodel",
+          "sha256": "47d8dbd2e1c49d3c6090eaf06c78fe09db29ebd175fb0473b55fed13a4184b1d"
+        }
+      },
+      "description": {
+        "state": "出幅0.48u・辺 7.5度の小さめ。",
+        "changed": "胸郭側の付け根を固定し、指定した前方突出と辺の角度を適用。",
+        "held": "同じ入力元の胸郭・身長・筋肉量・体脂肪・姿勢。胸以外の要素は同一。",
+        "look": "横と下の接合、最前方の一本の辺、出幅、背面余裕。"
+      }
+    }
+  ]
+}

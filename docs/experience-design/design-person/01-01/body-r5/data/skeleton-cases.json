@@ -1,0 +1,291 @@
+{
+  "version": "P01-01-BODY-R5",
+  "base_commit": "495d2918afa94d94121449c887861a70cd4ad9da",
+  "case_count": 6,
+  "new_original_count": 18,
+  "case_names_are_examples_not_classes": true,
+  "cases": [
+    {
+      "id": "R5-M-wave",
+      "sex": "M",
+      "age": 25,
+      "label": "ウェーブ",
+      "parameters": {
+        "shoulder_span": -0.6,
+        "rib_width": -0.6,
+        "rib_depth": -0.4,
+        "pelvis_width": 0.7,
+        "torso_leg": 0.0,
+        "arm_length": 0.0
+      },
+      "fixed_inputs": {
+        "height": 0.0,
+        "muscle": 0.0,
+        "flesh": 0.0,
+        "belly": 0.0,
+        "bust": 0.0
+      },
+      "role": "readable skeleton representative; independent controls remain available",
+      "description": {
+        "state": "肩と胸郭を控えめにした骨格の代表例。",
+        "changed": "肩幅・胸郭幅と奥行き・骨盤幅。",
+        "held": "同じ性別内の身長、筋肉量、体脂肪、姿勢、無地。女性のバスト寸法と前方突出。",
+        "look": "肩と胸郭に対して骨盤の横幅が目立つこと。肩と上腕の接合。"
+      },
+      "models": {
+        "measurement": "models/R5-M-wave__measurement.bbmodel",
+        "T": "models/R5-M-wave__T.bbmodel",
+        "seat": "models/R5-M-wave__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/R5-M-wave__measurement.bbmodel",
+          "sha256": "caecaed97e1dcad4922662fe8917a7da42d107fca4fdb9163f49aa883a24fe69"
+        },
+        "T": {
+          "path": "models/R5-M-wave__T.bbmodel",
+          "sha256": "ab45c2dd3d428e61cc80458216fdfa88dccda3ca78ea2163558ce5cf8229703d"
+        },
+        "seat": {
+          "path": "models/R5-M-wave__seat.bbmodel",
+          "sha256": "db0663bc88e1d89d90b31494306da59d4e1ff662be8731dfbfd8bf803cd1d16f"
+        }
+      }
+    },
+    {
+      "id": "R5-M-straight",
+      "sex": "M",
+      "age": 25,
+      "label": "ストレート",
+      "parameters": {
+        "shoulder_span": 0.0,
+        "rib_width": 0.2,
+        "rib_depth": 0.8,
+        "pelvis_width": 0.0,
+        "torso_leg": 0.25,
+        "arm_length": 0.0
+      },
+      "fixed_inputs": {
+        "height": 0.0,
+        "muscle": 0.0,
+        "flesh": 0.0,
+        "belly": 0.0,
+        "bust": 0.0
+      },
+      "role": "readable skeleton representative; independent controls remain available",
+      "description": {
+        "state": "胸郭に前後の厚みを持たせ、胴をやや短くした骨格の代表例。",
+        "changed": "胸郭幅と奥行き、胴脚配分。",
+        "held": "同じ性別内の身長、筋肉量、体脂肪、姿勢、無地。女性のバスト寸法と前方突出。",
+        "look": "真横の胸郭の厚みと、胴の短さ。バストの増量ではないこと。"
+      },
+      "models": {
+        "measurement": "models/R5-M-straight__measurement.bbmodel",
+        "T": "models/R5-M-straight__T.bbmodel",
+        "seat": "models/R5-M-straight__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/R5-M-straight__measurement.bbmodel",
+          "sha256": "ae4fe1ef6704dcf19bcea607125a6d6e60c17ea2ac3ec8d68ed38a71ed654f21"
+        },
+        "T": {
+          "path": "models/R5-M-straight__T.bbmodel",
+          "sha256": "6426241dc15b0aedb3429bf83605969ca07dc5a3a47d5bc8fa471f6caa651f53"
+        },
+        "seat": {
+          "path": "models/R5-M-straight__seat.bbmodel",
+          "sha256": "2933ab7bab9c49dc1a7cbe0767284240e0d1c848600ff1614ab4c5c1a21c26db"
+        }
+      }
+    },
+    {
+      "id": "R5-M-natural",
+      "sex": "M",
+      "age": 25,
+      "label": "ナチュラル",
+      "parameters": {
+        "shoulder_span": 0.9,
+        "rib_width": 0.2,
+        "rib_depth": 0.0,
+        "pelvis_width": 0.0,
+        "torso_leg": 0.7,
+        "arm_length": 0.5
+      },
+      "fixed_inputs": {
+        "height": 0.0,
+        "muscle": 0.0,
+        "flesh": 0.0,
+        "belly": 0.0,
+        "bust": 0.0
+      },
+      "role": "readable skeleton representative; independent controls remain available",
+      "description": {
+        "state": "肩幅を出し、同じ全高の中で腕と脚をやや長くした骨格の代表例。",
+        "changed": "肩幅・胸郭幅・胴脚配分・腕の長さ。腕長0.5は肩から手首を5%延長。",
+        "held": "同じ性別内の身長、筋肉量、体脂肪、四肢の断面、掌と指の寸法、姿勢、無地。女性のバスト寸法と前方突出。",
+        "look": "肩幅と手首・股下の位置。筋肉や脂肪による太さの差に置き換えていないこと。"
+      },
+      "models": {
+        "measurement": "models/R5-M-natural__measurement.bbmodel",
+        "T": "models/R5-M-natural__T.bbmodel",
+        "seat": "models/R5-M-natural__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/R5-M-natural__measurement.bbmodel",
+          "sha256": "3ab4b208392d42b4f39dcb780be46ee89f9071ccd96d3734ffd68cbfd9970dc5"
+        },
+        "T": {
+          "path": "models/R5-M-natural__T.bbmodel",
+          "sha256": "0669ff897c5f69bebf99036434bd8a15255fe9d60a6b8e6ec8f606fc4e56dc46"
+        },
+        "seat": {
+          "path": "models/R5-M-natural__seat.bbmodel",
+          "sha256": "4ca7f8a413f5a9e30310d0064b5224e73cb1b658b84a18f819ca83f1d8664887"
+        }
+      }
+    },
+    {
+      "id": "R5-F-wave",
+      "sex": "F",
+      "age": 25,
+      "label": "ウェーブ",
+      "parameters": {
+        "shoulder_span": -0.6,
+        "rib_width": -0.6,
+        "rib_depth": -0.4,
+        "pelvis_width": 0.7,
+        "torso_leg": 0.0,
+        "arm_length": 0.0
+      },
+      "fixed_inputs": {
+        "height": 0.0,
+        "muscle": 0.0,
+        "flesh": 0.0,
+        "belly": 0.0,
+        "bust": 0.0
+      },
+      "role": "readable skeleton representative; independent controls remain available",
+      "description": {
+        "state": "肩と胸郭を控えめにした骨格の代表例。",
+        "changed": "肩幅・胸郭幅と奥行き・骨盤幅。",
+        "held": "同じ性別内の身長、筋肉量、体脂肪、姿勢、無地。女性のバスト寸法と前方突出。",
+        "look": "肩と胸郭に対して骨盤の横幅が目立つこと。肩と上腕の接合。"
+      },
+      "models": {
+        "measurement": "models/R5-F-wave__measurement.bbmodel",
+        "T": "models/R5-F-wave__T.bbmodel",
+        "seat": "models/R5-F-wave__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/R5-F-wave__measurement.bbmodel",
+          "sha256": "812da9e46a455ebd453860efc9a59076d72e6d29ea253243093b16c9b53fb88f"
+        },
+        "T": {
+          "path": "models/R5-F-wave__T.bbmodel",
+          "sha256": "ab91923b5955a5002e328279b0dad990f63d9bc828209130fef771664b5b97e5"
+        },
+        "seat": {
+          "path": "models/R5-F-wave__seat.bbmodel",
+          "sha256": "e188b56f5018729926d8181187759f96eba718fe08d662cfe83cf1fd0b1acecb"
+        }
+      }
+    },
+    {
+      "id": "R5-F-straight",
+      "sex": "F",
+      "age": 25,
+      "label": "ストレート",
+      "parameters": {
+        "shoulder_span": 0.0,
+        "rib_width": 0.2,
+        "rib_depth": 0.8,
+        "pelvis_width": 0.0,
+        "torso_leg": 0.25,
+        "arm_length": 0.0
+      },
+      "fixed_inputs": {
+        "height": 0.0,
+        "muscle": 0.0,
+        "flesh": 0.0,
+        "belly": 0.0,
+        "bust": 0.0
+      },
+      "role": "readable skeleton representative; independent controls remain available",
+      "description": {
+        "state": "胸郭に前後の厚みを持たせ、胴をやや短くした骨格の代表例。",
+        "changed": "胸郭幅と奥行き、胴脚配分。",
+        "held": "同じ性別内の身長、筋肉量、体脂肪、姿勢、無地。女性のバスト寸法と前方突出。",
+        "look": "真横の胸郭の厚みと、胴の短さ。バストの増量ではないこと。"
+      },
+      "models": {
+        "measurement": "models/R5-F-straight__measurement.bbmodel",
+        "T": "models/R5-F-straight__T.bbmodel",
+        "seat": "models/R5-F-straight__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/R5-F-straight__measurement.bbmodel",
+          "sha256": "85603b984366247ff898fc2e40636e393d1209689f85022e56525e158e35a350"
+        },
+        "T": {
+          "path": "models/R5-F-straight__T.bbmodel",
+          "sha256": "e2ca01936ad5255a5ec0e372de8d2a7a023d448a39f74e770cab665e7cc99818"
+        },
+        "seat": {
+          "path": "models/R5-F-straight__seat.bbmodel",
+          "sha256": "314c245c6f1ba81f12a46c65352df333892459fbf28b0929f8bda29fa1dd8402"
+        }
+      }
+    },
+    {
+      "id": "R5-F-natural",
+      "sex": "F",
+      "age": 25,
+      "label": "ナチュラル",
+      "parameters": {
+        "shoulder_span": 0.9,
+        "rib_width": 0.2,
+        "rib_depth": 0.0,
+        "pelvis_width": 0.0,
+        "torso_leg": 0.7,
+        "arm_length": 0.5
+      },
+      "fixed_inputs": {
+        "height": 0.0,
+        "muscle": 0.0,
+        "flesh": 0.0,
+        "belly": 0.0,
+        "bust": 0.0
+      },
+      "role": "readable skeleton representative; independent controls remain available",
+      "description": {
+        "state": "肩幅を出し、同じ全高の中で腕と脚をやや長くした骨格の代表例。",
+        "changed": "肩幅・胸郭幅・胴脚配分・腕の長さ。腕長0.5は肩から手首を5%延長。",
+        "held": "同じ性別内の身長、筋肉量、体脂肪、四肢の断面、掌と指の寸法、姿勢、無地。女性のバスト寸法と前方突出。",
+        "look": "肩幅と手首・股下の位置。筋肉や脂肪による太さの差に置き換えていないこと。"
+      },
+      "models": {
+        "measurement": "models/R5-F-natural__measurement.bbmodel",
+        "T": "models/R5-F-natural__T.bbmodel",
+        "seat": "models/R5-F-natural__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/R5-F-natural__measurement.bbmodel",
+          "sha256": "0fb88f21e48a7e0dc1f0abb9f642fb6c75e973408f8795d71ad3be9e57a6ce6b"
+        },
+        "T": {
+          "path": "models/R5-F-natural__T.bbmodel",
+          "sha256": "613f2a70c6e36d5a2a93c71889588ee86b2a6a6fd7fdf92e4a80b3ab759d7293"
+        },
+        "seat": {
+          "path": "models/R5-F-natural__seat.bbmodel",
+          "sha256": "0ade88a9c19c8d4910361bb36225e1eb414a73cb182733da0cbb261ebe6d2d70"
+        }
+      }
+    }
+  ]
+}

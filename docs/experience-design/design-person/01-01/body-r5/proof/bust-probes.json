@@ -1,0 +1,3171 @@
+{
+  "version": "P01-01-BODY-R5",
+  "status": "PASS",
+  "probe_count": 336,
+  "part_mesh_count": 672,
+  "source_model_count": 12,
+  "sources": [
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "path": "body-r4/models/F-bust-small__measurement.bbmodel",
+      "sha256": "7f136c3c8360870c9e1de0920e144d835939669200a7e9408ea6782e4e3e9cd2"
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "path": "body-r4/models/F-bust-small__T.bbmodel",
+      "sha256": "261b5ed199e7329b6ce49405bc1b0355c8ee44a92aa9a367de3ad763f970cd46"
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "path": "body-r4/models/F-bust-small__seat.bbmodel",
+      "sha256": "7acf9844e28a7bb4f0297cba5ce8600f33d2573cd10c3d49d841e0f1326146c7"
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "path": "body-r4/models/F-thin-bust-small__measurement.bbmodel",
+      "sha256": "30d326b812743955023fe8a2d6378325a35443233bf61a714e452391b5e1fb35"
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "path": "body-r4/models/F-thin-bust-small__T.bbmodel",
+      "sha256": "0facf61fb341cbc2faadbd75c4d55d519582f57020c3f57a4e7c0347fe717134"
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "path": "body-r4/models/F-thin-bust-small__seat.bbmodel",
+      "sha256": "165bcb056b3458aa49581c38a6cb975c1baa79c9d9aba7a83bdabfba20dc383f"
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "path": "body-r4/models/F-lean-bust-small__measurement.bbmodel",
+      "sha256": "64c5841fb4dc4f23988557468c7a4deec0b8f37ae8abf03bb63a1926b9ef56fb"
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "path": "body-r4/models/F-lean-bust-small__T.bbmodel",
+      "sha256": "2795ed3acf7deba2a79ab6a502778837bd606faa11b54581b6e8a1c084246f1f"
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "path": "body-r4/models/F-lean-bust-small__seat.bbmodel",
+      "sha256": "6c794fd73370b06b0b7eae9ad860c34a65c7aa975b7ac3f9cc635e416619a904"
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "path": "body-r4/models/F-thinlean-fit-current__measurement.bbmodel",
+      "sha256": "4e72cf5c3c18d3070ac15e090b866e538ce1696a9f2486987f60e70e7ed9e163"
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "path": "body-r4/models/F-thinlean-fit-current__T.bbmodel",
+      "sha256": "1bf0d0bd10156b51fc76865bebba82170a8b1c6452a76abd82c81723517c4cc5"
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "path": "body-r4/models/F-thinlean-fit-current__seat.bbmodel",
+      "sha256": "46d91dbf3c4565e8a8cfbfede24894180c07ab86ac364f85a5c95f42dbf3f4f9"
+    }
+  ],
+  "invariants": [
+    "root front plane and full side/bottom attachment",
+    "fixed p with angle",
+    "single real frontmost edge",
+    "no back protrusion",
+    "closed outward-wound planar-face mesh",
+    "integer nondegenerate in-range UV",
+    "same original textures and all unrelated elements",
+    "root rectangle fixed across p and angle"
+  ],
+  "finite_scope_note": "Finite measurement/T/seat saved-source cases only; not a claim covering every continuous input combination or animation. Separate rigid-posture diagnostics retain forward-lean and braced as inadmissible because of upper-arm overlap.",
+  "rejected_invalid_inputs": [
+    {
+      "projection": "0.31",
+      "edge_angle": "0",
+      "reason": "R5 projection domain is [.32,.90]u; no silent clamping"
+    },
+    {
+      "projection": "0.91",
+      "edge_angle": "0",
+      "reason": "R5 projection domain is [.32,.90]u; no silent clamping"
+    },
+    {
+      "projection": "0.64",
+      "edge_angle": "-15.01",
+      "reason": "R5 front-view ridge-angle domain is [-15,+15] degrees; no silent clamping"
+    },
+    {
+      "projection": "0.64",
+      "edge_angle": "15.01",
+      "reason": "R5 front-view ridge-angle domain is [-15,+15] degrees; no silent clamping"
+    },
+    {
+      "projection": "nan",
+      "edge_angle": "0",
+      "reason": "Projection and ridge angle must be finite"
+    },
+    {
+      "projection": "0.64",
+      "edge_angle": "inf",
+      "reason": "Projection and ridge angle must be finite"
+    },
+    {
+      "projection": "True",
+      "edge_angle": "0",
+      "reason": "Projection and ridge angle must be real numeric values, not bool or strings"
+    },
+    {
+      "projection": "0.64",
+      "edge_angle": "True",
+      "reason": "Projection and ridge angle must be real numeric values, not bool or strings"
+    },
+    {
+      "projection": "0.64",
+      "edge_angle": "0",
+      "reason": "Projection and ridge angle must be real numeric values, not bool or strings"
+    },
+    {
+      "projection": "0.64",
+      "edge_angle": "15",
+      "reason": "Projection and ridge angle must be real numeric values, not bool or strings"
+    }
+  ],
+  "failures": [],
+  "probes": [
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 3.12
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-thin-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.62
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-lean-bust-small",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.54
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "measurement",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "T",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.32,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.48,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.64,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": -5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 0,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 5,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 10,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    },
+    {
+      "case_id": "F-thinlean-fit-current",
+      "pose": "seat",
+      "projection_u": 0.9,
+      "edge_angle_degrees": 15,
+      "pass": true,
+      "errors": [],
+      "rear_clearance_u": 2.04
+    }
+  ]
+}

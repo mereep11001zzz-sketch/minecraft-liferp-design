@@ -1,0 +1,471 @@
+{
+  "version": "P01-01-BODY-R5",
+  "status": "PASS",
+  "tool": "tools/create_case.py",
+  "tool_sha256": "2da1e756010090188db597eb4596331d22536783dde6085958220491a658ba8a",
+  "output_scope": "Only scratch/r5-cli-probes; no historical or saved R5 model overwritten",
+  "successful_cases": 7,
+  "exported_fixture_count": 21,
+  "saved_copy_cases": 3,
+  "new_input_cases": 4,
+  "cases": [
+    {
+      "check": "saved-small",
+      "mode": "saved-byte-copy",
+      "status": "REPRODUCED_SHA256_MATCH",
+      "case_id": "F-bust-small",
+      "inputs": {
+        "bust_projection_u": 0.64,
+        "bust_edge_degrees": 15
+      },
+      "source_originals": {
+        "measurement": {
+          "path": "docs/experience-design/design-person/01-01/body-r5/models/F-bust-small__measurement.bbmodel",
+          "sha256": "d4b1d098386311edc0f8689dfacd1f462a9783f8c011873eff0e0481128f6f7f"
+        },
+        "T": {
+          "path": "docs/experience-design/design-person/01-01/body-r5/models/F-bust-small__T.bbmodel",
+          "sha256": "9e86af44b3b2f0bb77153689550488a19739b70feaea6edcf5efb2d7868eccdc"
+        },
+        "seat": {
+          "path": "docs/experience-design/design-person/01-01/body-r5/models/F-bust-small__seat.bbmodel",
+          "sha256": "50d76ddd678000c50c42b4e74b3caf5a7455bb0477bf4daf40d2ba0fb9d298ec"
+        }
+      },
+      "models": {
+        "measurement": {
+          "path": "models/F-bust-small__measurement.bbmodel",
+          "sha256": "d4b1d098386311edc0f8689dfacd1f462a9783f8c011873eff0e0481128f6f7f"
+        },
+        "T": {
+          "path": "models/F-bust-small__T.bbmodel",
+          "sha256": "9e86af44b3b2f0bb77153689550488a19739b70feaea6edcf5efb2d7868eccdc"
+        },
+        "seat": {
+          "path": "models/F-bust-small__seat.bbmodel",
+          "sha256": "50d76ddd678000c50c42b4e74b3caf5a7455bb0477bf4daf40d2ba0fb9d298ec"
+        }
+      },
+      "audit_sha256": "1e50268fa086cbd9dfc6a49f0ebbeafc66b2450b9557ce9ac4dac7c4c920cc78",
+      "numeric_review_count": 3,
+      "all_reviews_pass": true,
+      "source_files_unchanged": true,
+      "readback_output_hashes_match": true,
+      "pass": true
+    },
+    {
+      "check": "saved-natural",
+      "mode": "saved-byte-copy",
+      "status": "REPRODUCED_SHA256_MATCH",
+      "case_id": "R5-F-natural",
+      "inputs": {
+        "shoulder_span": 0.9,
+        "rib_width": 0.2,
+        "rib_depth": 0.0,
+        "pelvis_width": 0.0,
+        "torso_leg": 0.7,
+        "arm_length": 0.5
+      },
+      "source_originals": {
+        "measurement": {
+          "path": "docs/experience-design/design-person/01-01/body-r5/models/R5-F-natural__measurement.bbmodel",
+          "sha256": "0fb88f21e48a7e0dc1f0abb9f642fb6c75e973408f8795d71ad3be9e57a6ce6b"
+        },
+        "T": {
+          "path": "docs/experience-design/design-person/01-01/body-r5/models/R5-F-natural__T.bbmodel",
+          "sha256": "613f2a70c6e36d5a2a93c71889588ee86b2a6a6fd7fdf92e4a80b3ab759d7293"
+        },
+        "seat": {
+          "path": "docs/experience-design/design-person/01-01/body-r5/models/R5-F-natural__seat.bbmodel",
+          "sha256": "0ade88a9c19c8d4910361bb36225e1eb414a73cb182733da0cbb261ebe6d2d70"
+        }
+      },
+      "models": {
+        "measurement": {
+          "path": "models/R5-F-natural__measurement.bbmodel",
+          "sha256": "0fb88f21e48a7e0dc1f0abb9f642fb6c75e973408f8795d71ad3be9e57a6ce6b"
+        },
+        "T": {
+          "path": "models/R5-F-natural__T.bbmodel",
+          "sha256": "613f2a70c6e36d5a2a93c71889588ee86b2a6a6fd7fdf92e4a80b3ab759d7293"
+        },
+        "seat": {
+          "path": "models/R5-F-natural__seat.bbmodel",
+          "sha256": "0ade88a9c19c8d4910361bb36225e1eb414a73cb182733da0cbb261ebe6d2d70"
+        }
+      },
+      "audit_sha256": "ff664b796ab5fdc096a83ce0003aeb4c6a7f24ded23943899652e5d59a1a731f",
+      "numeric_review_count": 3,
+      "all_reviews_pass": true,
+      "source_files_unchanged": true,
+      "readback_output_hashes_match": true,
+      "pass": true
+    },
+    {
+      "check": "saved-retained-male",
+      "mode": "saved-byte-copy",
+      "status": "REPRODUCED_SHA256_MATCH",
+      "case_id": "M-standard",
+      "inputs": {},
+      "source_originals": {
+        "measurement": {
+          "path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__measurement.bbmodel",
+          "sha256": "aff4a5eb67e0ae23f0569f1f25eba30c8c4283cc1679ab8d9f65b7839cc5c813"
+        },
+        "T": {
+          "path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__T.bbmodel",
+          "sha256": "1dcda9eb489669827c9844017114a609dcdd7ce4ec8d95c6c2b95b84b1c0e309"
+        },
+        "seat": {
+          "path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__seat.bbmodel",
+          "sha256": "2b2a74d7648073b558ba090be02a30aeccda05d8e823eb8b267e8d29e5f23936"
+        }
+      },
+      "models": {
+        "measurement": {
+          "path": "models/M-standard__measurement.bbmodel",
+          "sha256": "aff4a5eb67e0ae23f0569f1f25eba30c8c4283cc1679ab8d9f65b7839cc5c813"
+        },
+        "T": {
+          "path": "models/M-standard__T.bbmodel",
+          "sha256": "1dcda9eb489669827c9844017114a609dcdd7ce4ec8d95c6c2b95b84b1c0e309"
+        },
+        "seat": {
+          "path": "models/M-standard__seat.bbmodel",
+          "sha256": "2b2a74d7648073b558ba090be02a30aeccda05d8e823eb8b267e8d29e5f23936"
+        }
+      },
+      "audit_sha256": "0d830567bf4e0b890cb72f24d52c96315673e1446a0946ae4d1782d79e0b9923",
+      "numeric_review_count": 3,
+      "all_reviews_pass": true,
+      "source_files_unchanged": true,
+      "readback_output_hashes_match": true,
+      "pass": true
+    },
+    {
+      "check": "custom-small",
+      "mode": "explicit-small-bust",
+      "status": "NUMERIC_PASS_VISUAL_REVIEW_REQUIRED",
+      "case_id": "custom-small",
+      "inputs": {
+        "bust_projection_u": 0.43,
+        "bust_edge_degrees": 8.0
+      },
+      "source_originals": {
+        "measurement": {
+          "path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small__measurement.bbmodel",
+          "sha256": "7f136c3c8360870c9e1de0920e144d835939669200a7e9408ea6782e4e3e9cd2"
+        },
+        "T": {
+          "path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small__T.bbmodel",
+          "sha256": "261b5ed199e7329b6ce49405bc1b0355c8ee44a92aa9a367de3ad763f970cd46"
+        },
+        "seat": {
+          "path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small__seat.bbmodel",
+          "sha256": "7acf9844e28a7bb4f0297cba5ce8600f33d2573cd10c3d49d841e0f1326146c7"
+        }
+      },
+      "models": {
+        "measurement": {
+          "path": "models/custom-small__measurement.bbmodel",
+          "sha256": "b729b3dfd1642e0f9c7fabf6fde4d0e38dc045eedae73a56e2d04c144bb79a34"
+        },
+        "T": {
+          "path": "models/custom-small__T.bbmodel",
+          "sha256": "294045b1a27e614e19cd97f0a870712d849b8ed63633b6fb0594bee8c48702ae"
+        },
+        "seat": {
+          "path": "models/custom-small__seat.bbmodel",
+          "sha256": "cff26a6a027242a956138f2afa54cfc237872a903bd37f15130b70c4ae330194"
+        }
+      },
+      "audit_sha256": "3b20bfbbd8263906dbee6b638edc06221cbe100521b343d19999294409ccb05f",
+      "numeric_review_count": 3,
+      "all_reviews_pass": true,
+      "source_files_unchanged": true,
+      "readback_output_hashes_match": true,
+      "pass": true,
+      "source_parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "fixed_body_inputs": {}
+    },
+    {
+      "check": "custom-thinlean",
+      "mode": "explicit-small-bust",
+      "status": "NUMERIC_PASS_VISUAL_REVIEW_REQUIRED",
+      "case_id": "custom-small",
+      "inputs": {
+        "bust_projection_u": 0.43,
+        "bust_edge_degrees": 8.0
+      },
+      "source_originals": {
+        "measurement": {
+          "path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-strong__measurement.bbmodel",
+          "sha256": "d08fe4ae9388cb343f1e3779b7a8327cf92a919758fae3103016f2ebb6f0a1f7"
+        },
+        "T": {
+          "path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-strong__T.bbmodel",
+          "sha256": "975292cbcdf8fa08e09294b828e674a617634dcf6e34b53872911cddb8f24570"
+        },
+        "seat": {
+          "path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-strong__seat.bbmodel",
+          "sha256": "614976a8c7cbf4ac742518ad36619c0170bab13511147729778413e4f003bfe6"
+        }
+      },
+      "models": {
+        "measurement": {
+          "path": "models/custom-small__measurement.bbmodel",
+          "sha256": "f96150f3ff080d02e9c9a2eaf3b58bd5935b191351fd1a7568bb8970a96b83eb"
+        },
+        "T": {
+          "path": "models/custom-small__T.bbmodel",
+          "sha256": "6055bfdf9ef639a97fe1fc392e3a5eb6d12ef2ff9aa634b23f36237e37a5cbf7"
+        },
+        "seat": {
+          "path": "models/custom-small__seat.bbmodel",
+          "sha256": "5eb191d549325bc8582ef86d57033f0ff3493767a119d2dfa7b842b7d217dd00"
+        }
+      },
+      "audit_sha256": "2cabba94d03733f11c812bec15d8a928cef42828c905b77acacbe87d68c27f2d",
+      "numeric_review_count": 3,
+      "all_reviews_pass": true,
+      "source_files_unchanged": true,
+      "readback_output_hashes_match": true,
+      "pass": true,
+      "source_parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "fixed_body_inputs": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0
+      }
+    },
+    {
+      "check": "custom-skeleton-male",
+      "mode": "explicit-skeleton",
+      "status": "NUMERIC_PASS_VISUAL_REVIEW_REQUIRED",
+      "case_id": "custom-M-skeleton",
+      "inputs": {
+        "shoulder_span": 0.3,
+        "rib_width": 0.1,
+        "rib_depth": 0.2,
+        "pelvis_width": 0,
+        "torso_leg": 0.2,
+        "arm_length": 0.25
+      },
+      "source_originals": {
+        "standard-open": {
+          "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel",
+          "sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f"
+        },
+        "standard-relaxed_down": {
+          "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+          "sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764"
+        }
+      },
+      "models": {
+        "measurement": {
+          "path": "models/custom-M-skeleton__measurement.bbmodel",
+          "sha256": "e2f70f110461975d031fe888338dbe58dbdde9d66224128252e4e9dc425c05a0"
+        },
+        "T": {
+          "path": "models/custom-M-skeleton__T.bbmodel",
+          "sha256": "302043b22df2340f5e4fe60c2755f891c290fdf457a36be33a28c65a96bd1bae"
+        },
+        "seat": {
+          "path": "models/custom-M-skeleton__seat.bbmodel",
+          "sha256": "a5f6cdb3d5884daa6659271a1442bf6aaaecb542360f76357788f0fe069a13b0"
+        }
+      },
+      "audit_sha256": "d661bc8e8fff24a96e29d6c2c929f773d207057ca7db87ab51d511221da067da",
+      "numeric_review_count": 3,
+      "all_reviews_pass": true,
+      "source_files_unchanged": true,
+      "readback_output_hashes_match": true,
+      "pass": true
+    },
+    {
+      "check": "custom-skeleton-female",
+      "mode": "explicit-skeleton",
+      "status": "NUMERIC_PASS_VISUAL_REVIEW_REQUIRED",
+      "case_id": "custom-F-skeleton",
+      "inputs": {
+        "shoulder_span": -0.2,
+        "rib_width": -0.2,
+        "rib_depth": 0.15,
+        "pelvis_width": 0.2,
+        "torso_leg": 0.1,
+        "arm_length": 0.25
+      },
+      "source_originals": {
+        "standard-open": {
+          "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_open_plain_v17.bbmodel",
+          "sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e"
+        },
+        "standard-relaxed_down": {
+          "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+          "sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633"
+        }
+      },
+      "models": {
+        "measurement": {
+          "path": "models/custom-F-skeleton__measurement.bbmodel",
+          "sha256": "e4d557784c4755e38b76206d91d30d98c2f91cdd82cd101a2afda5eb3a219df3"
+        },
+        "T": {
+          "path": "models/custom-F-skeleton__T.bbmodel",
+          "sha256": "7761d2b9ab3f69ffa92ea6abba71e57591ee5d0f730715d52b04b877c089fffc"
+        },
+        "seat": {
+          "path": "models/custom-F-skeleton__seat.bbmodel",
+          "sha256": "1d68b6e484ba5ce0d7e35413fba96968fb4a3823b30e0d72a01837aea35223d1"
+        }
+      },
+      "audit_sha256": "90142fcfa7681f12d1b75d971fa6f1f6ae6bb26f0c250a6379a6953f65c191cc",
+      "numeric_review_count": 3,
+      "all_reviews_pass": true,
+      "source_files_unchanged": true,
+      "readback_output_hashes_match": true,
+      "pass": true
+    }
+  ],
+  "rejected_requests": [
+    {
+      "check": "existing-output",
+      "arguments": [
+        "--case-id",
+        "F-bust-small"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "Destination already exists; no overwrite",
+        "exported": false
+      },
+      "pass": true
+    },
+    {
+      "check": "unknown-case",
+      "arguments": [
+        "--case-id",
+        "does-not-exist"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "Unknown saved case ID: does-not-exist",
+        "exported": false
+      },
+      "pass": true
+    },
+    {
+      "check": "small-out-of-range",
+      "arguments": [
+        "--source-case",
+        "F-bust-small",
+        "--projection-u",
+        ".31"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "R5 projection domain is [.32,.90]u; no silent clamping",
+        "exported": false
+      },
+      "pass": true
+    },
+    {
+      "check": "small-nonfinite",
+      "arguments": [
+        "--source-case",
+        "F-bust-small",
+        "--edge-degrees",
+        "nan"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "Projection and ridge angle must be finite",
+        "exported": false
+      },
+      "pass": true
+    },
+    {
+      "check": "skeleton-bool",
+      "arguments": [
+        "--sex",
+        "M",
+        "--skeleton-parameters",
+        "{\"shoulder_span\": true}"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "shoulder_span must be a finite number in [-1,1]; bool, strings and clamping are not accepted",
+        "exported": false
+      },
+      "pass": true
+    },
+    {
+      "check": "skeleton-unknown-axis",
+      "arguments": [
+        "--sex",
+        "F",
+        "--skeleton-parameters",
+        "{\"bust\": -1}"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "Unknown skeleton inputs: bust",
+        "exported": false
+      },
+      "pass": true
+    },
+    {
+      "check": "skeleton-out-of-range",
+      "arguments": [
+        "--sex",
+        "M",
+        "--skeleton-parameters",
+        "{\"arm_length\": 1.1}"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "arm_length must be a finite number in [-1,1]; bool, strings and clamping are not accepted",
+        "exported": false
+      },
+      "pass": true
+    },
+    {
+      "check": "duplicate-json-key",
+      "arguments": [
+        "--sex",
+        "M",
+        "--skeleton-parameters",
+        "{\"rib_width\": 0.1, \"rib_width\": 0.2}"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "Repeated JSON key: rib_width",
+        "exported": false
+      },
+      "pass": true
+    }
+  ],
+  "refused_existing_output_unchanged": true,
+  "formal_adoption": false,
+  "new_numeric_cases_visual_review_required": true
+}
