@@ -1,0 +1,814 @@
+{
+  "edition": "P01-01-BODY-R1",
+  "source_geometry": "Saved bbmodel cuboids with original Rz @ Ry @ Rx Euler transforms; no inferred surfaces.",
+  "coordinate_system": {
+    "up": "+Y",
+    "front": "-Z",
+    "unit": "1 block = 1 m = 16 u",
+    "floor_y_u": 0
+  },
+  "renderer": {
+    "application": "Blender",
+    "version": "4.3.2",
+    "engine": "Cycles CPU",
+    "samples": 32,
+    "seed": 0,
+    "denoising": false,
+    "threads": 8,
+    "script_sha256": "b89693747bfd90e2a2163adb861f7dce3cf42e047279c00a7044f06b01787e2d"
+  },
+  "light_rig": [
+    [
+      "Key",
+      [
+        -35,
+        58,
+        -45
+      ],
+      22000,
+      30
+    ],
+    [
+      "Fill",
+      [
+        45,
+        26,
+        -15
+      ],
+      1800,
+      32
+    ],
+    [
+      "Rim",
+      [
+        10,
+        45,
+        42
+      ],
+      6500,
+      28
+    ]
+  ],
+  "world_strength": 0.25,
+  "texture_filter": "Closest / nearest",
+  "display": "Uniform source textures under common lighting. Ground plane is a marked reference, never a body element.",
+  "orthographic": {
+    "vertical_span_u": 36,
+    "center_u": [
+      0,
+      16,
+      0
+    ],
+    "height_px": 900,
+    "pixels_per_u": 25
+  },
+  "perspective": {
+    "horizontal_fov_degrees": 70,
+    "frame_px": [
+      960,
+      540
+    ],
+    "camera_height_m": 1,
+    "range": "2, 4 and 8 m from model origin. Framing stays fixed; clipping is reported, never zoomed away."
+  },
+  "uv_corner_indices": {
+    "north": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "south": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "west": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "east": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "down": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "up": [
+      0,
+      3,
+      2,
+      1
+    ]
+  },
+  "models": [
+    {
+      "id": "M-source",
+      "model_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+      "configuration_sha256": "e0b25e2aaddeb0a80b6e5bc443e9d30d05542699fb41a22307e44815a5063ec5",
+      "element_count": 27,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 600,
+          "height": 900,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            16,
+            0
+          ],
+          "span": 36.0,
+          "ground": false,
+          "image": "M-source__front.png",
+          "image_sha256": "d9ba8ce39f2c3a06423d8f4dc98bdfdf2ed5dab0b79945836860d3f239271fb5",
+          "camera_position_u": [
+            0.0,
+            16.0,
+            -100.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            -3.1415927410125732,
+            -0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            139.28407430648804,
+            109.99999046325681,
+            460.71592569351196,
+            850.0
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            300.0,
+            850.0
+          ],
+          "pixels_per_u_vertical": 25.0,
+          "render_seconds": 1.276
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 600,
+          "height": 900,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            16,
+            0
+          ],
+          "span": 36.0,
+          "ground": false,
+          "image": "M-source__side.png",
+          "image_sha256": "286a6002d5d67828fa1d2a8be4d7e7566b4e857ba3908ccaa4e3498a15e52ed6",
+          "camera_position_u": [
+            100.0,
+            16.0,
+            0.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            1.5707963705062866,
+            0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            225.0,
+            109.99999046325681,
+            375.0,
+            850.0
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            300.0,
+            850.0
+          ],
+          "pixels_per_u_vertical": 25.0,
+          "render_seconds": 0.877
+        }
+      },
+      "textures": [
+        {
+          "index": 0,
+          "png_sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "uv_width": 48,
+          "uv_height": 96
+        },
+        {
+          "index": 1,
+          "png_sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "uv_width": 48,
+          "uv_height": 96
+        },
+        {
+          "index": 2,
+          "png_sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "uv_width": 48,
+          "uv_height": 96
+        }
+      ]
+    },
+    {
+      "id": "M-pilot",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/proof/pilot/M-muscle-high-relaxed_down.bbmodel",
+      "source_sha256": "d3493839b67778a9118b1004c8c5efc426aa9e002efa525d1ba2dc5c2ad1680b",
+      "configuration_sha256": "e0b25e2aaddeb0a80b6e5bc443e9d30d05542699fb41a22307e44815a5063ec5",
+      "element_count": 27,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 600,
+          "height": 900,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            16,
+            0
+          ],
+          "span": 36.0,
+          "ground": false,
+          "image": "M-pilot__front.png",
+          "image_sha256": "c1ed551b2e31b22a27a3d13b14c62cc0703b6ca85f8b16c7f04448cee1bb0f46",
+          "camera_position_u": [
+            0.0,
+            16.0,
+            -100.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            -3.1415927410125732,
+            -0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            139.28407430648804,
+            109.99999046325681,
+            460.71592569351196,
+            850.0
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            300.0,
+            850.0
+          ],
+          "pixels_per_u_vertical": 25.0,
+          "render_seconds": 1.346
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 600,
+          "height": 900,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            16,
+            0
+          ],
+          "span": 36.0,
+          "ground": false,
+          "image": "M-pilot__side.png",
+          "image_sha256": "3c6cfdfb0771e472898ba50d1a57f4359bd9ad25e9e80f7c8ccca0db45bc35a1",
+          "camera_position_u": [
+            100.0,
+            16.0,
+            0.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            1.5707963705062866,
+            0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            225.0,
+            109.99999046325681,
+            375.0,
+            850.0
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            300.0,
+            850.0
+          ],
+          "pixels_per_u_vertical": 25.0,
+          "render_seconds": 0.911
+        }
+      },
+      "textures": [
+        {
+          "index": 0,
+          "png_sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "uv_width": 48,
+          "uv_height": 96
+        },
+        {
+          "index": 1,
+          "png_sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "uv_width": 48,
+          "uv_height": 96
+        },
+        {
+          "index": 2,
+          "png_sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "uv_width": 48,
+          "uv_height": 96
+        }
+      ]
+    },
+    {
+      "id": "F-source",
+      "model_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "source_sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+      "configuration_sha256": "e0b25e2aaddeb0a80b6e5bc443e9d30d05542699fb41a22307e44815a5063ec5",
+      "element_count": 29,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 600,
+          "height": 900,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            16,
+            0
+          ],
+          "span": 36.0,
+          "ground": false,
+          "image": "F-source__front.png",
+          "image_sha256": "8e6090664312e3cbe92a3b9182b75b075e54c534b7ac5c41a4ec457f7032f323",
+          "camera_position_u": [
+            0.0,
+            16.0,
+            -100.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            -3.1415927410125732,
+            -0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            157.42833614349368,
+            140.00000953674314,
+            442.57166385650635,
+            850.0
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            300.0,
+            850.0
+          ],
+          "pixels_per_u_vertical": 25.0,
+          "render_seconds": 1.242
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 600,
+          "height": 900,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            16,
+            0
+          ],
+          "span": 36.0,
+          "ground": false,
+          "image": "F-source__side.png",
+          "image_sha256": "1fd9d39e9e5f493fc3b446ce368d66363df57857288792fbcd074cce904aecdf",
+          "camera_position_u": [
+            100.0,
+            16.0,
+            0.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            1.5707963705062866,
+            0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            227.4999976158142,
+            140.00000953674314,
+            375.7103621959686,
+            850.0
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            300.0,
+            850.0
+          ],
+          "pixels_per_u_vertical": 25.0,
+          "render_seconds": 0.875
+        }
+      },
+      "textures": [
+        {
+          "index": 0,
+          "png_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+          "uv_width": 48,
+          "uv_height": 96
+        },
+        {
+          "index": 1,
+          "png_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82",
+          "uv_width": 48,
+          "uv_height": 96
+        },
+        {
+          "index": 2,
+          "png_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005",
+          "uv_width": 48,
+          "uv_height": 96
+        }
+      ]
+    },
+    {
+      "id": "F-pilot",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/proof/pilot/F-muscle-high-relaxed_down.bbmodel",
+      "source_sha256": "a7d665939f25eb4015b6ad2cdac70ace1afa076a7a1a7059254a2e1309e44c4e",
+      "configuration_sha256": "e0b25e2aaddeb0a80b6e5bc443e9d30d05542699fb41a22307e44815a5063ec5",
+      "element_count": 29,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 600,
+          "height": 900,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            16,
+            0
+          ],
+          "span": 36.0,
+          "ground": false,
+          "image": "F-pilot__front.png",
+          "image_sha256": "499d1238c41438c12eb955771911173d310227abc07f8a849c882dfcdf736d17",
+          "camera_position_u": [
+            0.0,
+            16.0,
+            -100.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            -3.1415927410125732,
+            -0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            154.91743087768558,
+            140.00000953674314,
+            445.08256912231445,
+            850.0
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            300.0,
+            850.0
+          ],
+          "pixels_per_u_vertical": 25.0,
+          "render_seconds": 1.054
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 600,
+          "height": 900,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            16,
+            0
+          ],
+          "span": 36.0,
+          "ground": false,
+          "image": "F-pilot__side.png",
+          "image_sha256": "15276b7a22dd8e3696352780e744a2e32aac1935657231132b78d742f58c5897",
+          "camera_position_u": [
+            100.0,
+            16.0,
+            0.0
+          ],
+          "camera_rotation_radians": [
+            -0.0,
+            1.5707963705062866,
+            0.0
+          ],
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ],
+          "projected_bbox_px": [
+            227.4999976158142,
+            140.00000953674314,
+            380.7103633880615,
+            850.0
+          ],
+          "clipped_vertex_count": 0,
+          "floor_origin_px": [
+            300.0,
+            850.0
+          ],
+          "pixels_per_u_vertical": 25.0,
+          "render_seconds": 0.832
+        }
+      },
+      "textures": [
+        {
+          "index": 0,
+          "png_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+          "uv_width": 48,
+          "uv_height": 96
+        },
+        {
+          "index": 1,
+          "png_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82",
+          "uv_width": 48,
+          "uv_height": 96
+        },
+        {
+          "index": 2,
+          "png_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005",
+          "uv_width": 48,
+          "uv_height": 96
+        }
+      ]
+    }
+  ]
+}
