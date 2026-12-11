@@ -2,18 +2,18 @@
 
 設計の採否、PDFの刊行、実機検証は別管理。2026-12-11 JST更新。01-01は今回の刊行状態、その他の行は移行時点の状態を保持し、旧資料の完成率を流用しない。[フェーズ順と範囲](phase-sequence.md) ／ [更新ルール](phase-publication.md)
 
-**P01-01-BODY-R3：小さめバスト、筋肉と脂肪の見え分け、水平な正面視線を保つ6姿勢を反映した設計比較版。正式採用はレビュー待ち。** 標準B-M2 v16・B-F2 v17を保持。保存72体格の32だけ差分更新し、40は原本を参照する。現行216身体原本参照と、標準・細身・高脂肪に適用した36静止姿勢を別に持つ。
+**P01-01-BODY-R4：下腹の独立入力、小さめの接合と傾き、量感と分けた骨格、中間値の再現をまとめた追加レビュー版。正式採用はレビュー待ち。** 標準B-M2 v16・B-F2 v17とBODY-R3を保持。保存72体格の小さめ3ケースだけを更新し、69ケースは元の原本を参照。追加56比較は別台帳、身体原本は計384参照。保存36姿勢を保持し、変更6体格の36姿勢再確認は33許容・3不許容を明示。
 
-[本版の索引](design-person/01-01/body-r3/README.md) ／ [設計書](design-person/01-01/body-r3/design.md) ／ [比較PDF・76頁](design-person/01-01/body-r3/review.pdf) ／ [編集原本](design-person/01-01/body-r3/models/README.md) ／ [測定契約](design-person/01-01/body-r3/measurement-contract.md)。最初は **2〜7頁（小さめと断面）→8・9頁（筋肉量×体脂肪）→18・19頁（6姿勢）**。4mは10〜13頁、姿勢の3体格への適用は20〜31頁。
+[本版の索引](design-person/01-01/body-r4/README.md) ／ [設計書](design-person/01-01/body-r4/design.md) ／ [比較PDF・119頁](design-person/01-01/body-r4/review.pdf) ／ [編集原本](design-person/01-01/body-r4/models/README.md) ／ [測定契約](design-person/01-01/body-r4/measurement-contract.md)。最初は **2〜11頁（下腹・小さめ・傾き）→17・18・26・27頁（独立骨格とT接合）→30〜32頁（中間・複合）**。変更体格の6姿勢は33〜44頁、不許容の説明は36・41・42頁。
 
-原本ハッシュ・全頁目視・固定コミットからの再取得は[刊行記録](design-person/01-01/body-r3/publication-audit.md)。[影響確認](design-person/01-01/body-r3/phase-impact.md)は採用後の受け渡し先を示す。次は今回版の見え方のレビュー。正式採用・01-02・MOD実装・Codex起動には進めない。
+原本ハッシュ・全頁目視・固定コミットからの再取得は[刊行記録](design-person/01-01/body-r4/publication-audit.md)。[影響確認](design-person/01-01/body-r4/phase-impact.md)は採用後の受け渡し先を示す。次は今回版の見え方のレビュー。正式採用・01-02・MOD実装・Codex起動には進めない。
 
-前版の[BODY-R2・63頁と照合済み原本](design-person/01-01/body-r2/README.md)と[BODY-R1](design-person/01-01/body-r1/README.md)は保持。現行モデルはBODY-R3のケース台帳が選ぶ。
+前版の[BODY-R3・76頁と照合済み原本](design-person/01-01/body-r3/README.md)、[BODY-R2](design-person/01-01/body-r2/README.md)、[BODY-R1](design-person/01-01/body-r1/README.md)は保持。現行モデルはBODY-R4のケース台帳が選び、旧入力や旧姿勢の原本参照を維持する。
 
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [BODY-R3レビュー版](design-person/01-01/body-r3/README.md)。小さめ・筋肉脂肪・6姿勢。72体格・216原本参照＋36姿勢。正式採用待ち。[刊行記録](design-person/01-01/body-r3/publication-audit.md)。01-02以降は未変更 | [BODY-R3・76頁](design-person/01-01/body-r3/review.pdf)（2〜7→8・9→18・19頁） |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [BODY-R4追加レビュー](design-person/01-01/body-r4/README.md)。下腹・接合・傾き・独立骨格・中間値。現行72＋追加56比較、384原本参照。保存36姿勢＋再確認36件（33許容・3不許容）。正式採用待ち。[刊行記録](design-person/01-01/body-r4/publication-audit.md)。01-02以降は未変更 | [BODY-R4・119頁](design-person/01-01/body-r4/review.pdf)（2〜11→17・18・26・27→30〜32頁） |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -40,7 +40,7 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** BODY-R3の小さめバスト、筋肉と脂肪、6姿勢の見え方をレビューする。設計比較、技術検版、ユーザー採用、実機合格を別に扱う。01全体や他フェーズの完成は宣言しない。
+**次：** BODY-R4の下腹、小さめ接合・傾き、独立骨格と中間値をレビューする。姿勢の不許容は36・41・42頁。設計比較、技術検版、ユーザー採用、実機合格を別に扱う。01全体や他フェーズの完成は宣言しない。
 
 ## 比較・保存履歴
 

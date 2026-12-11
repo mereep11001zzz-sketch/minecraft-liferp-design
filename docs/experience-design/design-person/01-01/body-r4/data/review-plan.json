@@ -1,0 +1,64 @@
+{
+  "version": "P01-01-BODY-R3",
+  "bust_groups": [
+    {
+      "title": "標準胸郭でバストだけを比較",
+      "ids": [
+        "F-bust-small",
+        "F-standard",
+        "F-bust-large"
+      ],
+      "held": "標準胸郭・177.5cm・筋肉0・体脂肪0・測定直立"
+    },
+    {
+      "title": "薄い胸郭でバストだけを比較",
+      "ids": [
+        "F-thin-bust-small",
+        "F-thorax-low",
+        "F-thin-bust-large"
+      ],
+      "held": "胸郭奥行き-1・177.5cm・筋肉0・体脂肪0・測定直立"
+    },
+    {
+      "title": "細身でバストだけを比較",
+      "ids": [
+        "F-lean-bust-small",
+        "F-lean",
+        "F-lean-bust-large"
+      ],
+      "held": "標準骨格・177.5cm・筋肉-0.7・体脂肪-1・測定直立"
+    }
+  ],
+  "matrix": {
+    "M": [
+      "M-mass-ll",
+      "M-mass-hl",
+      "M-mass-lh",
+      "M-mass-hh"
+    ],
+    "F": [
+      "F-mass-ll",
+      "F-mass-hl",
+      "F-mass-lh",
+      "F-mass-hh"
+    ]
+  },
+  "knees": {
+    "M": {
+      "before": "before-M-lean-narrow",
+      "after": "detail-M-lean-narrow",
+      "case_id": "M-lean-narrow"
+    },
+    "F": {
+      "before": "before-F-lean-narrow",
+      "after": "detail-F-lean-narrow",
+      "case_id": "F-lean-narrow"
+    }
+  },
+  "posture_manifest": "postures.json",
+  "current_case_count": 72,
+  "updated_case_count": 32,
+  "inherited_case_count": 40,
+  "static_posture_count": 36,
+  "old_figures": "Only explicitly labeled BODY-R2 small-bust comparison and inherited knee repair history."
+}

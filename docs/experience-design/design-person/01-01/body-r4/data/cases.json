@@ -1,0 +1,3329 @@
+{
+  "version": "P01-01-BODY-R4",
+  "base_commit": "3243e748b5841a7398bc098b8dfbe4aeea86a3f8",
+  "case_count": 72,
+  "retained_original_case_count": 72,
+  "updated_existing_cases": [
+    "F-bust-small",
+    "F-thin-bust-small",
+    "F-lean-bust-small"
+  ],
+  "unchanged_existing_cases": [
+    "M-standard",
+    "M-lean",
+    "M-muscle-high",
+    "M-flesh-high",
+    "M-height-low",
+    "M-height-high",
+    "M-shoulder-low",
+    "M-shoulder-high",
+    "M-thorax-low",
+    "M-thorax-high",
+    "M-hip-low",
+    "M-hip-high",
+    "M-leg-low",
+    "M-leg-high",
+    "M-muscle-low",
+    "M-flesh-low",
+    "M-tall-lean",
+    "M-short-strong",
+    "M-mixed-edge",
+    "M-age-0p5",
+    "M-age-3",
+    "M-age-6",
+    "M-age-10",
+    "M-age-13",
+    "M-age-16",
+    "M-age-70",
+    "M-age-10-low",
+    "M-age-10-high",
+    "F-standard",
+    "F-lean",
+    "F-muscle-high",
+    "F-flesh-high",
+    "F-height-low",
+    "F-height-high",
+    "F-shoulder-low",
+    "F-shoulder-high",
+    "F-thorax-low",
+    "F-thorax-high",
+    "F-hip-low",
+    "F-hip-high",
+    "F-leg-low",
+    "F-leg-high",
+    "F-muscle-low",
+    "F-flesh-low",
+    "F-tall-lean",
+    "F-short-strong",
+    "F-mixed-edge",
+    "F-age-0p5",
+    "F-age-3",
+    "F-age-6",
+    "F-age-10",
+    "F-age-13",
+    "F-age-16",
+    "F-age-70",
+    "F-age-10-low",
+    "F-age-10-high",
+    "M-mass-ll",
+    "M-mass-hl",
+    "M-mass-lh",
+    "M-mass-hh",
+    "M-lean-narrow",
+    "F-mass-ll",
+    "F-mass-hl",
+    "F-mass-lh",
+    "F-mass-hh",
+    "F-lean-narrow",
+    "F-bust-large",
+    "F-thin-bust-large",
+    "F-lean-bust-large"
+  ],
+  "new_cases": [],
+  "cases": [
+    {
+      "id": "M-standard",
+      "sex": "M",
+      "age": 25,
+      "label": "成人標準",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/M-standard__measurement.bbmodel",
+        "T": "../body-r1/models/M-standard__T.bbmodel",
+        "seat": "../body-r1/models/M-standard__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "成人標準。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-standard__measurement.bbmodel",
+          "sha256": "aff4a5eb67e0ae23f0569f1f25eba30c8c4283cc1679ab8d9f65b7839cc5c813"
+        },
+        "T": {
+          "path": "../body-r1/models/M-standard__T.bbmodel",
+          "sha256": "1dcda9eb489669827c9844017114a609dcdd7ce4ec8d95c6c2b95b84b1c0e309"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-standard__seat.bbmodel",
+          "sha256": "2b2a74d7648073b558ba090be02a30aeccda05d8e823eb8b267e8d29e5f23936"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-lean",
+      "sex": "M",
+      "age": 25,
+      "label": "細身",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-lean__measurement.bbmodel",
+        "T": "../body-r3/models/M-lean__T.bbmodel",
+        "seat": "../body-r3/models/M-lean__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "細身。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-lean__measurement.bbmodel",
+          "sha256": "84d5ba4c0940f3b48301417c6774a9f2d8f31d460b129e3c05bca951cb5d28bf"
+        },
+        "T": {
+          "path": "../body-r3/models/M-lean__T.bbmodel",
+          "sha256": "77f21a5c12fcd9647e302b20c47656af493c247784815456fb8c1a563df3591d"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-lean__seat.bbmodel",
+          "sha256": "74e77bb1384d185acd3fe927671473d7dfb009bb7efbe0233e0e5be09a56cba0"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-muscle-high",
+      "sex": "M",
+      "age": 25,
+      "label": "筋肉の張り",
+      "parameters": {
+        "muscle": 1
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-muscle-high__measurement.bbmodel",
+        "T": "../body-r3/models/M-muscle-high__T.bbmodel",
+        "seat": "../body-r3/models/M-muscle-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉の張り。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-muscle-high__measurement.bbmodel",
+          "sha256": "3a3b2513bc09674e227bd194b3e27314864e13a5e1f5a8bb3af447ff4f6e926d"
+        },
+        "T": {
+          "path": "../body-r3/models/M-muscle-high__T.bbmodel",
+          "sha256": "eeb2e89be712bd390c39b8194e1044fae0323b93478373695f623d20c005bfec"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-muscle-high__seat.bbmodel",
+          "sha256": "d50dc47adcf11dab7b3d32af8735523b6ab55ead347b769d0c5dbee98b374ebd"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-flesh-high",
+      "sex": "M",
+      "age": 25,
+      "label": "肉付き",
+      "parameters": {
+        "flesh": 1
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-flesh-high__measurement.bbmodel",
+        "T": "../body-r3/models/M-flesh-high__T.bbmodel",
+        "seat": "../body-r3/models/M-flesh-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "肉付き。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-flesh-high__measurement.bbmodel",
+          "sha256": "5abab61cf4c7eaf2319455a5a2dbcab19673e8e1b7d208ff9fa6ca1b2a5c46fb"
+        },
+        "T": {
+          "path": "../body-r3/models/M-flesh-high__T.bbmodel",
+          "sha256": "eea798d2bdf94f7458ae2e737f5f75bb26d395e4c67fb94f1d01102d9f4dfade"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-flesh-high__seat.bbmodel",
+          "sha256": "95e8aa9a02bd06e5f6f3a8960088fa24c0ac21be5ba94d4bb9e8cfd4f94e6b83"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-height-low",
+      "sex": "M",
+      "age": 25,
+      "label": "低身長",
+      "parameters": {
+        "height": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-height-low__measurement.bbmodel",
+        "T": "../body-r1/models/M-height-low__T.bbmodel",
+        "seat": "../body-r1/models/M-height-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "低身長。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-height-low__measurement.bbmodel",
+          "sha256": "9f570f57ab001c31a7bfe343545d9e2a110b1c3007bd08be8f0b0f64321c5f0d"
+        },
+        "T": {
+          "path": "../body-r1/models/M-height-low__T.bbmodel",
+          "sha256": "9a3f84426736698fe542b52ccb17c71b57222b2fcfa48a8735decc75dd08fe3b"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-height-low__seat.bbmodel",
+          "sha256": "ed96f96da475102ee9c60584421ebf285578d31a2f052867acd8b088e9fa9666"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-height-high",
+      "sex": "M",
+      "age": 25,
+      "label": "高身長",
+      "parameters": {
+        "height": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-height-high__measurement.bbmodel",
+        "T": "../body-r1/models/M-height-high__T.bbmodel",
+        "seat": "../body-r1/models/M-height-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "高身長。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-height-high__measurement.bbmodel",
+          "sha256": "a33c9f06e90188483174152c67b1fa9a0a19e8240730bee4210798c70f5b069f"
+        },
+        "T": {
+          "path": "../body-r1/models/M-height-high__T.bbmodel",
+          "sha256": "b0766972022726f64dbe3d2570c1e6bd883fdce54a00e629edeedc20f75336d0"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-height-high__seat.bbmodel",
+          "sha256": "83e97d1abe533594a6732dacfe8e764c099a0225afb6c49c13326cd913ac05e1"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-shoulder-low",
+      "sex": "M",
+      "age": 25,
+      "label": "肩・胸郭幅 下限",
+      "parameters": {
+        "shoulder": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-shoulder-low__measurement.bbmodel",
+        "T": "../body-r1/models/M-shoulder-low__T.bbmodel",
+        "seat": "../body-r1/models/M-shoulder-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "肩・胸郭幅 下限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-shoulder-low__measurement.bbmodel",
+          "sha256": "04927d5244e4e4b92d270b0ed57b6a524a4c15e252adb5f1186ce94ad82ac742"
+        },
+        "T": {
+          "path": "../body-r1/models/M-shoulder-low__T.bbmodel",
+          "sha256": "04ac710f2fb02f44da1de6aca941d911529f66324f7f25623b1f1805cb9bbfac"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-shoulder-low__seat.bbmodel",
+          "sha256": "468b2f1941dd7c3d57f93da36ba547d4c4e05f54cc27ca8ef623715232bafc97"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-shoulder-high",
+      "sex": "M",
+      "age": 25,
+      "label": "肩・胸郭幅 上限",
+      "parameters": {
+        "shoulder": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-shoulder-high__measurement.bbmodel",
+        "T": "../body-r1/models/M-shoulder-high__T.bbmodel",
+        "seat": "../body-r1/models/M-shoulder-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "肩・胸郭幅 上限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-shoulder-high__measurement.bbmodel",
+          "sha256": "eb12c08acf8bbfa5c0a17385f1ec00432e952829b285522e52371e7b4cebee41"
+        },
+        "T": {
+          "path": "../body-r1/models/M-shoulder-high__T.bbmodel",
+          "sha256": "e0ea8e97c95675ac74f83a2c259d5bf145a38bc530afbccd84f6daecdeb19681"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-shoulder-high__seat.bbmodel",
+          "sha256": "061ed1460d77bc80164997538fdd8e9b9496000aae59e24a4f719cc3fca9d5a8"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-thorax-low",
+      "sex": "M",
+      "age": 25,
+      "label": "胸郭奥行き 下限",
+      "parameters": {
+        "thorax": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-thorax-low__measurement.bbmodel",
+        "T": "../body-r1/models/M-thorax-low__T.bbmodel",
+        "seat": "../body-r1/models/M-thorax-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "胸郭奥行き 下限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-thorax-low__measurement.bbmodel",
+          "sha256": "53d7e0ba90c48363989ef61291a1e718bb39edd64f98ec8a8a8f5ed97d99eed2"
+        },
+        "T": {
+          "path": "../body-r1/models/M-thorax-low__T.bbmodel",
+          "sha256": "9a238676e0967e848a562ad8f25a5a8f821da905cbc4789cc1ecfe8e3d84a728"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-thorax-low__seat.bbmodel",
+          "sha256": "ae25d9d1b4c0c6e4633e5419df9ebd4d60fc75f17fbebfeaac541e748e9d95bb"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-thorax-high",
+      "sex": "M",
+      "age": 25,
+      "label": "胸郭奥行き 上限",
+      "parameters": {
+        "thorax": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-thorax-high__measurement.bbmodel",
+        "T": "../body-r1/models/M-thorax-high__T.bbmodel",
+        "seat": "../body-r1/models/M-thorax-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "胸郭奥行き 上限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-thorax-high__measurement.bbmodel",
+          "sha256": "3d310f34bc0f97fc3ac7713a9f8c8157ad40dfa0c127b48ad5c931f8ca72ab9b"
+        },
+        "T": {
+          "path": "../body-r1/models/M-thorax-high__T.bbmodel",
+          "sha256": "f38fd7114602a0ce39ce6618cbae03fdc821d56bc9f78de85fd88be150dd4ba4"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-thorax-high__seat.bbmodel",
+          "sha256": "ff140dc3bad96f053250f3a83663967e84e4c193698159998f12c774d8c04ca0"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-hip-low",
+      "sex": "M",
+      "age": 25,
+      "label": "腰骨格幅 下限",
+      "parameters": {
+        "hip": -1
+      },
+      "models": {
+        "measurement": "../body-r2/models/M-hip-low__measurement.bbmodel",
+        "T": "../body-r2/models/M-hip-low__T.bbmodel",
+        "seat": "../body-r2/models/M-hip-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "腰骨格幅 下限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r2/models/M-hip-low__measurement.bbmodel",
+          "sha256": "be22a3d28e7a33a9d94ae3fbf79156413bff9c9cc9086eb4bd338f62f926518c"
+        },
+        "T": {
+          "path": "../body-r2/models/M-hip-low__T.bbmodel",
+          "sha256": "c1e13f3eb5cbaf0d2d837b2b7e969897d301b33f37c0eb2a110bd86221bf9086"
+        },
+        "seat": {
+          "path": "../body-r2/models/M-hip-low__seat.bbmodel",
+          "sha256": "51eb913663622bdf17ccaa0082c9d94abf0bab88fc557f5a2be2491d5be9c817"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-hip-high",
+      "sex": "M",
+      "age": 25,
+      "label": "腰骨格幅 上限",
+      "parameters": {
+        "hip": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-hip-high__measurement.bbmodel",
+        "T": "../body-r1/models/M-hip-high__T.bbmodel",
+        "seat": "../body-r1/models/M-hip-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "腰骨格幅 上限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-hip-high__measurement.bbmodel",
+          "sha256": "eaf459517c682f818d837b31a15c77b5d25cd22e8b4a6b9e2ac13a0aa274bfb9"
+        },
+        "T": {
+          "path": "../body-r1/models/M-hip-high__T.bbmodel",
+          "sha256": "2d4d71c8b997a24af7105aa7d711bc87e3f76b6624f88f8f1dde60bb84ce5822"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-hip-high__seat.bbmodel",
+          "sha256": "7abf6f320362a2db392df552a9a3298018670dfc41e0e1a2828a175cb4fd7f95"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-leg-low",
+      "sex": "M",
+      "age": 25,
+      "label": "胴長側",
+      "parameters": {
+        "leg_ratio": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-leg-low__measurement.bbmodel",
+        "T": "../body-r1/models/M-leg-low__T.bbmodel",
+        "seat": "../body-r1/models/M-leg-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "胴長側。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-leg-low__measurement.bbmodel",
+          "sha256": "a3ac66226fb7bb1adad95ac4ec09bda97e5520c583b5b3fd72b93bc3b75e9011"
+        },
+        "T": {
+          "path": "../body-r1/models/M-leg-low__T.bbmodel",
+          "sha256": "129b9d189725c438b6a9dc85d0069eb6229f5a928c57de64bf0a4d88089aaecd"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-leg-low__seat.bbmodel",
+          "sha256": "bfe3acdd2cb76dd08c1584be78053fde3f1a807b03bd6098f613615541cd1e22"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-leg-high",
+      "sex": "M",
+      "age": 25,
+      "label": "脚長側",
+      "parameters": {
+        "leg_ratio": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-leg-high__measurement.bbmodel",
+        "T": "../body-r1/models/M-leg-high__T.bbmodel",
+        "seat": "../body-r1/models/M-leg-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "脚長側。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-leg-high__measurement.bbmodel",
+          "sha256": "4188017f5868d04cea42b72ae1029e5a4e462fe4c2a24609f6a843f9ee09f9e5"
+        },
+        "T": {
+          "path": "../body-r1/models/M-leg-high__T.bbmodel",
+          "sha256": "4272ab5a76ee5508353d8134683ff814e0fbff8a180b5c1caa6ab58db0b6d30b"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-leg-high__seat.bbmodel",
+          "sha256": "3b48355f24440b69a84446265f321a6384dd0997b39e425f337013e909e3cc84"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-muscle-low",
+      "sex": "M",
+      "age": 25,
+      "label": "筋肉量 下限",
+      "parameters": {
+        "muscle": -1
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-muscle-low__measurement.bbmodel",
+        "T": "../body-r3/models/M-muscle-low__T.bbmodel",
+        "seat": "../body-r3/models/M-muscle-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉量 下限。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-muscle-low__measurement.bbmodel",
+          "sha256": "e21f7313069ed45f47b83b118f00119a3b41f687447b0f3da8013f548e2d103c"
+        },
+        "T": {
+          "path": "../body-r3/models/M-muscle-low__T.bbmodel",
+          "sha256": "602e39291a2691bbd258a0bd6400d99feeeb5515ef4c9773b92826fdc793122a"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-muscle-low__seat.bbmodel",
+          "sha256": "5d59204e7b67c48c9453b158a1c004516cd8c8a216f1d5826f8ed9face97be58"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-flesh-low",
+      "sex": "M",
+      "age": 25,
+      "label": "肉付き 下限",
+      "parameters": {
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-flesh-low__measurement.bbmodel",
+        "T": "../body-r3/models/M-flesh-low__T.bbmodel",
+        "seat": "../body-r3/models/M-flesh-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "肉付き 下限。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-flesh-low__measurement.bbmodel",
+          "sha256": "6cb3f847acfa3985c214a073575c3b6cac4ba3ec82b9e8ed7692cd3e9001699a"
+        },
+        "T": {
+          "path": "../body-r3/models/M-flesh-low__T.bbmodel",
+          "sha256": "246602a61eff4c27a55b017f1c80247505d5808e1f820fb7c893fe87d2ebab19"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-flesh-low__seat.bbmodel",
+          "sha256": "463661983482bf6318ae2f981b0eee018ed01952bfd80bff70611070a7b1edac"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-tall-lean",
+      "sex": "M",
+      "age": 25,
+      "label": "高身長＋細身",
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-tall-lean__measurement.bbmodel",
+        "T": "../body-r3/models/M-tall-lean__T.bbmodel",
+        "seat": "../body-r3/models/M-tall-lean__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "高身長＋細身。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-tall-lean__measurement.bbmodel",
+          "sha256": "ddecce371d6463789f612e93e41f325c4f4206859a065d82af39cb6881660953"
+        },
+        "T": {
+          "path": "../body-r3/models/M-tall-lean__T.bbmodel",
+          "sha256": "03f1c6aa79ece48eed1a0d03a7037ae897ab7bc8465ece2c05d3b7ea640c53a9"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-tall-lean__seat.bbmodel",
+          "sha256": "60dc72299219840f75ff6821aaa33a20c6c0617087fc8827dd724c8a5fb209e0"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-short-strong",
+      "sex": "M",
+      "age": 25,
+      "label": "低身長＋がっしり",
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-short-strong__measurement.bbmodel",
+        "T": "../body-r3/models/M-short-strong__T.bbmodel",
+        "seat": "../body-r3/models/M-short-strong__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "低身長＋がっしり。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-short-strong__measurement.bbmodel",
+          "sha256": "792a540751a278847765f8984152104b807c030d57d83d2276646c2ede2a321c"
+        },
+        "T": {
+          "path": "../body-r3/models/M-short-strong__T.bbmodel",
+          "sha256": "1a43553c018c92bdf896b5a35c6733d6bbb7502bdb517f91aec196e72bdf55c8"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-short-strong__seat.bbmodel",
+          "sha256": "9b5e8834373e6d0884f49fea43ca7322e8f139284516567ce7683dbfc7badca4"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-mixed-edge",
+      "sex": "M",
+      "age": 25,
+      "label": "骨格＋量感の境界",
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-mixed-edge__measurement.bbmodel",
+        "T": "../body-r3/models/M-mixed-edge__T.bbmodel",
+        "seat": "../body-r3/models/M-mixed-edge__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "骨格＋量感の境界。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-mixed-edge__measurement.bbmodel",
+          "sha256": "fdbde092562d4da1b48af7a135704b0078a4e9e9c1ba78d0c2d3f03fe87a5863"
+        },
+        "T": {
+          "path": "../body-r3/models/M-mixed-edge__T.bbmodel",
+          "sha256": "ac61f89812195a979419b0678729cf5332ff0ef6a5cf4e430651cbd19055be3b"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-mixed-edge__seat.bbmodel",
+          "sha256": "703460c1866f8b64c2c103aeeeb6ff99aa52d7cee04312c1044fd1262f44bf7f"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-0p5",
+      "sex": "M",
+      "age": 0.5,
+      "label": "乳児",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/M-age-0p5__measurement.bbmodel",
+        "T": "../body-r1/models/M-age-0p5__T.bbmodel",
+        "supine": "../body-r1/models/M-age-0p5__supine.bbmodel"
+      },
+      "measurement_source_pose": "open",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "乳児。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-age-0p5__measurement.bbmodel",
+          "sha256": "a889a79557a7100e3dda17ef4e74f0ef3605e4d5e7783fafe4ea877a789ef285"
+        },
+        "T": {
+          "path": "../body-r1/models/M-age-0p5__T.bbmodel",
+          "sha256": "a889a79557a7100e3dda17ef4e74f0ef3605e4d5e7783fafe4ea877a789ef285"
+        },
+        "supine": {
+          "path": "../body-r1/models/M-age-0p5__supine.bbmodel",
+          "sha256": "62d2c779dcfd0bf2098d2dbd40ea12dd9c858d394252b0724d1d71829f04eb86"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-3",
+      "sex": "M",
+      "age": 3,
+      "label": "歩行幼児",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/M-age-3__measurement.bbmodel",
+        "T": "../body-r1/models/M-age-3__T.bbmodel",
+        "seat": "../body-r1/models/M-age-3__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "歩行幼児。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-age-3__measurement.bbmodel",
+          "sha256": "704051412b71428bf05a5ebf0853fed922960e4b60a331c6d47cd1cb17789fdb"
+        },
+        "T": {
+          "path": "../body-r1/models/M-age-3__T.bbmodel",
+          "sha256": "0d49067a707b1f372844a4d2ab963d0a0b9796c339a56cec6c303a8e5a3344bf"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-age-3__seat.bbmodel",
+          "sha256": "6542aa8e4ba5f7aa81ffea6f838a4706dfd48311252b399efe25b66789af1d38"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-6",
+      "sex": "M",
+      "age": 6,
+      "label": "学童入口",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/M-age-6__measurement.bbmodel",
+        "T": "../body-r1/models/M-age-6__T.bbmodel",
+        "seat": "../body-r1/models/M-age-6__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "学童入口。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-age-6__measurement.bbmodel",
+          "sha256": "ae4e26936d2232ac11646d2b0eabd9253ab9dd6bc7560c94974f0d4a914e40ad"
+        },
+        "T": {
+          "path": "../body-r1/models/M-age-6__T.bbmodel",
+          "sha256": "c40e265229dc17c4e0b8b3da7fa5d7ac84b0a63bd3f005055a22c705b10b3a75"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-age-6__seat.bbmodel",
+          "sha256": "aeca7edc1ff10bbc54e10c574b7d6aa6cb1f442edd2c9cb78a18968c546b3442"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-10",
+      "sex": "M",
+      "age": 10,
+      "label": "小学生",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/M-age-10__measurement.bbmodel",
+        "T": "../body-r1/models/M-age-10__T.bbmodel",
+        "seat": "../body-r1/models/M-age-10__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "小学生。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-age-10__measurement.bbmodel",
+          "sha256": "34e989b87bcd7a03231f3d7c4bef47c34d3fbf20d9f282fd927cdee6469cc44e"
+        },
+        "T": {
+          "path": "../body-r1/models/M-age-10__T.bbmodel",
+          "sha256": "5bda254b3f0775b11f15b6586d6233121cd446bd9a3fa4beb20b947b18ed94ce"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-age-10__seat.bbmodel",
+          "sha256": "f8b4cdb6c7f95fa8babe8b94e32aa2ad33fa1a5205564a191f8970a754d0a06f"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-13",
+      "sex": "M",
+      "age": 13,
+      "label": "中学生・補間",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/M-age-13__measurement.bbmodel",
+        "T": "../body-r1/models/M-age-13__T.bbmodel",
+        "seat": "../body-r1/models/M-age-13__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "中学生・補間。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-age-13__measurement.bbmodel",
+          "sha256": "e20a7ef5cff4a20abab0ff3f7a3b5b9a9bc51c58884fc2c4a6af1d93a7a3358d"
+        },
+        "T": {
+          "path": "../body-r1/models/M-age-13__T.bbmodel",
+          "sha256": "edf395f594c828aeebcf31bd88768e59ad153cc12b3d94f09db5f908cf6a19bc"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-age-13__seat.bbmodel",
+          "sha256": "ad471feb94ea9f09503ef66ae94ff9bc58b2998637ea72aaea941c4b67072632"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-16",
+      "sex": "M",
+      "age": 16,
+      "label": "高校生",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/M-age-16__measurement.bbmodel",
+        "T": "../body-r1/models/M-age-16__T.bbmodel",
+        "seat": "../body-r1/models/M-age-16__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "高校生。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-age-16__measurement.bbmodel",
+          "sha256": "ac8cf342c21f13dc269dab11f9617aa4d4044f8d0137bae45a590c9b388a6869"
+        },
+        "T": {
+          "path": "../body-r1/models/M-age-16__T.bbmodel",
+          "sha256": "83963beb1524ed5db45156760aadc910ed093f7819f13c67a4eaeb896edc12b4"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-age-16__seat.bbmodel",
+          "sha256": "e15967f579c23c49498c9b6ef8bbe7f6f1359a5e7f043c77b5ebcd4a4bd187aa"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-70",
+      "sex": "M",
+      "age": 70,
+      "label": "高齢者",
+      "parameters": {
+        "muscle": -0.35,
+        "flesh": 0.15
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-age-70__measurement.bbmodel",
+        "T": "../body-r3/models/M-age-70__T.bbmodel",
+        "seat": "../body-r3/models/M-age-70__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "高齢者。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-age-70__measurement.bbmodel",
+          "sha256": "d3e0cb8a64e12fd08fa29b30bc8630b05c252ff0be014c88136ce828629eb843"
+        },
+        "T": {
+          "path": "../body-r3/models/M-age-70__T.bbmodel",
+          "sha256": "157b383449c6b9038a58eae050fd08ee193d75ae39beabeefd33b62ba6761270"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-age-70__seat.bbmodel",
+          "sha256": "ee9c7ddd7f138667791deaa4548f0b4dbe01a230467f7921f234d07f6b1b133d"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-10-low",
+      "sex": "M",
+      "age": 10,
+      "label": "10歳・低身長端",
+      "parameters": {
+        "height": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-age-10-low__measurement.bbmodel",
+        "T": "../body-r1/models/M-age-10-low__T.bbmodel",
+        "seat": "../body-r1/models/M-age-10-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age-height",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "10歳・低身長端。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-age-10-low__measurement.bbmodel",
+          "sha256": "476bae89a58823fb89a33ac25b3ad93211f5fb107a23749d91ca628cf105f1f0"
+        },
+        "T": {
+          "path": "../body-r1/models/M-age-10-low__T.bbmodel",
+          "sha256": "97c0f1831199b4abaff6147dbc24e6a9d5de928f559c731772653dd04cec4b0c"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-age-10-low__seat.bbmodel",
+          "sha256": "7cf2545ce00e30f12bea0eea6dd4be3ea260649050cc56d5dcc57c49504334d3"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-age-10-high",
+      "sex": "M",
+      "age": 10,
+      "label": "10歳・高身長端",
+      "parameters": {
+        "height": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/M-age-10-high__measurement.bbmodel",
+        "T": "../body-r1/models/M-age-10-high__T.bbmodel",
+        "seat": "../body-r1/models/M-age-10-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age-height",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "10歳・高身長端。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/M-age-10-high__measurement.bbmodel",
+          "sha256": "162caa5c90e243f2fca81953dcfd2a0eff478b2026668446e08b5ff8b166d4cc"
+        },
+        "T": {
+          "path": "../body-r1/models/M-age-10-high__T.bbmodel",
+          "sha256": "c904e20827ef303d6063a4716ba0ee3530d52f94b17fc72383b9ec8c031cf018"
+        },
+        "seat": {
+          "path": "../body-r1/models/M-age-10-high__seat.bbmodel",
+          "sha256": "47f1136685701af326027a60f9f8930144257a1b064945d35305144a1cb6ef75"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-standard",
+      "sex": "F",
+      "age": 25,
+      "label": "成人標準",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/F-standard__measurement.bbmodel",
+        "T": "../body-r1/models/F-standard__T.bbmodel",
+        "seat": "../body-r1/models/F-standard__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "成人標準。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-standard__measurement.bbmodel",
+          "sha256": "328b5b4617c0fa63406ff510e36499d68e3491c8f6a03c6afcbab32d6ae47d06"
+        },
+        "T": {
+          "path": "../body-r1/models/F-standard__T.bbmodel",
+          "sha256": "2cf0753254e59d584350790c946dab2fecb2ab4d1b52d7d53ecd4127ffb620d6"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-standard__seat.bbmodel",
+          "sha256": "78478e09c9d8a58d4edd6e537d763ef262372a341d077a420d85569e6ef8375e"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-lean",
+      "sex": "F",
+      "age": 25,
+      "label": "細身",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-lean__measurement.bbmodel",
+        "T": "../body-r3/models/F-lean__T.bbmodel",
+        "seat": "../body-r3/models/F-lean__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "細身。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-lean__measurement.bbmodel",
+          "sha256": "ad24c10609a1e8f2415d73b91bbbb671ad047c6e04d1d994c71239696a183fef"
+        },
+        "T": {
+          "path": "../body-r3/models/F-lean__T.bbmodel",
+          "sha256": "6bcb05044ccfb98506eabe68046ccfd582b90cb7d445476070b0fbdc2f6e3857"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-lean__seat.bbmodel",
+          "sha256": "89ee31a5b2f92c35d8717e1a88e180b0e3a50785a6c71c0b22d07968526b0a01"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-muscle-high",
+      "sex": "F",
+      "age": 25,
+      "label": "筋肉の張り",
+      "parameters": {
+        "muscle": 1
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-muscle-high__measurement.bbmodel",
+        "T": "../body-r3/models/F-muscle-high__T.bbmodel",
+        "seat": "../body-r3/models/F-muscle-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉の張り。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-muscle-high__measurement.bbmodel",
+          "sha256": "5f6a0a92d12e8822c078752c73938e7a06d263986f8f3bed1d58833bb108e923"
+        },
+        "T": {
+          "path": "../body-r3/models/F-muscle-high__T.bbmodel",
+          "sha256": "15cba67b5d8a3fd43c71a2255737707c73982fce9e9dd3a5b55d752d45426ccb"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-muscle-high__seat.bbmodel",
+          "sha256": "93dd96838a41927b8ceb103b054a57f97286e29daeeb0aa6699a91f89fbb2c4e"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-flesh-high",
+      "sex": "F",
+      "age": 25,
+      "label": "肉付き",
+      "parameters": {
+        "flesh": 1
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-flesh-high__measurement.bbmodel",
+        "T": "../body-r3/models/F-flesh-high__T.bbmodel",
+        "seat": "../body-r3/models/F-flesh-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "肉付き。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-flesh-high__measurement.bbmodel",
+          "sha256": "69fdff95d24510c5ac2ee84bcaf2b4603da531992a3b80a254651efc623a2bbc"
+        },
+        "T": {
+          "path": "../body-r3/models/F-flesh-high__T.bbmodel",
+          "sha256": "e976535d70d2c66195ce7a1e4c4601817d26b8b0303864c10306f3fcc2a4d924"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-flesh-high__seat.bbmodel",
+          "sha256": "c43b214b153217ac145372b7d94476e50246e054688f77cc4ad28deae56d6a9a"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-height-low",
+      "sex": "F",
+      "age": 25,
+      "label": "低身長",
+      "parameters": {
+        "height": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-height-low__measurement.bbmodel",
+        "T": "../body-r1/models/F-height-low__T.bbmodel",
+        "seat": "../body-r1/models/F-height-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "低身長。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-height-low__measurement.bbmodel",
+          "sha256": "fe72e83137751a9969594196febd339963a13c94e3015cbc273bb92d95fae70c"
+        },
+        "T": {
+          "path": "../body-r1/models/F-height-low__T.bbmodel",
+          "sha256": "6f2893f1c9c64c903ff14c354a6fd55381ee1b1a1db1a8df930a94fecd5d7014"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-height-low__seat.bbmodel",
+          "sha256": "edd469c424a7272ec388a3767db9997f3520e5258da74e7aebe980e2d080e25a"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-height-high",
+      "sex": "F",
+      "age": 25,
+      "label": "高身長",
+      "parameters": {
+        "height": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-height-high__measurement.bbmodel",
+        "T": "../body-r1/models/F-height-high__T.bbmodel",
+        "seat": "../body-r1/models/F-height-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "高身長。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-height-high__measurement.bbmodel",
+          "sha256": "e0ba9d0975e26f13633a31ab8cc7c0283f3127aea02e747a69ecac2155e82582"
+        },
+        "T": {
+          "path": "../body-r1/models/F-height-high__T.bbmodel",
+          "sha256": "c6f9d4d0970d5f69272c437e5e6b1d450270bb01484051c5107330929cf584cf"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-height-high__seat.bbmodel",
+          "sha256": "1898ec6de449ec861be4581b3cbfc5bc2481d18b411f532782cd49c39a36195a"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-shoulder-low",
+      "sex": "F",
+      "age": 25,
+      "label": "肩・胸郭幅 下限",
+      "parameters": {
+        "shoulder": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-shoulder-low__measurement.bbmodel",
+        "T": "../body-r1/models/F-shoulder-low__T.bbmodel",
+        "seat": "../body-r1/models/F-shoulder-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "肩・胸郭幅 下限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-shoulder-low__measurement.bbmodel",
+          "sha256": "fb4cd46df40972744a2fcdaa206489636a95b8f5d123c52e001ea3a521a18a7c"
+        },
+        "T": {
+          "path": "../body-r1/models/F-shoulder-low__T.bbmodel",
+          "sha256": "e409297eec86d64dbe000b45969b1b3e8d9103873be5eb897fe9ab93c3d25323"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-shoulder-low__seat.bbmodel",
+          "sha256": "4ede3add8e21f5eca2d4bef55002b241d9d60f2c6b2cf2c1e59d4b17b9ef4b40"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-shoulder-high",
+      "sex": "F",
+      "age": 25,
+      "label": "肩・胸郭幅 上限",
+      "parameters": {
+        "shoulder": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-shoulder-high__measurement.bbmodel",
+        "T": "../body-r1/models/F-shoulder-high__T.bbmodel",
+        "seat": "../body-r1/models/F-shoulder-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "肩・胸郭幅 上限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-shoulder-high__measurement.bbmodel",
+          "sha256": "63ea3622ff1156c37a0486970e7c90c85c2da9f05f1ce830bc42038f2623cba4"
+        },
+        "T": {
+          "path": "../body-r1/models/F-shoulder-high__T.bbmodel",
+          "sha256": "aeadc42a2f52580283690be1c577dfd0ebb6525ff452a4f4cc7e3a8381c97d28"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-shoulder-high__seat.bbmodel",
+          "sha256": "8d7020219961ded52be5dcdcea35efd0a8d6a18a5b9b2af741414991b5d6f564"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-thorax-low",
+      "sex": "F",
+      "age": 25,
+      "label": "胸郭奥行き 下限",
+      "parameters": {
+        "thorax": -1
+      },
+      "models": {
+        "measurement": "../body-r2/models/F-thorax-low__measurement.bbmodel",
+        "T": "../body-r2/models/F-thorax-low__T.bbmodel",
+        "seat": "../body-r2/models/F-thorax-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "胸郭奥行き 下限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r2/models/F-thorax-low__measurement.bbmodel",
+          "sha256": "7afe0c48b646fc20cdfdc699e357d3ece6f7ee691ebb9c48c6852cdb12c3c3b8"
+        },
+        "T": {
+          "path": "../body-r2/models/F-thorax-low__T.bbmodel",
+          "sha256": "dc1a2f6e34141846d8d653d82c33758ebc3de4a43ec126961727d093b1b97046"
+        },
+        "seat": {
+          "path": "../body-r2/models/F-thorax-low__seat.bbmodel",
+          "sha256": "9f7d1798cb50d892df95e993b96d0b0c67b68385cc444a9a24b554f55a90739f"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-thorax-high",
+      "sex": "F",
+      "age": 25,
+      "label": "胸郭奥行き 上限",
+      "parameters": {
+        "thorax": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-thorax-high__measurement.bbmodel",
+        "T": "../body-r1/models/F-thorax-high__T.bbmodel",
+        "seat": "../body-r1/models/F-thorax-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "胸郭奥行き 上限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-thorax-high__measurement.bbmodel",
+          "sha256": "e78c2b6a8c8d11ee24bf43030fc183acc846d155287cb329d7662f80ca662d01"
+        },
+        "T": {
+          "path": "../body-r1/models/F-thorax-high__T.bbmodel",
+          "sha256": "a7811ada69ef6757bfea9fa322f62905dac667329b2e9e304909c33f5f7b6e73"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-thorax-high__seat.bbmodel",
+          "sha256": "0df0681daddcc26102359f3a51360a797d86119d72f3571bac2d0dce29bdbfc7"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-hip-low",
+      "sex": "F",
+      "age": 25,
+      "label": "腰骨格幅 下限",
+      "parameters": {
+        "hip": -1
+      },
+      "models": {
+        "measurement": "../body-r2/models/F-hip-low__measurement.bbmodel",
+        "T": "../body-r2/models/F-hip-low__T.bbmodel",
+        "seat": "../body-r2/models/F-hip-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "腰骨格幅 下限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r2/models/F-hip-low__measurement.bbmodel",
+          "sha256": "de003e42bb3a2b5b5e8d8ea4f564e793a53256eb2ecd6ba262c27c4f1de426e5"
+        },
+        "T": {
+          "path": "../body-r2/models/F-hip-low__T.bbmodel",
+          "sha256": "ab9dcf4622ceefa1d9743b65fd937aac2ed63a521455c089a8b01be24e44653e"
+        },
+        "seat": {
+          "path": "../body-r2/models/F-hip-low__seat.bbmodel",
+          "sha256": "0c95b971b7673ed30604c72b8832e1dfd0bdd85558f4e108f38c348690d80f21"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-hip-high",
+      "sex": "F",
+      "age": 25,
+      "label": "腰骨格幅 上限",
+      "parameters": {
+        "hip": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-hip-high__measurement.bbmodel",
+        "T": "../body-r1/models/F-hip-high__T.bbmodel",
+        "seat": "../body-r1/models/F-hip-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "腰骨格幅 上限。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-hip-high__measurement.bbmodel",
+          "sha256": "245e68df6495a672d8401dfc79d42cb9e17386850f9522f0fac50351c84fc18e"
+        },
+        "T": {
+          "path": "../body-r1/models/F-hip-high__T.bbmodel",
+          "sha256": "0a5c174cd9acbfcba237a2f47a975965f0f72695a2dac24ca39c8649b6f0cbfa"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-hip-high__seat.bbmodel",
+          "sha256": "637785a0206f9d90d33b9c151f84042195fd1159538d53b1ef0323ad9662035d"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-leg-low",
+      "sex": "F",
+      "age": 25,
+      "label": "胴長側",
+      "parameters": {
+        "leg_ratio": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-leg-low__measurement.bbmodel",
+        "T": "../body-r1/models/F-leg-low__T.bbmodel",
+        "seat": "../body-r1/models/F-leg-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "胴長側。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-leg-low__measurement.bbmodel",
+          "sha256": "034bb459cf7d7462da8e28188fbd010300a7b3affab8a543d3c88c63967a13ea"
+        },
+        "T": {
+          "path": "../body-r1/models/F-leg-low__T.bbmodel",
+          "sha256": "6726fece6420298a1b6d818234e7d7b87626d052beb9f409e8ff569ed5761a7a"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-leg-low__seat.bbmodel",
+          "sha256": "4b8a23270adfd8e8ecf74bd7316c96c83f4443c27abc22ea1c34f5c413dc51d9"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-leg-high",
+      "sex": "F",
+      "age": 25,
+      "label": "脚長側",
+      "parameters": {
+        "leg_ratio": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-leg-high__measurement.bbmodel",
+        "T": "../body-r1/models/F-leg-high__T.bbmodel",
+        "seat": "../body-r1/models/F-leg-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "脚長側。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-leg-high__measurement.bbmodel",
+          "sha256": "a2cfa1863557a0b8fc50b6e58bc7777dde53840d2305fda52fbe5b628d443512"
+        },
+        "T": {
+          "path": "../body-r1/models/F-leg-high__T.bbmodel",
+          "sha256": "9da24ca251dcfd5b470be1b1839d1ac60322f42a62fda3e8ff5e410591801756"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-leg-high__seat.bbmodel",
+          "sha256": "3a46cf9c2527ed066c6f73b202e4f1a2bb642e69cb0862421b2f3a98c83691b0"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-muscle-low",
+      "sex": "F",
+      "age": 25,
+      "label": "筋肉量 下限",
+      "parameters": {
+        "muscle": -1
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-muscle-low__measurement.bbmodel",
+        "T": "../body-r3/models/F-muscle-low__T.bbmodel",
+        "seat": "../body-r3/models/F-muscle-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉量 下限。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-muscle-low__measurement.bbmodel",
+          "sha256": "5370a7a3951b794023c857802db3b3ad83dc93245546f1107197587123427188"
+        },
+        "T": {
+          "path": "../body-r3/models/F-muscle-low__T.bbmodel",
+          "sha256": "54188e03a48ccbd44fe08bb194102de7188de9913d82c1e72f4249cb7bcc26dc"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-muscle-low__seat.bbmodel",
+          "sha256": "485da74e0c80bd8649fd950e14f6d5720710e92c5a25306fa8ccfbf0dfc4d902"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-flesh-low",
+      "sex": "F",
+      "age": 25,
+      "label": "肉付き 下限",
+      "parameters": {
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-flesh-low__measurement.bbmodel",
+        "T": "../body-r3/models/F-flesh-low__T.bbmodel",
+        "seat": "../body-r3/models/F-flesh-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "肉付き 下限。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-flesh-low__measurement.bbmodel",
+          "sha256": "02a5aa19322acfb628904d1ffc354872e0c0d9e88463365e4d5765efb12820fd"
+        },
+        "T": {
+          "path": "../body-r3/models/F-flesh-low__T.bbmodel",
+          "sha256": "763c6f90545bb7a87843eb06e9377703a6128c35e3830e309741026fa7ea58be"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-flesh-low__seat.bbmodel",
+          "sha256": "ddd9c8e3b804269b793c6173754354ea84761b20589c08f477766a6e9d6f48c7"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-tall-lean",
+      "sex": "F",
+      "age": 25,
+      "label": "高身長＋細身",
+      "parameters": {
+        "height": 1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-tall-lean__measurement.bbmodel",
+        "T": "../body-r3/models/F-tall-lean__T.bbmodel",
+        "seat": "../body-r3/models/F-tall-lean__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "高身長＋細身。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-tall-lean__measurement.bbmodel",
+          "sha256": "3f50ce97b93923291d44d5878e39de9e778b79aaf4476ab840078baaafcb1ee3"
+        },
+        "T": {
+          "path": "../body-r3/models/F-tall-lean__T.bbmodel",
+          "sha256": "4ed624a95928078f1df9cfa6d6d1ec3793018f61d0ed469ac71bd869eb3a7f37"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-tall-lean__seat.bbmodel",
+          "sha256": "d430d6dc7d1e4c78de5f1f015b60f78bfbf110fc3d9df9ae1b605a6440264841"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-short-strong",
+      "sex": "F",
+      "age": 25,
+      "label": "低身長＋がっしり",
+      "parameters": {
+        "height": -1,
+        "shoulder": 1,
+        "hip": 1,
+        "muscle": 1,
+        "flesh": 0.25
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-short-strong__measurement.bbmodel",
+        "T": "../body-r3/models/F-short-strong__T.bbmodel",
+        "seat": "../body-r3/models/F-short-strong__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "低身長＋がっしり。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-short-strong__measurement.bbmodel",
+          "sha256": "96e19186e15b83e1d662b4a9840b222e6587a9c24cdffe8d224d4f4906150a12"
+        },
+        "T": {
+          "path": "../body-r3/models/F-short-strong__T.bbmodel",
+          "sha256": "b572fda41ab0b4483b8e709f04d57194b34e8e121dca707600340adeb7f23ce8"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-short-strong__seat.bbmodel",
+          "sha256": "23dc46588b90658645ea14a2a220f51db0d9f3bf20e26d8075a0ef222192bacc"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-mixed-edge",
+      "sex": "F",
+      "age": 25,
+      "label": "骨格＋量感の境界",
+      "parameters": {
+        "thorax": -1,
+        "hip": -0.4,
+        "muscle": 0.75,
+        "flesh": 0.6
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-mixed-edge__measurement.bbmodel",
+        "T": "../body-r3/models/F-mixed-edge__T.bbmodel",
+        "seat": "../body-r3/models/F-mixed-edge__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "adult",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "骨格＋量感の境界。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-mixed-edge__measurement.bbmodel",
+          "sha256": "8871be1f1afcd480cf6a1828d970cdab08a19a546259a15960df1ed66615c790"
+        },
+        "T": {
+          "path": "../body-r3/models/F-mixed-edge__T.bbmodel",
+          "sha256": "53fb0c6e24127b3c8e0bbc397bbbb94bfa8c0d246870d720d63941b5f1234941"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-mixed-edge__seat.bbmodel",
+          "sha256": "836068a1107563b3a74a828c83274fa507692aa6f064b56c527f00df90b8de06"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-0p5",
+      "sex": "F",
+      "age": 0.5,
+      "label": "乳児",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/F-age-0p5__measurement.bbmodel",
+        "T": "../body-r1/models/F-age-0p5__T.bbmodel",
+        "supine": "../body-r1/models/F-age-0p5__supine.bbmodel"
+      },
+      "measurement_source_pose": "open",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "乳児。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-age-0p5__measurement.bbmodel",
+          "sha256": "5bdda136d41c032792a354209fc0798afe006d14083a81db6e28bd1e770e5f79"
+        },
+        "T": {
+          "path": "../body-r1/models/F-age-0p5__T.bbmodel",
+          "sha256": "5bdda136d41c032792a354209fc0798afe006d14083a81db6e28bd1e770e5f79"
+        },
+        "supine": {
+          "path": "../body-r1/models/F-age-0p5__supine.bbmodel",
+          "sha256": "b7aaa6e671abae0e89a1f09c430985cd9c6a931472139161d3b898a059948a7e"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-3",
+      "sex": "F",
+      "age": 3,
+      "label": "歩行幼児",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/F-age-3__measurement.bbmodel",
+        "T": "../body-r1/models/F-age-3__T.bbmodel",
+        "seat": "../body-r1/models/F-age-3__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "歩行幼児。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-age-3__measurement.bbmodel",
+          "sha256": "cffada937c47ca4e272b302e3da7a67c3bab2cedd2c352ba061f1234f9cb8cb1"
+        },
+        "T": {
+          "path": "../body-r1/models/F-age-3__T.bbmodel",
+          "sha256": "134db757a7d4929ac84e60074d714c3274f4eb1fcec8244e70f8e888c7434ce0"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-age-3__seat.bbmodel",
+          "sha256": "aeee5df1ec877d9fedc77266417782c5f67d889adffc16f3a36b35bc2dd6a985"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-6",
+      "sex": "F",
+      "age": 6,
+      "label": "学童入口",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/F-age-6__measurement.bbmodel",
+        "T": "../body-r1/models/F-age-6__T.bbmodel",
+        "seat": "../body-r1/models/F-age-6__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "学童入口。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-age-6__measurement.bbmodel",
+          "sha256": "4b914bf392e9bc22d1b7bc3da7ac450911e2fcf3f70758de550921eb69aba15b"
+        },
+        "T": {
+          "path": "../body-r1/models/F-age-6__T.bbmodel",
+          "sha256": "7f036fc180436f3ccc4be0e859e1a66f8e0b6fef3295d3894a6bc87443629fb4"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-age-6__seat.bbmodel",
+          "sha256": "02efc07baa778100fa8b8099ce6b20063d291548c131786e218cb780b8c7a94d"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-10",
+      "sex": "F",
+      "age": 10,
+      "label": "小学生",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/F-age-10__measurement.bbmodel",
+        "T": "../body-r1/models/F-age-10__T.bbmodel",
+        "seat": "../body-r1/models/F-age-10__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "小学生。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-age-10__measurement.bbmodel",
+          "sha256": "19515b82973435932ec145707e536ff236b850961893442e3eaf70baf02bf183"
+        },
+        "T": {
+          "path": "../body-r1/models/F-age-10__T.bbmodel",
+          "sha256": "6bd62c32dcc27051a664acdff7c6d62f35fbbfc92ecaa1c9fe1666d55a7cf703"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-age-10__seat.bbmodel",
+          "sha256": "a2caff5aac284b0254b5921cadfb38e2424fee6a0a60538c9a75efb66c4bb2bc"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-13",
+      "sex": "F",
+      "age": 13,
+      "label": "中学生・補間",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/F-age-13__measurement.bbmodel",
+        "T": "../body-r1/models/F-age-13__T.bbmodel",
+        "seat": "../body-r1/models/F-age-13__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "中学生・補間。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-age-13__measurement.bbmodel",
+          "sha256": "93ee3b171b4c749c98b7c769299600caa8089146e28afa445c67a93af7a4db6e"
+        },
+        "T": {
+          "path": "../body-r1/models/F-age-13__T.bbmodel",
+          "sha256": "bee7ecafc9ad9a5fdd71d3cb55ab91bd3d3e12cff6cc22af12231c8c2ca38d09"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-age-13__seat.bbmodel",
+          "sha256": "ce190669328e9763a2284ae04cf30e6062e2ff6e8e023b6e40220dbcc8b32ca7"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-16",
+      "sex": "F",
+      "age": 16,
+      "label": "高校生",
+      "parameters": {},
+      "models": {
+        "measurement": "../body-r1/models/F-age-16__measurement.bbmodel",
+        "T": "../body-r1/models/F-age-16__T.bbmodel",
+        "seat": "../body-r1/models/F-age-16__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "高校生。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-age-16__measurement.bbmodel",
+          "sha256": "61b7d8c478e33073cac0e0b86c4f2f45a8a1308358afc28bd7e599e3ad508327"
+        },
+        "T": {
+          "path": "../body-r1/models/F-age-16__T.bbmodel",
+          "sha256": "56e45919e6961e63f9da8e1d86113ad1d656543912d422439b7101843671fb4d"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-age-16__seat.bbmodel",
+          "sha256": "b8fb37b35ac67c2f3e00f7aa915d4266a18dee0365f486549cdc713aef9ea1be"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-70",
+      "sex": "F",
+      "age": 70,
+      "label": "高齢者",
+      "parameters": {
+        "muscle": -0.35,
+        "flesh": 0.15
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-age-70__measurement.bbmodel",
+        "T": "../body-r3/models/F-age-70__T.bbmodel",
+        "seat": "../body-r3/models/F-age-70__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "高齢者。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-age-70__measurement.bbmodel",
+          "sha256": "2f16c1893e0e279fb208870d6bc0ce4b10e9dec1a619995d17a322ea4fb57f2b"
+        },
+        "T": {
+          "path": "../body-r3/models/F-age-70__T.bbmodel",
+          "sha256": "33d60eb7c9ffe3bbfda05e9c673e863380e89a685b320ffb2387b68abcf498d1"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-age-70__seat.bbmodel",
+          "sha256": "9d870ceaefb4eec9cfb46871eccb20e430d7d16afcfcf408ca204ea5a31ae1fa"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-10-low",
+      "sex": "F",
+      "age": 10,
+      "label": "10歳・低身長端",
+      "parameters": {
+        "height": -1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-age-10-low__measurement.bbmodel",
+        "T": "../body-r1/models/F-age-10-low__T.bbmodel",
+        "seat": "../body-r1/models/F-age-10-low__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age-height",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "10歳・低身長端。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-age-10-low__measurement.bbmodel",
+          "sha256": "1cfb8f093175ff8a7a00ee7e18a1aaab51992c04c1824471f67f9152c30bfc8d"
+        },
+        "T": {
+          "path": "../body-r1/models/F-age-10-low__T.bbmodel",
+          "sha256": "1f3c077b92e427065d25b6945e36f3ea3816edb32c22019ef5d111cc31779be4"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-age-10-low__seat.bbmodel",
+          "sha256": "913751629132f37aaeab2ebac6601e32a984dbc54d0bf7a6b87ca826262f524f"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-age-10-high",
+      "sex": "F",
+      "age": 10,
+      "label": "10歳・高身長端",
+      "parameters": {
+        "height": 1
+      },
+      "models": {
+        "measurement": "../body-r1/models/F-age-10-high__measurement.bbmodel",
+        "T": "../body-r1/models/F-age-10-high__T.bbmodel",
+        "seat": "../body-r1/models/F-age-10-high__seat.bbmodel"
+      },
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "role": "age-height",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "10歳・高身長端。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r1/models/F-age-10-high__measurement.bbmodel",
+          "sha256": "04e3c3e66e6ef481812b0ae42c9c87e40f7370ffecae2b48eab7aa20175a6349"
+        },
+        "T": {
+          "path": "../body-r1/models/F-age-10-high__T.bbmodel",
+          "sha256": "859268a7bab7b41d923678a9aa6fad1f7a28825946dc4617615820374f12a279"
+        },
+        "seat": {
+          "path": "../body-r1/models/F-age-10-high__seat.bbmodel",
+          "sha256": "4ffa8bc128786571c2ff30d825d9eb3f09b3456e614da97be2f5f034a2118c2a"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-mass-ll",
+      "sex": "M",
+      "age": 25,
+      "label": "筋肉が少なく、体脂肪が少ない",
+      "parameters": {
+        "muscle": -1,
+        "flesh": -1
+      },
+      "role": "muscle-fat-matrix",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-mass-ll__measurement.bbmodel",
+        "T": "../body-r3/models/M-mass-ll__T.bbmodel",
+        "seat": "../body-r3/models/M-mass-ll__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉が少なく、体脂肪が少ない。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-mass-ll__measurement.bbmodel",
+          "sha256": "1045e66954d8ce41572402e7389ef404d3076d1b52baeb57103dcf8278c236a1"
+        },
+        "T": {
+          "path": "../body-r3/models/M-mass-ll__T.bbmodel",
+          "sha256": "ee9817bbfa0486e6a675ce0b4cbcc4ff8c64d96dc6d4ffcf42f11d463befece5"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-mass-ll__seat.bbmodel",
+          "sha256": "92a5f17b663314a4f3da476c94f76dfedc84bd267e51ad991912e803cb226f3f"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-mass-hl",
+      "sex": "M",
+      "age": 25,
+      "label": "筋肉が多く、体脂肪が少ない",
+      "parameters": {
+        "muscle": 1,
+        "flesh": -1
+      },
+      "role": "muscle-fat-matrix",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-mass-hl__measurement.bbmodel",
+        "T": "../body-r3/models/M-mass-hl__T.bbmodel",
+        "seat": "../body-r3/models/M-mass-hl__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉が多く、体脂肪が少ない。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-mass-hl__measurement.bbmodel",
+          "sha256": "f59230f323e4d7ba0acb0db851027016c3f6d6dfc0def6de1e01319de8f0ba33"
+        },
+        "T": {
+          "path": "../body-r3/models/M-mass-hl__T.bbmodel",
+          "sha256": "0731e1c76b6cf7b780e3dbc7a84d19bc370e3ae5da44e680e3f9c906d9f0b22b"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-mass-hl__seat.bbmodel",
+          "sha256": "10795639b25a66a27732d60ccb6aedb65861642b6e80aaf6c4c9db2e0a2fb857"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-mass-lh",
+      "sex": "M",
+      "age": 25,
+      "label": "筋肉が少なく、体脂肪が多い",
+      "parameters": {
+        "muscle": -1,
+        "flesh": 1
+      },
+      "role": "muscle-fat-matrix",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-mass-lh__measurement.bbmodel",
+        "T": "../body-r3/models/M-mass-lh__T.bbmodel",
+        "seat": "../body-r3/models/M-mass-lh__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉が少なく、体脂肪が多い。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-mass-lh__measurement.bbmodel",
+          "sha256": "e8a10e30c157b8dc5f72d11b929df1318fe939f42e3b0e61ce1c987b19c5a25a"
+        },
+        "T": {
+          "path": "../body-r3/models/M-mass-lh__T.bbmodel",
+          "sha256": "5226fe78bf72b2ca574e1866b7367d7184a33526aa3402a1d5121aa153a3e8b7"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-mass-lh__seat.bbmodel",
+          "sha256": "dd0fcb48483f6867e3f8a28e07c56c49187862fb3987047d9020ccdfe50b1c47"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-mass-hh",
+      "sex": "M",
+      "age": 25,
+      "label": "筋肉が多く、体脂肪が多い",
+      "parameters": {
+        "muscle": 1,
+        "flesh": 1
+      },
+      "role": "muscle-fat-matrix",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-mass-hh__measurement.bbmodel",
+        "T": "../body-r3/models/M-mass-hh__T.bbmodel",
+        "seat": "../body-r3/models/M-mass-hh__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉が多く、体脂肪が多い。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-mass-hh__measurement.bbmodel",
+          "sha256": "8ab14ce3cc5c4edfa4a5da39c2a1f5862e7d82f91765e53fdaf32ace2047de1b"
+        },
+        "T": {
+          "path": "../body-r3/models/M-mass-hh__T.bbmodel",
+          "sha256": "53b93a47891e8469faacd62bca6cb4797054aff40471bf7be24c9a1d9b51409f"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-mass-hh__seat.bbmodel",
+          "sha256": "cf78018026aca7f770d3da8140d89dfad50f6fabeca9f9d8f558b0e7c45aee47"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "M-lean-narrow",
+      "sex": "M",
+      "age": 25,
+      "label": "低筋量・低体脂肪で腰骨格が狭い",
+      "parameters": {
+        "muscle": -1,
+        "flesh": -1,
+        "hip": -1
+      },
+      "role": "knee-boundary",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/M-lean-narrow__measurement.bbmodel",
+        "T": "../body-r3/models/M-lean-narrow__T.bbmodel",
+        "seat": "../body-r3/models/M-lean-narrow__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "低筋量・低体脂肪で腰骨格が狭い。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/M-lean-narrow__measurement.bbmodel",
+          "sha256": "d17257a0dfe47437d60730abfc1021bdec53e84967a5a750a1d29ca849fdb41f"
+        },
+        "T": {
+          "path": "../body-r3/models/M-lean-narrow__T.bbmodel",
+          "sha256": "2a58a8f22ccfdc8d18ef9bf96430d587057909ee274cdcd814c55567f1e59106"
+        },
+        "seat": {
+          "path": "../body-r3/models/M-lean-narrow__seat.bbmodel",
+          "sha256": "f9bdc1b7e56c5b4239ba5905b21ab259dba4e492818c605b697039c6cb955934"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-mass-ll",
+      "sex": "F",
+      "age": 25,
+      "label": "筋肉が少なく、体脂肪が少ない",
+      "parameters": {
+        "muscle": -1,
+        "flesh": -1
+      },
+      "role": "muscle-fat-matrix",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-mass-ll__measurement.bbmodel",
+        "T": "../body-r3/models/F-mass-ll__T.bbmodel",
+        "seat": "../body-r3/models/F-mass-ll__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉が少なく、体脂肪が少ない。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-mass-ll__measurement.bbmodel",
+          "sha256": "8edbdbbecb93251f2fde96b1997e1dcbe47092715fd442b283c18f1adf4ec123"
+        },
+        "T": {
+          "path": "../body-r3/models/F-mass-ll__T.bbmodel",
+          "sha256": "e3da866928c0a831798b8723ade7d31cd3bb3de75e48ab17bc8bf5207d9a75d8"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-mass-ll__seat.bbmodel",
+          "sha256": "b43948ef0e7045490a0d7fceff16c912692fd7283aa2739c14faf585cc7e060b"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-mass-hl",
+      "sex": "F",
+      "age": 25,
+      "label": "筋肉が多く、体脂肪が少ない",
+      "parameters": {
+        "muscle": 1,
+        "flesh": -1
+      },
+      "role": "muscle-fat-matrix",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-mass-hl__measurement.bbmodel",
+        "T": "../body-r3/models/F-mass-hl__T.bbmodel",
+        "seat": "../body-r3/models/F-mass-hl__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉が多く、体脂肪が少ない。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-mass-hl__measurement.bbmodel",
+          "sha256": "1a573072fecea8429d300d3df3a4a4ad393780485138f91a4c069c3497e351e8"
+        },
+        "T": {
+          "path": "../body-r3/models/F-mass-hl__T.bbmodel",
+          "sha256": "3146f865a779e87a5fe1817110818bbd44f768d8a8029f9bf8041893b131963e"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-mass-hl__seat.bbmodel",
+          "sha256": "87e626800ffce49fe199e26562e3d4c6e985773b03fe2a88df23da442665a514"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-mass-lh",
+      "sex": "F",
+      "age": 25,
+      "label": "筋肉が少なく、体脂肪が多い",
+      "parameters": {
+        "muscle": -1,
+        "flesh": 1
+      },
+      "role": "muscle-fat-matrix",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-mass-lh__measurement.bbmodel",
+        "T": "../body-r3/models/F-mass-lh__T.bbmodel",
+        "seat": "../body-r3/models/F-mass-lh__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉が少なく、体脂肪が多い。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-mass-lh__measurement.bbmodel",
+          "sha256": "71cccba7ebfbea496c00cac5126bb59fcdecc00557702c81d8d80185d39eb751"
+        },
+        "T": {
+          "path": "../body-r3/models/F-mass-lh__T.bbmodel",
+          "sha256": "005583124db1e4c3b13383c9666efbda97388f86d29d477903838824924e84fb"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-mass-lh__seat.bbmodel",
+          "sha256": "1a8594d69c07ca8eed904e7091e57d1d3e8307d5eb20d39a388306d8c0d3993b"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-mass-hh",
+      "sex": "F",
+      "age": 25,
+      "label": "筋肉が多く、体脂肪が多い",
+      "parameters": {
+        "muscle": 1,
+        "flesh": 1
+      },
+      "role": "muscle-fat-matrix",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-mass-hh__measurement.bbmodel",
+        "T": "../body-r3/models/F-mass-hh__T.bbmodel",
+        "seat": "../body-r3/models/F-mass-hh__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "筋肉が多く、体脂肪が多い。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-mass-hh__measurement.bbmodel",
+          "sha256": "31a929bf26879c7ddd90edb7580d8ba39679c9f4139ce670466945dbc48dc531"
+        },
+        "T": {
+          "path": "../body-r3/models/F-mass-hh__T.bbmodel",
+          "sha256": "add6075a90ae46d7048757ea83eb28ad63c790bcee318973ad3025b36541533e"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-mass-hh__seat.bbmodel",
+          "sha256": "8d40fbd3839f3fe86077be6fea6c11b35659ded9a12d5a6f84445c211f438a1d"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-lean-narrow",
+      "sex": "F",
+      "age": 25,
+      "label": "低筋量・低体脂肪で腰骨格が狭い",
+      "parameters": {
+        "muscle": -1,
+        "flesh": -1,
+        "hip": -1
+      },
+      "role": "knee-boundary",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-lean-narrow__measurement.bbmodel",
+        "T": "../body-r3/models/F-lean-narrow__T.bbmodel",
+        "seat": "../body-r3/models/F-lean-narrow__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "低筋量・低体脂肪で腰骨格が狭い。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-lean-narrow__measurement.bbmodel",
+          "sha256": "7e8c9a83988a445662c8e0976c1636dbf16e6b38c0d9b5d83d2866e5d98c1b55"
+        },
+        "T": {
+          "path": "../body-r3/models/F-lean-narrow__T.bbmodel",
+          "sha256": "8cca6eb4e6b69ba6dc1778bb74838917fb735dc820c4639cc95d53ef51c840af"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-lean-narrow__seat.bbmodel",
+          "sha256": "bee596976b559c800ba10c87e76dc5d7fb28b63511c14477ed7bda2ba753ea0a"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "標準胸郭・バスト小さめ",
+      "parameters": {
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "role": "bust-only",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "models/F-bust-small__measurement.bbmodel",
+        "T": "models/F-bust-small__T.bbmodel",
+        "seat": "models/F-bust-small__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "description": {
+        "state": "標準胸郭・バスト小さめ・接合見直し案。",
+        "changed": "中央の隙間と胸郭へ沿う付け根。",
+        "held": "BODY-R3小さめの幅・高さ・傾き。標準と大きめは保存形状。",
+        "look": "中央の余白、前面・断面の接合、背面に出ないこと。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-small__measurement.bbmodel",
+          "sha256": "7f136c3c8360870c9e1de0920e144d835939669200a7e9408ea6782e4e3e9cd2"
+        },
+        "T": {
+          "path": "models/F-bust-small__T.bbmodel",
+          "sha256": "261b5ed199e7329b6ce49405bc1b0355c8ee44a92aa9a367de3ad763f970cd46"
+        },
+        "seat": {
+          "path": "models/F-bust-small__seat.bbmodel",
+          "sha256": "7acf9844e28a7bb4f0297cba5ce8600f33d2573cd10c3d49d841e0f1326146c7"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-bust-large",
+      "sex": "F",
+      "age": 25,
+      "label": "標準胸郭・バスト大きめ",
+      "parameters": {
+        "bust": 1
+      },
+      "role": "bust-only",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r2/models/F-bust-large__measurement.bbmodel",
+        "T": "../body-r2/models/F-bust-large__T.bbmodel",
+        "seat": "../body-r2/models/F-bust-large__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "標準胸郭・バスト大きめ。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r2/models/F-bust-large__measurement.bbmodel",
+          "sha256": "b333fdfc65e86e670cabccfac2f87b9276f62cfc7d7774999aeaae3165b73c4c"
+        },
+        "T": {
+          "path": "../body-r2/models/F-bust-large__T.bbmodel",
+          "sha256": "59f48379fdeef4d42760325cdfe03d2ec4d8e50b247def437bce8daf533ca802"
+        },
+        "seat": {
+          "path": "../body-r2/models/F-bust-large__seat.bbmodel",
+          "sha256": "3a4ccaa871335e40dc9823fcc2e29939dfe95bc42b7386f8b849ba9ffb189731"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-thin-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い胸郭・バスト小さめ",
+      "parameters": {
+        "thorax": -1,
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "role": "bust-only",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "models/F-thin-bust-small__measurement.bbmodel",
+        "T": "models/F-thin-bust-small__T.bbmodel",
+        "seat": "models/F-thin-bust-small__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "description": {
+        "state": "薄い胸郭・バスト小さめ・接合見直し案。",
+        "changed": "中央の隙間と胸郭へ沿う付け根。",
+        "held": "BODY-R3小さめの幅・高さ・傾き。標準と大きめは保存形状。",
+        "look": "中央の余白、前面・断面の接合、背面に出ないこと。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thin-bust-small__measurement.bbmodel",
+          "sha256": "30d326b812743955023fe8a2d6378325a35443233bf61a714e452391b5e1fb35"
+        },
+        "T": {
+          "path": "models/F-thin-bust-small__T.bbmodel",
+          "sha256": "0facf61fb341cbc2faadbd75c4d55d519582f57020c3f57a4e7c0347fe717134"
+        },
+        "seat": {
+          "path": "models/F-thin-bust-small__seat.bbmodel",
+          "sha256": "165bcb056b3458aa49581c38a6cb975c1baa79c9d9aba7a83bdabfba20dc383f"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-thin-bust-large",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い胸郭・バスト大きめ",
+      "parameters": {
+        "thorax": -1,
+        "bust": 1
+      },
+      "role": "bust-only",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r2/models/F-thin-bust-large__measurement.bbmodel",
+        "T": "../body-r2/models/F-thin-bust-large__T.bbmodel",
+        "seat": "../body-r2/models/F-thin-bust-large__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "unchanged saved BODY-R2 current reference",
+      "description": {
+        "state": "薄い胸郭・バスト大きめ。",
+        "changed": "今回の形状変更なし。BODY-R2で選ばれている原本をそのまま引き継ぐ。",
+        "held": "保存済みの全ての箱寸法・座標・回転・UV。男性v16・女性v17の標準原本も維持。",
+        "look": "ケース名の身長・骨格・年齢の差を、以前と同じ尺度で確認する。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r2/models/F-thin-bust-large__measurement.bbmodel",
+          "sha256": "ce1664111683e9fc947c29bb3061471fcf535116d14dfa6746dd24405f76b308"
+        },
+        "T": {
+          "path": "../body-r2/models/F-thin-bust-large__T.bbmodel",
+          "sha256": "97119b3d615400b4c20e606d021a6f135f635fdd3f156bbba0c70636a466f6a2"
+        },
+        "seat": {
+          "path": "../body-r2/models/F-thin-bust-large__seat.bbmodel",
+          "sha256": "f6af1bc89f551f50c0516d43f6527cbd8acc91008c1ff771032a4925245a1892"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-lean-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "細身・薄い胸郭・バスト小さめ",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1,
+        "bust": -1,
+        "bust_fit": 1.0
+      },
+      "role": "bust-only",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "models/F-lean-bust-small__measurement.bbmodel",
+        "T": "models/F-lean-bust-small__T.bbmodel",
+        "seat": "models/F-lean-bust-small__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "description": {
+        "state": "細身・薄い胸郭・バスト小さめ・接合見直し案。",
+        "changed": "中央の隙間と胸郭へ沿う付け根。",
+        "held": "BODY-R3小さめの幅・高さ・傾き。標準と大きめは保存形状。",
+        "look": "中央の余白、前面・断面の接合、背面に出ないこと。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "models/F-lean-bust-small__measurement.bbmodel",
+          "sha256": "64c5841fb4dc4f23988557468c7a4deec0b8f37ae8abf03bb63a1926b9ef56fb"
+        },
+        "T": {
+          "path": "models/F-lean-bust-small__T.bbmodel",
+          "sha256": "2795ed3acf7deba2a79ab6a502778837bd606faa11b54581b6e8a1c084246f1f"
+        },
+        "seat": {
+          "path": "models/F-lean-bust-small__seat.bbmodel",
+          "sha256": "6c794fd73370b06b0b7eae9ad860c34a65c7aa975b7ac3f9cc635e416619a904"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    },
+    {
+      "id": "F-lean-bust-large",
+      "sex": "F",
+      "age": 25,
+      "label": "細身・薄い胸郭・バスト大きめ",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1,
+        "bust": 1
+      },
+      "role": "bust-only",
+      "measurement_source_pose": "relaxed_down",
+      "seat_source_pose": "open",
+      "pose_sources": {
+        "seat": "open",
+        "supine": "open"
+      },
+      "models": {
+        "measurement": "../body-r3/models/F-lean-bust-large__measurement.bbmodel",
+        "T": "../body-r3/models/F-lean-bust-large__T.bbmodel",
+        "seat": "../body-r3/models/F-lean-bust-large__seat.bbmodel"
+      },
+      "source_commit": "1475ccd6198ae43c02f816faca284fc6b1ed46e9",
+      "provenance": "selectively edited saved BODY-R2 case",
+      "description": {
+        "state": "細身・薄い胸郭・バスト大きめ。",
+        "changed": "筋肉は胸の横幅と上腕の張り、脂肪は脇腹・腰・下腹・背中・太ももの厚み。",
+        "held": "保存された身長・骨格入力・姿勢角度。女性のバストの見える形と寸法。",
+        "look": "正面の肩から上腕と脇腹、真横の下腹・背面・太ももを見分ける。"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-lean-bust-large__measurement.bbmodel",
+          "sha256": "065172c6339879e751727cef08327f3e9e976b9559a71ee4351b0892737e55fe"
+        },
+        "T": {
+          "path": "../body-r3/models/F-lean-bust-large__T.bbmodel",
+          "sha256": "98559ffe50c5ee87054c9dcaf2876ddd3f7315509742ff4c69bfe2cd1b846462"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-lean-bust-large__seat.bbmodel",
+          "sha256": "e60c8fbd8c7c908d3b52ba5b879fadea22e22dd4aaaf54574a71c33d7335db85"
+        }
+      },
+      "revision_source_commit": "bcd6fd3b6f571a9861508a8c9052da143069b232"
+    }
+  ],
+  "collision_allowances": [
+    {
+      "sex": "F",
+      "pairs": [
+        [
+          "breast_R",
+          "abdomen"
+        ],
+        [
+          "breast_L",
+          "abdomen"
+        ]
+      ],
+      "max_sat_overlap_u": 0.95,
+      "reason": "Inherited and reviewed tilted chest-to-abdomen mounting intersection, max normalized SAT projection; not duplicate UV faces."
+    },
+    {
+      "sex": "F",
+      "pairs": [
+        [
+          "breast_R",
+          "arm_R_upper"
+        ],
+        [
+          "breast_L",
+          "arm_L_upper"
+        ]
+      ],
+      "max_sat_overlap_u": 1.25,
+      "reason": "Inherited chest-to-shoulder mounting intersection; bounded additions individually reviewed, source overlap and delta retained."
+    },
+    {
+      "sex": "M",
+      "case_ids": [
+        "M-mass-hh"
+      ],
+      "poses": [
+        "measurement"
+      ],
+      "pairs": [
+        [
+          "abdomen",
+          "arm_R_upper"
+        ],
+        [
+          "abdomen",
+          "arm_L_upper"
+        ]
+      ],
+      "max_sat_overlap_u": 0.25,
+      "reason": "Review-specific resting soft-tissue contact in common M10 pose; visual review required. Not a global body allowance."
+    },
+    {
+      "sex": "M",
+      "case_ids": [
+        "M-mass-hh"
+      ],
+      "poses": [
+        "measurement"
+      ],
+      "pairs": [
+        [
+          "arm_R_lower",
+          "leg_R_thigh"
+        ],
+        [
+          "arm_L_lower",
+          "leg_L_thigh"
+        ]
+      ],
+      "max_sat_overlap_u": 0.15,
+      "reason": "Review-specific shallow forearm/thigh resting contact in common M10 pose; visual review required. Not animation clearance."
+    },
+    {
+      "sex": "F",
+      "case_ids": [
+        "F-mass-hh"
+      ],
+      "poses": [
+        "measurement"
+      ],
+      "pairs": [
+        [
+          "abdomen",
+          "arm_R_upper"
+        ],
+        [
+          "abdomen",
+          "arm_L_upper"
+        ]
+      ],
+      "max_sat_overlap_u": 0.25,
+      "reason": "Review-specific resting soft-tissue contact in common M10 pose; visual review required. Not a global body allowance."
+    },
+    {
+      "sex": "F",
+      "case_ids": [
+        "F-mass-hh"
+      ],
+      "poses": [
+        "measurement"
+      ],
+      "pairs": [
+        [
+          "arm_R_lower",
+          "leg_R_thigh"
+        ],
+        [
+          "arm_L_lower",
+          "leg_L_thigh"
+        ]
+      ],
+      "max_sat_overlap_u": 0.15,
+      "reason": "Review-specific shallow forearm/thigh resting contact in common M10 pose; visual review required. Not animation clearance."
+    }
+  ],
+  "comparison_cases_manifest": "comparison-cases.json"
+}

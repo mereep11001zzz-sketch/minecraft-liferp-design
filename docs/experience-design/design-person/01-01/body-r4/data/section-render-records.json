@@ -1,0 +1,4597 @@
+{
+  "version": "P01-01-BODY-R4",
+  "common_x_u": 1.0,
+  "method": "Exact oriented cube edge intersections; same plane and coordinate limits",
+  "models": [
+    {
+      "id": "bustdetail-F-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small__measurement.bbmodel",
+      "source_sha256": "7f136c3c8360870c9e1de0920e144d835939669200a7e9408ea6782e4e3e9cd2",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-bust-small__section.png",
+          "image_sha256": "88127c1f0432d32c0b0b9857a6f0fb2a3c9a947094d5f08a2345bcb06a6d0be8",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small__measurement.bbmodel",
+            "source_sha256": "7f136c3c8360870c9e1de0920e144d835939669200a7e9408ea6782e4e3e9cd2",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.929838272319,
+                  0.366264323475
+                ],
+                [
+                  18.28,
+                  -1.419151656018
+                ],
+                [
+                  20.535262289886,
+                  -2.24
+                ],
+                [
+                  21.185100562205,
+                  -0.454584020507
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.366264323475,
+            "rear_clearance_u": 1.233735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.366264323475,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "bustdetail-F-standard",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__measurement.bbmodel",
+      "source_sha256": "328b5b4617c0fa63406ff510e36499d68e3491c8f6a03c6afcbab32d6ae47d06",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-standard__section.png",
+          "image_sha256": "6e0ce795591a12a2b9fe3700090bffaeb9f84fa2a9dbe9460c63810f717b7623",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r1/models/F-standard__measurement.bbmodel",
+            "source_sha256": "328b5b4617c0fa63406ff510e36499d68e3491c8f6a03c6afcbab32d6ae47d06",
+            "model_name": "LifeRP B-F2 v17 relaxed_down plain - static unadopted comparison",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  19.049116316352,
+                  1.289043476344
+                ],
+                [
+                  17.271029363664,
+                  -1.250327860952
+                ],
+                [
+                  19.81040070096,
+                  -3.02841481364
+                ],
+                [
+                  21.588487653648,
+                  -0.489043476344
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 1.289043476344,
+            "rear_clearance_u": 0.310956523656,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 1.289043476344,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "bustdetail-F-bust-large",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/F-bust-large__measurement.bbmodel",
+      "source_sha256": "b333fdfc65e86e670cabccfac2f87b9276f62cfc7d7774999aeaae3165b73c4c",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-bust-large__section.png",
+          "image_sha256": "7cb32b8e363397da50a5a918dab3358789401b3f61b3e13661a586d81ebea9bf",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r2/models/F-bust-large__measurement.bbmodel",
+            "source_sha256": "b333fdfc65e86e670cabccfac2f87b9276f62cfc7d7774999aeaae3165b73c4c",
+            "model_name": "LifeRP P01-01-BODY-R2 F-bust-large measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.94754146286,
+                  1.360166954452
+                ],
+                [
+                  16.778275380581,
+                  -1.737866077049
+                ],
+                [
+                  19.52079642486,
+                  -3.658199985953
+                ],
+                [
+                  21.69006250714,
+                  -0.560166954452
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 1.360166954452,
+            "rear_clearance_u": 0.239833045548,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 1.360166954452,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "bustdetail-F-thin-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thin-bust-small__measurement.bbmodel",
+      "source_sha256": "30d326b812743955023fe8a2d6378325a35443233bf61a714e452391b5e1fb35",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-thin-bust-small__section.png",
+          "image_sha256": "dfee5dcde23ffb3faf4d8c85853b135f5b38dd0f5d372cd0c0a268b267ebc217",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thin-bust-small__measurement.bbmodel",
+            "source_sha256": "30d326b812743955023fe8a2d6378325a35443233bf61a714e452391b5e1fb35",
+            "model_name": "LifeRP P01-01-BODY-R4 F-thin-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  1.35
+                ],
+                [
+                  18.2,
+                  1.35
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.929838272319,
+                  0.616264323475
+                ],
+                [
+                  18.28,
+                  -1.169151656018
+                ],
+                [
+                  20.535262289886,
+                  -1.99
+                ],
+                [
+                  21.185100562205,
+                  -0.204584020507
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.35,
+            "chest_rear_z_u": 1.35,
+            "breast_rear_z_u": 0.616264323475,
+            "rear_clearance_u": 0.733735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.616264323475,
+            "global_chest_rear_z_u": 1.35,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "bustdetail-F-thorax-low",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/F-thorax-low__measurement.bbmodel",
+      "source_sha256": "7afe0c48b646fc20cdfdc699e357d3ece6f7ee691ebb9c48c6852cdb12c3c3b8",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-thorax-low__section.png",
+          "image_sha256": "c787aed0fe05b8fbe36fb38a18897bbd421d4b685b619dd616882c9cac3f1b2d",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r2/models/F-thorax-low__measurement.bbmodel",
+            "source_sha256": "7afe0c48b646fc20cdfdc699e357d3ece6f7ee691ebb9c48c6852cdb12c3c3b8",
+            "model_name": "LifeRP P01-01-BODY-R2 F-thorax-low measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  1.35
+                ],
+                [
+                  18.2,
+                  1.35
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  17.271029363664,
+                  -1.000327860952
+                ],
+                [
+                  19.81040070096,
+                  -2.77841481364
+                ],
+                [
+                  21.386097232642,
+                  -0.528086952688
+                ],
+                [
+                  18.846725895346,
+                  1.25
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.35,
+            "chest_rear_z_u": 1.35,
+            "breast_rear_z_u": 1.25,
+            "rear_clearance_u": 0.1,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 1.25,
+            "global_chest_rear_z_u": 1.35,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "bustdetail-F-thin-bust-large",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/F-thin-bust-large__measurement.bbmodel",
+      "source_sha256": "ce1664111683e9fc947c29bb3061471fcf535116d14dfa6746dd24405f76b308",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-thin-bust-large__section.png",
+          "image_sha256": "c0bd5398689d4c860585cc93ba0679c65e6a22ddd521fcf8a279c523832ddada",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r2/models/F-thin-bust-large__measurement.bbmodel",
+            "source_sha256": "ce1664111683e9fc947c29bb3061471fcf535116d14dfa6746dd24405f76b308",
+            "model_name": "LifeRP P01-01-BODY-R2 F-thin-bust-large measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  1.35
+                ],
+                [
+                  18.2,
+                  1.35
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  16.778275380581,
+                  -1.487866077049
+                ],
+                [
+                  19.52079642486,
+                  -3.408199985953
+                ],
+                [
+                  21.437870890619,
+                  -0.670333908903
+                ],
+                [
+                  18.695349846339,
+                  1.25
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.35,
+            "chest_rear_z_u": 1.35,
+            "breast_rear_z_u": 1.25,
+            "rear_clearance_u": 0.1,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 1.25,
+            "global_chest_rear_z_u": 1.35,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "bustdetail-F-lean-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-lean-bust-small__measurement.bbmodel",
+      "source_sha256": "64c5841fb4dc4f23988557468c7a4deec0b8f37ae8abf03bb63a1926b9ef56fb",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-lean-bust-small__section.png",
+          "image_sha256": "adda71ff23701187ff9a670b48b5e754787abc6c1a6d6c866ec512269b5935e7",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-lean-bust-small__measurement.bbmodel",
+            "source_sha256": "64c5841fb4dc4f23988557468c7a4deec0b8f37ae8abf03bb63a1926b9ef56fb",
+            "model_name": "LifeRP P01-01-BODY-R4 F-lean-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  1.31
+                ],
+                [
+                  18.2,
+                  1.31
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.929838272319,
+                  0.656264323475
+                ],
+                [
+                  18.28,
+                  -1.129151656018
+                ],
+                [
+                  20.535262289886,
+                  -1.95
+                ],
+                [
+                  21.185100562205,
+                  -0.164584020507
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.31,
+            "chest_rear_z_u": 1.31,
+            "breast_rear_z_u": 0.656264323475,
+            "rear_clearance_u": 0.653735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.656264323475,
+            "global_chest_rear_z_u": 1.31,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "bustdetail-F-lean",
+      "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean__measurement.bbmodel",
+      "source_sha256": "ad24c10609a1e8f2415d73b91bbbb671ad047c6e04d1d994c71239696a183fef",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-lean__section.png",
+          "image_sha256": "5f48ca6cd2cba49d4412bc5c615e3d4ea522b586bd6d6a153c8f421fa3048e2b",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean__measurement.bbmodel",
+            "source_sha256": "ad24c10609a1e8f2415d73b91bbbb671ad047c6e04d1d994c71239696a183fef",
+            "model_name": "LifeRP P01-01-BODY-R3 F-lean measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  1.31
+                ],
+                [
+                  18.2,
+                  1.31
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  17.271029363664,
+                  -0.960327860952
+                ],
+                [
+                  19.81040070096,
+                  -2.73841481364
+                ],
+                [
+                  21.330080629585,
+                  -0.568086952688
+                ],
+                [
+                  18.790709292289,
+                  1.21
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.31,
+            "chest_rear_z_u": 1.31,
+            "breast_rear_z_u": 1.21,
+            "rear_clearance_u": 0.1,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 1.21,
+            "global_chest_rear_z_u": 1.31,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "bustdetail-F-lean-bust-large",
+      "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-large__measurement.bbmodel",
+      "source_sha256": "065172c6339879e751727cef08327f3e9e976b9559a71ee4351b0892737e55fe",
+      "views": {
+        "section": {
+          "image": "bustdetail-F-lean-bust-large__section.png",
+          "image_sha256": "e495c8f7cf89aecfcabdc9af53e97946b7eff1d07f5a48050a343c0c10c99ac9",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-large__measurement.bbmodel",
+            "source_sha256": "065172c6339879e751727cef08327f3e9e976b9559a71ee4351b0892737e55fe",
+            "model_name": "LifeRP P01-01-BODY-R3 F-lean-bust-large measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  1.31
+                ],
+                [
+                  18.2,
+                  1.31
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  16.778275380581,
+                  -1.447866077049
+                ],
+                [
+                  19.52079642486,
+                  -3.368199985953
+                ],
+                [
+                  21.381854287562,
+                  -0.710333908903
+                ],
+                [
+                  18.639333243282,
+                  1.21
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.31,
+            "chest_rear_z_u": 1.31,
+            "breast_rear_z_u": 1.21,
+            "rear_clearance_u": 0.1,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 1.21,
+            "global_chest_rear_z_u": 1.31,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-saved-r3-F-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-bust-small__measurement.bbmodel",
+      "source_sha256": "0edf8770ca07a7a184cfe7a30fa9c1f9847a0935ed2c477938b0c7dc5a3498bd",
+      "views": {
+        "section": {
+          "image": "detail-saved-r3-F-bust-small__section.png",
+          "image_sha256": "a01d2a2a8fd118f2ac4276679bf0280f78a78bb6e4d698c520d41dd5cf67a620",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-bust-small__measurement.bbmodel",
+            "source_sha256": "0edf8770ca07a7a184cfe7a30fa9c1f9847a0935ed2c477938b0c7dc5a3498bd",
+            "model_name": "LifeRP P01-01-BODY-R3 F-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.794737710114,
+                  -1.479151656018
+                ],
+                [
+                  21.05,
+                  -2.3
+                ],
+                [
+                  21.699838272319,
+                  -0.514584020507
+                ],
+                [
+                  19.444575982433,
+                  0.306264323475
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.306264323475,
+            "rear_clearance_u": 1.293735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.306264323475,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small__measurement.bbmodel",
+      "source_sha256": "7f136c3c8360870c9e1de0920e144d835939669200a7e9408ea6782e4e3e9cd2",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-small__section.png",
+          "image_sha256": "498c47e20a165d6b145474688c4d7cad8d8ab2a8e75d141f8fa3ef2c5580970f",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small__measurement.bbmodel",
+            "source_sha256": "7f136c3c8360870c9e1de0920e144d835939669200a7e9408ea6782e4e3e9cd2",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.929838272319,
+                  0.366264323475
+                ],
+                [
+                  18.28,
+                  -1.419151656018
+                ],
+                [
+                  20.535262289886,
+                  -2.24
+                ],
+                [
+                  21.185100562205,
+                  -0.454584020507
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.366264323475,
+            "rear_clearance_u": 1.233735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.366264323475,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-small-tilt-shallow",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small-tilt-shallow__measurement.bbmodel",
+      "source_sha256": "7bcab103b8ea3fd127be25f30ee606f0f698a539ccb698fb19b6839d2353fac0",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-small-tilt-shallow__section.png",
+          "image_sha256": "ff48ad39db1f00ce770fa7303bdb2df3500eca502eb6344b379a40ac8239b9f1",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small-tilt-shallow__measurement.bbmodel",
+            "source_sha256": "7bcab103b8ea3fd127be25f30ee606f0f698a539ccb698fb19b6839d2353fac0",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-small-tilt-shallow measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.28,
+                  -1.741011942037
+                ],
+                [
+                  20.627554241761,
+                  -2.24
+                ],
+                [
+                  21.022586454315,
+                  -0.381519558606
+                ],
+                [
+                  18.675032212554,
+                  0.117468499357
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.117468499357,
+            "rear_clearance_u": 1.482531500643,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.117468499357,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-small-tilt-strong",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small-tilt-strong__measurement.bbmodel",
+      "source_sha256": "ec0414db7d664f8f344f438543b4d52266b62f553667aef5e9ad0baf6bb81158",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-small-tilt-strong__section.png",
+          "image_sha256": "78e37ad1785369c2f228f66e9196e6e6f8af9e029cbea02e85a4f573190093d6",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-small-tilt-strong__measurement.bbmodel",
+            "source_sha256": "ec0414db7d664f8f344f438543b4d52266b62f553667aef5e9ad0baf6bb81158",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-small-tilt-strong measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.28,
+                  -1.113268249314
+                ],
+                [
+                  20.399074222861,
+                  -2.24
+                ],
+                [
+                  21.291070192154,
+                  -0.562399573568
+                ],
+                [
+                  19.171995969293,
+                  0.564332177118
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.564332177118,
+            "rear_clearance_u": 1.035667822882,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.564332177118,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-saved-r3-F-thin-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-thin-bust-small__measurement.bbmodel",
+      "source_sha256": "20585152eeb8a9c164ab87f4732f1b5307642f14123c91d51c4bceeda3088f9e",
+      "views": {
+        "section": {
+          "image": "detail-saved-r3-F-thin-bust-small__section.png",
+          "image_sha256": "aac533823b39ab8a61b2b628923f226d09adb73dc3720696a94bc130d2c8d0c6",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-thin-bust-small__measurement.bbmodel",
+            "source_sha256": "20585152eeb8a9c164ab87f4732f1b5307642f14123c91d51c4bceeda3088f9e",
+            "model_name": "LifeRP P01-01-BODY-R3 F-thin-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  1.35
+                ],
+                [
+                  18.2,
+                  1.35
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.794737710114,
+                  -1.229151656018
+                ],
+                [
+                  21.05,
+                  -2.05
+                ],
+                [
+                  21.699838272319,
+                  -0.264584020507
+                ],
+                [
+                  19.444575982433,
+                  0.556264323475
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.35,
+            "chest_rear_z_u": 1.35,
+            "breast_rear_z_u": 0.556264323475,
+            "rear_clearance_u": 0.793735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.556264323475,
+            "global_chest_rear_z_u": 1.35,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-thin-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thin-bust-small__measurement.bbmodel",
+      "source_sha256": "30d326b812743955023fe8a2d6378325a35443233bf61a714e452391b5e1fb35",
+      "views": {
+        "section": {
+          "image": "detail-F-thin-bust-small__section.png",
+          "image_sha256": "e7f2dd225c506056c8434e542153fd5b2048e77cd7b58a42c20e67fc5ad6ca01",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thin-bust-small__measurement.bbmodel",
+            "source_sha256": "30d326b812743955023fe8a2d6378325a35443233bf61a714e452391b5e1fb35",
+            "model_name": "LifeRP P01-01-BODY-R4 F-thin-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  1.35
+                ],
+                [
+                  18.2,
+                  1.35
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.929838272319,
+                  0.616264323475
+                ],
+                [
+                  18.28,
+                  -1.169151656018
+                ],
+                [
+                  20.535262289886,
+                  -1.99
+                ],
+                [
+                  21.185100562205,
+                  -0.204584020507
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.35,
+            "chest_rear_z_u": 1.35,
+            "breast_rear_z_u": 0.616264323475,
+            "rear_clearance_u": 0.733735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.616264323475,
+            "global_chest_rear_z_u": 1.35,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-thin-bust-small-tilt-shallow",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thin-bust-small-tilt-shallow__measurement.bbmodel",
+      "source_sha256": "efbdebd17b8bbcdb616823539fae3af31476e56b8d9963a2bfd3ff334f6bc8f3",
+      "views": {
+        "section": {
+          "image": "detail-F-thin-bust-small-tilt-shallow__section.png",
+          "image_sha256": "5dee6ca811b345a38fb2a5beb8e0244af6e89d726f22a4176b2b3566e49be352",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thin-bust-small-tilt-shallow__measurement.bbmodel",
+            "source_sha256": "efbdebd17b8bbcdb616823539fae3af31476e56b8d9963a2bfd3ff334f6bc8f3",
+            "model_name": "LifeRP P01-01-BODY-R4 F-thin-bust-small-tilt-shallow measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  1.35
+                ],
+                [
+                  18.2,
+                  1.35
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.675032212554,
+                  0.367468499357
+                ],
+                [
+                  18.28,
+                  -1.491011942037
+                ],
+                [
+                  20.627554241761,
+                  -1.99
+                ],
+                [
+                  21.022586454315,
+                  -0.131519558606
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.35,
+            "chest_rear_z_u": 1.35,
+            "breast_rear_z_u": 0.367468499357,
+            "rear_clearance_u": 0.982531500643,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.367468499357,
+            "global_chest_rear_z_u": 1.35,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-thin-bust-small-tilt-strong",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thin-bust-small-tilt-strong__measurement.bbmodel",
+      "source_sha256": "c8ad0be3e500ce3ebdb60957ad85cf68fbcdd17367b00ccf8a32191153b40827",
+      "views": {
+        "section": {
+          "image": "detail-F-thin-bust-small-tilt-strong__section.png",
+          "image_sha256": "cd71765f76d376b91564cbe7ac3fdf33459827c91feeed9f0d6c429c5152418e",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thin-bust-small-tilt-strong__measurement.bbmodel",
+            "source_sha256": "c8ad0be3e500ce3ebdb60957ad85cf68fbcdd17367b00ccf8a32191153b40827",
+            "model_name": "LifeRP P01-01-BODY-R4 F-thin-bust-small-tilt-strong measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  -1.35
+                ],
+                [
+                  21.8,
+                  1.35
+                ],
+                [
+                  18.2,
+                  1.35
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.28,
+                  -0.863268249314
+                ],
+                [
+                  20.399074222861,
+                  -1.99
+                ],
+                [
+                  21.291070192154,
+                  -0.312399573568
+                ],
+                [
+                  19.171995969293,
+                  0.814332177118
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.35,
+            "chest_rear_z_u": 1.35,
+            "breast_rear_z_u": 0.814332177118,
+            "rear_clearance_u": 0.535667822882,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.814332177118,
+            "global_chest_rear_z_u": 1.35,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-saved-r3-F-lean-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-small__measurement.bbmodel",
+      "source_sha256": "6c2556204de3cab55d63514dd697217c6df2712258e64f6e16eba640b18dab1d",
+      "views": {
+        "section": {
+          "image": "detail-saved-r3-F-lean-bust-small__section.png",
+          "image_sha256": "b422b97177211adf49bfdcb88232558bc7a3ed6d95c23383e7f723f082f5e402",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-small__measurement.bbmodel",
+            "source_sha256": "6c2556204de3cab55d63514dd697217c6df2712258e64f6e16eba640b18dab1d",
+            "model_name": "LifeRP P01-01-BODY-R3 F-lean-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  1.31
+                ],
+                [
+                  18.2,
+                  1.31
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.794737710114,
+                  -1.189151656018
+                ],
+                [
+                  21.05,
+                  -2.01
+                ],
+                [
+                  21.699838272319,
+                  -0.224584020507
+                ],
+                [
+                  19.444575982433,
+                  0.596264323475
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.31,
+            "chest_rear_z_u": 1.31,
+            "breast_rear_z_u": 0.596264323475,
+            "rear_clearance_u": 0.713735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.596264323475,
+            "global_chest_rear_z_u": 1.31,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-lean-bust-small",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-lean-bust-small__measurement.bbmodel",
+      "source_sha256": "64c5841fb4dc4f23988557468c7a4deec0b8f37ae8abf03bb63a1926b9ef56fb",
+      "views": {
+        "section": {
+          "image": "detail-F-lean-bust-small__section.png",
+          "image_sha256": "06e099310a7a518357c98535ffa42e988640ede5b775ad33e6398f2f1be18972",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-lean-bust-small__measurement.bbmodel",
+            "source_sha256": "64c5841fb4dc4f23988557468c7a4deec0b8f37ae8abf03bb63a1926b9ef56fb",
+            "model_name": "LifeRP P01-01-BODY-R4 F-lean-bust-small measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  1.31
+                ],
+                [
+                  18.2,
+                  1.31
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.929838272319,
+                  0.656264323475
+                ],
+                [
+                  18.28,
+                  -1.129151656018
+                ],
+                [
+                  20.535262289886,
+                  -1.95
+                ],
+                [
+                  21.185100562205,
+                  -0.164584020507
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.31,
+            "chest_rear_z_u": 1.31,
+            "breast_rear_z_u": 0.656264323475,
+            "rear_clearance_u": 0.653735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.656264323475,
+            "global_chest_rear_z_u": 1.31,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-lean-bust-small-tilt-shallow",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-lean-bust-small-tilt-shallow__measurement.bbmodel",
+      "source_sha256": "d2635d030e178ec7b1ad67b42272efbbe7f7ea54e11fd0051f65e2dd59a5017c",
+      "views": {
+        "section": {
+          "image": "detail-F-lean-bust-small-tilt-shallow__section.png",
+          "image_sha256": "5a2d44db77286e8776a0581df12072839ea1278f80defba7eb36a992fb9aa82f",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-lean-bust-small-tilt-shallow__measurement.bbmodel",
+            "source_sha256": "d2635d030e178ec7b1ad67b42272efbbe7f7ea54e11fd0051f65e2dd59a5017c",
+            "model_name": "LifeRP P01-01-BODY-R4 F-lean-bust-small-tilt-shallow measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  1.31
+                ],
+                [
+                  18.2,
+                  1.31
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.675032212554,
+                  0.407468499357
+                ],
+                [
+                  18.28,
+                  -1.451011942037
+                ],
+                [
+                  20.627554241761,
+                  -1.95
+                ],
+                [
+                  21.022586454315,
+                  -0.091519558606
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.31,
+            "chest_rear_z_u": 1.31,
+            "breast_rear_z_u": 0.407468499357,
+            "rear_clearance_u": 0.902531500643,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.407468499357,
+            "global_chest_rear_z_u": 1.31,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-lean-bust-small-tilt-strong",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-lean-bust-small-tilt-strong__measurement.bbmodel",
+      "source_sha256": "6d390746a011d033df0d48963ed23be670be0d4225209e521f30f7006b6ea314",
+      "views": {
+        "section": {
+          "image": "detail-F-lean-bust-small-tilt-strong__section.png",
+          "image_sha256": "d1f8dc2c731a85f7749423d62e9af6d4cb995b16736d04e6a03854fdac87208f",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-lean-bust-small-tilt-strong__measurement.bbmodel",
+            "source_sha256": "6d390746a011d033df0d48963ed23be670be0d4225209e521f30f7006b6ea314",
+            "model_name": "LifeRP P01-01-BODY-R4 F-lean-bust-small-tilt-strong measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  -1.31
+                ],
+                [
+                  21.8,
+                  1.31
+                ],
+                [
+                  18.2,
+                  1.31
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.28,
+                  -0.823268249314
+                ],
+                [
+                  20.399074222861,
+                  -1.95
+                ],
+                [
+                  21.291070192154,
+                  -0.272399573568
+                ],
+                [
+                  19.171995969293,
+                  0.854332177118
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.31,
+            "chest_rear_z_u": 1.31,
+            "breast_rear_z_u": 0.854332177118,
+            "rear_clearance_u": 0.455667822882,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.854332177118,
+            "global_chest_rear_z_u": 1.31,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-thinlean-fit-shallow",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-shallow__measurement.bbmodel",
+      "source_sha256": "aea8b1ecf147fd779a6f6ab4eef727796aaa223ea40c5f287cf3959137f50f0d",
+      "views": {
+        "section": {
+          "image": "detail-F-thinlean-fit-shallow__section.png",
+          "image_sha256": "b518f33e0d0be573ea324a13291141e14c63ea25f9b5f23592141d1fd33af792",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-shallow__measurement.bbmodel",
+            "source_sha256": "aea8b1ecf147fd779a6f6ab4eef727796aaa223ea40c5f287cf3959137f50f0d",
+            "model_name": "LifeRP P01-01-BODY-R4 F-thinlean-fit-shallow measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.06
+                ],
+                [
+                  21.8,
+                  -1.06
+                ],
+                [
+                  21.8,
+                  1.06
+                ],
+                [
+                  18.2,
+                  1.06
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.675032212554,
+                  0.657468499357
+                ],
+                [
+                  18.28,
+                  -1.201011942037
+                ],
+                [
+                  20.627554241761,
+                  -1.7
+                ],
+                [
+                  21.022586454315,
+                  0.158480441394
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.06,
+            "chest_rear_z_u": 1.06,
+            "breast_rear_z_u": 0.657468499357,
+            "rear_clearance_u": 0.402531500643,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.657468499357,
+            "global_chest_rear_z_u": 1.06,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-thinlean-fit-current",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-current__measurement.bbmodel",
+      "source_sha256": "4e72cf5c3c18d3070ac15e090b866e538ce1696a9f2486987f60e70e7ed9e163",
+      "views": {
+        "section": {
+          "image": "detail-F-thinlean-fit-current__section.png",
+          "image_sha256": "0811fe5da3fbfd346845620bd62ea2b1a1d14373c7e8927f87faed13bfbbe489",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-current__measurement.bbmodel",
+            "source_sha256": "4e72cf5c3c18d3070ac15e090b866e538ce1696a9f2486987f60e70e7ed9e163",
+            "model_name": "LifeRP P01-01-BODY-R4 F-thinlean-fit-current measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.06
+                ],
+                [
+                  21.8,
+                  -1.06
+                ],
+                [
+                  21.8,
+                  1.06
+                ],
+                [
+                  18.2,
+                  1.06
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.929838272319,
+                  0.906264323475
+                ],
+                [
+                  18.28,
+                  -0.879151656018
+                ],
+                [
+                  20.535262289886,
+                  -1.7
+                ],
+                [
+                  21.185100562205,
+                  0.085415979493
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.06,
+            "chest_rear_z_u": 1.06,
+            "breast_rear_z_u": 0.906264323475,
+            "rear_clearance_u": 0.153735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.906264323475,
+            "global_chest_rear_z_u": 1.06,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-thinlean-fit-strong",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-strong__measurement.bbmodel",
+      "source_sha256": "d08fe4ae9388cb343f1e3779b7a8327cf92a919758fae3103016f2ebb6f0a1f7",
+      "views": {
+        "section": {
+          "image": "detail-F-thinlean-fit-strong__section.png",
+          "image_sha256": "8eb47395555c91a5b8c664d77844ed75ca6da8316cc2f051cf5e7d1f04670e7e",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-thinlean-fit-strong__measurement.bbmodel",
+            "source_sha256": "d08fe4ae9388cb343f1e3779b7a8327cf92a919758fae3103016f2ebb6f0a1f7",
+            "model_name": "LifeRP P01-01-BODY-R4 F-thinlean-fit-strong measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  -0.545
+                ],
+                [
+                  18.2,
+                  0.585
+                ],
+                [
+                  15.2,
+                  0.585
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.06
+                ],
+                [
+                  21.8,
+                  -1.06
+                ],
+                [
+                  21.8,
+                  1.06
+                ],
+                [
+                  18.2,
+                  1.06
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.28,
+                  -0.573268249314
+                ],
+                [
+                  20.399074222861,
+                  -1.7
+                ],
+                [
+                  21.214327412288,
+                  -0.166731750686
+                ],
+                [
+                  19.095253189427,
+                  0.96
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.06,
+            "chest_rear_z_u": 1.06,
+            "breast_rear_z_u": 0.96,
+            "rear_clearance_u": 0.1,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.96,
+            "global_chest_rear_z_u": 1.06,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-fit-mid-quarter",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-fit-mid-quarter__measurement.bbmodel",
+      "source_sha256": "6f56fc4f15f32f2c21516f02ed62fd846dcc55ff3c2b1d437ea0ef3ab81f2179",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-fit-mid-quarter__section.png",
+          "image_sha256": "693ea636659e9c3054923a400de99c9ed07bf2e3bed62cec28997b6116aee181",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-fit-mid-quarter__measurement.bbmodel",
+            "source_sha256": "6f56fc4f15f32f2c21516f02ed62fd846dcc55ff3c2b1d437ea0ef3ab81f2179",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-fit-mid-quarter measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.666053282586,
+                  -1.464151656018
+                ],
+                [
+                  20.921315572472,
+                  -2.285
+                ],
+                [
+                  21.571153844791,
+                  -0.499584020507
+                ],
+                [
+                  19.315891554905,
+                  0.321264323475
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.321264323475,
+            "rear_clearance_u": 1.278735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.321264323475,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-fit-mid-half",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-fit-mid-half__measurement.bbmodel",
+      "source_sha256": "16777cb1858711a1c0a9914c468d05cbfd2bc59493243f15579bf4523f321e54",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-fit-mid-half__section.png",
+          "image_sha256": "16b1a6abad3d917bf0db887380bacd9221594ec5dd8d2a852ac8a7998ef2861b",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-fit-mid-half__measurement.bbmodel",
+            "source_sha256": "16777cb1858711a1c0a9914c468d05cbfd2bc59493243f15579bf4523f321e54",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-fit-mid-half measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.537368855057,
+                  -1.449151656018
+                ],
+                [
+                  20.792631144943,
+                  -2.27
+                ],
+                [
+                  21.442469417262,
+                  -0.484584020507
+                ],
+                [
+                  19.187207127376,
+                  0.336264323475
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.336264323475,
+            "rear_clearance_u": 1.263735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.336264323475,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-fit-mid-threequarter",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-fit-mid-threequarter__measurement.bbmodel",
+      "source_sha256": "08d59b029e11eb6bcb6ebbdfbf54648284b2a84fed7e95fcfb07e2f93e8e6206",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-fit-mid-threequarter__section.png",
+          "image_sha256": "2c75a67b92d9157b959098e926b2a6ada7e5133ed08716caefbc9d8d6b07f5b2",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-fit-mid-threequarter__measurement.bbmodel",
+            "source_sha256": "08d59b029e11eb6bcb6ebbdfbf54648284b2a84fed7e95fcfb07e2f93e8e6206",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-fit-mid-threequarter measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.408684427529,
+                  -1.434151656018
+                ],
+                [
+                  20.663946717415,
+                  -2.255
+                ],
+                [
+                  21.313784989734,
+                  -0.469584020507
+                ],
+                [
+                  19.058522699848,
+                  0.351264323475
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.351264323475,
+            "rear_clearance_u": 1.248735676525,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.351264323475,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-size-mid-shallow",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-size-mid-shallow__measurement.bbmodel",
+      "source_sha256": "3fb74a0f681a4f9947eadaf8da9882799e890baacdeec1b68d86d64423f070fa",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-size-mid-shallow__section.png",
+          "image_sha256": "6df50a38e482dafb5b0dd61448f6bc4b36ada9856bf398e5d7fa2479be31ca04",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-size-mid-shallow__measurement.bbmodel",
+            "source_sha256": "3fb74a0f681a4f9947eadaf8da9882799e890baacdeec1b68d86d64423f070fa",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-size-mid-shallow measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.184290882837,
+                  -1.298684420081
+                ],
+                [
+                  20.596450055262,
+                  -2.449225326301
+                ],
+                [
+                  21.579306889275,
+                  -0.38862312213
+                ],
+                [
+                  19.16714771685,
+                  0.76191778409
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.76191778409,
+            "rear_clearance_u": 0.83808221591,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.76191778409,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-size-mid-zero",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-size-mid-zero__measurement.bbmodel",
+      "source_sha256": "338815e7f6f35161b9296bfae91b7768075990770cef19da9337f5d14ebc69c6",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-size-mid-zero__section.png",
+          "image_sha256": "8261030db49409ad81a6e49cf0eb74a2e3964bfc268b0baaf7503ba75a2f5c32",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-size-mid-zero__measurement.bbmodel",
+            "source_sha256": "338815e7f6f35161b9296bfae91b7768075990770cef19da9337f5d14ebc69c6",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-size-mid-zero measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.184290882837,
+                  -1.21520215743
+                ],
+                [
+                  20.554827334506,
+                  -2.449225326301
+                ],
+                [
+                  21.608999418522,
+                  -0.424179594155
+                ],
+                [
+                  19.238462966853,
+                  0.809843574716
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.809843574716,
+            "rear_clearance_u": 0.790156425284,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.809843574716,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    },
+    {
+      "id": "detail-F-bust-size-mid-strong",
+      "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-size-mid-strong__measurement.bbmodel",
+      "source_sha256": "06c5d1683e99bc1e6b6c2e1bbd08f52148d1ba07cf844d8c80f99e8735d92ebe",
+      "views": {
+        "section": {
+          "image": "detail-F-bust-size-mid-strong__section.png",
+          "image_sha256": "79bf3706516b7705f9b2f48ded6c8a7f6a0147b8e992267751e414b243ceebb3",
+          "width": 720,
+          "height": 720,
+          "projection": "orthographic",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            1.0,
+            19.7,
+            -0.2999999999999998
+          ],
+          "span": 8.0,
+          "common_bounds": {
+            "y_u": [
+              15.7,
+              23.7
+            ],
+            "z_u": [
+              -4.3,
+              3.7
+            ]
+          },
+          "floor_origin_px": [
+            389.6550000000001,
+            1440.855
+          ],
+          "pixels_per_u_vertical": 57.150000000000006,
+          "plot_box_px": [
+            178.2,
+            86.39999999999998,
+            635.4000000000001,
+            543.6
+          ],
+          "selected_names": [
+            "abdomen",
+            "chest",
+            "neck",
+            "breast_R"
+          ],
+          "section_x_u": 1.0,
+          "slice_method": "Exact saved OBB edge / X plane intersections; no inference",
+          "section_data": {
+            "model_path": "docs/experience-design/design-person/01-01/body-r4/models/F-bust-size-mid-strong__measurement.bbmodel",
+            "source_sha256": "06c5d1683e99bc1e6b6c2e1bbd08f52148d1ba07cf844d8c80f99e8735d92ebe",
+            "model_name": "LifeRP P01-01-BODY-R4 F-bust-size-mid-strong measurement",
+            "plane": {
+              "axis": "X",
+              "x_u": 1.0,
+              "selection": "world center X of breast_R"
+            },
+            "polygon_coordinates": "Y,Z in u; convex boundary order",
+            "polygons_yz_u": {
+              "abdomen": [
+                [
+                  15.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  -1.0
+                ],
+                [
+                  18.2,
+                  1.0
+                ],
+                [
+                  15.2,
+                  1.0
+                ]
+              ],
+              "chest": [
+                [
+                  18.2,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  -1.6
+                ],
+                [
+                  21.8,
+                  1.6
+                ],
+                [
+                  18.2,
+                  1.6
+                ]
+              ],
+              "neck": [
+                [
+                  21.8,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  -1.15
+                ],
+                [
+                  22.6,
+                  1.15
+                ],
+                [
+                  21.8,
+                  1.15
+                ]
+              ],
+              "breast_R": [
+                [
+                  18.184290882838,
+                  -1.133223361924
+                ],
+                [
+                  20.510316480237,
+                  -2.449225326301
+                ],
+                [
+                  21.634519467953,
+                  -0.46220327247
+                ],
+                [
+                  19.308493870554,
+                  0.853798691906
+                ]
+              ]
+            },
+            "chest_front_z_u": -1.6,
+            "chest_rear_z_u": 1.6,
+            "breast_rear_z_u": 0.853798691906,
+            "rear_clearance_u": 0.746201308094,
+            "rear_breach_u": 0.0,
+            "global_breast_rear_z_u": 0.853798691906,
+            "global_chest_rear_z_u": 1.6,
+            "cut_parts": [
+              "abdomen",
+              "chest",
+              "neck",
+              "breast_R"
+            ],
+            "not_intersected_parts": []
+          }
+        }
+      }
+    }
+  ]
+}

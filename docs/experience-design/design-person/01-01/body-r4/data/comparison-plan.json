@@ -1,0 +1,869 @@
+{
+  "version": "P01-01-BODY-R4",
+  "groups": [
+    {
+      "id": "belly-M",
+      "title": "男性｜体脂肪を揃えて下腹だけ前へ",
+      "case_ids": [
+        "M-standard",
+        "M-belly-mid",
+        "M-belly-high"
+      ],
+      "views": [
+        "side",
+        "oblique"
+      ],
+      "kind": "belly",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜体脂肪を揃えて下腹だけ前へを同じ尺度で比較。",
+      "changed": "下腹入力 0 / 0.5 / 1。胴前面最大1.40u、腰前面最大0.35u。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "背面・横幅が重なることと、前面の段差。"
+    },
+    {
+      "id": "belly-seat-M",
+      "title": "男性｜同じ下腹を座位で確認",
+      "case_ids": [
+        "M-standard",
+        "M-belly-mid",
+        "M-belly-high"
+      ],
+      "views": [
+        "side",
+        "oblique"
+      ],
+      "kind": "seat",
+      "job_prefix": "",
+      "pose": "seat",
+      "state": "男性｜同じ下腹を座位で確認を同じ尺度で比較。",
+      "changed": "下腹入力だけ。座位の脚・腕の角度は同じ。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "胴と回転した太ももに新しいめり込みがないか。"
+    },
+    {
+      "id": "belly-F",
+      "title": "女性｜体脂肪を揃えて下腹だけ前へ",
+      "case_ids": [
+        "F-standard",
+        "F-belly-mid",
+        "F-belly-high"
+      ],
+      "views": [
+        "side",
+        "oblique"
+      ],
+      "kind": "belly",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜体脂肪を揃えて下腹だけ前へを同じ尺度で比較。",
+      "changed": "下腹入力 0 / 0.5 / 1。胴前面最大1.40u、腰前面最大0.35u。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "背面・横幅が重なることと、前面の段差。"
+    },
+    {
+      "id": "belly-seat-F",
+      "title": "女性｜同じ下腹を座位で確認",
+      "case_ids": [
+        "F-standard",
+        "F-belly-mid",
+        "F-belly-high"
+      ],
+      "views": [
+        "side",
+        "oblique"
+      ],
+      "kind": "seat",
+      "job_prefix": "",
+      "pose": "seat",
+      "state": "女性｜同じ下腹を座位で確認を同じ尺度で比較。",
+      "changed": "下腹入力だけ。座位の脚・腕の角度は同じ。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "胴と回転した太ももに新しいめり込みがないか。"
+    },
+    {
+      "id": "fit-F-bust-small",
+      "title": "標準胸郭｜小さめの隙間と付け根",
+      "case_ids": [
+        "saved-r3-F-bust-small",
+        "F-bust-small"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique",
+        "section"
+      ],
+      "kind": "fit",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "標準胸郭｜小さめの隙間と付け根を同じ尺度で比較。",
+      "changed": "接合入力 0 / 1。中央の隙間と付け根位置だけを比較。",
+      "held": "同じ小さめ・同じ胸郭・同じ幅と高さ・傾き。標準と大きめは保存形状。",
+      "look": "中央の余白、胸郭の前面へ沿う付け根。箱の追加はない。"
+    },
+    {
+      "id": "tilt-F-bust-small",
+      "title": "標準胸郭｜大きさを揃えて辺の傾きを比較",
+      "case_ids": [
+        "F-bust-small-tilt-shallow",
+        "F-bust-small",
+        "F-bust-small-tilt-strong"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique",
+        "section"
+      ],
+      "kind": "tilt",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "標準胸郭｜大きさを揃えて辺の傾きを比較を同じ尺度で比較。",
+      "changed": "角度入力 -1 / 0 / +1。小さめでは -12 / -20 / -28度。",
+      "held": "同じ幅・高さ・前への出幅・中央の隙間・胸郭。付け根の後ろだけ収まりを調整。",
+      "look": "正面の辺、側面の傾き、断面の根元と背面余裕。"
+    },
+    {
+      "id": "fit-F-thin-bust-small",
+      "title": "薄い胸郭｜小さめの隙間と付け根",
+      "case_ids": [
+        "saved-r3-F-thin-bust-small",
+        "F-thin-bust-small"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique",
+        "section"
+      ],
+      "kind": "fit",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "薄い胸郭｜小さめの隙間と付け根を同じ尺度で比較。",
+      "changed": "接合入力 0 / 1。中央の隙間と付け根位置だけを比較。",
+      "held": "同じ小さめ・同じ胸郭・同じ幅と高さ・傾き。標準と大きめは保存形状。",
+      "look": "中央の余白、胸郭の前面へ沿う付け根。箱の追加はない。"
+    },
+    {
+      "id": "tilt-F-thin-bust-small",
+      "title": "薄い胸郭｜大きさを揃えて辺の傾きを比較",
+      "case_ids": [
+        "F-thin-bust-small-tilt-shallow",
+        "F-thin-bust-small",
+        "F-thin-bust-small-tilt-strong"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique",
+        "section"
+      ],
+      "kind": "tilt",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "薄い胸郭｜大きさを揃えて辺の傾きを比較を同じ尺度で比較。",
+      "changed": "角度入力 -1 / 0 / +1。小さめでは -12 / -20 / -28度。",
+      "held": "同じ幅・高さ・前への出幅・中央の隙間・胸郭。付け根の後ろだけ収まりを調整。",
+      "look": "正面の辺、側面の傾き、断面の根元と背面余裕。"
+    },
+    {
+      "id": "fit-F-lean-bust-small",
+      "title": "細身｜小さめの隙間と付け根",
+      "case_ids": [
+        "saved-r3-F-lean-bust-small",
+        "F-lean-bust-small"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique",
+        "section"
+      ],
+      "kind": "fit",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "細身｜小さめの隙間と付け根を同じ尺度で比較。",
+      "changed": "接合入力 0 / 1。中央の隙間と付け根位置だけを比較。",
+      "held": "同じ小さめ・同じ胸郭・同じ幅と高さ・傾き。標準と大きめは保存形状。",
+      "look": "中央の余白、胸郭の前面へ沿う付け根。箱の追加はない。"
+    },
+    {
+      "id": "tilt-F-lean-bust-small",
+      "title": "細身｜大きさを揃えて辺の傾きを比較",
+      "case_ids": [
+        "F-lean-bust-small-tilt-shallow",
+        "F-lean-bust-small",
+        "F-lean-bust-small-tilt-strong"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique",
+        "section"
+      ],
+      "kind": "tilt",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "細身｜大きさを揃えて辺の傾きを比較を同じ尺度で比較。",
+      "changed": "角度入力 -1 / 0 / +1。小さめでは -12 / -20 / -28度。",
+      "held": "同じ幅・高さ・前への出幅・中央の隙間・胸郭。付け根の後ろだけ収まりを調整。",
+      "look": "正面の辺、側面の傾き、断面の根元と背面余裕。"
+    },
+    {
+      "id": "axis-M-shoulder",
+      "title": "男性｜肩幅だけを動かす",
+      "case_ids": [
+        "M-ind-shoulder-low",
+        "M-standard",
+        "M-ind-shoulder-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜肩幅だけを動かすを同じ尺度で比較。",
+      "changed": "肩幅 -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "axis-M-ribw",
+      "title": "男性｜胸郭幅だけを動かす",
+      "case_ids": [
+        "M-ind-ribw-low",
+        "M-standard",
+        "M-ind-ribw-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜胸郭幅だけを動かすを同じ尺度で比較。",
+      "changed": "胸郭幅 -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "axis-M-ribd",
+      "title": "男性｜胸郭の厚みだけを動かす",
+      "case_ids": [
+        "M-ind-ribd-low",
+        "M-standard",
+        "M-ind-ribd-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜胸郭の厚みだけを動かすを同じ尺度で比較。",
+      "changed": "胸郭の厚み -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "axis-M-pelvis",
+      "title": "男性｜骨盤幅だけを動かす",
+      "case_ids": [
+        "M-ind-pelvis-low",
+        "M-standard",
+        "M-ind-pelvis-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜骨盤幅だけを動かすを同じ尺度で比較。",
+      "changed": "骨盤幅 -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "axis-M-ratio",
+      "title": "男性｜胴と脚の配分だけを動かす",
+      "case_ids": [
+        "M-ind-ratio-low",
+        "M-standard",
+        "M-ind-ratio-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜胴と脚の配分だけを動かすを同じ尺度で比較。",
+      "changed": "胴と脚の配分 -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "frame-M",
+      "title": "男性｜同じ量感で骨格の個性を変える",
+      "case_ids": [
+        "M-frame-wide-shoulder",
+        "M-standard",
+        "M-frame-deep-rib"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜同じ量感で骨格の個性を変えるを同じ尺度で比較。",
+      "changed": "肩幅と胸郭幅／奥行きの組み合わせ。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩から胸への輪郭。女性はバストを同じにして土台の違いを見る。"
+    },
+    {
+      "id": "frame-T-M",
+      "title": "男性｜T姿勢でも肩の接合を保つ",
+      "case_ids": [
+        "M-frame-wide-shoulder",
+        "M-standard",
+        "M-frame-deep-rib"
+      ],
+      "views": [
+        "front",
+        "oblique"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "T",
+      "state": "男性｜T姿勢でも肩の接合を保つを同じ尺度で比較。",
+      "changed": "同じ骨格比較をT姿勢で開く。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩上側のつながりと、下側に残る脇の切り欠きを分けて見る。肩の支点を胸郭へ戻していないこと。",
+      "note": "独立幅を使う派生にだけ肩の接続部を設ける。箱寸法は測定直立・T・座位で同じ。Tでは接続部の取り付けを上げ、上腕の支点は保つ。"
+    },
+    {
+      "id": "combined-belly-M",
+      "title": "男性｜体脂肪が多くても下腹は別入力",
+      "case_ids": [
+        "M-flesh-high",
+        "M-fat-belly-mid",
+        "M-fat-belly-high"
+      ],
+      "views": [
+        "side",
+        "oblique"
+      ],
+      "kind": "belly",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜体脂肪が多くても下腹は別入力を同じ尺度で比較。",
+      "changed": "体脂肪を+1で揃え、下腹だけ0 / 0.5 / 1。",
+      "held": "高体脂肪の背面・横幅・太もも。身長・筋肉量・骨格・姿勢。",
+      "look": "脂肪で全体が厚くなる変化と、下腹前面だけが出る変化。"
+    },
+    {
+      "id": "midpoints-M",
+      "title": "男性｜プリセットの間も原本にできる",
+      "case_ids": [
+        "M-skeleton-mid-quarter",
+        "M-skeleton-mid-half",
+        "M-skeleton-mid-threequarter"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "男性｜プリセットの間も原本にできるを同じ尺度で比較。",
+      "changed": "独立入力を0.25 / 0.5 / 0.75で補間した明示的な組み合わせ。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "段階の飛び、関節の隙間、数値が連続して反映されていること。"
+    },
+    {
+      "id": "axis-F-shoulder",
+      "title": "女性｜肩幅だけを動かす",
+      "case_ids": [
+        "F-ind-shoulder-low",
+        "F-standard",
+        "F-ind-shoulder-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜肩幅だけを動かすを同じ尺度で比較。",
+      "changed": "肩幅 -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "axis-F-ribw",
+      "title": "女性｜胸郭幅だけを動かす",
+      "case_ids": [
+        "F-ind-ribw-low",
+        "F-standard",
+        "F-ind-ribw-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜胸郭幅だけを動かすを同じ尺度で比較。",
+      "changed": "胸郭幅 -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "axis-F-ribd",
+      "title": "女性｜胸郭の厚みだけを動かす",
+      "case_ids": [
+        "F-ind-ribd-low",
+        "F-standard",
+        "F-ind-ribd-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜胸郭の厚みだけを動かすを同じ尺度で比較。",
+      "changed": "胸郭の厚み -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "axis-F-pelvis",
+      "title": "女性｜骨盤幅だけを動かす",
+      "case_ids": [
+        "F-ind-pelvis-low",
+        "F-standard",
+        "F-ind-pelvis-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜骨盤幅だけを動かすを同じ尺度で比較。",
+      "changed": "骨盤幅 -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "axis-F-ratio",
+      "title": "女性｜胴と脚の配分だけを動かす",
+      "case_ids": [
+        "F-ind-ratio-low",
+        "F-standard",
+        "F-ind-ratio-high"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜胴と脚の配分だけを動かすを同じ尺度で比較。",
+      "changed": "胴と脚の配分 -1 / 0 / +1。他の骨格入力と量感は固定。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩の支点、胸郭の幅・厚み、骨盤と脚、全高を別々に読む。"
+    },
+    {
+      "id": "frame-F",
+      "title": "女性｜同じ量感で骨格の個性を変える",
+      "case_ids": [
+        "F-frame-wide-shoulder",
+        "F-standard",
+        "F-frame-deep-rib"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜同じ量感で骨格の個性を変えるを同じ尺度で比較。",
+      "changed": "肩幅と胸郭幅／奥行きの組み合わせ。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩から胸への輪郭。女性はバストを同じにして土台の違いを見る。"
+    },
+    {
+      "id": "frame-T-F",
+      "title": "女性｜T姿勢でも肩の接合を保つ",
+      "case_ids": [
+        "F-frame-wide-shoulder",
+        "F-standard",
+        "F-frame-deep-rib"
+      ],
+      "views": [
+        "front",
+        "oblique"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "T",
+      "state": "女性｜T姿勢でも肩の接合を保つを同じ尺度で比較。",
+      "changed": "同じ骨格比較をT姿勢で開く。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "肩上側のつながりと、下側に残る脇の切り欠きを分けて見る。肩の支点を胸郭へ戻していないこと。",
+      "note": "独立幅を使う派生にだけ肩の接続部を設ける。箱寸法は測定直立・T・座位で同じ。Tでは接続部の取り付けを上げ、上腕の支点は保つ。"
+    },
+    {
+      "id": "combined-belly-F",
+      "title": "女性｜体脂肪が多くても下腹は別入力",
+      "case_ids": [
+        "F-flesh-high",
+        "F-fat-belly-mid",
+        "F-fat-belly-high"
+      ],
+      "views": [
+        "side",
+        "oblique"
+      ],
+      "kind": "belly",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜体脂肪が多くても下腹は別入力を同じ尺度で比較。",
+      "changed": "体脂肪を+1で揃え、下腹だけ0 / 0.5 / 1。",
+      "held": "高体脂肪の背面・横幅・太もも。身長・筋肉量・骨格・姿勢。",
+      "look": "脂肪で全体が厚くなる変化と、下腹前面だけが出る変化。"
+    },
+    {
+      "id": "midpoints-F",
+      "title": "女性｜プリセットの間も原本にできる",
+      "case_ids": [
+        "F-skeleton-mid-quarter",
+        "F-skeleton-mid-half",
+        "F-skeleton-mid-threequarter"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "kind": "skeleton",
+      "job_prefix": "",
+      "pose": "measurement",
+      "state": "女性｜プリセットの間も原本にできるを同じ尺度で比較。",
+      "changed": "独立入力を0.25 / 0.5 / 0.75で補間した明示的な組み合わせ。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "段階の飛び、関節の隙間、数値が連続して反映されていること。"
+    },
+    {
+      "id": "combined-thin-bust",
+      "title": "薄い細身｜小さめと角度を組み合わせる",
+      "case_ids": [
+        "F-thinlean-fit-shallow",
+        "F-thinlean-fit-current",
+        "F-thinlean-fit-strong"
+      ],
+      "views": [
+        "front",
+        "side",
+        "oblique",
+        "section"
+      ],
+      "kind": "tilt",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "薄い細身｜小さめと角度を組み合わせるを同じ尺度で比較。",
+      "changed": "同じ薄い胸郭・小さめで傾きだけを変えた。",
+      "held": "低筋量・低脂肪・胸郭の幅と奥行き・前への出幅。",
+      "look": "胸郭の薄さ、接合、背面余裕。角度で隙間を隠していないか。"
+    },
+    {
+      "id": "fit-midpoints",
+      "title": "小さめ｜接合の中間値も確認",
+      "case_ids": [
+        "F-bust-fit-mid-quarter",
+        "F-bust-fit-mid-half",
+        "F-bust-fit-mid-threequarter"
+      ],
+      "views": [
+        "front",
+        "side",
+        "section"
+      ],
+      "kind": "fit",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "小さめ｜接合の中間値も確認を同じ尺度で比較。",
+      "changed": "接合入力だけ0.25 / 0.5 / 0.75。角度0。",
+      "held": "小さめの幅・高さ・胸郭・筋肉量・脂肪・傾き。",
+      "look": "中央の隙間と付け根が連続して変化すること。"
+    },
+    {
+      "id": "size-tilt-midpoints",
+      "title": "サイズも中間｜傾き入力と混同しない",
+      "case_ids": [
+        "F-bust-size-mid-shallow",
+        "F-bust-size-mid-zero",
+        "F-bust-size-mid-strong"
+      ],
+      "views": [
+        "front",
+        "side",
+        "section"
+      ],
+      "kind": "tilt",
+      "job_prefix": "detail-",
+      "pose": "measurement",
+      "state": "サイズも中間｜傾き入力と混同しないを同じ尺度で比較。",
+      "changed": "サイズ-0.5、接合0.5を揃えて傾きだけ -0.5 / 0 / +0.5。",
+      "held": "25歳、身長・筋肉量・体脂肪・姿勢・無地・カメラ。女性は同じバスト。",
+      "look": "小さめの端だけで成立した規則になっていないこと。"
+    },
+    {
+      "id": "posture-recheck-M-fat-belly-high",
+      "title": "男性｜高脂肪＋強い下腹の6姿勢",
+      "kind": "posture",
+      "case_ids": [
+        "M-fat-belly-high"
+      ],
+      "job_ids": [
+        "posture-M-fat-belly-high-natural",
+        "posture-M-fat-belly-high-upright",
+        "posture-M-fat-belly-high-forward",
+        "posture-M-fat-belly-high-imposing",
+        "posture-M-fat-belly-high-weight_shift",
+        "posture-M-fat-belly-high-braced"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "job_prefix": "",
+      "pose": "static_posture",
+      "labels": {
+        "posture-M-fat-belly-high-natural": "自然立ち",
+        "posture-M-fat-belly-high-upright": "背筋を伸ばす",
+        "posture-M-fat-belly-high-forward": "少し前かがみ",
+        "posture-M-fat-belly-high-imposing": "胸を張って威圧感のある立ち方",
+        "posture-M-fat-belly-high-weight_shift": "片足に重さを預ける",
+        "posture-M-fat-belly-high-braced": "身構える"
+      },
+      "state": "同じ変更後の体格へ、保存された6種類の静止姿勢を適用した有限見本。",
+      "changed": "体格の入力のみ。既存6姿勢の角度と支持配置の定義は保持。",
+      "held": "同じ体格・身長・骨格・筋肉量・体脂肪・下腹・バスト・箱寸法・無地。",
+      "look": "水平な正面視線、足裏4隅の接地、肩と腰の接合、胸と腕・下腹の交差。6姿勢とも静止検査に通る。",
+      "rejection_notes": [],
+      "allowed_pose_count": 6,
+      "rejected_pose_count": 0
+    },
+    {
+      "id": "posture-recheck-F-fat-belly-high",
+      "title": "女性｜高脂肪＋強い下腹の6姿勢",
+      "kind": "posture",
+      "case_ids": [
+        "F-fat-belly-high"
+      ],
+      "job_ids": [
+        "posture-F-fat-belly-high-natural",
+        "posture-F-fat-belly-high-upright",
+        "posture-F-fat-belly-high-forward",
+        "posture-F-fat-belly-high-imposing",
+        "posture-F-fat-belly-high-weight_shift",
+        "posture-F-fat-belly-high-braced"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "job_prefix": "",
+      "pose": "static_posture",
+      "labels": {
+        "posture-F-fat-belly-high-natural": "自然立ち",
+        "posture-F-fat-belly-high-upright": "背筋を伸ばす",
+        "posture-F-fat-belly-high-forward": "少し前かがみ",
+        "posture-F-fat-belly-high-imposing": "胸を張って威圧感のある立ち方（不許容）",
+        "posture-F-fat-belly-high-weight_shift": "片足に重さを預ける",
+        "posture-F-fat-belly-high-braced": "身構える"
+      },
+      "state": "同じ変更後の体格へ、保存された6種類の静止姿勢を適用した有限見本。",
+      "changed": "体格の入力のみ。既存6姿勢の角度と支持配置の定義は保持。",
+      "held": "同じ体格・身長・骨格・筋肉量・体脂肪・下腹・バスト・箱寸法・無地。",
+      "look": "水平な正面視線、足裏4隅の接地、肩と腰の接合、胸と腕・下腹の交差。胸を張って威圧感のある立ち方は不許容：体脂肪と下腹の強い張り出し・標準バストで胸を張ると、胴と胸の取り付け交差が保存基準より深くなる。 SAT=0.985425u。 他の5姿勢は静止検査に通る。",
+      "rejection_notes": [
+        "胸を張って威圧感のある立ち方は不許容：体脂肪と下腹の強い張り出し・標準バストで胸を張ると、胴と胸の取り付け交差が保存基準より深くなる。 SAT=0.985425u。"
+      ],
+      "allowed_pose_count": 5,
+      "rejected_pose_count": 1
+    },
+    {
+      "id": "posture-recheck-M-frame-wide-shoulder",
+      "title": "男性｜肩は広い・胸郭は細いの6姿勢",
+      "kind": "posture",
+      "case_ids": [
+        "M-frame-wide-shoulder"
+      ],
+      "job_ids": [
+        "posture-M-frame-wide-shoulder-natural",
+        "posture-M-frame-wide-shoulder-upright",
+        "posture-M-frame-wide-shoulder-forward",
+        "posture-M-frame-wide-shoulder-imposing",
+        "posture-M-frame-wide-shoulder-weight_shift",
+        "posture-M-frame-wide-shoulder-braced"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "job_prefix": "",
+      "pose": "static_posture",
+      "labels": {
+        "posture-M-frame-wide-shoulder-natural": "自然立ち",
+        "posture-M-frame-wide-shoulder-upright": "背筋を伸ばす",
+        "posture-M-frame-wide-shoulder-forward": "少し前かがみ",
+        "posture-M-frame-wide-shoulder-imposing": "胸を張って威圧感のある立ち方",
+        "posture-M-frame-wide-shoulder-weight_shift": "片足に重さを預ける",
+        "posture-M-frame-wide-shoulder-braced": "身構える"
+      },
+      "state": "同じ変更後の体格へ、保存された6種類の静止姿勢を適用した有限見本。",
+      "changed": "体格の入力のみ。既存6姿勢の角度と支持配置の定義は保持。",
+      "held": "同じ体格・身長・骨格・筋肉量・体脂肪・下腹・バスト・箱寸法・無地。",
+      "look": "水平な正面視線、足裏4隅の接地、肩と腰の接合、胸と腕・下腹の交差。6姿勢とも静止検査に通る。",
+      "rejection_notes": [],
+      "allowed_pose_count": 6,
+      "rejected_pose_count": 0
+    },
+    {
+      "id": "posture-recheck-F-frame-wide-shoulder",
+      "title": "女性｜肩は広い・胸郭は細いの6姿勢",
+      "kind": "posture",
+      "case_ids": [
+        "F-frame-wide-shoulder"
+      ],
+      "job_ids": [
+        "posture-F-frame-wide-shoulder-natural",
+        "posture-F-frame-wide-shoulder-upright",
+        "posture-F-frame-wide-shoulder-forward",
+        "posture-F-frame-wide-shoulder-imposing",
+        "posture-F-frame-wide-shoulder-weight_shift",
+        "posture-F-frame-wide-shoulder-braced"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "job_prefix": "",
+      "pose": "static_posture",
+      "labels": {
+        "posture-F-frame-wide-shoulder-natural": "自然立ち",
+        "posture-F-frame-wide-shoulder-upright": "背筋を伸ばす",
+        "posture-F-frame-wide-shoulder-forward": "少し前かがみ",
+        "posture-F-frame-wide-shoulder-imposing": "胸を張って威圧感のある立ち方",
+        "posture-F-frame-wide-shoulder-weight_shift": "片足に重さを預ける",
+        "posture-F-frame-wide-shoulder-braced": "身構える"
+      },
+      "state": "同じ変更後の体格へ、保存された6種類の静止姿勢を適用した有限見本。",
+      "changed": "体格の入力のみ。既存6姿勢の角度と支持配置の定義は保持。",
+      "held": "同じ体格・身長・骨格・筋肉量・体脂肪・下腹・バスト・箱寸法・無地。",
+      "look": "水平な正面視線、足裏4隅の接地、肩と腰の接合、胸と腕・下腹の交差。6姿勢とも静止検査に通る。",
+      "rejection_notes": [],
+      "allowed_pose_count": 6,
+      "rejected_pose_count": 0
+    },
+    {
+      "id": "posture-recheck-F-frame-deep-rib",
+      "title": "女性｜肩は控えめ・胸郭は厚いの6姿勢",
+      "kind": "posture",
+      "case_ids": [
+        "F-frame-deep-rib"
+      ],
+      "job_ids": [
+        "posture-F-frame-deep-rib-natural",
+        "posture-F-frame-deep-rib-upright",
+        "posture-F-frame-deep-rib-forward",
+        "posture-F-frame-deep-rib-imposing",
+        "posture-F-frame-deep-rib-weight_shift",
+        "posture-F-frame-deep-rib-braced"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "job_prefix": "",
+      "pose": "static_posture",
+      "labels": {
+        "posture-F-frame-deep-rib-natural": "自然立ち",
+        "posture-F-frame-deep-rib-upright": "背筋を伸ばす",
+        "posture-F-frame-deep-rib-forward": "少し前かがみ（不許容）",
+        "posture-F-frame-deep-rib-imposing": "胸を張って威圧感のある立ち方",
+        "posture-F-frame-deep-rib-weight_shift": "片足に重さを預ける",
+        "posture-F-frame-deep-rib-braced": "身構える（不許容）"
+      },
+      "state": "同じ変更後の体格へ、保存された6種類の静止姿勢を適用した有限見本。",
+      "changed": "体格の入力のみ。既存6姿勢の角度と支持配置の定義は保持。",
+      "held": "同じ体格・身長・骨格・筋肉量・体脂肪・下腹・バスト・箱寸法・無地。",
+      "look": "水平な正面視線、足裏4隅の接地、肩と腰の接合、胸と腕・下腹の交差。少し前かがみは不許容：控えめな肩幅・厚い胸郭・標準バストで前かがみになると、前へ振った前腕が胸へ入る。 SAT=0.237738u。 身構えるは不許容：控えめな肩幅・厚い胸郭・標準バストで身構えると、曲げた前腕が胸へ入る。 SAT=0.077569u。 他の4姿勢は静止検査に通る。",
+      "rejection_notes": [
+        "少し前かがみは不許容：控えめな肩幅・厚い胸郭・標準バストで前かがみになると、前へ振った前腕が胸へ入る。 SAT=0.237738u。",
+        "身構えるは不許容：控えめな肩幅・厚い胸郭・標準バストで身構えると、曲げた前腕が胸へ入る。 SAT=0.077569u。"
+      ],
+      "allowed_pose_count": 4,
+      "rejected_pose_count": 2
+    },
+    {
+      "id": "posture-recheck-F-thinlean-fit-strong",
+      "title": "女性｜薄い細身＋下向きの6姿勢",
+      "kind": "posture",
+      "case_ids": [
+        "F-thinlean-fit-strong"
+      ],
+      "job_ids": [
+        "posture-F-thinlean-fit-strong-natural",
+        "posture-F-thinlean-fit-strong-upright",
+        "posture-F-thinlean-fit-strong-forward",
+        "posture-F-thinlean-fit-strong-imposing",
+        "posture-F-thinlean-fit-strong-weight_shift",
+        "posture-F-thinlean-fit-strong-braced"
+      ],
+      "views": [
+        "front",
+        "side"
+      ],
+      "job_prefix": "",
+      "pose": "static_posture",
+      "labels": {
+        "posture-F-thinlean-fit-strong-natural": "自然立ち",
+        "posture-F-thinlean-fit-strong-upright": "背筋を伸ばす",
+        "posture-F-thinlean-fit-strong-forward": "少し前かがみ",
+        "posture-F-thinlean-fit-strong-imposing": "胸を張って威圧感のある立ち方",
+        "posture-F-thinlean-fit-strong-weight_shift": "片足に重さを預ける",
+        "posture-F-thinlean-fit-strong-braced": "身構える"
+      },
+      "state": "同じ変更後の体格へ、保存された6種類の静止姿勢を適用した有限見本。",
+      "changed": "体格の入力のみ。既存6姿勢の角度と支持配置の定義は保持。",
+      "held": "同じ体格・身長・骨格・筋肉量・体脂肪・下腹・バスト・箱寸法・無地。",
+      "look": "水平な正面視線、足裏4隅の接地、肩と腰の接合、胸と腕・下腹の交差。6姿勢とも静止検査に通る。",
+      "rejection_notes": [],
+      "allowed_pose_count": 6,
+      "rejected_pose_count": 0
+    }
+  ]
+}

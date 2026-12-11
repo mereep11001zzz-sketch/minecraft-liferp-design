@@ -1,0 +1,5802 @@
+{
+  "version": "P01-01-BODY-R4",
+  "status": "PASS",
+  "zero_geometry_checks": [
+    {
+      "sex": "M",
+      "parameters": {},
+      "pose": "measurement",
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "parameters": {},
+      "pose": "T",
+      "pass": true
+    },
+    {
+      "sex": "M",
+      "parameters": {},
+      "pose": "seat",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {},
+      "pose": "measurement",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {},
+      "pose": "T",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {},
+      "pose": "seat",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1
+      },
+      "pose": "measurement",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1
+      },
+      "pose": "T",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1
+      },
+      "pose": "seat",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1,
+        "thorax": -1
+      },
+      "pose": "measurement",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1,
+        "thorax": -1
+      },
+      "pose": "T",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1,
+        "thorax": -1
+      },
+      "pose": "seat",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "measurement",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "T",
+      "pass": true
+    },
+    {
+      "sex": "F",
+      "parameters": {
+        "bust": -1,
+        "muscle": -0.7,
+        "flesh": -1
+      },
+      "pose": "seat",
+      "pass": true
+    }
+  ],
+  "invalid_requests": [
+    {
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "belly": -1
+      },
+      "rejected": true,
+      "reason": "belly must be finite in [0.0,1.0]; no silent clamping"
+    },
+    {
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "belly": 1.01
+      },
+      "rejected": true,
+      "reason": "belly must be finite in [0.0,1.0]; no silent clamping"
+    },
+    {
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "rib_width": -1.01
+      },
+      "rejected": true,
+      "reason": "rib_width must be finite in [-1.0,1.0]; no silent clamping"
+    },
+    {
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "rib_depth": 1,
+        "thorax": 1
+      },
+      "rejected": true,
+      "reason": "use rib_depth or legacy thorax, not both"
+    },
+    {
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "shoulder": 1,
+        "shoulder_span": 1
+      },
+      "rejected": true,
+      "reason": "legacy shoulder is coupled; cannot combine it with new independent shoulder/rib controls"
+    },
+    {
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "bust_fit": 1
+      },
+      "rejected": true,
+      "reason": "fit and tilt require adult female small bust<0; standard and large are unchanged"
+    },
+    {
+      "sex": "F",
+      "age": 16,
+      "parameters": {
+        "belly": 0.5
+      },
+      "rejected": true,
+      "reason": "new R4 controls are specified at the adult age25 anchor; age examples retain R3"
+    },
+    {
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "belly": true
+      },
+      "rejected": true,
+      "reason": "belly must be finite in [0.0,1.0]; no silent clamping"
+    },
+    {
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "mystery": 0.1
+      },
+      "rejected": true,
+      "reason": "unknown input: mystery"
+    }
+  ],
+  "exact_saved_export": {
+    "status": "REPRODUCED",
+    "case_id": "F-bust-small",
+    "output": "temporary isolated saved-case export, read back before cleanup",
+    "models": {
+      "measurement": {
+        "path": "models/F-bust-small__measurement.bbmodel",
+        "sha256": "7f136c3c8360870c9e1de0920e144d835939669200a7e9408ea6782e4e3e9cd2"
+      },
+      "T": {
+        "path": "models/F-bust-small__T.bbmodel",
+        "sha256": "261b5ed199e7329b6ce49405bc1b0355c8ee44a92aa9a367de3ad763f970cd46"
+      },
+      "seat": {
+        "path": "models/F-bust-small__seat.bbmodel",
+        "sha256": "7acf9844e28a7bb4f0297cba5ce8600f33d2573cd10c3d49d841e0f1326146c7"
+      }
+    }
+  },
+  "arbitrary_midpoint_export": {
+    "status": "NUMERIC_PASS_VISUAL_REVIEW_REQUIRED",
+    "case_id": "F-arbitrary-midpoint",
+    "output": "temporary isolated arbitrary-input export, read back before cleanup",
+    "models": {
+      "measurement": {
+        "path": "models/F-arbitrary-midpoint__measurement.bbmodel",
+        "sha256": "687f96f3e3350c9ac1afe14cb792962946a188bb3bb90d7e650059c30323f1dd"
+      },
+      "T": {
+        "path": "models/F-arbitrary-midpoint__T.bbmodel",
+        "sha256": "89cd1793d85cb57d4903f4b41b6d8386fb5f6c5c2f1a0f1c933cb5725756e679"
+      },
+      "seat": {
+        "path": "models/F-arbitrary-midpoint__seat.bbmodel",
+        "sha256": "ee8b412735b94c1446b00e3534a9ab6f2d83da468a4f15203ed822283bad1674"
+      }
+    }
+  },
+  "arbitrary_midpoint_audit": {
+    "version": "P01-01-BODY-R4",
+    "status": "NUMERIC_PASS_VISUAL_REVIEW_REQUIRED",
+    "formal_adoption": false,
+    "numeric_reviews": [
+      {
+        "case_id": "F-arbitrary-midpoint",
+        "pose": "measurement",
+        "path": "models/F-arbitrary-midpoint__measurement.bbmodel",
+        "sha256": "687f96f3e3350c9ac1afe14cb792962946a188bb3bb90d7e650059c30323f1dd",
+        "element_count": 31,
+        "extra_parts": [
+          "shoulder_L_bridge",
+          "shoulder_R_bridge"
+        ],
+        "minimum_local_edge_u": 0.3800000000000008,
+        "floor_min_y_u": 0.0,
+        "joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 1.7763568394002505e-15,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -1.7763568394002505e-15,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -3.863753761379485e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": 4.248468243872594e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": -8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.22102152594945346,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.2373571715726217,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.2507506522899803,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.2703306846864908,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.37663041007964226,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_R"
+            ],
+            "sat_overlap_u": 2.3448808493662083,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -3.863753761379485e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": 4.248468243872594e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": -8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.22102152594945346,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.2373571715726217,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.2507506522899803,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.2703306846864908,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.37663041007964226,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_L"
+            ],
+            "sat_overlap_u": 2.3448808493662083,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "shoulder_R_bridge"
+            ],
+            "sat_overlap_u": 0.18000000000000016,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "shoulder_R_bridge",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.6499999999999998,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "shoulder_L_bridge"
+            ],
+            "sat_overlap_u": 0.18000000000000016,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "shoulder_L_bridge",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.6499999999999998,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "nonadjacent_contacts": [
+          {
+            "parts": [
+              "breast_R",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.1407022063122878,
+            "declared": true,
+            "max_sat_overlap_u": 1.25,
+            "reason": "Inherited chest-to-shoulder mounting intersection; bounded additions individually reviewed, source overlap and delta retained."
+          },
+          {
+            "parts": [
+              "breast_L",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.1407022063122878,
+            "declared": true,
+            "max_sat_overlap_u": 1.25,
+            "reason": "Inherited chest-to-shoulder mounting intersection; bounded additions individually reviewed, source overlap and delta retained."
+          }
+        ],
+        "knee_outline": [
+          {
+            "side": "R",
+            "minimum_x_margin_u": 0.1499999999999999,
+            "required_u": 0.04
+          },
+          {
+            "side": "L",
+            "minimum_x_margin_u": 0.1499999999999999,
+            "required_u": 0.04
+          }
+        ],
+        "metrics": {
+          "stature_u": 28.4,
+          "shoulder_pivot_span_u": 7.08,
+          "rib_width_u": 6.016,
+          "rib_depth_u": 3.2,
+          "pelvis_width_u": 5.3,
+          "abdomen_width_u": 4.9,
+          "abdomen_front_z_u": -1.518,
+          "abdomen_back_z_u": 1.0,
+          "breast_central_gap_u": 0.1676000000000002,
+          "breasts": {
+            "R": {
+              "local_size_u": [
+                2.56,
+                2.605599999999999,
+                2.17168
+              ],
+              "rotation_degrees": [
+                -27.44,
+                0.0,
+                0.0
+              ],
+              "front_projection_u": 0.7831831281569999,
+              "rear_clearance_u": 0.8551191506337905,
+              "chest_attachment_sat_u": 2.3448808493662083,
+              "world_bounds_u": [
+                [
+                  0.0838000000000001,
+                  18.29553257538006,
+                  -2.383183128157
+                ],
+                [
+                  2.6438,
+                  21.608739110329648,
+                  0.7448808493662096
+                ]
+              ],
+              "required_rear_margin_u": 0.1
+            },
+            "L": {
+              "local_size_u": [
+                2.56,
+                2.605599999999999,
+                2.17168
+              ],
+              "rotation_degrees": [
+                -27.44,
+                0.0,
+                0.0
+              ],
+              "front_projection_u": 0.7831831281569999,
+              "rear_clearance_u": 0.8551191506337905,
+              "chest_attachment_sat_u": 2.3448808493662083,
+              "world_bounds_u": [
+                [
+                  -2.6438,
+                  18.29553257538006,
+                  -2.383183128157
+                ],
+                [
+                  -0.0838000000000001,
+                  21.608739110329648,
+                  0.7448808493662096
+                ]
+              ],
+              "required_rear_margin_u": 0.1
+            }
+          }
+        },
+        "shoulder_bridge_bounds": [
+          {
+            "side": "R",
+            "present": true,
+            "measurement_only": true,
+            "bridge_chest_local_bounds_u": [
+              [
+                2.828,
+                20.868,
+                0.35
+              ],
+              [
+                3.69,
+                21.7,
+                0.8
+              ]
+            ],
+            "minimum_distance_behind_rib_front_u": 1.9500000000000002,
+            "distance_below_rib_top_u": 0.10000000000000142,
+            "upper_band_depth_u": 0.9320000000000022,
+            "chest_and_upper_joint_sat_u": [
+              0.18000000000000016,
+              0.6499999999999998
+            ],
+            "breast_bridge_sat_u": -0.3738225401425641,
+            "reason": "Explicit shoulder-girdle connection. Local size, actual joint contact and visible upper outline are separate checks; this diagnostic grants no collision exception."
+          },
+          {
+            "side": "L",
+            "present": true,
+            "measurement_only": true,
+            "bridge_chest_local_bounds_u": [
+              [
+                -3.69,
+                20.868,
+                0.35
+              ],
+              [
+                -2.828,
+                21.7,
+                0.8
+              ]
+            ],
+            "minimum_distance_behind_rib_front_u": 1.9500000000000002,
+            "distance_below_rib_top_u": 0.10000000000000142,
+            "upper_band_depth_u": 0.9320000000000022,
+            "chest_and_upper_joint_sat_u": [
+              0.18000000000000016,
+              0.6499999999999998
+            ],
+            "breast_bridge_sat_u": -0.3738225401425641,
+            "reason": "Explicit shoulder-girdle connection. Local size, actual joint contact and visible upper outline are separate checks; this diagnostic grants no collision exception."
+          }
+        ],
+        "errors": [],
+        "pass": true
+      },
+      {
+        "case_id": "F-arbitrary-midpoint",
+        "pose": "T",
+        "path": "models/F-arbitrary-midpoint__T.bbmodel",
+        "sha256": "89cd1793d85cb57d4903f4b41b6d8386fb5f6c5c2f1a0f1c933cb5725756e679",
+        "element_count": 31,
+        "extra_parts": [
+          "shoulder_L_bridge",
+          "shoulder_R_bridge"
+        ],
+        "minimum_local_edge_u": 0.379999999999999,
+        "floor_min_y_u": 0.0,
+        "joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 1.7763568394002505e-15,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -1.7763568394002505e-15,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": -8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.17151741984467384,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.14994383168615721,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.14994383168615721,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.17151741984467495,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.26905469817898275,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_R"
+            ],
+            "sat_overlap_u": 2.3448808493662083,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": -8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.17151741984467384,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.14994383168615721,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.14994383168615721,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.17151741984467495,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.26905469817898275,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_L"
+            ],
+            "sat_overlap_u": 2.3448808493662083,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "shoulder_R_bridge"
+            ],
+            "sat_overlap_u": 0.18000000000000016,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "shoulder_R_bridge",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.4500000000000024,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "shoulder_L_bridge"
+            ],
+            "sat_overlap_u": 0.18000000000000016,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "shoulder_L_bridge",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.4500000000000024,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "nonadjacent_contacts": [],
+        "knee_outline": [
+          {
+            "side": "R",
+            "minimum_x_margin_u": 0.1499999999999999,
+            "required_u": 0.04
+          },
+          {
+            "side": "L",
+            "minimum_x_margin_u": 0.1499999999999999,
+            "required_u": 0.04
+          }
+        ],
+        "metrics": {
+          "stature_u": 28.4,
+          "shoulder_pivot_span_u": 7.08,
+          "rib_width_u": 6.016,
+          "rib_depth_u": 3.2,
+          "pelvis_width_u": 5.3,
+          "abdomen_width_u": 4.9,
+          "abdomen_front_z_u": -1.518,
+          "abdomen_back_z_u": 1.0,
+          "breast_central_gap_u": 0.1676000000000002,
+          "breasts": {
+            "R": {
+              "local_size_u": [
+                2.56,
+                2.605599999999999,
+                2.17168
+              ],
+              "rotation_degrees": [
+                -27.44,
+                0.0,
+                0.0
+              ],
+              "front_projection_u": 0.7831831281569999,
+              "rear_clearance_u": 0.8551191506337905,
+              "chest_attachment_sat_u": 2.3448808493662083,
+              "world_bounds_u": [
+                [
+                  0.0838000000000001,
+                  18.29553257538006,
+                  -2.383183128157
+                ],
+                [
+                  2.6438,
+                  21.608739110329648,
+                  0.7448808493662096
+                ]
+              ],
+              "required_rear_margin_u": 0.1
+            },
+            "L": {
+              "local_size_u": [
+                2.56,
+                2.605599999999999,
+                2.17168
+              ],
+              "rotation_degrees": [
+                -27.44,
+                0.0,
+                0.0
+              ],
+              "front_projection_u": 0.7831831281569999,
+              "rear_clearance_u": 0.8551191506337905,
+              "chest_attachment_sat_u": 2.3448808493662083,
+              "world_bounds_u": [
+                [
+                  -2.6438,
+                  18.29553257538006,
+                  -2.383183128157
+                ],
+                [
+                  -0.0838000000000001,
+                  21.608739110329648,
+                  0.7448808493662096
+                ]
+              ],
+              "required_rear_margin_u": 0.1
+            }
+          }
+        },
+        "shoulder_bridge_bounds": [
+          {
+            "side": "R",
+            "present": true,
+            "measurement_only": true,
+            "bridge_chest_local_bounds_u": [
+              [
+                2.828,
+                21.1,
+                0.35
+              ],
+              [
+                3.69,
+                21.932,
+                0.8
+              ]
+            ],
+            "minimum_distance_behind_rib_front_u": 1.9500000000000002,
+            "distance_below_rib_top_u": -0.1319999999999979,
+            "upper_band_depth_u": 0.6999999999999993,
+            "chest_and_upper_joint_sat_u": [
+              0.18000000000000016,
+              0.4500000000000024
+            ],
+            "breast_bridge_sat_u": -0.4807326605814648,
+            "reason": "Explicit shoulder-girdle connection. Local size, actual joint contact and visible upper outline are separate checks; this diagnostic grants no collision exception."
+          },
+          {
+            "side": "L",
+            "present": true,
+            "measurement_only": true,
+            "bridge_chest_local_bounds_u": [
+              [
+                -3.69,
+                21.1,
+                0.35
+              ],
+              [
+                -2.828,
+                21.932,
+                0.8
+              ]
+            ],
+            "minimum_distance_behind_rib_front_u": 1.9500000000000002,
+            "distance_below_rib_top_u": -0.1319999999999979,
+            "upper_band_depth_u": 0.6999999999999993,
+            "chest_and_upper_joint_sat_u": [
+              0.18000000000000016,
+              0.4500000000000024
+            ],
+            "breast_bridge_sat_u": -0.4807326605814648,
+            "reason": "Explicit shoulder-girdle connection. Local size, actual joint contact and visible upper outline are separate checks; this diagnostic grants no collision exception."
+          }
+        ],
+        "errors": [],
+        "pass": true
+      },
+      {
+        "case_id": "F-arbitrary-midpoint",
+        "pose": "seat",
+        "path": "models/F-arbitrary-midpoint__seat.bbmodel",
+        "sha256": "ee8b412735b94c1446b00e3534a9ab6f2d83da468a4f15203ed822283bad1674",
+        "element_count": 31,
+        "extra_parts": [
+          "shoulder_L_bridge",
+          "shoulder_R_bridge"
+        ],
+        "minimum_local_edge_u": 0.379999999999999,
+        "floor_min_y_u": 0.0,
+        "joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": -1.7763568394002505e-15,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 1.2295000000000007,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": 1.1499999999999995,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.17151741984467428,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.14994383168615721,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.14994383168615721,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.1715174198446745,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.2690546981789841,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_R"
+            ],
+            "sat_overlap_u": 2.34488084936621,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 1.2295000000000007,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": 1.1499999999999995,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.17151741984467428,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.14994383168615721,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.14994383168615721,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.1715174198446745,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.2690546981789841,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_L"
+            ],
+            "sat_overlap_u": 2.34488084936621,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "shoulder_R_bridge"
+            ],
+            "sat_overlap_u": 0.18000000000000016,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "shoulder_R_bridge",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.4500000000000006,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "shoulder_L_bridge"
+            ],
+            "sat_overlap_u": 0.18000000000000016,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "shoulder_L_bridge",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.4500000000000006,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "nonadjacent_contacts": [],
+        "knee_outline": [],
+        "metrics": {
+          "stature_u": 21.832,
+          "shoulder_pivot_span_u": 7.08,
+          "rib_width_u": 6.016,
+          "rib_depth_u": 3.2,
+          "pelvis_width_u": 5.3,
+          "abdomen_width_u": 4.9,
+          "abdomen_front_z_u": -1.518,
+          "abdomen_back_z_u": 1.0,
+          "breast_central_gap_u": 0.1676000000000002,
+          "breasts": {
+            "R": {
+              "local_size_u": [
+                2.56,
+                2.605600000000001,
+                2.17168
+              ],
+              "rotation_degrees": [
+                -27.44,
+                0.0,
+                0.0
+              ],
+              "front_projection_u": 0.7831831281569999,
+              "rear_clearance_u": 0.8551191506337896,
+              "chest_attachment_sat_u": 2.34488084936621,
+              "world_bounds_u": [
+                [
+                  0.0838000000000001,
+                  11.727532575380062,
+                  -2.383183128157
+                ],
+                [
+                  2.6438,
+                  15.040739110329648,
+                  0.7448808493662105
+                ]
+              ],
+              "required_rear_margin_u": 0.1
+            },
+            "L": {
+              "local_size_u": [
+                2.56,
+                2.605600000000001,
+                2.17168
+              ],
+              "rotation_degrees": [
+                -27.44,
+                0.0,
+                0.0
+              ],
+              "front_projection_u": 0.7831831281569999,
+              "rear_clearance_u": 0.8551191506337896,
+              "chest_attachment_sat_u": 2.34488084936621,
+              "world_bounds_u": [
+                [
+                  -2.6438,
+                  11.727532575380062,
+                  -2.383183128157
+                ],
+                [
+                  -0.0838000000000001,
+                  15.040739110329648,
+                  0.7448808493662105
+                ]
+              ],
+              "required_rear_margin_u": 0.1
+            }
+          },
+          "seat_clearance": [
+            {
+              "side": "R",
+              "abdomen_thigh_sat_u": -0.20000000000000018
+            },
+            {
+              "side": "L",
+              "abdomen_thigh_sat_u": -0.20000000000000018
+            }
+          ]
+        },
+        "shoulder_bridge_bounds": [
+          {
+            "side": "R",
+            "present": true,
+            "measurement_only": true,
+            "bridge_chest_local_bounds_u": [
+              [
+                2.828,
+                14.532,
+                0.35
+              ],
+              [
+                3.69,
+                15.364,
+                0.8
+              ]
+            ],
+            "minimum_distance_behind_rib_front_u": 1.9500000000000002,
+            "distance_below_rib_top_u": -0.13200000000000145,
+            "upper_band_depth_u": 0.6999999999999993,
+            "chest_and_upper_joint_sat_u": [
+              0.18000000000000016,
+              0.4500000000000006
+            ],
+            "breast_bridge_sat_u": -0.48073266058146547,
+            "reason": "Explicit shoulder-girdle connection. Local size, actual joint contact and visible upper outline are separate checks; this diagnostic grants no collision exception."
+          },
+          {
+            "side": "L",
+            "present": true,
+            "measurement_only": true,
+            "bridge_chest_local_bounds_u": [
+              [
+                -3.69,
+                14.532,
+                0.35
+              ],
+              [
+                -2.828,
+                15.364,
+                0.8
+              ]
+            ],
+            "minimum_distance_behind_rib_front_u": 1.9500000000000002,
+            "distance_below_rib_top_u": -0.13200000000000145,
+            "upper_band_depth_u": 0.6999999999999993,
+            "chest_and_upper_joint_sat_u": [
+              0.18000000000000016,
+              0.4500000000000006
+            ],
+            "breast_bridge_sat_u": -0.48073266058146547,
+            "reason": "Explicit shoulder-girdle connection. Local size, actual joint contact and visible upper outline are separate checks; this diagnostic grants no collision exception."
+          }
+        ],
+        "errors": [],
+        "pass": true
+      }
+    ],
+    "provenance": {
+      "measurement": {
+        "version": "P01-01-BODY-R4",
+        "base_commit": "3243e748b5841a7398bc098b8dfbe4aeea86a3f8",
+        "source": {
+          "source_case_id": null,
+          "source_path": null,
+          "source_sha256": null,
+          "source_mode": "one explicit input through frozen v16/v17 and R2/R3 rules",
+          "legacy_parameters": {
+            "bust": -0.6
+          },
+          "derivation": {
+            "r2_parameters_effective": {
+              "a": {
+                "age": 25.0,
+                "H": 28.4,
+                "head": 5.8,
+                "neck": 0.8,
+                "chest": 3.6,
+                "abdomen": 3.0,
+                "pelvis": 1.5,
+                "foot": 1.1,
+                "frame": 1.0,
+                "limb": 1.0,
+                "hand": 1.0,
+                "footXZ": 1.0,
+                "breast": 1.0
+              },
+              "p": {
+                "height": 0.0,
+                "shoulder": 0.0,
+                "thorax": 0.0,
+                "hip": 0.0,
+                "leg_ratio": 0.0,
+                "muscle": 0.0,
+                "flesh": 0.0,
+                "bust": -0.6
+              },
+              "H": 28.4,
+              "dh": 0.0,
+              "arm_factor": 0.9999999999999999,
+              "muscle_envelope": 1.0,
+              "chestH": 3.6,
+              "abdomenH": 3.0,
+              "thighH": 6.567999999999998,
+              "shinH": 6.031999999999998,
+              "upperL": 3.9999999999999996,
+              "lowerL": 3.9999999999999996,
+              "chestW": 6.2,
+              "chestD": 3.2,
+              "abdomenW": 4.9,
+              "abdomenD": 2.0,
+              "pelvisW": 5.3,
+              "pelvisD": 2.2,
+              "hip_scale": 1.0,
+              "upperW": 2.0000000000000004,
+              "upperD": 2.0,
+              "lowerW": 1.904761904762001,
+              "lowerD": 1.809523809524,
+              "thighWExtra": 0.0,
+              "thighDExtra": 0.0,
+              "shinWExtra": 0.0,
+              "shinDExtra": 0.0,
+              "review_corrections": [
+                {
+                  "element": "breast_R",
+                  "operation": "bust dimensions then rear-support cap",
+                  "bust": -0.6,
+                  "rear_support_cut_local_z_u": 0.0,
+                  "chest_front_z_u": -1.6,
+                  "chest_back_z_u": 1.6,
+                  "rear_before_z_u": 1.2357008677634744,
+                  "rear_after_z_u": 1.2357008677634744,
+                  "rear_clearance_u": 0.36429913223652566,
+                  "required_rear_clearance_u": 0.1,
+                  "visible_front_face_preserved_by_cap": true
+                },
+                {
+                  "element": "breast_L",
+                  "operation": "bust dimensions then rear-support cap",
+                  "bust": -0.6,
+                  "rear_support_cut_local_z_u": 0.0,
+                  "chest_front_z_u": -1.6,
+                  "chest_back_z_u": 1.6,
+                  "rear_before_z_u": 1.2357008677634744,
+                  "rear_after_z_u": 1.2357008677634744,
+                  "rear_clearance_u": 0.36429913223652566,
+                  "required_rear_clearance_u": 0.1,
+                  "visible_front_face_preserved_by_cap": true
+                }
+              ]
+            },
+            "r3_revision": {
+              "muscle_effective": 0.0,
+              "flesh": 0.0,
+              "bust": -0.6,
+              "chest_width_added_u": 0.0,
+              "arm_surface_attachment_shift_each_side_u": 0.0,
+              "upper_arm_cross_section_added_u": 0.0,
+              "seat_upper_lift_added_u": 0.0,
+              "small_bust_outer_cut_u": 0.54,
+              "small_bust_target": {
+                "width_u": 2.2,
+                "height_u": 2.4,
+                "depth_u": 1.9,
+                "rotation_x_degrees": -20,
+                "front_projection_u": 0.7,
+                "front_top_below_chest_top_u": 0.75
+              },
+              "rear_support_corrections": [],
+              "geometry_changes": [
+                {
+                  "element": "breast_R",
+                  "size_before_u": [
+                    3.1,
+                    2.914,
+                    2.5792
+                  ],
+                  "size_after_u": [
+                    2.56,
+                    2.6056,
+                    2.17168
+                  ],
+                  "size_delta_u": [
+                    -0.54,
+                    -0.3084,
+                    -0.40752
+                  ],
+                  "coordinate_delta": {
+                    "from": [
+                      0.0,
+                      -0.824226717443,
+                      -0.220183128157
+                    ],
+                    "to": [
+                      -0.54,
+                      -1.132626717443,
+                      -0.627703128157
+                    ],
+                    "origin": [
+                      -0.27,
+                      0.324373282557,
+                      -2.799383128157
+                    ],
+                    "rotation": [
+                      9.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                },
+                {
+                  "element": "breast_L",
+                  "size_before_u": [
+                    3.1,
+                    2.914,
+                    2.5792
+                  ],
+                  "size_after_u": [
+                    2.56,
+                    2.6056,
+                    2.17168
+                  ],
+                  "size_delta_u": [
+                    -0.54,
+                    -0.3084,
+                    -0.40752
+                  ],
+                  "coordinate_delta": {
+                    "from": [
+                      0.54,
+                      -0.824226717443,
+                      -0.220183128157
+                    ],
+                    "to": [
+                      0.0,
+                      -1.132626717443,
+                      -0.627703128157
+                    ],
+                    "origin": [
+                      0.27,
+                      0.324373282557,
+                      -2.799383128157
+                    ],
+                    "rotation": [
+                      9.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "skeletal_input_unchanged": true,
+              "pose_angles_unchanged": true
+            }
+          }
+        },
+        "parameters": {
+          "belly": 0.37,
+          "rib_width": -0.23,
+          "shoulder_span": 0.4,
+          "bust": -0.6,
+          "bust_fit": 0.45,
+          "bust_tilt": 0.3
+        },
+        "skeleton": {
+          "applied": true,
+          "shoulder_span_input": 0.4,
+          "rib_width_input": -0.23,
+          "rib_width_delta_u": -0.18400000000000002,
+          "shoulder_root_translation_each_side_u": 0.13999999999999999,
+          "shoulder_pivot_span_u": 7.08,
+          "rib_width_before_u": 6.2,
+          "rib_width_after_u": 6.016,
+          "bridges": [
+            {
+              "name": "shoulder_R_bridge",
+              "size_u": [
+                0.862,
+                0.832,
+                0.45
+              ],
+              "chest_inner_overlap_u": 0.18000000000000016,
+              "cap_strength": 0.4,
+              "common_cap_height_u": 0.8320000000000007,
+              "T_cap_raise_u": 0.23200000000000076,
+              "fixture_mount_raise_u": 0.0,
+              "fixture_mount": "measurement",
+              "y_bounds_u": [
+                20.868,
+                21.7
+              ],
+              "z_bounds_u": [
+                0.35,
+                0.8
+              ],
+              "T_arm_top_inset_u": 0.02,
+              "lower_T_armpit_notch": "intentional; upper shoulder outline remains connected"
+            },
+            {
+              "name": "shoulder_L_bridge",
+              "size_u": [
+                0.862,
+                0.832,
+                0.45
+              ],
+              "chest_inner_overlap_u": 0.18000000000000016,
+              "cap_strength": 0.4,
+              "common_cap_height_u": 0.8320000000000007,
+              "T_cap_raise_u": 0.23200000000000076,
+              "fixture_mount_raise_u": 0.0,
+              "fixture_mount": "measurement",
+              "y_bounds_u": [
+                20.868,
+                21.7
+              ],
+              "z_bounds_u": [
+                0.35,
+                0.8
+              ],
+              "T_arm_top_inset_u": 0.02,
+              "lower_T_armpit_notch": "intentional; upper shoulder outline remains connected"
+            }
+          ],
+          "chest_depth_height_and_bust_dimensions_unchanged": true,
+          "pose_dependent_shoulder_snap": false,
+          "cap_mounting": "same local cap dimensions; T/seat translate upward, six static poses use the arms-down mounting",
+          "breast_cap_contact_checks": [
+            {
+              "parts": [
+                "shoulder_R_bridge",
+                "breast_R"
+              ],
+              "sat_overlap_u": -0.3738225401425641
+            },
+            {
+              "parts": [
+                "shoulder_R_bridge",
+                "breast_L"
+              ],
+              "sat_overlap_u": -2.9117999999999995
+            },
+            {
+              "parts": [
+                "shoulder_L_bridge",
+                "breast_R"
+              ],
+              "sat_overlap_u": -2.9117999999999995
+            },
+            {
+              "parts": [
+                "shoulder_L_bridge",
+                "breast_L"
+              ],
+              "sat_overlap_u": -0.3738225401425641
+            }
+          ]
+        },
+        "belly": {
+          "applied": true,
+          "input": 0.37,
+          "parts": [
+            {
+              "name": "abdomen",
+              "forward_extension_u": 0.518,
+              "from_before_u": [
+                -2.45,
+                15.2,
+                -1.0
+              ],
+              "from_after_u": [
+                -2.45,
+                15.2,
+                -1.518
+              ],
+              "width_unchanged": true,
+              "back_unchanged": true
+            },
+            {
+              "name": "pelvis",
+              "forward_extension_u": 0.1295,
+              "from_before_u": [
+                -2.65,
+                13.7,
+                -1.1
+              ],
+              "from_after_u": [
+                -2.65,
+                13.7,
+                -1.2295
+              ],
+              "width_unchanged": true,
+              "back_unchanged": true
+            }
+          ],
+          "chest_back_width_legs_and_height_unchanged": true,
+          "design": "Existing abdominal front moves forward; quarter-strength pelvic-front blend makes a two-step cuboid silhouette. No extra belly boxes."
+        },
+        "bust": {
+          "version": "P01-01-BODY-R4",
+          "inputs": {
+            "bust": -0.6,
+            "bust_fit": 0.45,
+            "bust_tilt": 0.3
+          },
+          "applied": true,
+          "box_count_before": 31,
+          "box_count_after": 31,
+          "no_added_boxes": true,
+          "source_dimensions_preserved": "width and local height; only hidden support depth may be capped",
+          "parts": [
+            {
+              "name": "breast_R",
+              "before": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -26.0,
+                "front_projection_u": 0.7993831281569999,
+                "rear_clearance_u": 0.9052702136164039,
+                "top_clearance_u": 0.20482288038409635,
+                "lowest_front_clearance_above_rib_bottom_u": 0.10127750051989182,
+                "chest_front_contact_y_u": [
+                  19.004196969003033,
+                  21.03306046990889
+                ],
+                "chest_front_contact_height_u": 2.0288635009058567,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.847609782021156,
+                "embedded_volume_u3": 12.40988104197416,
+                "world_bbox_u": [
+                  [
+                    0.1,
+                    18.30127750052,
+                    -2.399383128157
+                  ],
+                  [
+                    2.66,
+                    21.595177119616,
+                    0.694729786384
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    18.30127750052,
+                    -1.257163268083
+                  ],
+                  [
+                    20.643175267557,
+                    -2.399383128157
+                  ],
+                  [
+                    21.595177119616,
+                    -0.44749007369
+                  ],
+                  [
+                    19.253279352579,
+                    0.694729786384
+                  ]
+                ]
+              },
+              "after": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -27.44,
+                "front_projection_u": 0.7831831281569999,
+                "rear_clearance_u": 0.8551191506337905,
+                "top_clearance_u": 0.19126088967035315,
+                "lowest_front_clearance_above_rib_bottom_u": 0.09553257538006221,
+                "chest_front_contact_y_u": [
+                  19.099651472592317,
+                  21.014644151273398
+                ],
+                "chest_front_contact_height_u": 1.914992678681081,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.908634429756397,
+                "embedded_volume_u3": 12.566104140176376,
+                "world_bbox_u": [
+                  [
+                    0.0838,
+                    18.29553257538,
+                    -2.383183128157
+                  ],
+                  [
+                    2.6438,
+                    21.60873911033,
+                    0.744880849366
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    18.29553257538,
+                    -1.182471878952
+                  ],
+                  [
+                    20.607986651904,
+                    -2.383183128157
+                  ],
+                  [
+                    21.60873911033,
+                    -0.455830399839
+                  ],
+                  [
+                    19.296285033806,
+                    0.744880849366
+                  ]
+                ]
+              },
+              "front_top_anchor_before_u": [
+                1.38,
+                20.643175267557,
+                -2.399383128157
+              ],
+              "front_top_anchor_after_u": [
+                1.3638,
+                20.607986651904,
+                -2.383183128157
+              ],
+              "translation_to_center_u": -0.016200000000000006,
+              "local_width_error_u": 0.0,
+              "local_height_error_u": -3.552713678800501e-15,
+              "lowest_front_y_target_u": 18.2955325753796,
+              "projection_target_u": 0.7831831281569999,
+              "rear_support_cap_u": 0.0,
+              "support_depth_u": 2.17168,
+              "minimum_embedded_support_depth_u": 0.9951427715204866,
+              "rear_limit_local_depth_u": 3.0225243384307063,
+              "top_limit_local_depth_u": 2.499923259474065,
+              "required_rear_clearance_u": 0.1,
+              "required_top_clearance_u": 0.04000000000000002
+            },
+            {
+              "name": "breast_L",
+              "before": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -26.0,
+                "front_projection_u": 0.7993831281569999,
+                "rear_clearance_u": 0.9052702136164039,
+                "top_clearance_u": 0.20482288038409635,
+                "lowest_front_clearance_above_rib_bottom_u": 0.10127750051989182,
+                "chest_front_contact_y_u": [
+                  19.004196969003033,
+                  21.03306046990889
+                ],
+                "chest_front_contact_height_u": 2.0288635009058567,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.847609782021156,
+                "embedded_volume_u3": 12.40988104197416,
+                "world_bbox_u": [
+                  [
+                    -2.66,
+                    18.30127750052,
+                    -2.399383128157
+                  ],
+                  [
+                    -0.1,
+                    21.595177119616,
+                    0.694729786384
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    18.30127750052,
+                    -1.257163268083
+                  ],
+                  [
+                    20.643175267557,
+                    -2.399383128157
+                  ],
+                  [
+                    21.595177119616,
+                    -0.44749007369
+                  ],
+                  [
+                    19.253279352579,
+                    0.694729786384
+                  ]
+                ]
+              },
+              "after": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -27.44,
+                "front_projection_u": 0.7831831281569999,
+                "rear_clearance_u": 0.8551191506337905,
+                "top_clearance_u": 0.19126088967035315,
+                "lowest_front_clearance_above_rib_bottom_u": 0.09553257538006221,
+                "chest_front_contact_y_u": [
+                  19.099651472592317,
+                  21.014644151273398
+                ],
+                "chest_front_contact_height_u": 1.914992678681081,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.908634429756397,
+                "embedded_volume_u3": 12.566104140176376,
+                "world_bbox_u": [
+                  [
+                    -2.6438,
+                    18.29553257538,
+                    -2.383183128157
+                  ],
+                  [
+                    -0.0838,
+                    21.60873911033,
+                    0.744880849366
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    18.29553257538,
+                    -1.182471878952
+                  ],
+                  [
+                    20.607986651904,
+                    -2.383183128157
+                  ],
+                  [
+                    21.60873911033,
+                    -0.455830399839
+                  ],
+                  [
+                    19.296285033806,
+                    0.744880849366
+                  ]
+                ]
+              },
+              "front_top_anchor_before_u": [
+                -1.38,
+                20.643175267557,
+                -2.399383128157
+              ],
+              "front_top_anchor_after_u": [
+                -1.3638,
+                20.607986651904,
+                -2.383183128157
+              ],
+              "translation_to_center_u": 0.016200000000000006,
+              "local_width_error_u": 0.0,
+              "local_height_error_u": -3.552713678800501e-15,
+              "lowest_front_y_target_u": 18.2955325753796,
+              "projection_target_u": 0.7831831281569999,
+              "rear_support_cap_u": 0.0,
+              "support_depth_u": 2.17168,
+              "minimum_embedded_support_depth_u": 0.9951427715204866,
+              "rear_limit_local_depth_u": 3.0225243384307063,
+              "top_limit_local_depth_u": 2.499923259474065,
+              "required_rear_clearance_u": 0.1,
+              "required_top_clearance_u": 0.04000000000000002
+            }
+          ],
+          "smallness": 0.6,
+          "fit_effective": 0.27,
+          "central_gap_before_u": 0.2,
+          "central_gap_after_u": 0.1676,
+          "angle_delta_degrees": -1.44
+        },
+        "geometry_changes": [
+          {
+            "element": "chest",
+            "size_before_u": [
+              6.2,
+              3.6,
+              3.2
+            ],
+            "size_after_u": [
+              6.016,
+              3.6,
+              3.2
+            ],
+            "size_delta_u": [
+              -0.184,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.092,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.092,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "abdomen",
+            "size_before_u": [
+              4.9,
+              3.0,
+              2.0
+            ],
+            "size_after_u": [
+              4.9,
+              3.0,
+              2.518
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.518
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0,
+                0.0,
+                -0.518
+              ]
+            }
+          },
+          {
+            "element": "pelvis",
+            "size_before_u": [
+              5.3,
+              1.5,
+              2.2
+            ],
+            "size_after_u": [
+              5.3,
+              1.5,
+              2.3295
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.1295
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0,
+                0.0,
+                -0.1295
+              ]
+            }
+          },
+          {
+            "element": "breast_R",
+            "size_before_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_after_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_delta_u": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "to": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "origin": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "rotation": [
+                -1.44,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "breast_L",
+            "size_before_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_after_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_delta_u": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "to": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "origin": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "rotation": [
+                -1.44,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_R_upper",
+            "size_before_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_after_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_R_lower",
+            "size_before_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_after_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_palm",
+            "size_before_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_after_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_index",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_middle",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_ring",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_little",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_thumb",
+            "size_before_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_after_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_L_upper",
+            "size_before_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_after_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_L_lower",
+            "size_before_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_after_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_palm",
+            "size_before_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_after_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_index",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_middle",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_ring",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_little",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_thumb",
+            "size_before_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_after_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "shoulder_R_bridge",
+            "operation": "added shoulder-girdle bridge",
+            "size_before_u": [
+              0,
+              0,
+              0
+            ],
+            "size_after_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "size_delta_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "coordinate_delta": {
+              "from": [
+                2.828,
+                20.868,
+                0.35
+              ],
+              "to": [
+                3.69,
+                21.7,
+                0.8
+              ],
+              "origin": [
+                3.259,
+                21.284,
+                0.575
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "element": "shoulder_L_bridge",
+            "operation": "added shoulder-girdle bridge",
+            "size_before_u": [
+              0,
+              0,
+              0
+            ],
+            "size_after_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "size_delta_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "coordinate_delta": {
+              "from": [
+                -3.69,
+                20.868,
+                0.35
+              ],
+              "to": [
+                -2.828,
+                21.7,
+                0.8
+              ],
+              "origin": [
+                -3.259,
+                21.284,
+                0.575
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      "T": {
+        "version": "P01-01-BODY-R4",
+        "base_commit": "3243e748b5841a7398bc098b8dfbe4aeea86a3f8",
+        "source": {
+          "source_case_id": null,
+          "source_path": null,
+          "source_sha256": null,
+          "source_mode": "one explicit input through frozen v16/v17 and R2/R3 rules",
+          "legacy_parameters": {
+            "bust": -0.6
+          },
+          "derivation": {
+            "r2_parameters_effective": {
+              "a": {
+                "age": 25.0,
+                "H": 28.4,
+                "head": 5.8,
+                "neck": 0.8,
+                "chest": 3.6,
+                "abdomen": 3.0,
+                "pelvis": 1.5,
+                "foot": 1.1,
+                "frame": 1.0,
+                "limb": 1.0,
+                "hand": 1.0,
+                "footXZ": 1.0,
+                "breast": 1.0
+              },
+              "p": {
+                "height": 0.0,
+                "shoulder": 0.0,
+                "thorax": 0.0,
+                "hip": 0.0,
+                "leg_ratio": 0.0,
+                "muscle": 0.0,
+                "flesh": 0.0,
+                "bust": -0.6
+              },
+              "H": 28.4,
+              "dh": 0.0,
+              "arm_factor": 0.9999999999999999,
+              "muscle_envelope": 1.0,
+              "chestH": 3.6,
+              "abdomenH": 3.0,
+              "thighH": 6.567999999999998,
+              "shinH": 6.031999999999998,
+              "upperL": 3.9999999999999996,
+              "lowerL": 3.9999999999999996,
+              "chestW": 6.2,
+              "chestD": 3.2,
+              "abdomenW": 4.9,
+              "abdomenD": 2.0,
+              "pelvisW": 5.3,
+              "pelvisD": 2.2,
+              "hip_scale": 1.0,
+              "upperW": 2.0000000000000004,
+              "upperD": 2.0,
+              "lowerW": 1.904761904762001,
+              "lowerD": 1.809523809524,
+              "thighWExtra": 0.0,
+              "thighDExtra": 0.0,
+              "shinWExtra": 0.0,
+              "shinDExtra": 0.0,
+              "review_corrections": [
+                {
+                  "element": "breast_R",
+                  "operation": "bust dimensions then rear-support cap",
+                  "bust": -0.6,
+                  "rear_support_cut_local_z_u": 0.0,
+                  "chest_front_z_u": -1.6,
+                  "chest_back_z_u": 1.6,
+                  "rear_before_z_u": 1.2357008677634744,
+                  "rear_after_z_u": 1.2357008677634744,
+                  "rear_clearance_u": 0.36429913223652566,
+                  "required_rear_clearance_u": 0.1,
+                  "visible_front_face_preserved_by_cap": true
+                },
+                {
+                  "element": "breast_L",
+                  "operation": "bust dimensions then rear-support cap",
+                  "bust": -0.6,
+                  "rear_support_cut_local_z_u": 0.0,
+                  "chest_front_z_u": -1.6,
+                  "chest_back_z_u": 1.6,
+                  "rear_before_z_u": 1.2357008677634744,
+                  "rear_after_z_u": 1.2357008677634744,
+                  "rear_clearance_u": 0.36429913223652566,
+                  "required_rear_clearance_u": 0.1,
+                  "visible_front_face_preserved_by_cap": true
+                }
+              ]
+            },
+            "r3_revision": {
+              "muscle_effective": 0.0,
+              "flesh": 0.0,
+              "bust": -0.6,
+              "chest_width_added_u": 0.0,
+              "arm_surface_attachment_shift_each_side_u": 0.0,
+              "upper_arm_cross_section_added_u": 0.0,
+              "seat_upper_lift_added_u": 0.0,
+              "small_bust_outer_cut_u": 0.54,
+              "small_bust_target": {
+                "width_u": 2.2,
+                "height_u": 2.4,
+                "depth_u": 1.9,
+                "rotation_x_degrees": -20,
+                "front_projection_u": 0.7,
+                "front_top_below_chest_top_u": 0.75
+              },
+              "rear_support_corrections": [],
+              "geometry_changes": [
+                {
+                  "element": "breast_R",
+                  "size_before_u": [
+                    3.1,
+                    2.914,
+                    2.5792
+                  ],
+                  "size_after_u": [
+                    2.56,
+                    2.6056,
+                    2.17168
+                  ],
+                  "size_delta_u": [
+                    -0.54,
+                    -0.3084,
+                    -0.40752
+                  ],
+                  "coordinate_delta": {
+                    "from": [
+                      0.0,
+                      -0.824226717443,
+                      -0.220183128157
+                    ],
+                    "to": [
+                      -0.54,
+                      -1.132626717443,
+                      -0.627703128157
+                    ],
+                    "origin": [
+                      -0.27,
+                      0.324373282557,
+                      -2.799383128157
+                    ],
+                    "rotation": [
+                      9.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                },
+                {
+                  "element": "breast_L",
+                  "size_before_u": [
+                    3.1,
+                    2.914,
+                    2.5792
+                  ],
+                  "size_after_u": [
+                    2.56,
+                    2.6056,
+                    2.17168
+                  ],
+                  "size_delta_u": [
+                    -0.54,
+                    -0.3084,
+                    -0.40752
+                  ],
+                  "coordinate_delta": {
+                    "from": [
+                      0.54,
+                      -0.824226717443,
+                      -0.220183128157
+                    ],
+                    "to": [
+                      0.0,
+                      -1.132626717443,
+                      -0.627703128157
+                    ],
+                    "origin": [
+                      0.27,
+                      0.324373282557,
+                      -2.799383128157
+                    ],
+                    "rotation": [
+                      9.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "skeletal_input_unchanged": true,
+              "pose_angles_unchanged": true
+            }
+          }
+        },
+        "parameters": {
+          "belly": 0.37,
+          "rib_width": -0.23,
+          "shoulder_span": 0.4,
+          "bust": -0.6,
+          "bust_fit": 0.45,
+          "bust_tilt": 0.3
+        },
+        "skeleton": {
+          "applied": true,
+          "shoulder_span_input": 0.4,
+          "rib_width_input": -0.23,
+          "rib_width_delta_u": -0.18400000000000002,
+          "shoulder_root_translation_each_side_u": 0.13999999999999999,
+          "shoulder_pivot_span_u": 7.08,
+          "rib_width_before_u": 6.2,
+          "rib_width_after_u": 6.016,
+          "bridges": [
+            {
+              "name": "shoulder_R_bridge",
+              "size_u": [
+                0.862,
+                0.832,
+                0.45
+              ],
+              "chest_inner_overlap_u": 0.18000000000000016,
+              "cap_strength": 0.4,
+              "common_cap_height_u": 0.8320000000000007,
+              "T_cap_raise_u": 0.23200000000000076,
+              "fixture_mount_raise_u": 0.23200000000000076,
+              "fixture_mount": "T",
+              "y_bounds_u": [
+                21.099999999999998,
+                21.932
+              ],
+              "z_bounds_u": [
+                0.35,
+                0.8
+              ],
+              "T_arm_top_inset_u": 0.02,
+              "lower_T_armpit_notch": "intentional; upper shoulder outline remains connected"
+            },
+            {
+              "name": "shoulder_L_bridge",
+              "size_u": [
+                0.862,
+                0.832,
+                0.45
+              ],
+              "chest_inner_overlap_u": 0.18000000000000016,
+              "cap_strength": 0.4,
+              "common_cap_height_u": 0.8320000000000007,
+              "T_cap_raise_u": 0.23200000000000076,
+              "fixture_mount_raise_u": 0.23200000000000076,
+              "fixture_mount": "T",
+              "y_bounds_u": [
+                21.099999999999998,
+                21.932
+              ],
+              "z_bounds_u": [
+                0.35,
+                0.8
+              ],
+              "T_arm_top_inset_u": 0.02,
+              "lower_T_armpit_notch": "intentional; upper shoulder outline remains connected"
+            }
+          ],
+          "chest_depth_height_and_bust_dimensions_unchanged": true,
+          "pose_dependent_shoulder_snap": false,
+          "cap_mounting": "same local cap dimensions; T/seat translate upward, six static poses use the arms-down mounting",
+          "breast_cap_contact_checks": [
+            {
+              "parts": [
+                "shoulder_R_bridge",
+                "breast_R"
+              ],
+              "sat_overlap_u": -0.4807326605814648
+            },
+            {
+              "parts": [
+                "shoulder_R_bridge",
+                "breast_L"
+              ],
+              "sat_overlap_u": -2.9117999999999995
+            },
+            {
+              "parts": [
+                "shoulder_L_bridge",
+                "breast_R"
+              ],
+              "sat_overlap_u": -2.9117999999999995
+            },
+            {
+              "parts": [
+                "shoulder_L_bridge",
+                "breast_L"
+              ],
+              "sat_overlap_u": -0.4807326605814648
+            }
+          ]
+        },
+        "belly": {
+          "applied": true,
+          "input": 0.37,
+          "parts": [
+            {
+              "name": "abdomen",
+              "forward_extension_u": 0.518,
+              "from_before_u": [
+                -2.45,
+                15.2,
+                -1.0
+              ],
+              "from_after_u": [
+                -2.45,
+                15.2,
+                -1.518
+              ],
+              "width_unchanged": true,
+              "back_unchanged": true
+            },
+            {
+              "name": "pelvis",
+              "forward_extension_u": 0.1295,
+              "from_before_u": [
+                -2.65,
+                13.7,
+                -1.1
+              ],
+              "from_after_u": [
+                -2.65,
+                13.7,
+                -1.2295
+              ],
+              "width_unchanged": true,
+              "back_unchanged": true
+            }
+          ],
+          "chest_back_width_legs_and_height_unchanged": true,
+          "design": "Existing abdominal front moves forward; quarter-strength pelvic-front blend makes a two-step cuboid silhouette. No extra belly boxes."
+        },
+        "bust": {
+          "version": "P01-01-BODY-R4",
+          "inputs": {
+            "bust": -0.6,
+            "bust_fit": 0.45,
+            "bust_tilt": 0.3
+          },
+          "applied": true,
+          "box_count_before": 31,
+          "box_count_after": 31,
+          "no_added_boxes": true,
+          "source_dimensions_preserved": "width and local height; only hidden support depth may be capped",
+          "parts": [
+            {
+              "name": "breast_R",
+              "before": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -26.0,
+                "front_projection_u": 0.7993831281569999,
+                "rear_clearance_u": 0.9052702136164039,
+                "top_clearance_u": 0.20482288038409635,
+                "lowest_front_clearance_above_rib_bottom_u": 0.10127750051989182,
+                "chest_front_contact_y_u": [
+                  19.004196969003033,
+                  21.03306046990889
+                ],
+                "chest_front_contact_height_u": 2.0288635009058567,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.847609782021156,
+                "embedded_volume_u3": 12.40988104197416,
+                "world_bbox_u": [
+                  [
+                    0.1,
+                    18.30127750052,
+                    -2.399383128157
+                  ],
+                  [
+                    2.66,
+                    21.595177119616,
+                    0.694729786384
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    18.30127750052,
+                    -1.257163268083
+                  ],
+                  [
+                    20.643175267557,
+                    -2.399383128157
+                  ],
+                  [
+                    21.595177119616,
+                    -0.44749007369
+                  ],
+                  [
+                    19.253279352579,
+                    0.694729786384
+                  ]
+                ]
+              },
+              "after": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -27.44,
+                "front_projection_u": 0.7831831281569999,
+                "rear_clearance_u": 0.8551191506337905,
+                "top_clearance_u": 0.19126088967035315,
+                "lowest_front_clearance_above_rib_bottom_u": 0.09553257538006221,
+                "chest_front_contact_y_u": [
+                  19.099651472592317,
+                  21.014644151273398
+                ],
+                "chest_front_contact_height_u": 1.914992678681081,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.908634429756397,
+                "embedded_volume_u3": 12.566104140176376,
+                "world_bbox_u": [
+                  [
+                    0.0838,
+                    18.29553257538,
+                    -2.383183128157
+                  ],
+                  [
+                    2.6438,
+                    21.60873911033,
+                    0.744880849366
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    18.29553257538,
+                    -1.182471878952
+                  ],
+                  [
+                    20.607986651904,
+                    -2.383183128157
+                  ],
+                  [
+                    21.60873911033,
+                    -0.455830399839
+                  ],
+                  [
+                    19.296285033806,
+                    0.744880849366
+                  ]
+                ]
+              },
+              "front_top_anchor_before_u": [
+                1.38,
+                20.643175267557,
+                -2.399383128157
+              ],
+              "front_top_anchor_after_u": [
+                1.3638,
+                20.607986651904,
+                -2.383183128157
+              ],
+              "translation_to_center_u": -0.016200000000000006,
+              "local_width_error_u": 0.0,
+              "local_height_error_u": -3.552713678800501e-15,
+              "lowest_front_y_target_u": 18.2955325753796,
+              "projection_target_u": 0.7831831281569999,
+              "rear_support_cap_u": 0.0,
+              "support_depth_u": 2.17168,
+              "minimum_embedded_support_depth_u": 0.9951427715204866,
+              "rear_limit_local_depth_u": 3.0225243384307063,
+              "top_limit_local_depth_u": 2.499923259474065,
+              "required_rear_clearance_u": 0.1,
+              "required_top_clearance_u": 0.04000000000000002
+            },
+            {
+              "name": "breast_L",
+              "before": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -26.0,
+                "front_projection_u": 0.7993831281569999,
+                "rear_clearance_u": 0.9052702136164039,
+                "top_clearance_u": 0.20482288038409635,
+                "lowest_front_clearance_above_rib_bottom_u": 0.10127750051989182,
+                "chest_front_contact_y_u": [
+                  19.004196969003033,
+                  21.03306046990889
+                ],
+                "chest_front_contact_height_u": 2.0288635009058567,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.847609782021156,
+                "embedded_volume_u3": 12.40988104197416,
+                "world_bbox_u": [
+                  [
+                    -2.66,
+                    18.30127750052,
+                    -2.399383128157
+                  ],
+                  [
+                    -0.1,
+                    21.595177119616,
+                    0.694729786384
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    18.30127750052,
+                    -1.257163268083
+                  ],
+                  [
+                    20.643175267557,
+                    -2.399383128157
+                  ],
+                  [
+                    21.595177119616,
+                    -0.44749007369
+                  ],
+                  [
+                    19.253279352579,
+                    0.694729786384
+                  ]
+                ]
+              },
+              "after": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -27.44,
+                "front_projection_u": 0.7831831281569999,
+                "rear_clearance_u": 0.8551191506337905,
+                "top_clearance_u": 0.19126088967035315,
+                "lowest_front_clearance_above_rib_bottom_u": 0.09553257538006221,
+                "chest_front_contact_y_u": [
+                  19.099651472592317,
+                  21.014644151273398
+                ],
+                "chest_front_contact_height_u": 1.914992678681081,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.908634429756397,
+                "embedded_volume_u3": 12.566104140176376,
+                "world_bbox_u": [
+                  [
+                    -2.6438,
+                    18.29553257538,
+                    -2.383183128157
+                  ],
+                  [
+                    -0.0838,
+                    21.60873911033,
+                    0.744880849366
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    18.29553257538,
+                    -1.182471878952
+                  ],
+                  [
+                    20.607986651904,
+                    -2.383183128157
+                  ],
+                  [
+                    21.60873911033,
+                    -0.455830399839
+                  ],
+                  [
+                    19.296285033806,
+                    0.744880849366
+                  ]
+                ]
+              },
+              "front_top_anchor_before_u": [
+                -1.38,
+                20.643175267557,
+                -2.399383128157
+              ],
+              "front_top_anchor_after_u": [
+                -1.3638,
+                20.607986651904,
+                -2.383183128157
+              ],
+              "translation_to_center_u": 0.016200000000000006,
+              "local_width_error_u": 0.0,
+              "local_height_error_u": -3.552713678800501e-15,
+              "lowest_front_y_target_u": 18.2955325753796,
+              "projection_target_u": 0.7831831281569999,
+              "rear_support_cap_u": 0.0,
+              "support_depth_u": 2.17168,
+              "minimum_embedded_support_depth_u": 0.9951427715204866,
+              "rear_limit_local_depth_u": 3.0225243384307063,
+              "top_limit_local_depth_u": 2.499923259474065,
+              "required_rear_clearance_u": 0.1,
+              "required_top_clearance_u": 0.04000000000000002
+            }
+          ],
+          "smallness": 0.6,
+          "fit_effective": 0.27,
+          "central_gap_before_u": 0.2,
+          "central_gap_after_u": 0.1676,
+          "angle_delta_degrees": -1.44
+        },
+        "geometry_changes": [
+          {
+            "element": "chest",
+            "size_before_u": [
+              6.2,
+              3.6,
+              3.2
+            ],
+            "size_after_u": [
+              6.016,
+              3.6,
+              3.2
+            ],
+            "size_delta_u": [
+              -0.184,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.092,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.092,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "abdomen",
+            "size_before_u": [
+              4.9,
+              3.0,
+              2.0
+            ],
+            "size_after_u": [
+              4.9,
+              3.0,
+              2.518
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.518
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0,
+                0.0,
+                -0.518
+              ]
+            }
+          },
+          {
+            "element": "pelvis",
+            "size_before_u": [
+              5.3,
+              1.5,
+              2.2
+            ],
+            "size_after_u": [
+              5.3,
+              1.5,
+              2.3295
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.1295
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0,
+                0.0,
+                -0.1295
+              ]
+            }
+          },
+          {
+            "element": "breast_R",
+            "size_before_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_after_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_delta_u": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "to": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "origin": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "rotation": [
+                -1.44,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "breast_L",
+            "size_before_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_after_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_delta_u": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "to": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "origin": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "rotation": [
+                -1.44,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_R_upper",
+            "size_before_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_after_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_R_lower",
+            "size_before_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_after_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_palm",
+            "size_before_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_after_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_index",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_middle",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_ring",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_little",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_thumb",
+            "size_before_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_after_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_L_upper",
+            "size_before_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_after_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_L_lower",
+            "size_before_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_after_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_palm",
+            "size_before_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_after_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_index",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_middle",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_ring",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_little",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_thumb",
+            "size_before_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_after_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "shoulder_R_bridge",
+            "operation": "added shoulder-girdle bridge",
+            "size_before_u": [
+              0,
+              0,
+              0
+            ],
+            "size_after_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "size_delta_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "coordinate_delta": {
+              "from": [
+                2.828,
+                21.1,
+                0.35
+              ],
+              "to": [
+                3.69,
+                21.932,
+                0.8
+              ],
+              "origin": [
+                3.259,
+                21.516,
+                0.575
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "element": "shoulder_L_bridge",
+            "operation": "added shoulder-girdle bridge",
+            "size_before_u": [
+              0,
+              0,
+              0
+            ],
+            "size_after_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "size_delta_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "coordinate_delta": {
+              "from": [
+                -3.69,
+                21.1,
+                0.35
+              ],
+              "to": [
+                -2.828,
+                21.932,
+                0.8
+              ],
+              "origin": [
+                -3.259,
+                21.516,
+                0.575
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      "seat": {
+        "version": "P01-01-BODY-R4",
+        "base_commit": "3243e748b5841a7398bc098b8dfbe4aeea86a3f8",
+        "source": {
+          "source_case_id": null,
+          "source_path": null,
+          "source_sha256": null,
+          "source_mode": "one explicit input through frozen v16/v17 and R2/R3 rules",
+          "legacy_parameters": {
+            "bust": -0.6
+          },
+          "derivation": {
+            "r2_parameters_effective": {
+              "a": {
+                "age": 25.0,
+                "H": 28.4,
+                "head": 5.8,
+                "neck": 0.8,
+                "chest": 3.6,
+                "abdomen": 3.0,
+                "pelvis": 1.5,
+                "foot": 1.1,
+                "frame": 1.0,
+                "limb": 1.0,
+                "hand": 1.0,
+                "footXZ": 1.0,
+                "breast": 1.0
+              },
+              "p": {
+                "height": 0.0,
+                "shoulder": 0.0,
+                "thorax": 0.0,
+                "hip": 0.0,
+                "leg_ratio": 0.0,
+                "muscle": 0.0,
+                "flesh": 0.0,
+                "bust": -0.6
+              },
+              "H": 28.4,
+              "dh": 0.0,
+              "arm_factor": 0.9999999999999999,
+              "muscle_envelope": 1.0,
+              "chestH": 3.6,
+              "abdomenH": 3.0,
+              "thighH": 6.567999999999998,
+              "shinH": 6.031999999999998,
+              "upperL": 3.9999999999999996,
+              "lowerL": 3.9999999999999996,
+              "chestW": 6.2,
+              "chestD": 3.2,
+              "abdomenW": 4.9,
+              "abdomenD": 2.0,
+              "pelvisW": 5.3,
+              "pelvisD": 2.2,
+              "hip_scale": 1.0,
+              "upperW": 2.0000000000000004,
+              "upperD": 2.0,
+              "lowerW": 1.904761904762001,
+              "lowerD": 1.809523809524,
+              "thighWExtra": 0.0,
+              "thighDExtra": 0.0,
+              "shinWExtra": 0.0,
+              "shinDExtra": 0.0,
+              "review_corrections": [
+                {
+                  "element": "breast_R",
+                  "operation": "bust dimensions then rear-support cap",
+                  "bust": -0.6,
+                  "rear_support_cut_local_z_u": 0.0,
+                  "chest_front_z_u": -1.6,
+                  "chest_back_z_u": 1.6,
+                  "rear_before_z_u": 1.2357008677634744,
+                  "rear_after_z_u": 1.2357008677634744,
+                  "rear_clearance_u": 0.36429913223652566,
+                  "required_rear_clearance_u": 0.1,
+                  "visible_front_face_preserved_by_cap": true
+                },
+                {
+                  "element": "breast_L",
+                  "operation": "bust dimensions then rear-support cap",
+                  "bust": -0.6,
+                  "rear_support_cut_local_z_u": 0.0,
+                  "chest_front_z_u": -1.6,
+                  "chest_back_z_u": 1.6,
+                  "rear_before_z_u": 1.2357008677634744,
+                  "rear_after_z_u": 1.2357008677634744,
+                  "rear_clearance_u": 0.36429913223652566,
+                  "required_rear_clearance_u": 0.1,
+                  "visible_front_face_preserved_by_cap": true
+                }
+              ]
+            },
+            "r3_revision": {
+              "muscle_effective": 0.0,
+              "flesh": 0.0,
+              "bust": -0.6,
+              "chest_width_added_u": 0.0,
+              "arm_surface_attachment_shift_each_side_u": 0.0,
+              "upper_arm_cross_section_added_u": 0.0,
+              "seat_upper_lift_added_u": 0.0,
+              "small_bust_outer_cut_u": 0.54,
+              "small_bust_target": {
+                "width_u": 2.2,
+                "height_u": 2.4,
+                "depth_u": 1.9,
+                "rotation_x_degrees": -20,
+                "front_projection_u": 0.7,
+                "front_top_below_chest_top_u": 0.75
+              },
+              "rear_support_corrections": [],
+              "geometry_changes": [
+                {
+                  "element": "breast_R",
+                  "size_before_u": [
+                    3.1,
+                    2.914,
+                    2.5792
+                  ],
+                  "size_after_u": [
+                    2.56,
+                    2.6056,
+                    2.17168
+                  ],
+                  "size_delta_u": [
+                    -0.54,
+                    -0.3084,
+                    -0.40752
+                  ],
+                  "coordinate_delta": {
+                    "from": [
+                      0.0,
+                      -0.824226717443,
+                      -0.220183128157
+                    ],
+                    "to": [
+                      -0.54,
+                      -1.132626717443,
+                      -0.627703128157
+                    ],
+                    "origin": [
+                      -0.27,
+                      0.324373282557,
+                      -2.799383128157
+                    ],
+                    "rotation": [
+                      9.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                },
+                {
+                  "element": "breast_L",
+                  "size_before_u": [
+                    3.1,
+                    2.914,
+                    2.5792
+                  ],
+                  "size_after_u": [
+                    2.56,
+                    2.6056,
+                    2.17168
+                  ],
+                  "size_delta_u": [
+                    -0.54,
+                    -0.3084,
+                    -0.40752
+                  ],
+                  "coordinate_delta": {
+                    "from": [
+                      0.54,
+                      -0.824226717443,
+                      -0.220183128157
+                    ],
+                    "to": [
+                      0.0,
+                      -1.132626717443,
+                      -0.627703128157
+                    ],
+                    "origin": [
+                      0.27,
+                      0.324373282557,
+                      -2.799383128157
+                    ],
+                    "rotation": [
+                      9.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "skeletal_input_unchanged": true,
+              "pose_angles_unchanged": true
+            }
+          }
+        },
+        "parameters": {
+          "belly": 0.37,
+          "rib_width": -0.23,
+          "shoulder_span": 0.4,
+          "bust": -0.6,
+          "bust_fit": 0.45,
+          "bust_tilt": 0.3
+        },
+        "skeleton": {
+          "applied": true,
+          "shoulder_span_input": 0.4,
+          "rib_width_input": -0.23,
+          "rib_width_delta_u": -0.18400000000000002,
+          "shoulder_root_translation_each_side_u": 0.13999999999999999,
+          "shoulder_pivot_span_u": 7.08,
+          "rib_width_before_u": 6.2,
+          "rib_width_after_u": 6.016,
+          "bridges": [
+            {
+              "name": "shoulder_R_bridge",
+              "size_u": [
+                0.862,
+                0.832,
+                0.45
+              ],
+              "chest_inner_overlap_u": 0.18000000000000016,
+              "cap_strength": 0.4,
+              "common_cap_height_u": 0.8320000000000001,
+              "T_cap_raise_u": 0.23200000000000004,
+              "fixture_mount_raise_u": 0.23200000000000004,
+              "fixture_mount": "seat",
+              "y_bounds_u": [
+                14.531999999999998,
+                15.363999999999999
+              ],
+              "z_bounds_u": [
+                0.35,
+                0.8
+              ],
+              "T_arm_top_inset_u": 0.02,
+              "lower_T_armpit_notch": "intentional; upper shoulder outline remains connected"
+            },
+            {
+              "name": "shoulder_L_bridge",
+              "size_u": [
+                0.862,
+                0.832,
+                0.45
+              ],
+              "chest_inner_overlap_u": 0.18000000000000016,
+              "cap_strength": 0.4,
+              "common_cap_height_u": 0.8320000000000001,
+              "T_cap_raise_u": 0.23200000000000004,
+              "fixture_mount_raise_u": 0.23200000000000004,
+              "fixture_mount": "seat",
+              "y_bounds_u": [
+                14.531999999999998,
+                15.363999999999999
+              ],
+              "z_bounds_u": [
+                0.35,
+                0.8
+              ],
+              "T_arm_top_inset_u": 0.02,
+              "lower_T_armpit_notch": "intentional; upper shoulder outline remains connected"
+            }
+          ],
+          "chest_depth_height_and_bust_dimensions_unchanged": true,
+          "pose_dependent_shoulder_snap": false,
+          "cap_mounting": "same local cap dimensions; T/seat translate upward, six static poses use the arms-down mounting",
+          "breast_cap_contact_checks": [
+            {
+              "parts": [
+                "shoulder_R_bridge",
+                "breast_R"
+              ],
+              "sat_overlap_u": -0.48073266058146547
+            },
+            {
+              "parts": [
+                "shoulder_R_bridge",
+                "breast_L"
+              ],
+              "sat_overlap_u": -2.9117999999999995
+            },
+            {
+              "parts": [
+                "shoulder_L_bridge",
+                "breast_R"
+              ],
+              "sat_overlap_u": -2.9117999999999995
+            },
+            {
+              "parts": [
+                "shoulder_L_bridge",
+                "breast_L"
+              ],
+              "sat_overlap_u": -0.48073266058146547
+            }
+          ]
+        },
+        "belly": {
+          "applied": true,
+          "input": 0.37,
+          "parts": [
+            {
+              "name": "abdomen",
+              "forward_extension_u": 0.518,
+              "from_before_u": [
+                -2.45,
+                8.632,
+                -1.0
+              ],
+              "from_after_u": [
+                -2.45,
+                8.632,
+                -1.518
+              ],
+              "width_unchanged": true,
+              "back_unchanged": true
+            },
+            {
+              "name": "pelvis",
+              "forward_extension_u": 0.1295,
+              "from_before_u": [
+                -2.65,
+                7.132,
+                -1.1
+              ],
+              "from_after_u": [
+                -2.65,
+                7.132,
+                -1.2295
+              ],
+              "width_unchanged": true,
+              "back_unchanged": true
+            }
+          ],
+          "chest_back_width_legs_and_height_unchanged": true,
+          "design": "Existing abdominal front moves forward; quarter-strength pelvic-front blend makes a two-step cuboid silhouette. No extra belly boxes."
+        },
+        "bust": {
+          "version": "P01-01-BODY-R4",
+          "inputs": {
+            "bust": -0.6,
+            "bust_fit": 0.45,
+            "bust_tilt": 0.3
+          },
+          "applied": true,
+          "box_count_before": 31,
+          "box_count_after": 31,
+          "no_added_boxes": true,
+          "source_dimensions_preserved": "width and local height; only hidden support depth may be capped",
+          "parts": [
+            {
+              "name": "breast_R",
+              "before": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -26.0,
+                "front_projection_u": 0.7993831281569999,
+                "rear_clearance_u": 0.9052702136164048,
+                "top_clearance_u": 0.20482288038409635,
+                "lowest_front_clearance_above_rib_bottom_u": 0.10127750051989004,
+                "chest_front_contact_y_u": [
+                  12.436196969003028,
+                  14.46506046990889
+                ],
+                "chest_front_contact_height_u": 2.028863500905862,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.847609782021159,
+                "embedded_volume_u3": 12.409881041974169,
+                "world_bbox_u": [
+                  [
+                    0.1,
+                    11.73327750052,
+                    -2.399383128157
+                  ],
+                  [
+                    2.66,
+                    15.027177119616,
+                    0.694729786384
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    11.73327750052,
+                    -1.257163268083
+                  ],
+                  [
+                    14.075175267557,
+                    -2.399383128157
+                  ],
+                  [
+                    15.027177119616,
+                    -0.44749007369
+                  ],
+                  [
+                    12.685279352579,
+                    0.694729786384
+                  ]
+                ]
+              },
+              "after": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -27.44,
+                "front_projection_u": 0.7831831281569999,
+                "rear_clearance_u": 0.8551191506337896,
+                "top_clearance_u": 0.19126088967035138,
+                "lowest_front_clearance_above_rib_bottom_u": 0.09553257538006221,
+                "chest_front_contact_y_u": [
+                  12.531651472592317,
+                  14.4466441512734
+                ],
+                "chest_front_contact_height_u": 1.9149926786810827,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.9086344297564,
+                "embedded_volume_u3": 12.566104140176385,
+                "world_bbox_u": [
+                  [
+                    0.0838,
+                    11.72753257538,
+                    -2.383183128157
+                  ],
+                  [
+                    2.6438,
+                    15.04073911033,
+                    0.744880849366
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    11.72753257538,
+                    -1.182471878952
+                  ],
+                  [
+                    14.039986651904,
+                    -2.383183128157
+                  ],
+                  [
+                    15.04073911033,
+                    -0.455830399839
+                  ],
+                  [
+                    12.728285033806,
+                    0.744880849366
+                  ]
+                ]
+              },
+              "front_top_anchor_before_u": [
+                1.38,
+                14.075175267557,
+                -2.399383128157
+              ],
+              "front_top_anchor_after_u": [
+                1.3638,
+                14.039986651904,
+                -2.383183128157
+              ],
+              "translation_to_center_u": -0.016200000000000006,
+              "local_width_error_u": 0.0,
+              "local_height_error_u": 0.0,
+              "lowest_front_y_target_u": 11.7275325753796,
+              "projection_target_u": 0.7831831281569999,
+              "rear_support_cap_u": 0.0,
+              "support_depth_u": 2.17168,
+              "minimum_embedded_support_depth_u": 0.9951427715204866,
+              "rear_limit_local_depth_u": 3.0225243384307072,
+              "top_limit_local_depth_u": 2.499923259474061,
+              "required_rear_clearance_u": 0.1,
+              "required_top_clearance_u": 0.039999999999999994
+            },
+            {
+              "name": "breast_L",
+              "before": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -26.0,
+                "front_projection_u": 0.7993831281569999,
+                "rear_clearance_u": 0.9052702136164048,
+                "top_clearance_u": 0.20482288038409635,
+                "lowest_front_clearance_above_rib_bottom_u": 0.10127750051989004,
+                "chest_front_contact_y_u": [
+                  12.436196969003028,
+                  14.46506046990889
+                ],
+                "chest_front_contact_height_u": 2.028863500905862,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.847609782021159,
+                "embedded_volume_u3": 12.409881041974169,
+                "world_bbox_u": [
+                  [
+                    -2.66,
+                    11.73327750052,
+                    -2.399383128157
+                  ],
+                  [
+                    -0.1,
+                    15.027177119616,
+                    0.694729786384
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    11.73327750052,
+                    -1.257163268083
+                  ],
+                  [
+                    14.075175267557,
+                    -2.399383128157
+                  ],
+                  [
+                    15.027177119616,
+                    -0.44749007369
+                  ],
+                  [
+                    12.685279352579,
+                    0.694729786384
+                  ]
+                ]
+              },
+              "after": {
+                "local_dimensions_u": [
+                  2.56,
+                  2.6056,
+                  2.17168
+                ],
+                "rotation_x_degrees": -27.44,
+                "front_projection_u": 0.7831831281569999,
+                "rear_clearance_u": 0.8551191506337896,
+                "top_clearance_u": 0.19126088967035138,
+                "lowest_front_clearance_above_rib_bottom_u": 0.09553257538006221,
+                "chest_front_contact_y_u": [
+                  12.531651472592317,
+                  14.4466441512734
+                ],
+                "chest_front_contact_height_u": 1.9149926786810827,
+                "chest_front_contact_width_u": 2.56,
+                "embedded_section_area_u2": 4.9086344297564,
+                "embedded_volume_u3": 12.566104140176385,
+                "world_bbox_u": [
+                  [
+                    -2.6438,
+                    11.72753257538,
+                    -2.383183128157
+                  ],
+                  [
+                    -0.0838,
+                    15.04073911033,
+                    0.744880849366
+                  ]
+                ],
+                "section_yz_u": [
+                  [
+                    11.72753257538,
+                    -1.182471878952
+                  ],
+                  [
+                    14.039986651904,
+                    -2.383183128157
+                  ],
+                  [
+                    15.04073911033,
+                    -0.455830399839
+                  ],
+                  [
+                    12.728285033806,
+                    0.744880849366
+                  ]
+                ]
+              },
+              "front_top_anchor_before_u": [
+                -1.38,
+                14.075175267557,
+                -2.399383128157
+              ],
+              "front_top_anchor_after_u": [
+                -1.3638,
+                14.039986651904,
+                -2.383183128157
+              ],
+              "translation_to_center_u": 0.016200000000000006,
+              "local_width_error_u": 0.0,
+              "local_height_error_u": 0.0,
+              "lowest_front_y_target_u": 11.7275325753796,
+              "projection_target_u": 0.7831831281569999,
+              "rear_support_cap_u": 0.0,
+              "support_depth_u": 2.17168,
+              "minimum_embedded_support_depth_u": 0.9951427715204866,
+              "rear_limit_local_depth_u": 3.0225243384307072,
+              "top_limit_local_depth_u": 2.499923259474061,
+              "required_rear_clearance_u": 0.1,
+              "required_top_clearance_u": 0.039999999999999994
+            }
+          ],
+          "smallness": 0.6,
+          "fit_effective": 0.27,
+          "central_gap_before_u": 0.2,
+          "central_gap_after_u": 0.1676,
+          "angle_delta_degrees": -1.44
+        },
+        "geometry_changes": [
+          {
+            "element": "chest",
+            "size_before_u": [
+              6.2,
+              3.6,
+              3.2
+            ],
+            "size_after_u": [
+              6.016,
+              3.6,
+              3.2
+            ],
+            "size_delta_u": [
+              -0.184,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.092,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.092,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "abdomen",
+            "size_before_u": [
+              4.9,
+              3.0,
+              2.0
+            ],
+            "size_after_u": [
+              4.9,
+              3.0,
+              2.518
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.518
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0,
+                0.0,
+                -0.518
+              ]
+            }
+          },
+          {
+            "element": "pelvis",
+            "size_before_u": [
+              5.3,
+              1.5,
+              2.2
+            ],
+            "size_after_u": [
+              5.3,
+              1.5,
+              2.3295
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.1295
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0,
+                0.0,
+                -0.1295
+              ]
+            }
+          },
+          {
+            "element": "breast_R",
+            "size_before_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_after_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "to": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "origin": [
+                -0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "rotation": [
+                -1.44,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "breast_L",
+            "size_before_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_after_u": [
+              2.56,
+              2.6056,
+              2.17168
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "to": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "origin": [
+                0.0162,
+                -0.035188615653,
+                0.0162
+              ],
+              "rotation": [
+                -1.44,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_R_upper",
+            "size_before_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_after_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_R_lower",
+            "size_before_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_after_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_palm",
+            "size_before_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_after_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_index",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_middle",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_ring",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_little",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_R_thumb",
+            "size_before_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_after_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_L_upper",
+            "size_before_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_after_u": [
+              2.0,
+              4.3,
+              2.0
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "arm_L_lower",
+            "size_before_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_after_u": [
+              1.904761904762,
+              4.0,
+              1.809523809524
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_palm",
+            "size_before_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_after_u": [
+              1.15,
+              1.55,
+              1.45
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_index",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_middle",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_ring",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_little",
+            "size_before_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_after_u": [
+              2.15,
+              0.38,
+              0.55
+            ],
+            "size_delta_u": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "hand_L_thumb",
+            "size_before_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_after_u": [
+              1.5,
+              0.45,
+              0.55
+            ],
+            "size_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "coordinate_delta": {
+              "from": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "to": [
+                -0.14,
+                0.0,
+                0.0
+              ],
+              "origin": [
+                -0.14,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "element": "shoulder_R_bridge",
+            "operation": "added shoulder-girdle bridge",
+            "size_before_u": [
+              0,
+              0,
+              0
+            ],
+            "size_after_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "size_delta_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "coordinate_delta": {
+              "from": [
+                2.828,
+                14.532,
+                0.35
+              ],
+              "to": [
+                3.69,
+                15.364,
+                0.8
+              ],
+              "origin": [
+                3.259,
+                14.948,
+                0.575
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "element": "shoulder_L_bridge",
+            "operation": "added shoulder-girdle bridge",
+            "size_before_u": [
+              0,
+              0,
+              0
+            ],
+            "size_after_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "size_delta_u": [
+              0.862,
+              0.832,
+              0.45
+            ],
+            "coordinate_delta": {
+              "from": [
+                -3.69,
+                14.532,
+                0.35
+              ],
+              "to": [
+                -2.828,
+                15.364,
+                0.8
+              ],
+              "origin": [
+                -3.259,
+                14.948,
+                0.575
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "source_files_unchanged": true,
+    "whole_collection_regenerated": false,
+    "input_clamping": false,
+    "models": {
+      "measurement": {
+        "path": "models/F-arbitrary-midpoint__measurement.bbmodel",
+        "sha256": "687f96f3e3350c9ac1afe14cb792962946a188bb3bb90d7e650059c30323f1dd"
+      },
+      "T": {
+        "path": "models/F-arbitrary-midpoint__T.bbmodel",
+        "sha256": "89cd1793d85cb57d4903f4b41b6d8386fb5f6c5c2f1a0f1c933cb5725756e679"
+      },
+      "seat": {
+        "path": "models/F-arbitrary-midpoint__seat.bbmodel",
+        "sha256": "ee8b412735b94c1446b00e3534a9ab6f2d83da468a4f15203ed822283bad1674"
+      }
+    }
+  },
+  "existing_destination_rejected": true,
+  "scope": "Finite actual BBModel exports; does not certify all continuous inputs or all postures."
+}

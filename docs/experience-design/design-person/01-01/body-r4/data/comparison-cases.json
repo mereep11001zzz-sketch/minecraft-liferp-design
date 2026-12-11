@@ -1,0 +1,2106 @@
+{
+  "version": "P01-01-BODY-R4",
+  "case_count": 56,
+  "cases": [
+    {
+      "id": "M-belly-mid",
+      "sex": "M",
+      "age": 25,
+      "label": "前に出る",
+      "parameters": {
+        "belly": 0.5
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "男性・体脂肪を揃えた下腹。",
+        "changed": "下腹の前面と腰前面のつながり。",
+        "held": "横幅・背面・胸郭・太もも・身長・筋肉量・体脂肪。",
+        "look": "真横の前方突出と胸・腰につながる段差。"
+      },
+      "models": {
+        "measurement": "models/M-belly-mid__measurement.bbmodel",
+        "T": "models/M-belly-mid__T.bbmodel",
+        "seat": "models/M-belly-mid__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-belly-mid__measurement.bbmodel",
+          "sha256": "ef201a44c1a40668ab55674f0fd0272702a2b18a1b85097b78436d5dd5550c8b"
+        },
+        "T": {
+          "path": "models/M-belly-mid__T.bbmodel",
+          "sha256": "75901b310732fc8ed882ddef3e88e3c001173c53bbbd3379cc88e8348c726a89"
+        },
+        "seat": {
+          "path": "models/M-belly-mid__seat.bbmodel",
+          "sha256": "03f5b67cf17f46bb3895ddbea08c312a07283ba857a7356d349b8ee44756b7c0"
+        }
+      }
+    },
+    {
+      "id": "M-belly-high",
+      "sex": "M",
+      "age": 25,
+      "label": "しっかり前に出る",
+      "parameters": {
+        "belly": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "男性・体脂肪を揃えた下腹。",
+        "changed": "下腹の前面と腰前面のつながり。",
+        "held": "横幅・背面・胸郭・太もも・身長・筋肉量・体脂肪。",
+        "look": "真横の前方突出と胸・腰につながる段差。"
+      },
+      "models": {
+        "measurement": "models/M-belly-high__measurement.bbmodel",
+        "T": "models/M-belly-high__T.bbmodel",
+        "seat": "models/M-belly-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-belly-high__measurement.bbmodel",
+          "sha256": "3fb2f98dd2db39ba5deeadc30ef594d90d817b443d72ebf1b30c8ea530e23be2"
+        },
+        "T": {
+          "path": "models/M-belly-high__T.bbmodel",
+          "sha256": "a6a7169c37921b5f9e26187694db9ff5a5f8ec0f19cfb220bbba856cc0267613"
+        },
+        "seat": {
+          "path": "models/M-belly-high__seat.bbmodel",
+          "sha256": "98e550dcfc865ae1211aa5849b497000a62b815154550acdd9d81007dd4e619d"
+        }
+      }
+    },
+    {
+      "id": "F-belly-mid",
+      "sex": "F",
+      "age": 25,
+      "label": "前に出る",
+      "parameters": {
+        "belly": 0.5
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "女性・体脂肪を揃えた下腹。",
+        "changed": "下腹の前面と腰前面のつながり。",
+        "held": "横幅・背面・胸郭・太もも・身長・筋肉量・体脂肪。",
+        "look": "真横の前方突出と胸・腰につながる段差。"
+      },
+      "models": {
+        "measurement": "models/F-belly-mid__measurement.bbmodel",
+        "T": "models/F-belly-mid__T.bbmodel",
+        "seat": "models/F-belly-mid__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-belly-mid__measurement.bbmodel",
+          "sha256": "095a85d0f5e9a4368c1f178575ccdfbfbd834fea10d0bd76b07aadc4de3e3e5c"
+        },
+        "T": {
+          "path": "models/F-belly-mid__T.bbmodel",
+          "sha256": "6f171405128beb65159d1e0176b56f2099c9681a4fb06945d9d4ed2ad2efbd74"
+        },
+        "seat": {
+          "path": "models/F-belly-mid__seat.bbmodel",
+          "sha256": "0f58ede258ead2a90ab4ca37e189f3bb9563a95550aa2fe252eaf15f3422d591"
+        }
+      }
+    },
+    {
+      "id": "F-belly-high",
+      "sex": "F",
+      "age": 25,
+      "label": "しっかり前に出る",
+      "parameters": {
+        "belly": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "女性・体脂肪を揃えた下腹。",
+        "changed": "下腹の前面と腰前面のつながり。",
+        "held": "横幅・背面・胸郭・太もも・身長・筋肉量・体脂肪。",
+        "look": "真横の前方突出と胸・腰につながる段差。"
+      },
+      "models": {
+        "measurement": "models/F-belly-high__measurement.bbmodel",
+        "T": "models/F-belly-high__T.bbmodel",
+        "seat": "models/F-belly-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-belly-high__measurement.bbmodel",
+          "sha256": "8bdc084d8b0b7278b4011bd3caa4541fe8d4a1f8f82b0555eadaad5933fd8526"
+        },
+        "T": {
+          "path": "models/F-belly-high__T.bbmodel",
+          "sha256": "185ef0e9f3c9e9b8862c68c177aac49b00b5cc1d09e827d7b27e2d8472c0f432"
+        },
+        "seat": {
+          "path": "models/F-belly-high__seat.bbmodel",
+          "sha256": "3890dd120315d392af951a8cb6cf086199badfb7770d5d461f618c5f29db3dff"
+        }
+      }
+    },
+    {
+      "id": "saved-r3-F-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "保存R3の小さめ",
+      "parameters": {
+        "bust": -1
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "保存R3の小さめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "source_ref": "F-bust-small",
+      "models": {
+        "measurement": "../body-r3/models/F-bust-small__measurement.bbmodel",
+        "T": "../body-r3/models/F-bust-small__T.bbmodel",
+        "seat": "../body-r3/models/F-bust-small__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-bust-small__measurement.bbmodel",
+          "sha256": "0edf8770ca07a7a184cfe7a30fa9c1f9847a0935ed2c477938b0c7dc5a3498bd"
+        },
+        "T": {
+          "path": "../body-r3/models/F-bust-small__T.bbmodel",
+          "sha256": "b9684bd7411624248249c547b21e90fdffcb11089b578efda028342ae03e16e0"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-bust-small__seat.bbmodel",
+          "sha256": "8e24ea83b33ec7e60a8411b8ae77f46ae34f2314526f1f6a85de014f27516c34"
+        }
+      }
+    },
+    {
+      "id": "F-bust-small-tilt-shallow",
+      "sex": "F",
+      "age": 25,
+      "label": "浅め",
+      "parameters": {
+        "bust": -1,
+        "bust_fit": 1.0,
+        "bust_tilt": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "浅め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-bust-small-tilt-shallow__measurement.bbmodel",
+        "T": "models/F-bust-small-tilt-shallow__T.bbmodel",
+        "seat": "models/F-bust-small-tilt-shallow__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-small-tilt-shallow__measurement.bbmodel",
+          "sha256": "7bcab103b8ea3fd127be25f30ee606f0f698a539ccb698fb19b6839d2353fac0"
+        },
+        "T": {
+          "path": "models/F-bust-small-tilt-shallow__T.bbmodel",
+          "sha256": "a67e272c2c8676277d9eb8505585f10fbf1921e7326793b23315a8908d70871c"
+        },
+        "seat": {
+          "path": "models/F-bust-small-tilt-shallow__seat.bbmodel",
+          "sha256": "e8aaa608b97612b067508c430e7e5c5fdc5f1b477a500bd847def6872d804482"
+        }
+      }
+    },
+    {
+      "id": "F-bust-small-tilt-strong",
+      "sex": "F",
+      "age": 25,
+      "label": "下向き強め",
+      "parameters": {
+        "bust": -1,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "下向き強め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-bust-small-tilt-strong__measurement.bbmodel",
+        "T": "models/F-bust-small-tilt-strong__T.bbmodel",
+        "seat": "models/F-bust-small-tilt-strong__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-small-tilt-strong__measurement.bbmodel",
+          "sha256": "ec0414db7d664f8f344f438543b4d52266b62f553667aef5e9ad0baf6bb81158"
+        },
+        "T": {
+          "path": "models/F-bust-small-tilt-strong__T.bbmodel",
+          "sha256": "d0d83dfb694d2d45fd13277264eb78f006060309bd1851e530e786122cc9000e"
+        },
+        "seat": {
+          "path": "models/F-bust-small-tilt-strong__seat.bbmodel",
+          "sha256": "5dbe8407ae1ee53307af6333506262827ead783d3b515414ae1721b154cdd57e"
+        }
+      }
+    },
+    {
+      "id": "saved-r3-F-thin-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "保存R3の小さめ",
+      "parameters": {
+        "thorax": -1,
+        "bust": -1
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "保存R3の小さめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "source_ref": "F-thin-bust-small",
+      "models": {
+        "measurement": "../body-r3/models/F-thin-bust-small__measurement.bbmodel",
+        "T": "../body-r3/models/F-thin-bust-small__T.bbmodel",
+        "seat": "../body-r3/models/F-thin-bust-small__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-thin-bust-small__measurement.bbmodel",
+          "sha256": "20585152eeb8a9c164ab87f4732f1b5307642f14123c91d51c4bceeda3088f9e"
+        },
+        "T": {
+          "path": "../body-r3/models/F-thin-bust-small__T.bbmodel",
+          "sha256": "d7cc83ae87af29e1dd2e10afaa69b9cade926c9c7be077f35ff87e6a18f2dcaf"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-thin-bust-small__seat.bbmodel",
+          "sha256": "ce03934482381816632ad8282e4c3617c45667e7f115a546acf05ce32c7d885d"
+        }
+      }
+    },
+    {
+      "id": "F-thin-bust-small-tilt-shallow",
+      "sex": "F",
+      "age": 25,
+      "label": "浅め",
+      "parameters": {
+        "thorax": -1,
+        "bust": -1,
+        "bust_fit": 1.0,
+        "bust_tilt": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "浅め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-thin-bust-small-tilt-shallow__measurement.bbmodel",
+        "T": "models/F-thin-bust-small-tilt-shallow__T.bbmodel",
+        "seat": "models/F-thin-bust-small-tilt-shallow__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thin-bust-small-tilt-shallow__measurement.bbmodel",
+          "sha256": "efbdebd17b8bbcdb616823539fae3af31476e56b8d9963a2bfd3ff334f6bc8f3"
+        },
+        "T": {
+          "path": "models/F-thin-bust-small-tilt-shallow__T.bbmodel",
+          "sha256": "1a7d6b7a21344af77f90830432805cad718464a6880d8c13c969a82de7abf98b"
+        },
+        "seat": {
+          "path": "models/F-thin-bust-small-tilt-shallow__seat.bbmodel",
+          "sha256": "35c117864d55b8abce02d1cf6b7792a31d7102e6c9b1ff6867c4218831962972"
+        }
+      }
+    },
+    {
+      "id": "F-thin-bust-small-tilt-strong",
+      "sex": "F",
+      "age": 25,
+      "label": "下向き強め",
+      "parameters": {
+        "thorax": -1,
+        "bust": -1,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "下向き強め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-thin-bust-small-tilt-strong__measurement.bbmodel",
+        "T": "models/F-thin-bust-small-tilt-strong__T.bbmodel",
+        "seat": "models/F-thin-bust-small-tilt-strong__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thin-bust-small-tilt-strong__measurement.bbmodel",
+          "sha256": "c8ad0be3e500ce3ebdb60957ad85cf68fbcdd17367b00ccf8a32191153b40827"
+        },
+        "T": {
+          "path": "models/F-thin-bust-small-tilt-strong__T.bbmodel",
+          "sha256": "10eb80e07c58e430264357e02796dc9fc0bef65eb322393aa6fdfcb478d60613"
+        },
+        "seat": {
+          "path": "models/F-thin-bust-small-tilt-strong__seat.bbmodel",
+          "sha256": "40b3efd5c7cfa9a9f015fa580905d7cbde7c6e8fa393d75d14b1d3fe0c9c2eb2"
+        }
+      }
+    },
+    {
+      "id": "saved-r3-F-lean-bust-small",
+      "sex": "F",
+      "age": 25,
+      "label": "保存R3の小さめ",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1,
+        "bust": -1
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "保存R3の小さめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "source_ref": "F-lean-bust-small",
+      "models": {
+        "measurement": "../body-r3/models/F-lean-bust-small__measurement.bbmodel",
+        "T": "../body-r3/models/F-lean-bust-small__T.bbmodel",
+        "seat": "../body-r3/models/F-lean-bust-small__seat.bbmodel"
+      },
+      "model_files": {
+        "measurement": {
+          "path": "../body-r3/models/F-lean-bust-small__measurement.bbmodel",
+          "sha256": "6c2556204de3cab55d63514dd697217c6df2712258e64f6e16eba640b18dab1d"
+        },
+        "T": {
+          "path": "../body-r3/models/F-lean-bust-small__T.bbmodel",
+          "sha256": "c90950aea7b312674532afaccf686250fb7a807636352eb2f7bde8924ade074d"
+        },
+        "seat": {
+          "path": "../body-r3/models/F-lean-bust-small__seat.bbmodel",
+          "sha256": "7b645343e1ade34d74e2e276fa2954d18b6e48e0cc18e56eba7245eaaf7d1391"
+        }
+      }
+    },
+    {
+      "id": "F-lean-bust-small-tilt-shallow",
+      "sex": "F",
+      "age": 25,
+      "label": "浅め",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1,
+        "bust": -1,
+        "bust_fit": 1.0,
+        "bust_tilt": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "浅め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-lean-bust-small-tilt-shallow__measurement.bbmodel",
+        "T": "models/F-lean-bust-small-tilt-shallow__T.bbmodel",
+        "seat": "models/F-lean-bust-small-tilt-shallow__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-lean-bust-small-tilt-shallow__measurement.bbmodel",
+          "sha256": "d2635d030e178ec7b1ad67b42272efbbe7f7ea54e11fd0051f65e2dd59a5017c"
+        },
+        "T": {
+          "path": "models/F-lean-bust-small-tilt-shallow__T.bbmodel",
+          "sha256": "c4500c34b2bcbc1f2b27489203aee0d59f9483ce3b07146d2f25394095f10a65"
+        },
+        "seat": {
+          "path": "models/F-lean-bust-small-tilt-shallow__seat.bbmodel",
+          "sha256": "86a40374051cc7d2fe8541cc82386a501756c3089c9eead87aa6d81a077a46c9"
+        }
+      }
+    },
+    {
+      "id": "F-lean-bust-small-tilt-strong",
+      "sex": "F",
+      "age": 25,
+      "label": "下向き強め",
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1,
+        "bust": -1,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "下向き強め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-lean-bust-small-tilt-strong__measurement.bbmodel",
+        "T": "models/F-lean-bust-small-tilt-strong__T.bbmodel",
+        "seat": "models/F-lean-bust-small-tilt-strong__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-lean-bust-small-tilt-strong__measurement.bbmodel",
+          "sha256": "6d390746a011d033df0d48963ed23be670be0d4225209e521f30f7006b6ea314"
+        },
+        "T": {
+          "path": "models/F-lean-bust-small-tilt-strong__T.bbmodel",
+          "sha256": "bc004395740302b0496ca6fbff82eb2c14341a553dca05240201fe1336c54ab2"
+        },
+        "seat": {
+          "path": "models/F-lean-bust-small-tilt-strong__seat.bbmodel",
+          "sha256": "d44735c17929ee4fc36afe08ec58e66c517303eba50a69fe28b2eb24bf801556"
+        }
+      }
+    },
+    {
+      "id": "M-ind-shoulder-low",
+      "sex": "M",
+      "age": 25,
+      "label": "肩幅 控えめ",
+      "parameters": {
+        "shoulder_span": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "肩幅 控えめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-shoulder-low__measurement.bbmodel",
+        "T": "models/M-ind-shoulder-low__T.bbmodel",
+        "seat": "models/M-ind-shoulder-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-shoulder-low__measurement.bbmodel",
+          "sha256": "e3294ee8777b5b49d4b771d02df4abc91e3e3bb67ddd6149221d80700a9d74c0"
+        },
+        "T": {
+          "path": "models/M-ind-shoulder-low__T.bbmodel",
+          "sha256": "7d7787661d7221900314133d3783e2d1e45687ba3d78ebd59f7a5a7b542555f6"
+        },
+        "seat": {
+          "path": "models/M-ind-shoulder-low__seat.bbmodel",
+          "sha256": "435689c5db36c0b58ef9375a10d3baa029dc9147281fb9c5d4b0b583457b326c"
+        }
+      }
+    },
+    {
+      "id": "M-ind-shoulder-high",
+      "sex": "M",
+      "age": 25,
+      "label": "肩幅 広め",
+      "parameters": {
+        "shoulder_span": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "肩幅 広め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-shoulder-high__measurement.bbmodel",
+        "T": "models/M-ind-shoulder-high__T.bbmodel",
+        "seat": "models/M-ind-shoulder-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-shoulder-high__measurement.bbmodel",
+          "sha256": "b92e45adeceb9f01d5b31c984ba851440879d61fc2d626f42f594cc20d63bfd1"
+        },
+        "T": {
+          "path": "models/M-ind-shoulder-high__T.bbmodel",
+          "sha256": "61748c1d9c1061d277fea6fedf05d565893288a592511995cc05916e5ff8d297"
+        },
+        "seat": {
+          "path": "models/M-ind-shoulder-high__seat.bbmodel",
+          "sha256": "14275f5ca43165dae08e3b30ca9d00221abfa46c2093629355cf81b658b2b094"
+        }
+      }
+    },
+    {
+      "id": "M-ind-ribw-low",
+      "sex": "M",
+      "age": 25,
+      "label": "胸郭幅 控えめ",
+      "parameters": {
+        "rib_width": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胸郭幅 控えめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-ribw-low__measurement.bbmodel",
+        "T": "models/M-ind-ribw-low__T.bbmodel",
+        "seat": "models/M-ind-ribw-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-ribw-low__measurement.bbmodel",
+          "sha256": "8745d891f93af0b9917da13a5a2775807ef11fd5dbfaf9265769ed06e96e34d0"
+        },
+        "T": {
+          "path": "models/M-ind-ribw-low__T.bbmodel",
+          "sha256": "f606207ac274341b6cb09c1a1c62847cff7527698a56c1bfadb4e13ef9b59583"
+        },
+        "seat": {
+          "path": "models/M-ind-ribw-low__seat.bbmodel",
+          "sha256": "eb1741048e26d7ff1bf86f07822113df9f1b55d5fea4987c56e4f2835d5de1ca"
+        }
+      }
+    },
+    {
+      "id": "M-ind-ribw-high",
+      "sex": "M",
+      "age": 25,
+      "label": "胸郭幅 広め",
+      "parameters": {
+        "rib_width": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胸郭幅 広め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-ribw-high__measurement.bbmodel",
+        "T": "models/M-ind-ribw-high__T.bbmodel",
+        "seat": "models/M-ind-ribw-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-ribw-high__measurement.bbmodel",
+          "sha256": "d030bba7e4a332c604f75c0771705233c1fb141b2de9fe4acfae7d51f1a3112c"
+        },
+        "T": {
+          "path": "models/M-ind-ribw-high__T.bbmodel",
+          "sha256": "741a552a9c76cd85988a7cf36dc667891c75d5f49955126cc41a47aedece8f94"
+        },
+        "seat": {
+          "path": "models/M-ind-ribw-high__seat.bbmodel",
+          "sha256": "b4fbcc6e4ebe8160a85db268a852e354ff2ccd9d18b6eab17fc11aee7f8c842b"
+        }
+      }
+    },
+    {
+      "id": "M-ind-ribd-low",
+      "sex": "M",
+      "age": 25,
+      "label": "胸郭の厚み 控えめ",
+      "parameters": {
+        "rib_depth": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胸郭の厚み 控えめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-ribd-low__measurement.bbmodel",
+        "T": "models/M-ind-ribd-low__T.bbmodel",
+        "seat": "models/M-ind-ribd-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-ribd-low__measurement.bbmodel",
+          "sha256": "7044d41b3b216f208e282e2fbb4c0608e549228f21a2b64d3fdedc063a8dfc29"
+        },
+        "T": {
+          "path": "models/M-ind-ribd-low__T.bbmodel",
+          "sha256": "c86b07a36e0f9fc4d191a789554e5bb2f724ebf1424bf4f72bfb67ea6cede8fa"
+        },
+        "seat": {
+          "path": "models/M-ind-ribd-low__seat.bbmodel",
+          "sha256": "b3edadfd52106652d0910d2963f9b9a95faea38cd1705cce39a7a2f8bc3fb0f2"
+        }
+      }
+    },
+    {
+      "id": "M-ind-ribd-high",
+      "sex": "M",
+      "age": 25,
+      "label": "胸郭の厚み 厚め",
+      "parameters": {
+        "rib_depth": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胸郭の厚み 厚め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-ribd-high__measurement.bbmodel",
+        "T": "models/M-ind-ribd-high__T.bbmodel",
+        "seat": "models/M-ind-ribd-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-ribd-high__measurement.bbmodel",
+          "sha256": "8ff7da4bcea6eb770f75bd527c34345930d1be270e294853e3bf57a86f2a8d7e"
+        },
+        "T": {
+          "path": "models/M-ind-ribd-high__T.bbmodel",
+          "sha256": "400817d15b0697216d114ada6dcfbb70012936b6001fd53a21cc6b7ad8c7e79a"
+        },
+        "seat": {
+          "path": "models/M-ind-ribd-high__seat.bbmodel",
+          "sha256": "6f4b146b5369d417fc2fe69d30032d582e6d76cc20b0e055f54de81406a9daa6"
+        }
+      }
+    },
+    {
+      "id": "M-ind-pelvis-low",
+      "sex": "M",
+      "age": 25,
+      "label": "骨盤幅 控えめ",
+      "parameters": {
+        "pelvis_width": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨盤幅 控えめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-pelvis-low__measurement.bbmodel",
+        "T": "models/M-ind-pelvis-low__T.bbmodel",
+        "seat": "models/M-ind-pelvis-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-pelvis-low__measurement.bbmodel",
+          "sha256": "d5988acf0aa7f6dab5acdcfa605783673fb9fc0a68c9cefaf1e88c996ee32828"
+        },
+        "T": {
+          "path": "models/M-ind-pelvis-low__T.bbmodel",
+          "sha256": "2d0c3cf5e31c78d814415f4395aebd9a4d7ed5158cc0f55adc72885657a08504"
+        },
+        "seat": {
+          "path": "models/M-ind-pelvis-low__seat.bbmodel",
+          "sha256": "1ab0ba52e15a840b77b259137ed401bc34514ee0ee42a75583a4e19611b5838a"
+        }
+      }
+    },
+    {
+      "id": "M-ind-pelvis-high",
+      "sex": "M",
+      "age": 25,
+      "label": "骨盤幅 広め",
+      "parameters": {
+        "pelvis_width": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨盤幅 広め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-pelvis-high__measurement.bbmodel",
+        "T": "models/M-ind-pelvis-high__T.bbmodel",
+        "seat": "models/M-ind-pelvis-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-pelvis-high__measurement.bbmodel",
+          "sha256": "50cd4b97c83d844c0d80b21c161fd64a3a52acbcf1c2a38845884342eec5fd67"
+        },
+        "T": {
+          "path": "models/M-ind-pelvis-high__T.bbmodel",
+          "sha256": "d4b773879ffe790389348bc67a5fb63d7fcd6f0468c7a51bb63285606f58870b"
+        },
+        "seat": {
+          "path": "models/M-ind-pelvis-high__seat.bbmodel",
+          "sha256": "8feb4179b0c66314b037e20286e6a093d125da6b50a3668892cd863136c51db8"
+        }
+      }
+    },
+    {
+      "id": "M-ind-ratio-low",
+      "sex": "M",
+      "age": 25,
+      "label": "胴と脚の配分 胴長側",
+      "parameters": {
+        "torso_leg": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胴と脚の配分 胴長側",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-ratio-low__measurement.bbmodel",
+        "T": "models/M-ind-ratio-low__T.bbmodel",
+        "seat": "models/M-ind-ratio-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-ratio-low__measurement.bbmodel",
+          "sha256": "c7c59e8eb41f0d8f7606a75212f6c2ee1135ee1e57a11aaf72150bb74f2893f0"
+        },
+        "T": {
+          "path": "models/M-ind-ratio-low__T.bbmodel",
+          "sha256": "9f0731e80975dd5ad383db76d104ec6310c68d595f08cfe839d05349a01a2c92"
+        },
+        "seat": {
+          "path": "models/M-ind-ratio-low__seat.bbmodel",
+          "sha256": "6f0ad838f42f6bbc5165a812ed0f6ebda4722daec825f4486524782519b101b5"
+        }
+      }
+    },
+    {
+      "id": "M-ind-ratio-high",
+      "sex": "M",
+      "age": 25,
+      "label": "胴と脚の配分 脚長側",
+      "parameters": {
+        "torso_leg": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胴と脚の配分 脚長側",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-ind-ratio-high__measurement.bbmodel",
+        "T": "models/M-ind-ratio-high__T.bbmodel",
+        "seat": "models/M-ind-ratio-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-ind-ratio-high__measurement.bbmodel",
+          "sha256": "1fdc61869750f4d48f00042a641bb26d3ed61e02bb4f8fdc34008cbfa9a0f2b5"
+        },
+        "T": {
+          "path": "models/M-ind-ratio-high__T.bbmodel",
+          "sha256": "e9a78c58a8e171699ab35956c6a8fca82e9e355f143a98f260385e281435b5cb"
+        },
+        "seat": {
+          "path": "models/M-ind-ratio-high__seat.bbmodel",
+          "sha256": "b21915c78664df2b4b5634025c511cdb8d2fa85ba1c02fb8bb21d5e5ba3b3345"
+        }
+      }
+    },
+    {
+      "id": "M-frame-wide-shoulder",
+      "sex": "M",
+      "age": 25,
+      "label": "肩は広い・胸郭は細い",
+      "parameters": {
+        "shoulder_span": 1.0,
+        "rib_width": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "肩は広い・胸郭は細い",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-frame-wide-shoulder__measurement.bbmodel",
+        "T": "models/M-frame-wide-shoulder__T.bbmodel",
+        "seat": "models/M-frame-wide-shoulder__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-frame-wide-shoulder__measurement.bbmodel",
+          "sha256": "e67fe8b22be0c584cd314a7f5c5a04e87e00fa8df0b1d96d00b3447595064591"
+        },
+        "T": {
+          "path": "models/M-frame-wide-shoulder__T.bbmodel",
+          "sha256": "504351a26b1e2849da0d51b981bad58cb7c95ab3bb87d4a08ad99ad2e8324e67"
+        },
+        "seat": {
+          "path": "models/M-frame-wide-shoulder__seat.bbmodel",
+          "sha256": "1f31196b878900cdf5b475e61a8e77ab37bf37a74fee238d6d18ad552ae30a89"
+        }
+      }
+    },
+    {
+      "id": "M-frame-deep-rib",
+      "sex": "M",
+      "age": 25,
+      "label": "肩は控えめ・胸郭は厚い",
+      "parameters": {
+        "shoulder_span": -1.0,
+        "rib_depth": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "肩は控えめ・胸郭は厚い",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-frame-deep-rib__measurement.bbmodel",
+        "T": "models/M-frame-deep-rib__T.bbmodel",
+        "seat": "models/M-frame-deep-rib__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-frame-deep-rib__measurement.bbmodel",
+          "sha256": "79ff198002904ae71a63c03814f922df462c55cca97481d1912090301e782029"
+        },
+        "T": {
+          "path": "models/M-frame-deep-rib__T.bbmodel",
+          "sha256": "bddf259fbbe239ac6271ceed30862e8a37823d7536d1340afa91222249af5768"
+        },
+        "seat": {
+          "path": "models/M-frame-deep-rib__seat.bbmodel",
+          "sha256": "6af1541bc2f0f26a20faf38c0d42fc882be202ae20610f508ec20d606124a273"
+        }
+      }
+    },
+    {
+      "id": "M-fat-belly-mid",
+      "sex": "M",
+      "age": 25,
+      "label": "高脂肪＋下腹中間",
+      "parameters": {
+        "flesh": 1.0,
+        "belly": 0.5
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "高脂肪＋下腹中間",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-fat-belly-mid__measurement.bbmodel",
+        "T": "models/M-fat-belly-mid__T.bbmodel",
+        "seat": "models/M-fat-belly-mid__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-fat-belly-mid__measurement.bbmodel",
+          "sha256": "9075f8f56d6e3d27da040ea86d3e68c36753464788135a9d5c9cf1e611f1e18f"
+        },
+        "T": {
+          "path": "models/M-fat-belly-mid__T.bbmodel",
+          "sha256": "8bcd5ece1cb22f7ad8630341894aada67d9748d4c95984a13eff23260d9525f2"
+        },
+        "seat": {
+          "path": "models/M-fat-belly-mid__seat.bbmodel",
+          "sha256": "50e66680ec02c0c4924adecda5fb8c205eec29329f735f2fb9b77f27df1eb02b"
+        }
+      }
+    },
+    {
+      "id": "M-fat-belly-high",
+      "sex": "M",
+      "age": 25,
+      "label": "高脂肪＋強い下腹",
+      "parameters": {
+        "flesh": 1.0,
+        "belly": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "高脂肪＋強い下腹",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-fat-belly-high__measurement.bbmodel",
+        "T": "models/M-fat-belly-high__T.bbmodel",
+        "seat": "models/M-fat-belly-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-fat-belly-high__measurement.bbmodel",
+          "sha256": "3e57ab3fd8c60d59d4f6d3550775faa1298d24790751d0875cbe0910de25ec75"
+        },
+        "T": {
+          "path": "models/M-fat-belly-high__T.bbmodel",
+          "sha256": "7f2e6b70ecb58cf0bc29b44a7832223bb5fe0026862e71b1f710e184412efe03"
+        },
+        "seat": {
+          "path": "models/M-fat-belly-high__seat.bbmodel",
+          "sha256": "be49263eafc47e0285530c77547c6bad515ea2158eaaade3f07da15941657235"
+        }
+      }
+    },
+    {
+      "id": "M-skeleton-mid-quarter",
+      "sex": "M",
+      "age": 25,
+      "label": "骨格の中間 0.25",
+      "parameters": {
+        "shoulder_span": 0.25,
+        "rib_width": -0.25,
+        "rib_depth": 0.1,
+        "pelvis_width": -0.1,
+        "torso_leg": 0.125
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨格の中間 0.25",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-skeleton-mid-quarter__measurement.bbmodel",
+        "T": "models/M-skeleton-mid-quarter__T.bbmodel",
+        "seat": "models/M-skeleton-mid-quarter__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-skeleton-mid-quarter__measurement.bbmodel",
+          "sha256": "5857bdcc7558b29a1ffc13811a83af5810fc4be331e77d5da8be0f4cafa5efb9"
+        },
+        "T": {
+          "path": "models/M-skeleton-mid-quarter__T.bbmodel",
+          "sha256": "4e6910bc1fa98f770a55f67bfd41fad763587405253bb87e24d41d9e4d4981dd"
+        },
+        "seat": {
+          "path": "models/M-skeleton-mid-quarter__seat.bbmodel",
+          "sha256": "0294258c0dac30cafbd9d405f1804566d46e2fca6c6cfb19256b1d5d8ec1cda8"
+        }
+      }
+    },
+    {
+      "id": "M-skeleton-mid-half",
+      "sex": "M",
+      "age": 25,
+      "label": "骨格の中間 0.5",
+      "parameters": {
+        "shoulder_span": 0.5,
+        "rib_width": -0.5,
+        "rib_depth": 0.2,
+        "pelvis_width": -0.2,
+        "torso_leg": 0.25
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨格の中間 0.5",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-skeleton-mid-half__measurement.bbmodel",
+        "T": "models/M-skeleton-mid-half__T.bbmodel",
+        "seat": "models/M-skeleton-mid-half__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-skeleton-mid-half__measurement.bbmodel",
+          "sha256": "db5e691a06709899ee5786a1d7035a36ef2dc03b5611e85fb3977f68ab1c7696"
+        },
+        "T": {
+          "path": "models/M-skeleton-mid-half__T.bbmodel",
+          "sha256": "9360f20bb75db277ce333d311c410f4d0cdcd9fa948113ccc82ffb6d13c18f44"
+        },
+        "seat": {
+          "path": "models/M-skeleton-mid-half__seat.bbmodel",
+          "sha256": "a254a1b3eaca59ad013550f0d84113544fb5f043e2acbe557cff63262f7667e8"
+        }
+      }
+    },
+    {
+      "id": "M-skeleton-mid-threequarter",
+      "sex": "M",
+      "age": 25,
+      "label": "骨格の中間 0.75",
+      "parameters": {
+        "shoulder_span": 0.75,
+        "rib_width": -0.75,
+        "rib_depth": 0.30000000000000004,
+        "pelvis_width": -0.30000000000000004,
+        "torso_leg": 0.375
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨格の中間 0.75",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/M-skeleton-mid-threequarter__measurement.bbmodel",
+        "T": "models/M-skeleton-mid-threequarter__T.bbmodel",
+        "seat": "models/M-skeleton-mid-threequarter__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/M-skeleton-mid-threequarter__measurement.bbmodel",
+          "sha256": "c777dda5890ad7cce60507b3ead8f9545b14f3d42fcd422f7ea2d17bdad5c746"
+        },
+        "T": {
+          "path": "models/M-skeleton-mid-threequarter__T.bbmodel",
+          "sha256": "49d338a650119d71427998380e500e771e04e3990b4da9d6761547fd2c82ba32"
+        },
+        "seat": {
+          "path": "models/M-skeleton-mid-threequarter__seat.bbmodel",
+          "sha256": "a7748dd983e2defc70667df2a8c45aef4f3ce812f6f746989558ee577018c1bf"
+        }
+      }
+    },
+    {
+      "id": "F-ind-shoulder-low",
+      "sex": "F",
+      "age": 25,
+      "label": "肩幅 控えめ",
+      "parameters": {
+        "shoulder_span": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "肩幅 控えめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-shoulder-low__measurement.bbmodel",
+        "T": "models/F-ind-shoulder-low__T.bbmodel",
+        "seat": "models/F-ind-shoulder-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-shoulder-low__measurement.bbmodel",
+          "sha256": "f077fc6a70c71c237e676fc5bdd1d896934c419f643a9bf3b9241924712eea64"
+        },
+        "T": {
+          "path": "models/F-ind-shoulder-low__T.bbmodel",
+          "sha256": "65d9556923409b6f803183524d16e420fe9af92cfb65b8c10b200cf79b6c82b5"
+        },
+        "seat": {
+          "path": "models/F-ind-shoulder-low__seat.bbmodel",
+          "sha256": "641c17b33d2b30f274ad602d03c655bcb6583c45aa374daeee34930c4d50f4e8"
+        }
+      }
+    },
+    {
+      "id": "F-ind-shoulder-high",
+      "sex": "F",
+      "age": 25,
+      "label": "肩幅 広め",
+      "parameters": {
+        "shoulder_span": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "肩幅 広め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-shoulder-high__measurement.bbmodel",
+        "T": "models/F-ind-shoulder-high__T.bbmodel",
+        "seat": "models/F-ind-shoulder-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-shoulder-high__measurement.bbmodel",
+          "sha256": "ab7dec11a479bb8318073053ce7755b8debec0b756f9f21a515f08640808b594"
+        },
+        "T": {
+          "path": "models/F-ind-shoulder-high__T.bbmodel",
+          "sha256": "d0ad8a22d319ca155c7f992b5711ee04e7411516e2a4d0236d12d7288fa56868"
+        },
+        "seat": {
+          "path": "models/F-ind-shoulder-high__seat.bbmodel",
+          "sha256": "2ea350fa6e838f0001a975b3b5c6c87862ca4052bb9f4ea3f69ce337f6f38110"
+        }
+      }
+    },
+    {
+      "id": "F-ind-ribw-low",
+      "sex": "F",
+      "age": 25,
+      "label": "胸郭幅 控えめ",
+      "parameters": {
+        "rib_width": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胸郭幅 控えめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-ribw-low__measurement.bbmodel",
+        "T": "models/F-ind-ribw-low__T.bbmodel",
+        "seat": "models/F-ind-ribw-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-ribw-low__measurement.bbmodel",
+          "sha256": "e6f7dedd75c4ee4a70f7342de796e7fdfd4033ed81e6592aa167a1f353916611"
+        },
+        "T": {
+          "path": "models/F-ind-ribw-low__T.bbmodel",
+          "sha256": "b8d0e98831f74c794dcb26e5d73a0c768c086a0a60c199a5de2d01cba303c599"
+        },
+        "seat": {
+          "path": "models/F-ind-ribw-low__seat.bbmodel",
+          "sha256": "ba0780fd2ce2084f63b8bdf3a60799a0b5e1c6804745899f0b2db686456c5f19"
+        }
+      }
+    },
+    {
+      "id": "F-ind-ribw-high",
+      "sex": "F",
+      "age": 25,
+      "label": "胸郭幅 広め",
+      "parameters": {
+        "rib_width": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胸郭幅 広め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-ribw-high__measurement.bbmodel",
+        "T": "models/F-ind-ribw-high__T.bbmodel",
+        "seat": "models/F-ind-ribw-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-ribw-high__measurement.bbmodel",
+          "sha256": "e3aac881bf4a556bafb2f3af919e0a510a7119bcc0a74941d02186b691547104"
+        },
+        "T": {
+          "path": "models/F-ind-ribw-high__T.bbmodel",
+          "sha256": "50d991848b094dd69382a35a4ca9ac5dc25b1fc65a4e8934133bd2034badcc39"
+        },
+        "seat": {
+          "path": "models/F-ind-ribw-high__seat.bbmodel",
+          "sha256": "5565deef27ac50c2dd5ff1bc6ea2473aadaf5fa2599581272f9779bf2fc2019a"
+        }
+      }
+    },
+    {
+      "id": "F-ind-ribd-low",
+      "sex": "F",
+      "age": 25,
+      "label": "胸郭の厚み 控えめ",
+      "parameters": {
+        "rib_depth": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胸郭の厚み 控えめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-ribd-low__measurement.bbmodel",
+        "T": "models/F-ind-ribd-low__T.bbmodel",
+        "seat": "models/F-ind-ribd-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-ribd-low__measurement.bbmodel",
+          "sha256": "33061611aeceea930786c385c0a5acb1ce61b39d86974d689b6a56a123089565"
+        },
+        "T": {
+          "path": "models/F-ind-ribd-low__T.bbmodel",
+          "sha256": "ced9b7096ac100f8eb1c9f86cc2ac67799949c4a0fe319e9b284bdcd468a8012"
+        },
+        "seat": {
+          "path": "models/F-ind-ribd-low__seat.bbmodel",
+          "sha256": "e30f5fb43cf0276da11f64c71b41ba6f30e1cc3d1fde4197b51c8aee444b4da5"
+        }
+      }
+    },
+    {
+      "id": "F-ind-ribd-high",
+      "sex": "F",
+      "age": 25,
+      "label": "胸郭の厚み 厚め",
+      "parameters": {
+        "rib_depth": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胸郭の厚み 厚め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-ribd-high__measurement.bbmodel",
+        "T": "models/F-ind-ribd-high__T.bbmodel",
+        "seat": "models/F-ind-ribd-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-ribd-high__measurement.bbmodel",
+          "sha256": "ad5fc6c7481a4d3c4a3628cba5e8284e5c822cc20f62d8b5e0f1637e977cf93f"
+        },
+        "T": {
+          "path": "models/F-ind-ribd-high__T.bbmodel",
+          "sha256": "2639e83acd47519c0151ba689ac7d210c8e685f86021007486211b8db2464f8d"
+        },
+        "seat": {
+          "path": "models/F-ind-ribd-high__seat.bbmodel",
+          "sha256": "28bbf574d72da2f6313b44eed6a87023ba76a2a4a08bafabb295640a57df4584"
+        }
+      }
+    },
+    {
+      "id": "F-ind-pelvis-low",
+      "sex": "F",
+      "age": 25,
+      "label": "骨盤幅 控えめ",
+      "parameters": {
+        "pelvis_width": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨盤幅 控えめ",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-pelvis-low__measurement.bbmodel",
+        "T": "models/F-ind-pelvis-low__T.bbmodel",
+        "seat": "models/F-ind-pelvis-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-pelvis-low__measurement.bbmodel",
+          "sha256": "6d600cb7d247eb3242670849bac12f52c058cbbde04af4890e6d72d8fcaa3b1d"
+        },
+        "T": {
+          "path": "models/F-ind-pelvis-low__T.bbmodel",
+          "sha256": "783f0c715fe720b6ee4d326e605fbebe080a73be7ddd44b70285c64f9c049943"
+        },
+        "seat": {
+          "path": "models/F-ind-pelvis-low__seat.bbmodel",
+          "sha256": "559a43f3195cf032a8bbc5334c6c8bd86c28eacb0b6756e3cd59f81c52fc24e8"
+        }
+      }
+    },
+    {
+      "id": "F-ind-pelvis-high",
+      "sex": "F",
+      "age": 25,
+      "label": "骨盤幅 広め",
+      "parameters": {
+        "pelvis_width": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨盤幅 広め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-pelvis-high__measurement.bbmodel",
+        "T": "models/F-ind-pelvis-high__T.bbmodel",
+        "seat": "models/F-ind-pelvis-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-pelvis-high__measurement.bbmodel",
+          "sha256": "ca9b52fccee669ebcd6464b1104b13cbd45a03166fc6eafc056dc12b77b52df8"
+        },
+        "T": {
+          "path": "models/F-ind-pelvis-high__T.bbmodel",
+          "sha256": "0ad6126382e967a4b35bce20c87fa74b418bf0d60b42c9c62f640cf428c61a05"
+        },
+        "seat": {
+          "path": "models/F-ind-pelvis-high__seat.bbmodel",
+          "sha256": "d25c4d94450b9b9e5b8a6cd8be2fd5208d8ec38f3b9eb515072595036517dfa6"
+        }
+      }
+    },
+    {
+      "id": "F-ind-ratio-low",
+      "sex": "F",
+      "age": 25,
+      "label": "胴と脚の配分 胴長側",
+      "parameters": {
+        "torso_leg": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胴と脚の配分 胴長側",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-ratio-low__measurement.bbmodel",
+        "T": "models/F-ind-ratio-low__T.bbmodel",
+        "seat": "models/F-ind-ratio-low__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-ratio-low__measurement.bbmodel",
+          "sha256": "9c4c72a6e537e396e7c0dae4c5a496a09ca7e38e37ecb0aa0b97e8f836e93cfd"
+        },
+        "T": {
+          "path": "models/F-ind-ratio-low__T.bbmodel",
+          "sha256": "c6652d364eddbe27de9aed83193482b419d1c98cd319c664a931f53b2196e8e2"
+        },
+        "seat": {
+          "path": "models/F-ind-ratio-low__seat.bbmodel",
+          "sha256": "3e743a08a80ad31d53c7cfbd969bcd6629822f497f50215121154919f3b9542f"
+        }
+      }
+    },
+    {
+      "id": "F-ind-ratio-high",
+      "sex": "F",
+      "age": 25,
+      "label": "胴と脚の配分 脚長側",
+      "parameters": {
+        "torso_leg": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "胴と脚の配分 脚長側",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-ind-ratio-high__measurement.bbmodel",
+        "T": "models/F-ind-ratio-high__T.bbmodel",
+        "seat": "models/F-ind-ratio-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-ind-ratio-high__measurement.bbmodel",
+          "sha256": "ac025dad96bb302f349f0bad7f2ea8817ba3a5d9f3a203d07b3a5d274b0d99c9"
+        },
+        "T": {
+          "path": "models/F-ind-ratio-high__T.bbmodel",
+          "sha256": "adadf729390d2a80b404f50a9677332ac087df1b6a43579b6ce96a689d62c486"
+        },
+        "seat": {
+          "path": "models/F-ind-ratio-high__seat.bbmodel",
+          "sha256": "8abe886a3115e6fd3d191ce967d038d9317df186cf5acb01dedc356cb5d65d77"
+        }
+      }
+    },
+    {
+      "id": "F-frame-wide-shoulder",
+      "sex": "F",
+      "age": 25,
+      "label": "肩は広い・胸郭は細い",
+      "parameters": {
+        "shoulder_span": 1.0,
+        "rib_width": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "肩は広い・胸郭は細い",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-frame-wide-shoulder__measurement.bbmodel",
+        "T": "models/F-frame-wide-shoulder__T.bbmodel",
+        "seat": "models/F-frame-wide-shoulder__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-frame-wide-shoulder__measurement.bbmodel",
+          "sha256": "53c671ef1d4acffa546f7681842d9eaf5cbf642b1aaac97312eea50952cb4beb"
+        },
+        "T": {
+          "path": "models/F-frame-wide-shoulder__T.bbmodel",
+          "sha256": "0fd31a54349519e24a255239453330ea9c565f2d1572b6162487752ed4e63b9d"
+        },
+        "seat": {
+          "path": "models/F-frame-wide-shoulder__seat.bbmodel",
+          "sha256": "2b0596a4146c46b7a0be302e657ef0a99e2f7b7f9a735de3479d8ea895757191"
+        }
+      }
+    },
+    {
+      "id": "F-frame-deep-rib",
+      "sex": "F",
+      "age": 25,
+      "label": "肩は控えめ・胸郭は厚い",
+      "parameters": {
+        "shoulder_span": -1.0,
+        "rib_depth": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "肩は控えめ・胸郭は厚い",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-frame-deep-rib__measurement.bbmodel",
+        "T": "models/F-frame-deep-rib__T.bbmodel",
+        "seat": "models/F-frame-deep-rib__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-frame-deep-rib__measurement.bbmodel",
+          "sha256": "c005b819cabb47c20f08e34f612f2abb5ed67c003607b5b614e9a1455ff13db9"
+        },
+        "T": {
+          "path": "models/F-frame-deep-rib__T.bbmodel",
+          "sha256": "7f797ebf4c597e44f7db7cc95e97be77f4fc0b8bb69992821697209ba56e0a18"
+        },
+        "seat": {
+          "path": "models/F-frame-deep-rib__seat.bbmodel",
+          "sha256": "f7289a4da48752699191bfd1015a9849211eeb1ec84b35dce5eef71025abfc8d"
+        }
+      }
+    },
+    {
+      "id": "F-fat-belly-mid",
+      "sex": "F",
+      "age": 25,
+      "label": "高脂肪＋下腹中間",
+      "parameters": {
+        "flesh": 1.0,
+        "belly": 0.5
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "高脂肪＋下腹中間",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-fat-belly-mid__measurement.bbmodel",
+        "T": "models/F-fat-belly-mid__T.bbmodel",
+        "seat": "models/F-fat-belly-mid__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-fat-belly-mid__measurement.bbmodel",
+          "sha256": "9b2e967be940bc13a3eb8e1bd33a943b760b7ffe3a27a6c8b7b747371cbf9377"
+        },
+        "T": {
+          "path": "models/F-fat-belly-mid__T.bbmodel",
+          "sha256": "d036bb35c5cf27edd7e96cf19a8ad2c129aaec5d17d3e5b8ce3d15f54730ab2e"
+        },
+        "seat": {
+          "path": "models/F-fat-belly-mid__seat.bbmodel",
+          "sha256": "9079382db1519b3f74cc7417f05c41b2a4d20ccf7c931e0d93d092abe58b0ed0"
+        }
+      }
+    },
+    {
+      "id": "F-fat-belly-high",
+      "sex": "F",
+      "age": 25,
+      "label": "高脂肪＋強い下腹",
+      "parameters": {
+        "flesh": 1.0,
+        "belly": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "高脂肪＋強い下腹",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-fat-belly-high__measurement.bbmodel",
+        "T": "models/F-fat-belly-high__T.bbmodel",
+        "seat": "models/F-fat-belly-high__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-fat-belly-high__measurement.bbmodel",
+          "sha256": "962222e97abf541db2f75ea23689483752d2f448ab24e9324db9abddd6f58e39"
+        },
+        "T": {
+          "path": "models/F-fat-belly-high__T.bbmodel",
+          "sha256": "3f02bb122f5971d84cb9811f90ad3f6b626f2d7fba9d967441d9f75a327dd134"
+        },
+        "seat": {
+          "path": "models/F-fat-belly-high__seat.bbmodel",
+          "sha256": "33c773635c6b023a6173ec33c2459f134fb4d0e62d6ef6ccdbc2c3f62ef1bfc3"
+        }
+      }
+    },
+    {
+      "id": "F-skeleton-mid-quarter",
+      "sex": "F",
+      "age": 25,
+      "label": "骨格の中間 0.25",
+      "parameters": {
+        "shoulder_span": 0.25,
+        "rib_width": -0.25,
+        "rib_depth": 0.1,
+        "pelvis_width": -0.1,
+        "torso_leg": 0.125
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨格の中間 0.25",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-skeleton-mid-quarter__measurement.bbmodel",
+        "T": "models/F-skeleton-mid-quarter__T.bbmodel",
+        "seat": "models/F-skeleton-mid-quarter__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-skeleton-mid-quarter__measurement.bbmodel",
+          "sha256": "9ec70d41d3118f56f10aa135aa3f85fa134c133ec582e7c4e6c17421e9e6135b"
+        },
+        "T": {
+          "path": "models/F-skeleton-mid-quarter__T.bbmodel",
+          "sha256": "e5f065c835c967523349b6425e61a9d20d8ce0354b6a810ab008f9e5cbaf6003"
+        },
+        "seat": {
+          "path": "models/F-skeleton-mid-quarter__seat.bbmodel",
+          "sha256": "21e107a6426eb5fbf5ac7df1f366597252c4de7caf04c466e986a745b0e501a6"
+        }
+      }
+    },
+    {
+      "id": "F-skeleton-mid-half",
+      "sex": "F",
+      "age": 25,
+      "label": "骨格の中間 0.5",
+      "parameters": {
+        "shoulder_span": 0.5,
+        "rib_width": -0.5,
+        "rib_depth": 0.2,
+        "pelvis_width": -0.2,
+        "torso_leg": 0.25
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨格の中間 0.5",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-skeleton-mid-half__measurement.bbmodel",
+        "T": "models/F-skeleton-mid-half__T.bbmodel",
+        "seat": "models/F-skeleton-mid-half__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-skeleton-mid-half__measurement.bbmodel",
+          "sha256": "88ee2ec237ddb13766b457b5f99c293029798e44426dfde3c4e685a477d6b84f"
+        },
+        "T": {
+          "path": "models/F-skeleton-mid-half__T.bbmodel",
+          "sha256": "f16dfb0c9b1a5e7546ca8396856dfee7750880fcc6dc5bb5ff1f14f06658ad25"
+        },
+        "seat": {
+          "path": "models/F-skeleton-mid-half__seat.bbmodel",
+          "sha256": "dd41190dc2e9303d688321ad6cf1497cdc21d4e343791236dfc0366cb21a7922"
+        }
+      }
+    },
+    {
+      "id": "F-skeleton-mid-threequarter",
+      "sex": "F",
+      "age": 25,
+      "label": "骨格の中間 0.75",
+      "parameters": {
+        "shoulder_span": 0.75,
+        "rib_width": -0.75,
+        "rib_depth": 0.30000000000000004,
+        "pelvis_width": -0.30000000000000004,
+        "torso_leg": 0.375
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "骨格の中間 0.75",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-skeleton-mid-threequarter__measurement.bbmodel",
+        "T": "models/F-skeleton-mid-threequarter__T.bbmodel",
+        "seat": "models/F-skeleton-mid-threequarter__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-skeleton-mid-threequarter__measurement.bbmodel",
+          "sha256": "66c99f1cceda5ee181d0caab4efb1ecb5ab06243e33c46a0cf9f20a4aa2f0563"
+        },
+        "T": {
+          "path": "models/F-skeleton-mid-threequarter__T.bbmodel",
+          "sha256": "bb28f7bc3c44bca6e218c1025906142a177fef28bfe937a99d4c99f0153d7689"
+        },
+        "seat": {
+          "path": "models/F-skeleton-mid-threequarter__seat.bbmodel",
+          "sha256": "1246df9793b801966e7cc9902d88fabac3e33b92dd2bbc8ac1f56e5aebaa3360"
+        }
+      }
+    },
+    {
+      "id": "F-thinlean-fit-shallow",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い細身＋浅め",
+      "parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": -1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "薄い細身＋浅め",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-thinlean-fit-shallow__measurement.bbmodel",
+        "T": "models/F-thinlean-fit-shallow__T.bbmodel",
+        "seat": "models/F-thinlean-fit-shallow__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thinlean-fit-shallow__measurement.bbmodel",
+          "sha256": "aea8b1ecf147fd779a6f6ab4eef727796aaa223ea40c5f287cf3959137f50f0d"
+        },
+        "T": {
+          "path": "models/F-thinlean-fit-shallow__T.bbmodel",
+          "sha256": "bb1e1652724b58902572d76ecd02def9b491eb262c32d61e4f471a83de0aa854"
+        },
+        "seat": {
+          "path": "models/F-thinlean-fit-shallow__seat.bbmodel",
+          "sha256": "250c8264d2e25fe37ac86900fbb36fac77b02d779abaa8fb2e03d2dad9dcec00"
+        }
+      }
+    },
+    {
+      "id": "F-thinlean-fit-current",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い細身＋現行",
+      "parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 0.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "薄い細身＋現行",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-thinlean-fit-current__measurement.bbmodel",
+        "T": "models/F-thinlean-fit-current__T.bbmodel",
+        "seat": "models/F-thinlean-fit-current__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thinlean-fit-current__measurement.bbmodel",
+          "sha256": "4e72cf5c3c18d3070ac15e090b866e538ce1696a9f2486987f60e70e7ed9e163"
+        },
+        "T": {
+          "path": "models/F-thinlean-fit-current__T.bbmodel",
+          "sha256": "1bf0d0bd10156b51fc76865bebba82170a8b1c6452a76abd82c81723517c4cc5"
+        },
+        "seat": {
+          "path": "models/F-thinlean-fit-current__seat.bbmodel",
+          "sha256": "46d91dbf3c4565e8a8cfbfede24894180c07ab86ac364f85a5c95f42dbf3f4f9"
+        }
+      }
+    },
+    {
+      "id": "F-thinlean-fit-strong",
+      "sex": "F",
+      "age": 25,
+      "label": "薄い細身＋下向き",
+      "parameters": {
+        "rib_width": -0.5,
+        "rib_depth": -1.0,
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "bust": -1.0,
+        "bust_fit": 1.0,
+        "bust_tilt": 1.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "薄い細身＋下向き",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-thinlean-fit-strong__measurement.bbmodel",
+        "T": "models/F-thinlean-fit-strong__T.bbmodel",
+        "seat": "models/F-thinlean-fit-strong__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-thinlean-fit-strong__measurement.bbmodel",
+          "sha256": "d08fe4ae9388cb343f1e3779b7a8327cf92a919758fae3103016f2ebb6f0a1f7"
+        },
+        "T": {
+          "path": "models/F-thinlean-fit-strong__T.bbmodel",
+          "sha256": "975292cbcdf8fa08e09294b828e674a617634dcf6e34b53872911cddb8f24570"
+        },
+        "seat": {
+          "path": "models/F-thinlean-fit-strong__seat.bbmodel",
+          "sha256": "614976a8c7cbf4ac742518ad36619c0170bab13511147729778413e4f003bfe6"
+        }
+      }
+    },
+    {
+      "id": "F-bust-fit-mid-quarter",
+      "sex": "F",
+      "age": 25,
+      "label": "接合の中間 0.25",
+      "parameters": {
+        "bust": -1.0,
+        "bust_fit": 0.25,
+        "bust_tilt": 0.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "接合の中間 0.25",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-bust-fit-mid-quarter__measurement.bbmodel",
+        "T": "models/F-bust-fit-mid-quarter__T.bbmodel",
+        "seat": "models/F-bust-fit-mid-quarter__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-fit-mid-quarter__measurement.bbmodel",
+          "sha256": "6f56fc4f15f32f2c21516f02ed62fd846dcc55ff3c2b1d437ea0ef3ab81f2179"
+        },
+        "T": {
+          "path": "models/F-bust-fit-mid-quarter__T.bbmodel",
+          "sha256": "06a42f4175d64a60a9530b90a2e6d0ec88080680872f9f3a3f1915512eacf2fd"
+        },
+        "seat": {
+          "path": "models/F-bust-fit-mid-quarter__seat.bbmodel",
+          "sha256": "3bb8570d142086285e1009d1d960ac4d13650a8a45253a5e828f439dc03ad947"
+        }
+      }
+    },
+    {
+      "id": "F-bust-fit-mid-half",
+      "sex": "F",
+      "age": 25,
+      "label": "接合の中間 0.5",
+      "parameters": {
+        "bust": -1.0,
+        "bust_fit": 0.5,
+        "bust_tilt": 0.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "接合の中間 0.5",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-bust-fit-mid-half__measurement.bbmodel",
+        "T": "models/F-bust-fit-mid-half__T.bbmodel",
+        "seat": "models/F-bust-fit-mid-half__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-fit-mid-half__measurement.bbmodel",
+          "sha256": "16777cb1858711a1c0a9914c468d05cbfd2bc59493243f15579bf4523f321e54"
+        },
+        "T": {
+          "path": "models/F-bust-fit-mid-half__T.bbmodel",
+          "sha256": "6f5f98acb95bdb4bcd5a69d7cd76bce39167bdbc3294535b7001e7428b52d90e"
+        },
+        "seat": {
+          "path": "models/F-bust-fit-mid-half__seat.bbmodel",
+          "sha256": "a364a8121eae01e88e8a82cf14e7908eb98acae8eab9255b086523033d9cd9bb"
+        }
+      }
+    },
+    {
+      "id": "F-bust-fit-mid-threequarter",
+      "sex": "F",
+      "age": 25,
+      "label": "接合の中間 0.75",
+      "parameters": {
+        "bust": -1.0,
+        "bust_fit": 0.75,
+        "bust_tilt": 0.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "接合の中間 0.75",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-bust-fit-mid-threequarter__measurement.bbmodel",
+        "T": "models/F-bust-fit-mid-threequarter__T.bbmodel",
+        "seat": "models/F-bust-fit-mid-threequarter__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-fit-mid-threequarter__measurement.bbmodel",
+          "sha256": "08d59b029e11eb6bcb6ebbdfbf54648284b2a84fed7e95fcfb07e2f93e8e6206"
+        },
+        "T": {
+          "path": "models/F-bust-fit-mid-threequarter__T.bbmodel",
+          "sha256": "cf71db966a27c51eb8942e3524f52876c8aa3b14818fe023baf09150bb1b1566"
+        },
+        "seat": {
+          "path": "models/F-bust-fit-mid-threequarter__seat.bbmodel",
+          "sha256": "016180321539848985eee37be826e3ad48d4bdebd673d64de991e44a513aec23"
+        }
+      }
+    },
+    {
+      "id": "F-bust-size-mid-shallow",
+      "sex": "F",
+      "age": 25,
+      "label": "サイズ中間・傾き -0.5",
+      "parameters": {
+        "bust": -0.5,
+        "bust_fit": 0.5,
+        "bust_tilt": -0.5
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "サイズ中間・傾き -0.5",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-bust-size-mid-shallow__measurement.bbmodel",
+        "T": "models/F-bust-size-mid-shallow__T.bbmodel",
+        "seat": "models/F-bust-size-mid-shallow__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-size-mid-shallow__measurement.bbmodel",
+          "sha256": "3fb74a0f681a4f9947eadaf8da9882799e890baacdeec1b68d86d64423f070fa"
+        },
+        "T": {
+          "path": "models/F-bust-size-mid-shallow__T.bbmodel",
+          "sha256": "cec6ecbf5684a8f855918583d4f0dcc4b4eb11626ed5545c73ecfbb4e3897937"
+        },
+        "seat": {
+          "path": "models/F-bust-size-mid-shallow__seat.bbmodel",
+          "sha256": "ea19965b579931bbe713edc864cd8ada6ad6e7fd15ae30c443c168e904e104c4"
+        }
+      }
+    },
+    {
+      "id": "F-bust-size-mid-zero",
+      "sex": "F",
+      "age": 25,
+      "label": "サイズ中間・傾き 0.0",
+      "parameters": {
+        "bust": -0.5,
+        "bust_fit": 0.5,
+        "bust_tilt": 0.0
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "サイズ中間・傾き 0.0",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-bust-size-mid-zero__measurement.bbmodel",
+        "T": "models/F-bust-size-mid-zero__T.bbmodel",
+        "seat": "models/F-bust-size-mid-zero__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-size-mid-zero__measurement.bbmodel",
+          "sha256": "338815e7f6f35161b9296bfae91b7768075990770cef19da9337f5d14ebc69c6"
+        },
+        "T": {
+          "path": "models/F-bust-size-mid-zero__T.bbmodel",
+          "sha256": "d704d3ff9918c6be9aabe461014791ca934381c6f0bd54d6c634e681cea33815"
+        },
+        "seat": {
+          "path": "models/F-bust-size-mid-zero__seat.bbmodel",
+          "sha256": "379f46b24f9d175c65dd3a76d994c00629473009e9af0406bd2af6073d366a5d"
+        }
+      }
+    },
+    {
+      "id": "F-bust-size-mid-strong",
+      "sex": "F",
+      "age": 25,
+      "label": "サイズ中間・傾き 0.5",
+      "parameters": {
+        "bust": -0.5,
+        "bust_fit": 0.5,
+        "bust_tilt": 0.5
+      },
+      "role": "R4 finite comparison",
+      "description": {
+        "state": "サイズ中間・傾き 0.5",
+        "changed": "記載した独立入力だけ。",
+        "held": "身長・他の入力・無地・表示尺度。",
+        "look": "部位の輪郭と実際の接合。"
+      },
+      "models": {
+        "measurement": "models/F-bust-size-mid-strong__measurement.bbmodel",
+        "T": "models/F-bust-size-mid-strong__T.bbmodel",
+        "seat": "models/F-bust-size-mid-strong__seat.bbmodel"
+      },
+      "provenance": "selective R3 derivative; explicit R4 controls",
+      "model_files": {
+        "measurement": {
+          "path": "models/F-bust-size-mid-strong__measurement.bbmodel",
+          "sha256": "06c5d1683e99bc1e6b6c2e1bbd08f52148d1ba07cf844d8c80f99e8735d92ebe"
+        },
+        "T": {
+          "path": "models/F-bust-size-mid-strong__T.bbmodel",
+          "sha256": "6e91a0eac833bc858784fc33b951bf65e5f9ea8112215c6a0cea92dd8a8c97fe"
+        },
+        "seat": {
+          "path": "models/F-bust-size-mid-strong__seat.bbmodel",
+          "sha256": "522335d1bb090e76d8350603959f19872f2c90110cea550190b04699edeb0747"
+        }
+      }
+    }
+  ],
+  "purpose": "finite review probes, separate from retained 72-body roster"
+}

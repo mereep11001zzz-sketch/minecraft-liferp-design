@@ -2,7 +2,7 @@
 
 [現行の進行順](phase-sequence.md#design-order) ／ [従来の人物仕様](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/people.md) ／ [旧D06・人物生成](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-06.md) ／ [旧D07・身体と動作](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-07.md)
 
-**範囲は合意済み。01-01はBODY-R3へレビューを反映し、正式採用と実装は未実施。** 立つ・歩く・座るは素体を確かめる最初の比較であって、01の上限ではない。『01-01』〜『01-09』は一つの設計フェーズの項目ID。独立したフェーズやCodexへの個別発注にはしない。旧「設計01・地形」と旧「01.0・素体照合」の番号は変更しない。
+**範囲は合意済み。01-01はBODY-R4へ追加レビューを反映し、正式採用と実装は未実施。** 立つ・歩く・座るは素体を確かめる最初の比較であって、01の上限ではない。『01-01』〜『01-09』は一つの設計フェーズの項目ID。独立したフェーズやCodexへの個別発注にはしない。旧「設計01・地形」と旧「01.0・素体照合」の番号は変更しない。
 
 | ID | 項目 | ここで決めること・渡すもの |
 |---|---|---|
@@ -38,17 +38,17 @@
 
 ## 01-01の入口
 
-**P01-01-BODY-R3：小さめバスト、筋肉と脂肪の見え分け、水平な正面視線を保つ6姿勢を反映した設計比較版。正式採用はレビュー待ち。** 標準B-M2 v16・B-F2 v17を保持。保存72体格の32だけ差分更新し、40は原本を参照する。現行216身体原本参照と、標準・細身・高脂肪に適用した36静止姿勢を別に持つ。
+**P01-01-BODY-R4：下腹の独立入力、小さめの接合と傾き、量感と分けた骨格、中間値の再現をまとめた追加レビュー版。正式採用はレビュー待ち。** 標準B-M2 v16・B-F2 v17とBODY-R3を保持。保存72体格の小さめ3ケースだけを更新し、69ケースは元の原本を参照。追加56比較は別台帳、身体原本は計384参照。保存36姿勢を保持し、変更6体格の36姿勢再確認は33許容・3不許容を明示。
 
-[本版の索引](design-person/01-01/body-r3/README.md) ／ [設計書](design-person/01-01/body-r3/design.md) ／ [比較PDF・76頁](design-person/01-01/body-r3/review.pdf) ／ [編集原本](design-person/01-01/body-r3/models/README.md) ／ [測定契約](design-person/01-01/body-r3/measurement-contract.md)。最初は **2〜7頁（小さめと断面）→8・9頁（筋肉量×体脂肪）→18・19頁（6姿勢）**。4mは10〜13頁、姿勢の3体格への適用は20〜31頁。
+[本版の索引](design-person/01-01/body-r4/README.md) ／ [設計書](design-person/01-01/body-r4/design.md) ／ [比較PDF・119頁](design-person/01-01/body-r4/review.pdf) ／ [編集原本](design-person/01-01/body-r4/models/README.md) ／ [測定契約](design-person/01-01/body-r4/measurement-contract.md)。最初は **2〜11頁（下腹・小さめ・傾き）→17・18・26・27頁（独立骨格とT接合）→30〜32頁（中間・複合）**。変更体格の6姿勢は33〜44頁、不許容の説明は36・41・42頁。
 
-原本ハッシュ・全頁目視・固定コミットからの再取得は[刊行記録](design-person/01-01/body-r3/publication-audit.md)。[影響確認](design-person/01-01/body-r3/phase-impact.md)は採用後の受け渡し先を示す。次は今回版の見え方のレビュー。正式採用・01-02・MOD実装・Codex起動には進めない。
+原本ハッシュ・全頁目視・固定コミットからの再取得は[刊行記録](design-person/01-01/body-r4/publication-audit.md)。[影響確認](design-person/01-01/body-r4/phase-impact.md)は採用後の受け渡し先を示す。次は今回版の見え方のレビュー。正式採用・01-02・MOD実装・Codex起動には進めない。
 
-前版の[BODY-R2・63頁と照合済み原本](design-person/01-01/body-r2/README.md)と[BODY-R1](design-person/01-01/body-r1/README.md)は保持。現行モデルはBODY-R3のケース台帳が選ぶ。
+前版の[BODY-R3・76頁と照合済み原本](design-person/01-01/body-r3/README.md)、[BODY-R2](design-person/01-01/body-r2/README.md)、[BODY-R1](design-person/01-01/body-r1/README.md)は保持。現行モデルはBODY-R4のケース台帳が選び、旧入力や旧姿勢の原本参照を維持する。
 
 ### 作業履歴｜P01-01-COMP-R1の棚卸し
 
-以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。現在の資料とレビュー対象は上記BODY-R3を参照する。
+以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。現在の資料とレビュー対象は上記BODY-R4を参照する。
 
 **P01-01-COMP-R1：完成条件7項目と成人15案の棚卸しを整理。01-01全体は未完成。** 最新の標準候補は男性B-M2 v16・女性B-F2 v17で、採用未判定。旧成人15案は別系列の比較履歴として、11案を差分規則の再検証候補、4案を参考に分類した。最新2体の56箱×2姿勢＝112行の寸法と、336面の整数UVを読み取り照合した。
 
@@ -118,4 +118,4 @@
 
 [v10の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)では原本4点・図版10枚・PDF13頁、独立数値確認496項目・失敗0、保存点 `5ef55fe` の39ファイル再取得を確認した。v10当時の太もも外面を腰に合わせる変更は今回の条件とは区別する。[v09の記録](design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)と以前の版、[成人15案・30頁PDF](design-person/01-01/review.pdf)も比較履歴として保持する。
 
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。BODY-R1を継承し、現在の設計レビュー版は冒頭のBODY-R3。正式採用は未決。v17と以前の比較は原本の履歴として保持し、関節・動作・実装の合格へ読み替えない。
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。BODY-R1を継承し、現在の設計レビュー版は冒頭のBODY-R4。正式採用は未決。v17と以前の比較は原本の履歴として保持し、関節・動作・実装の合格へ読み替えない。

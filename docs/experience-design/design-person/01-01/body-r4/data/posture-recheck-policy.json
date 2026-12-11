@@ -1,0 +1,75 @@
+{
+  "version": "P01-01-BODY-R4",
+  "purpose": "Explicit finite rejected posture combinations; no input clamping or collision threshold expansion.",
+  "cases": [
+    {
+      "case_id": "F-fat-belly-high",
+      "posture_key": "imposing",
+      "pairs": [
+        [
+          "abdomen",
+          "breast_R"
+        ],
+        [
+          "abdomen",
+          "breast_L"
+        ]
+      ],
+      "reason_ja": "体脂肪と下腹の強い張り出し・標準バストで胸を張ると、胴と胸の取り付け交差が保存基準より深くなる。",
+      "correction_ja": "この体格では他の5姿勢を使う。入力を保ったまま胸を張る配置は保留。バストを小さめへ変える場合は別入力として再確認する。"
+    },
+    {
+      "case_id": "F-frame-deep-rib",
+      "posture_key": "forward",
+      "pairs": [
+        [
+          "breast_R",
+          "arm_R_lower"
+        ],
+        [
+          "breast_L",
+          "arm_L_lower"
+        ]
+      ],
+      "reason_ja": "控えめな肩幅・厚い胸郭・標準バストで前かがみになると、前へ振った前腕が胸へ入る。",
+      "correction_ja": "同じ体格では自然立ち・背筋を伸ばす・胸を張る・片足支持を使える。前かがみ時の腕配置は次の関節設計で再検討する。"
+    },
+    {
+      "case_id": "F-frame-deep-rib",
+      "posture_key": "braced",
+      "pairs": [
+        [
+          "breast_R",
+          "arm_R_lower"
+        ],
+        [
+          "breast_L",
+          "arm_L_lower"
+        ]
+      ],
+      "reason_ja": "控えめな肩幅・厚い胸郭・標準バストで身構えると、曲げた前腕が胸へ入る。",
+      "correction_ja": "同じ体格では他の確認済み4姿勢を使う。身構え時の腕配置を勝手に置き換えない。"
+    }
+  ],
+  "female_belly_standard_bust_imposing_limit": {
+    "flesh": 1,
+    "bust": 0,
+    "tested_safe_belly": 0.01,
+    "tested_deeper_contact_belly": 0.02,
+    "tested_exceeds_inherited_095_bound_belly": 0.04,
+    "full_belly_contact_sat_u": 0.9854254922408212,
+    "source_contact_sat_u": 0.9289706363361789,
+    "note_ja": "0.01は見た目に十分な張り出しではないため、0.5や0.75を安全な代案とは扱わない。"
+  },
+  "mounting_experiment": {
+    "forward_shift_u": [
+      -0.03,
+      -0.06,
+      -0.1,
+      -0.15,
+      -0.2,
+      -0.3
+    ],
+    "result": "None restored the original contact while closing the chest/abdomen seam; no mounting correction adopted."
+  }
+}
