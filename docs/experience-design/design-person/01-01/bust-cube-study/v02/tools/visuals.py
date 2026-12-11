@@ -27,7 +27,7 @@ def paragraph(d,xy,s,width,size=26,fill=INK,b=False,leading=None):
     x,y=xy;leading=leading or size+9
     for line in wrap(s,width,size,b):text(d,(x,y),line,size,fill,b);y+=leading
     return y
-def section(model,side='R',size=720):
+def section(model,side='R',size=720,pivot_label='P'):
     m=legacy.read(model);es={e['name']:e for e in m['elements']};e=es['breast_'+side]
     # The current pivot's X plane always intersects the associated cube.
     x=e['origin'][0] if e.get('type')!='mesh' else (1.4 if side=='R' else -1.4)
@@ -54,11 +54,11 @@ def section(model,side='R',size=720):
         for y0 in range(40,680,20):d.line((xx,y0,xx,y0+9),fill=TEAL,width=2)
     center(d,360,15,f'実断面 X={x:.2f}u',27,INK,True)
     p=xy(e['origin'][1],e['origin'][2]);d.ellipse((p[0]-7,p[1]-7,p[0]+7,p[1]+7),fill=TEAL)
-    text(d,(p[0]-5,p[1]+8),'P',24,TEAL,True)
+    text(d,(p[0]-5,p[1]+8),pivot_label,24,TEAL,True)
     edge=min(polys['breast_'+side],key=lambda q:q[1]);q=xy(*edge)
     d.ellipse((q[0]-6,q[1]-6,q[0]+6,q[1]+6),fill=AMBER)
-    text(d,(q[0]+9,q[1]-13),'最前',21,AMBER,True)
-    center(d,360,653,'青＝胸郭  橙＝胸  P＝支点',23,MUTED)
+    text(d,(q[0]+9,q[1]-13),'断面内最前',21,AMBER,True)
+    center(d,360,653,f'青＝胸郭  橙＝胸  {pivot_label}＝支点',23,MUTED)
     center(d,360,685,'前（−Z）→   1目盛＝1u',21,MUTED)
     return im.resize((size,size),Image.Resampling.LANCZOS),{'plane_x_u':x,'polygons_yz_u':polys}
 

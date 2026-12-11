@@ -1,0 +1,564 @@
+{
+  "version": "BUST-CUBE-02",
+  "artifact_kind": "original 2D outline definition sketches; not photo, scan, medical classification or bbmodel source",
+  "units": "dimensionless diagram coordinates; never LifeRP u or cm",
+  "defaults": {
+    "spacing": 1.35,
+    "root_width": 2.0,
+    "root_top": 2.8,
+    "root_bottom": 0.0,
+    "apex_y": 1.5,
+    "projection": 1.0,
+    "upper": 0.65,
+    "lower": 0.65,
+    "sag": 0.0,
+    "yaw": 0.0,
+    "asym_height": 0.0,
+    "asym_projection": 0.0
+  },
+  "sources": [
+    "R1",
+    "R2",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "source_limitations": "初回のR1〜R5保存文書の探索では既出実物資料URLを回収できなかったが、ユーザーがR1 Figure 6とR2 Figure 9を指定したため出典を同定した。両図を目視確認。R1は個人の3D表面スキャン、R2は実スキャンに基づく統計モデルの主成分図であり個人スキャン一覧ではない。2図とも正面で、一因子の独立比較や真横の出幅測定はできない。S1〜S3は新規の補助参照。",
+  "axes": [
+    {
+      "id": "SP",
+      "title": "01｜左右の間隔：寄り・基準・離れ",
+      "fixed": "付け根幅・向き・トップ高さ・出幅",
+      "look": "橙の付け根中心が左右へ動く。真横の形は同じ。",
+      "variants": [
+        {
+          "label": "寄り",
+          "parameters": {
+            "spacing": 1.1
+          },
+          "note": "中心を内側へ。向きは変えない。"
+        },
+        {
+          "label": "基準",
+          "parameters": {},
+          "note": "間隔の比較の起点。"
+        },
+        {
+          "label": "離れ",
+          "parameters": {
+            "spacing": 1.6
+          },
+          "note": "中心を外側へ。向きは変えない。"
+        }
+      ],
+      "cube_independence_note": "箱と支点を一緒にX移動。実モデルで胸郭からはみ出す上限を確認。",
+      "reference_interpretation": "R1は姿勢に伴う横方向移動を含む。R2は複数特徴が同時に変わる。どちらも同じ向きで付け根中心だけを移した実物対ではない。SPの独立操作は作図定義。"
+    },
+    {
+      "id": "BW",
+      "title": "02｜付け根の広がり：狭い・基準・広い",
+      "fixed": "左右中心・トップ高さ・向き・出幅",
+      "look": "中心間隔を変えず、接続する幅だけを比べる。",
+      "variants": [
+        {
+          "label": "狭い",
+          "parameters": {
+            "root_width": 1.6
+          },
+          "note": "付け根の横幅だけ小さい。"
+        },
+        {
+          "label": "基準",
+          "parameters": {},
+          "note": "左右中心は3例で共通。"
+        },
+        {
+          "label": "広い",
+          "parameters": {
+            "root_width": 2.35
+          },
+          "note": "付け根の横幅だけ大きい。"
+        }
+      ],
+      "cube_independence_note": "等辺の立方体は幅だけを独立拡縮できない。回転で幅を変える場合も他量が連動。",
+      "reference_interpretation": "R1/R2の正面表面像から内部の胸郭接続面は測定できない。BWの幅は独立比較の設計値であり原図の採寸値ではない。"
+    },
+    {
+      "id": "OR",
+      "title": "03｜正面での向き：正面寄り・外向き",
+      "fixed": "付け根中心間隔・付け根幅・高さ",
+      "look": "付け根の位置を保ち、青＋が外側へ向く。間隔とは別の差。",
+      "variants": [
+        {
+          "label": "正面寄り",
+          "parameters": {},
+          "note": "橙中心と青＋が同じ縦線上。"
+        },
+        {
+          "label": "外向き・弱",
+          "parameters": {
+            "yaw": 12
+          },
+          "note": "付け根は動かず、方向だけ外へ。"
+        },
+        {
+          "label": "外向き・強",
+          "parameters": {
+            "yaw": 23
+          },
+          "note": "矢印は方向。横移動ではない。"
+        }
+      ],
+      "cube_independence_note": "yaw等で向きを変えると最前集合が点になる可能性。最前辺の水平を必ず実測。",
+      "reference_interpretation": "2図とも正面表示。正面の隙間や乳頭目印だけから付け根位置と水平面内の向きを区別・定量できないため、ORの角度は模式図の操作定義。"
+    },
+    {
+      "id": "AH",
+      "title": "04｜トップの高さ：高・中・低",
+      "fixed": "付け根の上下位置・幅・最大出幅",
+      "look": "同じ最大出幅の青＋が上下する。付け根全体の移動とは分ける。",
+      "variants": [
+        {
+          "label": "高め",
+          "parameters": {
+            "apex_y": 1.9
+          },
+          "note": "青＋が水平基準線より上。"
+        },
+        {
+          "label": "中",
+          "parameters": {},
+          "note": "青＋が水平基準線上。"
+        },
+        {
+          "label": "低め",
+          "parameters": {
+            "apex_y": 1.1
+          },
+          "note": "青＋が水平基準線より下。"
+        }
+      ],
+      "cube_independence_note": "X回転でトップ位置を変えると出幅も変化。同出幅補正量を記録。",
+      "reference_interpretation": "R1の臨床的指標である乳頭位置と、LifeRPの幾何学的最前点・辺は別。R1/R2の見かけの高さ変化は体格や量感も異なるため単一因子とは扱わない。"
+    },
+    {
+      "id": "FL",
+      "title": "05｜上・下どちらに厚みがあるか",
+      "fixed": "トップ高さ・最大出幅・付け根の上下位置",
+      "look": "青＋を動かさず、その上と下の張りの配分を見る。",
+      "variants": [
+        {
+          "label": "上側に厚み",
+          "parameters": {
+            "upper": 1.0,
+            "lower": 0.15
+          },
+          "note": "上の曲線が張る。トップは同じ。"
+        },
+        {
+          "label": "中間",
+          "parameters": {},
+          "note": "上下の配分を比べる起点。"
+        },
+        {
+          "label": "下側に厚み",
+          "parameters": {
+            "upper": 0.15,
+            "lower": 1.0
+          },
+          "note": "下の曲線が張る。トップは同じ。"
+        }
+      ],
+      "cube_independence_note": "1剛体立方体の上面と下面は90度で連動する。独立な厚み配分は再現可否を分ける。",
+      "reference_interpretation": "R1 i は下側にも丸みを持つが、viiの長く下へ落ちる外形とは別。下側の量感だけで低いトップや垂れと同定しない。FLは模式図で高さを固定して定義。"
+    },
+    {
+      "id": "DIST",
+      "title": "06｜混同しない3例：下側の厚み／トップ低下／垂れ",
+      "fixed": "最大出幅・胸郭・付け根の位置",
+      "look": "左はトップ中。中央はトップ低。右は低いトップに垂れる輪郭を追加。",
+      "variants": [
+        {
+          "label": "下側に厚い・トップ中",
+          "parameters": {
+            "upper": 0.15,
+            "lower": 1.0
+          },
+          "note": "下に厚みがあってもトップは低くない。"
+        },
+        {
+          "label": "トップ低・下端なだらか",
+          "parameters": {
+            "apex_y": 1.1
+          },
+          "note": "低さと垂れは別に指定。"
+        },
+        {
+          "label": "トップ低＋下に垂れる",
+          "parameters": {
+            "apex_y": 1.1,
+            "sag": 0.65
+          },
+          "note": "付け根下端より輪郭が下へ回る。"
+        }
+      ],
+      "cube_independence_note": "下に厚い・トップ低い・垂れるを同じスライダー名にまとめない。",
+      "reference_interpretation": "R1 iとviiの見た目を参照しつつ、FL/AH/LCを独立に分けるのはLifeRPの比較方法。実物2例は別人のため三要素の独立実験ではない。"
+    },
+    {
+      "id": "LC",
+      "title": "07｜下側の輪郭：なだらか・下に垂れる",
+      "fixed": "左と中央はトップ高さ・最大出幅を同一にする",
+      "look": "中央は下側輪郭だけを変更。右で初めてトップの低下も加える。",
+      "variants": [
+        {
+          "label": "なだらか",
+          "parameters": {},
+          "note": "付け根下端へ戻る輪郭。"
+        },
+        {
+          "label": "下に垂れる・トップ中",
+          "parameters": {
+            "sag": 0.65
+          },
+          "note": "青＋は左と同じ高さ。"
+        },
+        {
+          "label": "下に垂れる＋トップ低",
+          "parameters": {
+            "sag": 0.65,
+            "apex_y": 1.1
+          },
+          "note": "垂れと高さ低下の組み合わせ。"
+        }
+      ],
+      "cube_independence_note": "曲率・折り返しを増やす輪郭は面加工なしの立方体では独立表現できない。",
+      "reference_interpretation": "R1 viiで下溝が隠れる外形を確認。ただし正面図だけから真横の下側曲線を復元しない。LCラフは特定個人のトレースや臨床下垂分類ではない。"
+    },
+    {
+      "id": "PR",
+      "title": "08｜前への出幅：浅い・基準・深い",
+      "fixed": "付け根の幅・上下位置・向き・トップ高さ",
+      "look": "真横の胸郭前面から青＋までの距離。正面の付け根を削らない。",
+      "variants": [
+        {
+          "label": "浅い",
+          "parameters": {
+            "projection": 0.65
+          },
+          "note": "前方だけ浅く。根元は維持。"
+        },
+        {
+          "label": "基準",
+          "parameters": {},
+          "note": "出幅の比較の起点。"
+        },
+        {
+          "label": "深い",
+          "parameters": {
+            "projection": 1.35
+          },
+          "note": "前方だけ深く。根元は維持。"
+        }
+      ],
+      "cube_independence_note": "箱を胸郭に埋める量で調整する。付け根断面・背面余裕・下角も併せて確認。",
+      "reference_interpretation": "R1本文は姿勢変化で出幅も変わると記す。指定2図には真横がなく、出幅値は採寸できない。PRの値はLifeRPの設計比較。"
+    },
+    {
+      "id": "AS",
+      "title": "09｜左右差：何を違わせたかを分ける",
+      "fixed": "変更しない側・胸郭・変更軸以外",
+      "look": "正面図の右側だけを変更。真横もその変更側を描く。",
+      "variants": [
+        {
+          "label": "左右対称",
+          "parameters": {},
+          "note": "左右は同条件。"
+        },
+        {
+          "label": "片側のトップだけ低い",
+          "parameters": {
+            "asym_height": -0.35
+          },
+          "note": "片側の青＋だけ下げる。"
+        },
+        {
+          "label": "片側の出幅だけ深い",
+          "parameters": {
+            "asym_projection": 0.3
+          },
+          "note": "真横の青＋だけ前へ。"
+        }
+      ],
+      "cube_independence_note": "左右の独立入力で比較可能。両側の最前辺水平・接合を個別確認。",
+      "reference_interpretation": "R2 PC2/PC3で左右差を確認。R1 Bは再建歴あり。ASでは差の原因を推定せず、片側のどの軸を変えたかだけ示す。"
+    },
+    {
+      "id": "SZ",
+      "title": "10｜小・標準・大：形とは別の比較系列",
+      "fixed": "付け根・向き・トップ高さ・上下配分",
+      "look": "この試作系列では出幅だけで量感を比べる。カップ数や体積の分類ではない。",
+      "variants": [
+        {
+          "label": "小",
+          "parameters": {
+            "projection": 0.65
+          },
+          "note": "根元を削らず、前への量を減らす。"
+        },
+        {
+          "label": "標準",
+          "parameters": {},
+          "note": "形の名前は変えない。"
+        },
+        {
+          "label": "大",
+          "parameters": {
+            "projection": 1.35
+          },
+          "note": "形の名前は変えない。"
+        }
+      ],
+      "cube_independence_note": "通過した形だけへ展開。小では幅・高さの縮小や隙間で差をつくらない。",
+      "reference_interpretation": "R2 PC4に見かけの量感差があるが、純粋なサイズだけの主成分とは断定しない。サイズと形態軸を分ける作図方針は維持。"
+    }
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "axes": [
+        "SP",
+        "BW",
+        "OR"
+      ],
+      "title": "形を分けて見る 1｜間隔・付け根・向き",
+      "subtitle": "「離れ」は付け根の位置。「外向き」は付け根から前へ出る方向。"
+    },
+    {
+      "number": 2,
+      "axes": [
+        "AH",
+        "FL",
+        "DIST"
+      ],
+      "title": "形を分けて見る 2｜高さ・厚みの配分",
+      "subtitle": "「下側に厚い」を「トップが低い」や「下に垂れる」へまとめない。"
+    },
+    {
+      "number": 3,
+      "axes": [
+        "LC",
+        "PR"
+      ],
+      "title": "形を分けて見る 3｜下側の輪郭・前への出幅",
+      "subtitle": "曲線の候補を先に残し、立方体で表現できる範囲を後から判定する。"
+    },
+    {
+      "number": 4,
+      "axes": [
+        "AS",
+        "SZ"
+      ],
+      "title": "形を分けて見る 4｜左右差・サイズ",
+      "subtitle": "左右差は軸名まで明記する。小・標準・大は形態の分類から独立させる。"
+    }
+  ],
+  "figures": [
+    {
+      "file": "figures/taxonomy-01.png",
+      "sha256": "245deaa447eea4cd7b3c8f78263ecb733d527a0eb5fa527465374334fd72be0a",
+      "axis_ids": [
+        "SP",
+        "BW",
+        "OR"
+      ]
+    },
+    {
+      "file": "figures/taxonomy-02.png",
+      "sha256": "f4e26ba2b87d381f52d43cf1b1fa16c702630aad2de7451c6400642c457fdae4",
+      "axis_ids": [
+        "AH",
+        "FL",
+        "DIST"
+      ]
+    },
+    {
+      "file": "figures/taxonomy-03.png",
+      "sha256": "ba7d7311baf542e5ef46b3630bc26c9b2486e5519a593a367a1db8e2fbb7a1a1",
+      "axis_ids": [
+        "LC",
+        "PR"
+      ]
+    },
+    {
+      "file": "figures/taxonomy-04.png",
+      "sha256": "ef45831b87b00e74e74ce1ea90a1c7c0eab33532805154e302499ca466ea8fa2",
+      "axis_ids": [
+        "AS",
+        "SZ"
+      ]
+    }
+  ],
+  "source_update": {
+    "date": "2026-12-11",
+    "reason": "user supplied exact prior source URLs and figure numbers",
+    "preserved": [
+      "defaults",
+      "axes parameters",
+      "pages",
+      "all four original taxonomy PNGs",
+      "draw_taxonomy.py"
+    ],
+    "redrawn": false,
+    "interpretation": "軸分解はLifeRP独自の作図上の操作定義。実人体の特徴が完全に独立すると主張しない。"
+  },
+  "source_records": [
+    {
+      "id": "R1",
+      "status": "user-identified prior primary source",
+      "title": "3D Surface Imaging of the Human Female Torso in Upright to Supine Positions",
+      "authors": [
+        "Gregory P. Reece",
+        "Fatima Merchant",
+        "Johnny Andon",
+        "Hamed Khatam",
+        "K. Ravi-Chandar",
+        "June Weston",
+        "Michelle C. Fingeret",
+        "Chris Lane",
+        "Kelly Duncan",
+        "Mia K. Markey"
+      ],
+      "year": 2015,
+      "journal": "Medical Engineering & Physics 37(4):375–383",
+      "doi": "10.1016/j.medengphy.2015.01.011",
+      "user_requested_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380553/pdf/?utm_source=chatgpt.com#page=21",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380553/",
+      "figure": 6,
+      "image_kind": "actual adult 3D surface scans rendered frontally",
+      "panel_map": {
+        "A": [
+          "i: upright 90 degrees",
+          "ii: 45 degrees",
+          "iii: supine 0 degrees"
+        ],
+        "B": [
+          "iv: upright 90 degrees",
+          "v: 45 degrees",
+          "vi: supine 0 degrees"
+        ],
+        "C": [
+          "vii: upright 90 degrees",
+          "viii: 45 degrees",
+          "ix: supine 0 degrees"
+        ]
+      },
+      "standing_panels": [
+        "i",
+        "iv",
+        "vii"
+      ],
+      "history_note": "A and C: no previous breast surgery; B: left TRAM flap reconstruction. Figure caption grades A/B 0, C 3. These are source labels, not LifeRP diagnostic categories.",
+      "pose_limit": "Hands rest on hips; head, back and shoulders against tilt-table pad. Not identical to LifeRP measurement standing pose.",
+      "inspected_pixels": true,
+      "inspection_provenance": {
+        "public_author_list": "https://sites.utexas.edu/bmil/publications/refereed-archival-journal-publications/",
+        "author_list_item": "A-[062]",
+        "public_pdf": "https://utexas.box.com/v/BMIL-A-062",
+        "pdf_version": "publisher layout; 9 pages; figure 6 on PDF page 6 / journal page 380",
+        "pdf_sha256": "ee0d2485fcadef7ba602d2135a253245ac4f7886090b85aa5bd3e7ca7afb47bc",
+        "rendered_page_sha256": "9e8bc662ca055c903a890998379c65d3893494dfb1d6048f909b491701245382",
+        "match": "Nine-panel arrangement, subject histories, tilt order and caption checked against PMC author manuscript Figure 6."
+      },
+      "observed": "立位 i では乳頭目印の下にも丸みがある。立位 vii では上から下へ長く落ちる外形と下端に近い目印・下溝の隠れを確認。前者を下側の量感だけで後者と同じ下がり型にしない。",
+      "does_not_establish": [
+        "single-axis separation of spacing and outward direction",
+        "chest-wall attachment footprint or pivot coordinates",
+        "true side profile or LifeRP projection values",
+        "identity of anatomical nipple marker and geometric foremost point",
+        "population standard or prevalence of any shape"
+      ],
+      "license": {
+        "pmc_author_manuscript": "CC BY-NC-ND 4.0; © 2015 IPEM / Elsevier",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "inspected_publisher_pdf": "© 2015 IPEM. Published by Elsevier Ltd. All rights reserved.",
+        "figure_reproduced_in_repo": false
+      }
+    },
+    {
+      "id": "R2",
+      "status": "user-identified prior supplementary primary paper",
+      "title": "Learning the shape of female breasts: an open-access 3D statistical shape model of the female breast built from 110 breast scans",
+      "authors": [
+        "Maximilian Weiherer",
+        "Andreas Eigenberger",
+        "Bernhard Egger",
+        "Vanessa Brébant",
+        "Lukas Prantl",
+        "Christoph Palm"
+      ],
+      "online_date": "2022-03-05",
+      "issue_year": 2023,
+      "journal": "The Visual Computer 39:1597–1616",
+      "doi": "10.1007/s00371-022-02431-3",
+      "user_requested_url": "https://link.springer.com/article/10.1007/s00371-022-02431-3#Fig9",
+      "url": "https://link.springer.com/article/10.1007/s00371-022-02431-3",
+      "figure": 9,
+      "figure_url": "https://link.springer.com/article/10.1007/s00371-022-02431-3/figures/9",
+      "image_kind": "PCA statistical-model variations from real scan training data; not individual actual scans",
+      "caption_interpretation": "Left mean shape; PC1–PC8 vary mean by plus/minus 3 sqrt(lambda_i) times u_i; first eight modes cover about 85% of training variance.",
+      "training_note": "110 scans, including 72 participants with previous breast surgery. Not a population normative sample.",
+      "inspected_pixels": true,
+      "inspection_provenance": {
+        "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00371-022-02431-3/MediaObjects/371_2022_2431_Fig9_HTML.png",
+        "dimensions_px": [
+          2032,
+          483
+        ],
+        "image_sha256": "ce63298ef5a9e54cb58769de54f47065807269e5c99d0f35621a2ec4323b3d98",
+        "pdf_page": 11,
+        "journal_page": 1607,
+        "pdf_sha256": "e4a4a4e72d505aef6789cf1c9deefe8f67d8cfaa3dc130b0119274b82a8a9936"
+      },
+      "observed": "PC2・PC3の正負例には左右差、PC4には見かけの量感の差が見える。複数特徴が同時に変わる正面図として参照。",
+      "does_not_establish": [
+        "one principal component per LifeRP shape axis",
+        "individual real standing scans for every image",
+        "true side profile or horizontal yaw angle",
+        "independent control of lower fullness, top height and sag",
+        "normative dimensions or prevalence"
+      ],
+      "license": {
+        "article": "CC BY 4.0; © Authors 2022",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "figure_credit_note": "No separate third-party credit line observed for Figure 9.",
+        "figure_reproduced_in_repo": false
+      }
+    },
+    {
+      "id": "S1",
+      "status": "new supplementary official explanation",
+      "title": "バストの形は人それぞれ",
+      "url": "https://www.wacoal.jp/advice/contents/post-6.html",
+      "image_kind": "official explanation diagram, not an individual scan"
+    },
+    {
+      "id": "S2",
+      "status": "new supplementary primary paper",
+      "title": "A prospective study of breast anthropomorphic measurements, volume and ptosis in 605 Asian patients with breast cancer or benign breast disease",
+      "year": 2017,
+      "doi": "10.1371/journal.pone.0172122",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0172122",
+      "use": "separate measurement axes, not normative dimensions"
+    },
+    {
+      "id": "S3",
+      "status": "new supplementary primary abstract only",
+      "title": "A measurement system for evaluation of shape changes and proportions after cosmetic breast surgery",
+      "year": 2012,
+      "doi": "10.1097/PRS.0b013e3182442290",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22456367/",
+      "use": "controlled frontal/lateral measurement method; full paper and original figures not retrieved"
+    }
+  ]
+}

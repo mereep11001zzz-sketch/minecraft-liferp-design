@@ -1,0 +1,460 @@
+{
+  "edition": "P01-01-BUST-PIVOT-v02",
+  "review_role": "independent visual review",
+  "assessment": "保存した灰色原本の外観を、同条件の正面・真横・斜め・下からで目視。外観の判定であり幾何検査を代用しない。",
+  "criterion_ja": "胸郭に装甲を貼ったように見えず、立方体の様式を保ちながら自然な付け根と形に見えること。数値上収まっても見た目が不自然なら不採用。",
+  "reviewed_case_count": 14,
+  "visual_pass_case_ids": [],
+  "expansion_gate": false,
+  "expansion_gate_reason_ja": "確認した基準と変形案に外観合格が得られなかったため、ユーザー指定の「通った形だけで組合せとサイズへ進む」条件を満たさない。離れ＋下がり、および小・標準・大の展開モデルをこの判定から許可しない。",
+  "interpretation_notes_ja": [
+    "脇の暗い三角形は陰影として見える。画像だけから実際の空洞や分離と断言しない。一方、その硬い接線が別パーツ感の原因になっている。",
+    "lower40は最前部が低くなるが、下側は胸郭へ高く戻るため、下に垂れる輪郭の再現とは扱わない。",
+    "deep65/deep75は元の支点候補を固定条件とせず、修正支点でも試した追加診断である。幾何的な角度範囲の拡大が、外観合格を意味するわけではない。",
+    "面の丸め、追加箱、メッシュ、照明変更で境界を隠すことは今回の比較条件を変えるため、本レビューの合格理由に使わない。"
+  ],
+  "limitations_ja": [
+    "判定は列挙した有限の配置・角度・固定胸郭・測定直立と、保存された照明・縮尺の画像に対するもの。立方体一般による自然な表現がすべて不可能だと証明するものではない。",
+    "原本の接続、背面や上端への突き抜け、最前辺の水平は別の数値検証で判断する。",
+    "最終的な造形の好みと正式採用はユーザーのレビュー事項。本記録では指定された外観基準に照らした診断を示す。"
+  ],
+  "cases": [
+    {
+      "id": "pivot-preserved",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "支点移設で輪郭は変わらない。正面の広い矩形平面と、斜め・下から見た側面の段差が残り、胸郭へ板を取り付けた印象を解消していない。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/liferp-design/docs/experience-design/design-person/01-01/bust-cube-study/v02/figures/checkpoint-R5-vs-pivot.png",
+          "repository_path": "docs/experience-design/design-person/01-01/bust-cube-study/v02/figures/checkpoint-R5-vs-pivot.png",
+          "sha256": "9ad3975c78d8843e18b0395cac889200e3db274630fbdd8c70f6c03e72a5566a",
+          "views_in_figure": [
+            "front",
+            "side",
+            "oblique",
+            "under",
+            "section"
+          ],
+          "scope": "図の下段、支点移設案。上段R5は比較の文脈として確認。"
+        }
+      ]
+    },
+    {
+      "id": "high",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "大きな前向き平面がほぼ垂直になり、薄い板を2枚置いた印象が強い。下からは底面の短い棚が見える。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/high__front.png",
+          "render_filename": "high__front.png",
+          "sha256": "5a8fb73c5c7f6712551fb432c32a61df5ac97b259fa5d1da781bc9dfc8a160ae",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/high__side.png",
+          "render_filename": "high__side.png",
+          "sha256": "e73aa5278e7bb7152506ec0d88baa78168c4b1fad9e85a653cc115fe145c8736",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/high__oblique.png",
+          "render_filename": "high__oblique.png",
+          "sha256": "70b99af6991d86deaa7fc12ad83ba055cc0251a3645b62e43f791ce4d1a42c05",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/high__under.png",
+          "render_filename": "high__under.png",
+          "sha256": "38df1f1bc3faf53990af779824d517fdc9f84a7ae495dad67b85b8cb662052b6",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "lower25",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "縦長板から短い塊へ変わり、真横の下側は胸郭へ戻る。しかし斜めでは矩形の別体が2個突出し、自然な付け根に見えない。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lower25__front.png",
+          "render_filename": "lower25__front.png",
+          "sha256": "e169dee42b52b1f33b6687e1d1615fd31e8e773831ccbe2ac160edce96472355",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lower25__side.png",
+          "render_filename": "lower25__side.png",
+          "sha256": "1c535f6471caccc177b98e40603a8eb8133bbd1bcdeb8d7b6959b07f93f1f205",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lower25__oblique.png",
+          "render_filename": "lower25__oblique.png",
+          "sha256": "5d35b6e9da093199a24cbc65d121d67ea2ac1f85e59cfbbb2effac9fd01b3b40",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lower25__under.png",
+          "render_filename": "lower25__under.png",
+          "sha256": "51fbdf47ec9f7ab03004c5681dd38554980b62917099ed240352e0d34b8448b9",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "lower40",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "正面では横長の帯、斜めでは短いくさび、下からでは水平の棚に見える。下側が胸郭へ高く戻り、下に垂れる輪郭にはなっていない。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lower40__front.png",
+          "render_filename": "lower40__front.png",
+          "sha256": "6c5a035a49a8f55fb795834674d8e29b5ca7aa125aacfe95f1a58ceee263827d",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lower40__side.png",
+          "render_filename": "lower40__side.png",
+          "sha256": "d71c8ebf98d3fbb5a65b19f5fd1e680c18b0990738a9c0b8767627f5f0d67fc6",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lower40__oblique.png",
+          "render_filename": "lower40__oblique.png",
+          "sha256": "31a1ea4bbeb59f2ed7077430c7b8812af2db7062d37952c8c18f05b5d85ed1ce",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lower40__under.png",
+          "render_filename": "lower40__under.png",
+          "sha256": "afc193e55928658758af5e78ea7763194ee280c780508895a1d576e1aa5943ca",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "near",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "中央の間隔は明確に減るが、左右の板を寄せた印象。付け根の側面と平面の境界が残る。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/near__front.png",
+          "render_filename": "near__front.png",
+          "sha256": "12cf502e317aa2f00dec4140da7991edf84d089a8588f7376016a781716d083f",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/near__side.png",
+          "render_filename": "near__side.png",
+          "sha256": "3fac89ce41d6c3676825747055b2166f1682ee2352af17d094da91675e946c69",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/near__oblique.png",
+          "render_filename": "near__oblique.png",
+          "sha256": "dc03c23260021fcc7145e1098c5dd33442b5042279a07ad871ba80ed33daa276",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/near__under.png",
+          "render_filename": "near__under.png",
+          "sha256": "5f0d08cf95210b8247d01a487cc7d99e3da47d67db1933002789275988946949",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "far",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "左右間隔の差は明確だが、外側の縁が脇に近い独立した板に見える。別パーツ感は解消していない。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/far__front.png",
+          "render_filename": "far__front.png",
+          "sha256": "aa6a5f0e86a0fc1107e67913fc95ffddc0141d1542b2ef0a14ce2f1985129ad9",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/far__side.png",
+          "render_filename": "far__side.png",
+          "sha256": "9bb62b1bf1b75365dacd1ebe3e9881dd04172a1c5789e55fc02f6a7c01f23ce9",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/far__oblique.png",
+          "render_filename": "far__oblique.png",
+          "sha256": "afb0aeaeca2f20f523265ba95ef4a7028b1983e527403367ad6f651fc2bbee09",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/far__under.png",
+          "render_filename": "far__under.png",
+          "sha256": "20d12c50845e7af298f0f0d01fcb8f05188ef6f729daa6ce7a34f182cb030a14",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "outward05",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "間隔と別の向きの差は読めるが、四角い板を外側へ開いた印象が残る。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/outward05__front.png",
+          "render_filename": "outward05__front.png",
+          "sha256": "78845c26be05dd7d21e4a9f5e5aad1f746d5a15a52b9b5cae68e047feed602cb",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/outward05__side.png",
+          "render_filename": "outward05__side.png",
+          "sha256": "1b0866f7ad7b47f0f164f7c173aef9b909e5e1dfff7ebb791542680d91bdb936",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/outward05__oblique.png",
+          "render_filename": "outward05__oblique.png",
+          "sha256": "6a82b5a853472be4be0c72ae5553c20b22b7829cedf8c9ecc983b67ea3bbc607",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/outward05__under.png",
+          "render_filename": "outward05__under.png",
+          "sha256": "8f55f89e7b0645fb7e5151d9eaa76c8f7d267e89a2a7e1dfac261c44b1572b83",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "outward10",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "外向きは明確だが、正面下側が斜めに切れた盾のように見える。向きの制御と外観の合格は別である。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/outward10__front.png",
+          "render_filename": "outward10__front.png",
+          "sha256": "61ccf2471a1131c20a161709d003c5a896dc031222cc92f68a80b5a672aea4cf",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/outward10__side.png",
+          "render_filename": "outward10__side.png",
+          "sha256": "98cc082ea7994f484010af31e6437eef71a04ac81f756cead57397a8a7641e52",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/outward10__oblique.png",
+          "render_filename": "outward10__oblique.png",
+          "sha256": "9788279628b2f47c00c0a05d9a9ae54755140a6febd09eceb60b98baf4924c77",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/outward10__under.png",
+          "render_filename": "outward10__under.png",
+          "sha256": "3064e3e72777dc4bd07cb3fa80e8bb18a04e0934e92e261a48dbd632d1a2e11f",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "asym-spacing",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "左右の間隔差は判別できるが、左右の部品位置の不揃いという印象も残る。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/asym-spacing__front.png",
+          "render_filename": "asym-spacing__front.png",
+          "sha256": "40cb814379e63b988b4b226da77819263649235dccf34cd836f63d1078666585",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/asym-spacing__side.png",
+          "render_filename": "asym-spacing__side.png",
+          "sha256": "9ddec90ea5c8a6a70674791837822b05d2b63510f46bc8b304a1e032719ea239",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/asym-spacing__oblique.png",
+          "render_filename": "asym-spacing__oblique.png",
+          "sha256": "3e94d4fb530a7f7d723bee2315891453f8ef697616c396ccc86907d91ac03d40",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/asym-spacing__under.png",
+          "render_filename": "asym-spacing__under.png",
+          "sha256": "fffd6cf7d67884e2a92531f29d2531865095f8310f7f7e87d9b309df0c75ee12",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "asym-pitch",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "角度差は読めるが、長い板と短いくさびを並べたように見える。左右とも自然な胸郭へのつながりには見えない。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/asym-pitch__front.png",
+          "render_filename": "asym-pitch__front.png",
+          "sha256": "82c173b26cec5de8afc37d701d0dfe526b2338f12c66f106a4ff16a59bec234f",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/asym-pitch__side.png",
+          "render_filename": "asym-pitch__side.png",
+          "sha256": "41ee4bdc462139be49442e96ccaf14eeb1a8f42a99ab29e55523add646112d68",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/asym-pitch__oblique.png",
+          "render_filename": "asym-pitch__oblique.png",
+          "sha256": "e25c46418fc0c98baced3620ecf97ddddb255bb9784490eb80afe684a47d86dc",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/asym-pitch__under.png",
+          "render_filename": "asym-pitch__under.png",
+          "sha256": "60a9ce430f5096cfbd54016e88c98437c68292d829eb970f465148168c8d6fd4",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "deep65",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "修正支点により大きな角度を収めても、長い上側の平面と短い下面を持つ矩形のくさびに見える。下からは底面が棚として読め、装甲感が残る。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/deep65__front.png",
+          "render_filename": "deep65__front.png",
+          "sha256": "90f08991af66321c5a40e11df361133ffdda85ae9ab631ba6d7e2a2bc801bf31",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/deep65__side.png",
+          "render_filename": "deep65__side.png",
+          "sha256": "552dd0cc0512678b609165e9183a03e29f713daa2890b560d5eeb671e19551a9",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/deep65__oblique.png",
+          "render_filename": "deep65__oblique.png",
+          "sha256": "e79a4aaaa46e1de6b7142333a0342ceb7c9d84a931d6b4f193b04a6f9a293741",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/deep65__under.png",
+          "render_filename": "deep65__under.png",
+          "sha256": "7de240e85d9cbdb872418025bcbf8cfe0ca0a7e9efbfb0a74aed2189647c31b6",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "deep75",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "下向きに傾いた縦長の板へ戻る。正面の広い矩形平面と、下から見た明瞭な底面が胸郭とは別のパーツに見える。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/deep75__front.png",
+          "render_filename": "deep75__front.png",
+          "sha256": "08dd295fa3a56db526db8641d6b4aa0ef7830035b94dfe899c63781f87d3c89e",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/deep75__side.png",
+          "render_filename": "deep75__side.png",
+          "sha256": "7e279eb808d5f0b60ef83e0c1ee322772d721393a60ebadbef38074ad22340fc",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/deep75__oblique.png",
+          "render_filename": "deep75__oblique.png",
+          "sha256": "e744c33076c70b61adec675b4cc6db519f94249819c51893b13c1b84ae7900b9",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/deep75__under.png",
+          "render_filename": "deep75__under.png",
+          "sha256": "fe83ea35b9af71ef421c8c0045b406edeca61143f99f8b4844bf4fc9d3c1f528",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "lean-deep65",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "Leanでも左右の矩形のくさびが胸郭の前へ付く印象が残る。幾何的な収まりの改善を自然な外観の成立とは扱えない。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lean-deep65__front.png",
+          "render_filename": "lean-deep65__front.png",
+          "sha256": "0a7a028b7c3750e67a9f1cc49837645c4dd4f1336832f11ef3913ee0a0bf006f",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lean-deep65__side.png",
+          "render_filename": "lean-deep65__side.png",
+          "sha256": "5e0d8e69d20e166527a5fef4539eb4bf72d9edd8d0dc15618835510164d24765",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lean-deep65__oblique.png",
+          "render_filename": "lean-deep65__oblique.png",
+          "sha256": "3d43ea2d76075340f8e85c2526bf9c2200c9f5743270dc9deddffcdf45c2a0a2",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/lean-deep65__under.png",
+          "render_filename": "lean-deep65__under.png",
+          "sha256": "108357076d0f9f4a8331618ba06205adc8831b8c9d689430afca7ff564de48b3",
+          "view": "under"
+        }
+      ]
+    },
+    {
+      "id": "thin-deep65",
+      "visual_pass": false,
+      "decision_ja": "不採用",
+      "reason_ja": "薄い胸郭でも長い上面と短い下面の角張った別体に見える。脇と下面の硬い接線が残り、装甲感を解消していない。",
+      "inspected_images": [
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/thin-deep65__front.png",
+          "render_filename": "thin-deep65__front.png",
+          "sha256": "4bfeedf2e41dd346285da7f451814068eef0d71159895222708307bee02522f4",
+          "view": "front"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/thin-deep65__side.png",
+          "render_filename": "thin-deep65__side.png",
+          "sha256": "1f6f197aac7fc05398df0a23d570dbf1b60cb951ab5483dec9ca2fd85b5c36b0",
+          "view": "side"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/thin-deep65__oblique.png",
+          "render_filename": "thin-deep65__oblique.png",
+          "sha256": "2cb4311a71ae9999fad4471e7d6cf9179584ecc306cf5fcfbb341e9e8998d208",
+          "view": "oblique"
+        },
+        {
+          "path": "/workspace/scratch/6a57e035f908/renders-diagnostics/thin-deep65__under.png",
+          "render_filename": "thin-deep65__under.png",
+          "sha256": "3fb2246056eaf696661d46d7b05b1f8600eafba66fc37891c320f82117983bc6",
+          "view": "under"
+        }
+      ]
+    }
+  ]
+}

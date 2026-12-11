@@ -1,0 +1,245 @@
+{
+  "edition": "P01-01-BUST-PIVOT-v02",
+  "gate": "小さめ1体の支点移設版を51ca209cc41a3e8e7947d1c5123f1b5d3001b3d9で先行保存した後の診断比較。外観合格が出るまで組合せとサイズ展開をしない。",
+  "cases": [
+    {
+      "id": "near",
+      "label_ja": "寄り",
+      "spacing_delta": -0.15,
+      "body": "standard",
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "far",
+      "label_ja": "離れ",
+      "spacing_delta": 0.35,
+      "body": "standard",
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "high",
+      "label_ja": "高め",
+      "pitch": -5,
+      "body": "standard",
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lower25",
+      "label_ja": "下がり試行・弱",
+      "pitch": -25,
+      "body": "standard",
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lower40",
+      "label_ja": "下がり試行・強",
+      "pitch": -40,
+      "body": "standard",
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lower60-rejected",
+      "label_ja": "下がり過大・上端破り",
+      "pitch": -60,
+      "body": "standard",
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "high-raw",
+      "label_ja": "高め・前後未補正",
+      "pitch": -5,
+      "equal_projection": false,
+      "body": "standard",
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lower40-raw",
+      "label_ja": "下がり強・前後未補正",
+      "pitch": -40,
+      "equal_projection": false,
+      "body": "standard",
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "outward05",
+      "label_ja": "外向き5°",
+      "yaw": 5,
+      "body": "standard",
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "outward10",
+      "label_ja": "外向き10°",
+      "yaw": 10,
+      "body": "standard",
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "asym-spacing",
+      "label_ja": "左右差・片側だけ離れ",
+      "sides": {
+        "R": {
+          "spacing_delta": 0.2
+        }
+      },
+      "body": "standard",
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "asym-pitch",
+      "label_ja": "左右差・角度",
+      "sides": {
+        "R": {
+          "pitch": -5
+        },
+        "L": {
+          "pitch": -25
+        }
+      },
+      "body": "standard",
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lean-base",
+      "label_ja": "Lean・基準",
+      "body": "lean",
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lean-lower25",
+      "label_ja": "Lean・下がり弱",
+      "body": "lean",
+      "pitch": -25,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lean-lower40",
+      "label_ja": "Lean・下がり強",
+      "body": "lean",
+      "pitch": -40,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lean-outward05",
+      "label_ja": "Lean・外向き5°",
+      "body": "lean",
+      "yaw": 5,
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "lean-outward10",
+      "label_ja": "Lean・外向き10°",
+      "body": "lean",
+      "yaw": 10,
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "thin-base",
+      "label_ja": "薄い胸郭・基準",
+      "body": "thin",
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "thin-lower25",
+      "label_ja": "薄い胸郭・下がり弱",
+      "body": "thin",
+      "pitch": -25,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "thin-lower40",
+      "label_ja": "薄い胸郭・下がり強",
+      "body": "thin",
+      "pitch": -40,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "thin-outward05",
+      "label_ja": "薄い胸郭・外向き5°",
+      "body": "thin",
+      "yaw": 5,
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "thin-outward10",
+      "label_ja": "薄い胸郭・外向き10°",
+      "body": "thin",
+      "yaw": 10,
+      "pitch": -15,
+      "projection": 0.64,
+      "role": "独立性と外観の診断。組合せ・サイズ展開ではない。"
+    },
+    {
+      "id": "deep65",
+      "label_ja": "標準胸郭・支点再試行 -65°",
+      "body": "standard",
+      "pitch": -65,
+      "projection": 0.64,
+      "pivot_y": 20.0,
+      "pivot_z": -1.1,
+      "role": "候補支点をY20.0/Z-1.1へ再設定。基準角の輪郭を保ってから回転。Y平行移動で下がりを作らない。"
+    },
+    {
+      "id": "deep75",
+      "label_ja": "標準胸郭・支点再試行 -75°",
+      "body": "standard",
+      "pitch": -75,
+      "projection": 0.64,
+      "pivot_y": 20.0,
+      "pivot_z": -1.1,
+      "role": "候補支点をY20.0/Z-1.1へ再設定。基準角の輪郭を保ってから回転。Y平行移動で下がりを作らない。"
+    },
+    {
+      "id": "lean-deep65",
+      "label_ja": "Lean・支点再試行 -65°",
+      "body": "lean",
+      "pitch": -65,
+      "projection": 0.64,
+      "pivot_y": 20.0,
+      "pivot_z": -1.1,
+      "role": "候補支点をY20.0/Z-1.1へ再設定。基準角の輪郭を保ってから回転。Y平行移動で下がりを作らない。"
+    },
+    {
+      "id": "thin-deep65",
+      "label_ja": "薄い胸郭・支点再試行 -65°",
+      "body": "thin",
+      "pitch": -65,
+      "projection": 0.64,
+      "pivot_y": 20.0,
+      "pivot_z": -1.1,
+      "role": "候補支点をY20.0/Z-1.1へ再設定。基準角の輪郭を保ってから回転。Y平行移動で下がりを作らない。"
+    }
+  ]
+}

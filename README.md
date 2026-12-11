@@ -4,7 +4,11 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**追加比較：小さめバストの立方体1体（SMALL-CUBE-01）。** 女性の標準胸郭・測定直立だけを、左右各2.40uの立方体と水平な最前辺で試す。BODY-R5と同じ出幅0.64uの[4方向比較図と編集原本](docs/experience-design/design-person/01-01/bust-cube-study/v01/README.md)を確認する。標準B-F2・BODY-R5は保持し、輪郭の判断を待ってから3案を展開する。
+**追加比較 BUST-PIVOT v02：バストの形態軸・胸郭内支点・薄い胸郭を比較した24頁版。自然な付け根の外観は未解決。** 保存済みv01の小さめ1体を引き継ぎ、見た目を保って支点を移した。27原本のうち幾何成立23、意図した失敗例4。装甲感が残るため外観合格は0件で、離れ＋下がりと小・標準・大の展開は行っていない。
+
+[比較PDF・24頁](docs/experience-design/design-person/01-01/bust-cube-study/v02/review.pdf) ／ [索引・採否](docs/experience-design/design-person/01-01/bust-cube-study/v02/README.md) ／ [編集原本27点](docs/experience-design/design-person/01-01/bust-cube-study/v02/models/README.md) ／ [刊行記録](docs/experience-design/design-person/01-01/bust-cube-study/v02/publication-audit.md)。最初は **7〜10頁（R5・支点・間隔・高低）→14頁（支点の再試行）→19・21頁（独立表現の限界と採否）**。形の洗い出しは3〜6頁、Lean・薄い胸郭は15〜18・20頁。標準男女・BODY-R5・骨格・体格・姿勢原本は保持。01-02・MOD実装・正式採用へ進めない。
+
+**引継ぎ元：小さめバストの立方体1体（SMALL-CUBE-01）。** 女性の標準胸郭・測定直立だけを、左右各2.40uの立方体と水平な最前辺で試す。BODY-R5と同じ出幅0.64uの[4方向比較図と編集原本](docs/experience-design/design-person/01-01/bust-cube-study/v01/README.md)を確認する。標準B-F2・BODY-R5を保持した保存版。今回のv02はこの原本を引き継ぐ。
 
 **P01-01-BODY-R5：付け根を保つ小さめ、正面で斜めに走る最前辺、男女3種ずつの骨格代表をまとめたレビュー反映版。正式採用はレビュー待ち。** 標準B-M2 v16・B-F2 v17、下腹の独立入力、保存姿勢とBODY-R4を保持。現行72体格の小さめ3ケースだけを更新し、69ケースは保存原本参照。骨格代表の図には入力値と実寸を分けて併記する。R5の追加比較20ケースと、影響する静止6姿勢を別に記録した。新原本は計75点。
 

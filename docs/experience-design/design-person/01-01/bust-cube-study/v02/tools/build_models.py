@@ -88,7 +88,7 @@ def create_case(case):
     for side,sig in [('R',1),('L',-1)]:
         name='breast_'+side; e=copy.deepcopy(seed[name])
         e['uuid']=src_e[name]['uuid']
-        repivots[name]=repivot(e,[sig*1.4,20.20,-1.35])
+        repivots[name]=repivot(e,[sig*1.4,case.get('pivot_y',20.20),case.get('pivot_z',-1.35)])
         pars={**case,**case.get('sides',{}).get(side,{})}
         angle=pars.get('pitch',-15.0);yaw=-sig*pars.get('yaw',0.)
         dx=sig*pars.get('spacing_delta',0.)
@@ -122,12 +122,16 @@ def create_case(case):
             'geometry_pass':all(r['geometry_pass'] for r in records.values())}
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--phase',choices=['pivot','diagnostics'],default='pivot');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--phase',choices=['pivot','diagnostics'],default='pivot');ap.add_argument('--ids',nargs='*');args=ap.parse_args()
     if args.phase=='pivot':
         cases=[{'id':'pivot-preserved','label_ja':'基準・支点だけ移設','body':'standard','pitch':-15.,'projection':.64,'role':'保存済みv01と同じ輪郭。見た目判定の合格案ではない。'}]
         out='pivot-checkpoint.json'
     else: cases=read(STUDY/'data/case-plan.json')['cases'];out='case-metrics.json'
-    results=[create_case(c) for c in cases]
+    selected=[c for c in cases if not args.ids or c['id'] in args.ids]
+    results=[create_case(c) for c in selected]
+    if args.ids and (STUDY/'data'/out).exists():
+        previous=read(STUDY/'data'/out)['cases'];newids={r['id'] for r in results}
+        results=[r for r in previous if r['id'] not in newids]+results
     save(STUDY/'data'/out,{'edition':EDITION,'stage':args.phase,'world_transform':'Rz @ Ry @ Rx; +Y up, -Z front; 16u=1m',
                         'source_commit':'744a28c4ea47c4e8d810d9d87fa2bb280452db1f','seed_sha256':sha(V01),'cases':results})
     print(json.dumps({'stage':args.phase,'models':len(results),'geometry_pass':[r['id'] for r in results if r['geometry_pass']]},ensure_ascii=False))
