@@ -4,6 +4,8 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
+**追加比較：小さめバストの立方体1体（SMALL-CUBE-01）。** 女性の標準胸郭・測定直立だけを、左右各2.40uの立方体と水平な最前辺で試す。BODY-R5と同じ出幅0.64uの[4方向比較図と編集原本](docs/experience-design/design-person/01-01/bust-cube-study/v01/README.md)を確認する。標準B-F2・BODY-R5は保持し、輪郭の判断を待ってから3案を展開する。
+
 **P01-01-BODY-R5：付け根を保つ小さめ、正面で斜めに走る最前辺、男女3種ずつの骨格代表をまとめたレビュー反映版。正式採用はレビュー待ち。** 標準B-M2 v16・B-F2 v17、下腹の独立入力、保存姿勢とBODY-R4を保持。現行72体格の小さめ3ケースだけを更新し、69ケースは保存原本参照。骨格代表の図には入力値と実寸を分けて併記する。R5の追加比較20ケースと、影響する静止6姿勢を別に記録した。新原本は計75点。
 
 [本版の索引](docs/experience-design/design-person/01-01/body-r5/README.md) ／ [設計書](docs/experience-design/design-person/01-01/body-r5/design.md) ／ [比較PDF・119頁](docs/experience-design/design-person/01-01/body-r5/review.pdf) ／ [編集原本](docs/experience-design/design-person/01-01/body-r5/models/README.md) ／ [測定契約](docs/experience-design/design-person/01-01/body-r5/measurement-contract.md)。最初は **6〜11頁（修正前後と辺の角度）→17・18頁（男性3骨格と肩）→26・27頁（女性3骨格と肩）→30〜32頁（出幅と中間角度）**。保存標準・大きめとの再比較は45〜50頁。

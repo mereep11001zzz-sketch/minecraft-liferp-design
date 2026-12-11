@@ -1,0 +1,1005 @@
+{
+  "study_id": "SMALL-CUBE-01",
+  "status": "PASS",
+  "scope": "One saved specimen; explicit arithmetic from saved model values, independent of builder",
+  "source_relative_path": "body-r5/models/F-bust-small__measurement.bbmodel",
+  "source_sha256": "d4b1d098386311edc0f8689dfacd1f462a9783f8c011873eff0e0481128f6f7f",
+  "model_relative_path": "models/F-small-cube__measurement.bbmodel",
+  "model_sha256": "2cdaab31a61f0ef39c3cdae2cec01164e309902b3d228f6834e356e4253985c7",
+  "tolerance_u": 1e-09,
+  "checks_passed": 53,
+  "checks_total": 53,
+  "checks": [
+    {
+      "id": "reference_sha256",
+      "passed": true,
+      "details": "d4b1d098386311edc0f8689dfacd1f462a9783f8c011873eff0e0481128f6f7f"
+    },
+    {
+      "id": "same_element_names",
+      "passed": true,
+      "details": []
+    },
+    {
+      "id": "all_27_non_breast_elements_identical",
+      "passed": true,
+      "details": [
+        "abdomen",
+        "arm_L_lower",
+        "arm_L_upper",
+        "arm_R_lower",
+        "arm_R_upper",
+        "chest",
+        "hand_L_index",
+        "hand_L_little",
+        "hand_L_middle",
+        "hand_L_palm",
+        "hand_L_ring",
+        "hand_L_thumb",
+        "hand_R_index",
+        "hand_R_little",
+        "hand_R_middle",
+        "hand_R_palm",
+        "hand_R_ring",
+        "hand_R_thumb",
+        "head",
+        "leg_L_foot",
+        "leg_L_shin",
+        "leg_L_thigh",
+        "leg_R_foot",
+        "leg_R_shin",
+        "leg_R_thigh",
+        "neck",
+        "pelvis"
+      ]
+    },
+    {
+      "id": "exactly_29_cubes_and_no_meshes",
+      "passed": true,
+      "details": {
+        "element_count": 29,
+        "types": [
+          "cube"
+        ]
+      }
+    },
+    {
+      "id": "uuids_and_order_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "outliner_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "no_parent_group_transform",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "textures_and_resolution_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "free_model_format",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "breast_R/sides_2_40",
+      "passed": true,
+      "details": [
+        2.4,
+        2.400000000000002,
+        2.4000000000000004
+      ]
+    },
+    {
+      "id": "breast_R/rotation_minus_15_x",
+      "passed": true,
+      "details": [
+        -15.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "breast_R/all_8_world_vertices",
+      "passed": true,
+      "details": [
+        [
+          0.19999999999999996,
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          0.19999999999999996,
+          18.922943725152287,
+          0.6993876913398145
+        ],
+        [
+          0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          0.19999999999999996,
+          21.24116570824605,
+          0.07822198309376427
+        ],
+        [
+          2.6,
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          2.6,
+          18.922943725152287,
+          0.6993876913398145
+        ],
+        [
+          2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          2.6,
+          21.24116570824605,
+          0.07822198309376427
+        ]
+      ]
+    },
+    {
+      "id": "breast_R/horizontal_foremost_edge",
+      "passed": true,
+      "details": [
+        [
+          0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          2.6,
+          20.62,
+          -2.24
+        ]
+      ]
+    },
+    {
+      "id": "breast_R/same_0_64_projection_as_R5",
+      "passed": true,
+      "details": {
+        "candidate_u": 0.6400000000000001,
+        "R5_u": 0.6400000000000001
+      }
+    },
+    {
+      "id": "breast_R/within_chest_x_y_and_rear",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "breast_R/continuous_root_crossing",
+      "passed": true,
+      "details": [
+        18.306824650171716,
+        20.79148748315592
+      ]
+    },
+    {
+      "id": "breast_R/no_geometry_modifiers",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "breast_R/six_cube_faces",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "breast_L/sides_2_40",
+      "passed": true,
+      "details": [
+        2.4,
+        2.400000000000002,
+        2.4000000000000004
+      ]
+    },
+    {
+      "id": "breast_L/rotation_minus_15_x",
+      "passed": true,
+      "details": [
+        -15.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "breast_L/all_8_world_vertices",
+      "passed": true,
+      "details": [
+        [
+          -2.6,
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          -2.6,
+          18.922943725152287,
+          0.6993876913398145
+        ],
+        [
+          -2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          -2.6,
+          21.24116570824605,
+          0.07822198309376427
+        ],
+        [
+          -0.19999999999999996,
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          -0.19999999999999996,
+          18.922943725152287,
+          0.6993876913398145
+        ],
+        [
+          -0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          -0.19999999999999996,
+          21.24116570824605,
+          0.07822198309376427
+        ]
+      ]
+    },
+    {
+      "id": "breast_L/horizontal_foremost_edge",
+      "passed": true,
+      "details": [
+        [
+          -2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          -0.19999999999999996,
+          20.62,
+          -2.24
+        ]
+      ]
+    },
+    {
+      "id": "breast_L/same_0_64_projection_as_R5",
+      "passed": true,
+      "details": {
+        "candidate_u": 0.6400000000000001,
+        "R5_u": 0.6400000000000001
+      }
+    },
+    {
+      "id": "breast_L/within_chest_x_y_and_rear",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "breast_L/continuous_root_crossing",
+      "passed": true,
+      "details": [
+        18.306824650171716,
+        20.79148748315592
+      ]
+    },
+    {
+      "id": "breast_L/no_geometry_modifiers",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "breast_L/six_cube_faces",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "exact_left_right_mirror",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "breast_R/north/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        17,
+        45,
+        19,
+        47
+      ]
+    },
+    {
+      "id": "breast_R/north/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_R/east/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        31,
+        145,
+        33,
+        147
+      ]
+    },
+    {
+      "id": "breast_R/east/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_R/south/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        25,
+        145,
+        27,
+        147
+      ]
+    },
+    {
+      "id": "breast_R/south/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_R/west/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        43,
+        145,
+        45,
+        147
+      ]
+    },
+    {
+      "id": "breast_R/west/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_R/up/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        23,
+        45,
+        25,
+        47
+      ]
+    },
+    {
+      "id": "breast_R/up/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_R/down/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        37,
+        145,
+        39,
+        147
+      ]
+    },
+    {
+      "id": "breast_R/down/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_L/north/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        27,
+        38,
+        29,
+        40
+      ]
+    },
+    {
+      "id": "breast_L/north/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_L/east/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        7,
+        145,
+        9,
+        147
+      ]
+    },
+    {
+      "id": "breast_L/east/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_L/south/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        1,
+        145,
+        3,
+        147
+      ]
+    },
+    {
+      "id": "breast_L/south/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_L/west/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        19,
+        145,
+        21,
+        147
+      ]
+    },
+    {
+      "id": "breast_L/west/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_L/up/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        33,
+        38,
+        35,
+        40
+      ]
+    },
+    {
+      "id": "breast_L/up/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "breast_L/down/integer_uv_within_atlas",
+      "passed": true,
+      "details": [
+        13,
+        145,
+        15,
+        147
+      ]
+    },
+    {
+      "id": "breast_L/down/neutral_opaque_original_pixels",
+      "passed": true,
+      "details": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "12_breast_uv_regions_disjoint_and_clear_of_unaffected_faces",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "breast_metrics": {
+    "breast_R": {
+      "local_side_lengths_u": [
+        2.4,
+        2.400000000000002,
+        2.4000000000000004
+      ],
+      "world_vertices_u": [
+        [
+          0.19999999999999996,
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          0.19999999999999996,
+          18.922943725152287,
+          0.6993876913398145
+        ],
+        [
+          0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          0.19999999999999996,
+          21.24116570824605,
+          0.07822198309376427
+        ],
+        [
+          2.6,
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          2.6,
+          18.922943725152287,
+          0.6993876913398145
+        ],
+        [
+          2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          2.6,
+          21.24116570824605,
+          0.07822198309376427
+        ]
+      ],
+      "world_bbox_u": [
+        [
+          0.19999999999999996,
+          18.301778016906233,
+          -2.24
+        ],
+        [
+          2.6,
+          21.24116570824605,
+          0.6993876913398145
+        ]
+      ],
+      "foremost_edge_vertices_u": [
+        [
+          0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          2.6,
+          20.62,
+          -2.24
+        ]
+      ],
+      "projection_u": 0.6400000000000001,
+      "rear_clearance_u": 0.9006123086601856,
+      "lower_clearance_u": 0.10177801690623411,
+      "upper_clearance_u": 0.5588342917539499,
+      "outer_lateral_clearance_u": 0.5,
+      "section_yz_u": [
+        [
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          20.62,
+          -2.24
+        ],
+        [
+          21.24116570824605,
+          0.07822198309376427
+        ],
+        [
+          18.922943725152287,
+          0.6993876913398145
+        ]
+      ],
+      "root_front_plane_z_u": -1.6,
+      "root_intersection_y_u": [
+        18.306824650171716,
+        20.79148748315592
+      ],
+      "lowest_tip_front_projection_u": 0.018834291753949906
+    },
+    "breast_L": {
+      "local_side_lengths_u": [
+        2.4,
+        2.400000000000002,
+        2.4000000000000004
+      ],
+      "world_vertices_u": [
+        [
+          -2.6,
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          -2.6,
+          18.922943725152287,
+          0.6993876913398145
+        ],
+        [
+          -2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          -2.6,
+          21.24116570824605,
+          0.07822198309376427
+        ],
+        [
+          -0.19999999999999996,
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          -0.19999999999999996,
+          18.922943725152287,
+          0.6993876913398145
+        ],
+        [
+          -0.19999999999999996,
+          20.62,
+          -2.24
+        ],
+        [
+          -0.19999999999999996,
+          21.24116570824605,
+          0.07822198309376427
+        ]
+      ],
+      "world_bbox_u": [
+        [
+          -2.6,
+          18.301778016906233,
+          -2.24
+        ],
+        [
+          -0.19999999999999996,
+          21.24116570824605,
+          0.6993876913398145
+        ]
+      ],
+      "foremost_edge_vertices_u": [
+        [
+          -2.6,
+          20.62,
+          -2.24
+        ],
+        [
+          -0.19999999999999996,
+          20.62,
+          -2.24
+        ]
+      ],
+      "projection_u": 0.6400000000000001,
+      "rear_clearance_u": 0.9006123086601856,
+      "lower_clearance_u": 0.10177801690623411,
+      "upper_clearance_u": 0.5588342917539499,
+      "outer_lateral_clearance_u": 0.5,
+      "section_yz_u": [
+        [
+          18.301778016906233,
+          -1.61883429175395
+        ],
+        [
+          20.62,
+          -2.24
+        ],
+        [
+          21.24116570824605,
+          0.07822198309376427
+        ],
+        [
+          18.922943725152287,
+          0.6993876913398145
+        ]
+      ],
+      "root_front_plane_z_u": -1.6,
+      "root_intersection_y_u": [
+        18.306824650171716,
+        20.79148748315592
+      ],
+      "lowest_tip_front_projection_u": 0.018834291753949906
+    }
+  },
+  "breast_uv_regions": {
+    "breast_R/north": {
+      "uv": [
+        17,
+        45,
+        19,
+        47
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_R/east": {
+      "uv": [
+        31,
+        145,
+        33,
+        147
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_R/south": {
+      "uv": [
+        25,
+        145,
+        27,
+        147
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_R/west": {
+      "uv": [
+        43,
+        145,
+        45,
+        147
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_R/up": {
+      "uv": [
+        23,
+        45,
+        25,
+        47
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_R/down": {
+      "uv": [
+        37,
+        145,
+        39,
+        147
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_L/north": {
+      "uv": [
+        27,
+        38,
+        29,
+        40
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_L/east": {
+      "uv": [
+        7,
+        145,
+        9,
+        147
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_L/south": {
+      "uv": [
+        1,
+        145,
+        3,
+        147
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_L/west": {
+      "uv": [
+        19,
+        145,
+        21,
+        147
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_L/up": {
+      "uv": [
+        33,
+        38,
+        35,
+        40
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    },
+    "breast_L/down": {
+      "uv": [
+        13,
+        145,
+        15,
+        147
+      ],
+      "pixel_count": 4,
+      "rgba_colors": [
+        [
+          160,
+          160,
+          160,
+          255
+        ]
+      ]
+    }
+  },
+  "interpretation": {
+    "dimensional_fit": "PASS: inside chest X and Y extents, rear clear, roots cross front plane continuously",
+    "lower_tip_note": "The lowest corner remains 0.018834291754 u in front of the chest front plane; this is a small exposed lip, not an air gap or rear penetration.",
+    "visual_acceptance": "Not decided by geometry verification. Flat planes and horizontal ridges remain; review front, side, oblique and section images."
+  }
+}
