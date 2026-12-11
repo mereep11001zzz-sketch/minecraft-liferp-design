@@ -1,0 +1,4624 @@
+{
+  "version": "P01-01-BODY-R2",
+  "status": "COMPLETE",
+  "scope": "89 finite in-memory adult age-25 requests: 50 muscle/fat grid, 10 lean/hip, 27 female thorax/bust/mass, 2 explicit invalid counterexamples. Existing 56 cases and all saved models are not regenerated.",
+  "classification_meanings": {
+    "CONTACT_FREE_NUMERIC": "No new nonadjacent contact beyond existing declared chest mounts; numeric result only, new use still requires visual review.",
+    "NEEDS_VISUAL_CONTACT": "Fits the finite reviewed resting-contact family caps, but this new requested case ID has not been visually reviewed; never a saved-case allowance extension.",
+    "REJECTED_GEOMETRY": "At least one declared numeric/contact condition fails; no silent parameter clamping.",
+    "REJECTED_INPUT": "Authoring rejects the request before geometry evaluation."
+  },
+  "limits": "No continuous-domain or full multidimensional approval, no medical quantities, no joint-motion/engine validation. Parameter bounds [-1,1] alone do not imply acceptance.",
+  "request_count": 89,
+  "unique_sex_parameter_requests": 85,
+  "result_counts": {
+    "CONTACT_FREE_NUMERIC": 84,
+    "NEEDS_VISUAL_CONTACT": 3,
+    "REJECTED_GEOMETRY": 2,
+    "REJECTED_INPUT": 0
+  },
+  "all_saved_models_byte_unchanged": true,
+  "protected_saved_model_files": 269,
+  "max_visible_front_face_error_u": 6.661338147750939e-16,
+  "minimum_breast_back_clearance_u": 0.09999999999961395,
+  "minimum_knee_edge_margin_u": 0.039999999999999925,
+  "counterexamples_rejected": true,
+  "same_parameters_different_id_hh_requires_visual": true,
+  "tool_sha256": {
+    "probe_review_boundaries.py": "59418140ec77684293d4f0d2dd54705e207231e8c77f0e57f1dbb28152643c8b",
+    "review_rules.py": "7c540baca79b6375e7342c8020097cae175251e0dd77455f60e6a3dd75897885",
+    "verify_review.py": "df9f2f17117e90fac22d23614c693ff8be66753a9af739ef1cf74338a33c688f"
+  },
+  "samples": [
+    {
+      "id": "M-grid-m-1-f-1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-mass-ll"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-1-f-0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-1-f0",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-muscle-low"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-1-f0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.13249999999999984,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-1-f1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.34499999999999975,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-mass-lh"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-0.5-f-1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-0.5-f-0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-0.5-f0",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-0.5-f0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.22250000000000014,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m-0.5-f1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.325,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0-f-1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-flesh-low"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0-f-0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0-f0",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.490985692333197e-13,
+      "minimum_knee_edge_margin_u": 0.10000000000000009,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-standard"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0-f0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.31249999999999994,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0-f1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.27499999999999997,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-flesh-high"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0.5-f-1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0.5-f-0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.13750000000000018,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0.5-f0",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.25,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0.5-f0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.2625,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m0.5-f1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.22499999999999998,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m1-f-1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.17499999999999982,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-mass-hl"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m1-f-0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.2875,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m1-f0",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.25,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-muscle-high"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m1-f0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.21249999999999997,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-grid-m1-f1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "NEEDS_VISUAL_CONTACT",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.175,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "arm_R_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.056479629056056524,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.0
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_L_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.056479629056056524,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.0
+        }
+      ],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-mass-hh"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-lean-hip-1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": -1.0
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-lean-narrow"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-lean-hip-0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": -0.5
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-lean-hip0",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": 0.0
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [
+        "M-mass-ll"
+      ],
+      "errors": []
+    },
+    {
+      "id": "M-lean-hip0.5",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": 0.5
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-lean-hip1",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": 1.0
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -8.606448886894214e-13,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-1-f-1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999961662,
+        0.09999999999961662
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-mass-ll"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-1-f-0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999979559,
+        0.09999999999979559
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6675739716158557,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6675739716158557,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6494095888009528,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6494095888009528,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-1-f0",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999997433,
+        0.09999999999997433
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.7321013207053504,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.7321013207053504,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.705148053250745,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.705148053250745,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-muscle-low"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-1-f0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.18249999999999966,
+      "breast_back_clearances_u": [
+        0.1000000000001533,
+        0.1000000000001533
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.7966286697948424,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.7966286697948424,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.7753517217515036,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.7753517217515036,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-1-f1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.395,
+      "breast_back_clearances_u": [
+        0.21095652365587836,
+        0.21095652365587836
+      ],
+      "visible_front_face_error_u": 2.220446049250313e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.8611560188843344,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.8611560188843344,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8369022063147664,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8369022063147664,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-mass-lh"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-0.5-f-1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999985532,
+        0.09999999999985532
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5456889788912589,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5456889788912589,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6804890769508831,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6804890769508831,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-0.5-f-0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.10000000000003406,
+        0.10000000000003406
+      ],
+      "visible_front_face_error_u": 6.661338147750939e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6102163279807535,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6102163279807535,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.7362275414006763,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.7362275414006763,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-0.5-f0",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.06000000000000005,
+      "breast_back_clearances_u": [
+        0.11095652365587827,
+        0.11095652365587827
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6747436770702446,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6747436770702446,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.7753517217515036,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.7753517217515036,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-0.5-f0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.27249999999999996,
+      "breast_back_clearances_u": [
+        0.2609565236558782,
+        0.2609565236558782
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.7392710261597375,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.7392710261597375,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8369022063147664,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8369022063147664,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m-0.5-f1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.5,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.37499999999999994,
+      "breast_back_clearances_u": [
+        0.4109565236558783,
+        0.4109565236558783
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.8037983752492299,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.8037983752492299,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8984526908780293,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8984526908780293,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0-f-1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.10000000000009357,
+        0.10000000000009357
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.488331335256154,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.488331335256154,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.7630416248388512,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.7630416248388512,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-flesh-low"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0-f-0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.16095652365587831,
+        0.16095652365587831
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5528586843456473,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5528586843456473,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.7999719155768088,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.7999719155768088,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0-f0",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.3800000000000008,
+      "minimum_joint_sat_u": -3.863753761379485e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.3109565236558782,
+        0.3109565236558782
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6173860334351398,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6173860334351398,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8369022063122875,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8369022063122875,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-standard"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0-f0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.3625,
+      "breast_back_clearances_u": [
+        0.46095652365587836,
+        0.46095652365587836
+      ],
+      "visible_front_face_error_u": 2.220446049250313e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6819133825246326,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6819133825246326,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8984526908780293,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8984526908780293,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0-f1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.0,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.325,
+      "breast_back_clearances_u": [
+        0.6109565236558783,
+        0.6109565236558783
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.7464407316141255,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.7464407316141255,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.9600031754412925,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.9600031754412925,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-flesh-high"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0.5-f-1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.07500000000000018,
+      "breast_back_clearances_u": [
+        0.21095652365587836,
+        0.21095652365587836
+      ],
+      "visible_front_face_error_u": 2.220446049250313e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.43097369162105004,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.43097369162105004,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8738324970527245,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8738324970527245,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0.5-f-0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.1875,
+      "breast_back_clearances_u": [
+        0.36095652365587827,
+        0.36095652365587827
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.49550104071054246,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.49550104071054246,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.9107627877906821,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.9107627877906821,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0.5-f0",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.2999999999999998,
+      "breast_back_clearances_u": [
+        0.5109565236558782,
+        0.5109565236558782
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5600283898000353,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5600283898000353,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.9476930785286397,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.9476930785286397,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0.5-f0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.31249999999999994,
+      "breast_back_clearances_u": [
+        0.6609565236558781,
+        0.6609565236558781
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6245557388895282,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6245557388895282,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 1.009243563091903,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 1.009243563091903,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m0.5-f1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 0.5,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "NEEDS_VISUAL_CONTACT",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.27499999999999997,
+      "breast_back_clearances_u": [
+        0.8109565236558784,
+        0.8109565236558784
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "arm_R_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.10830599742814506,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.0
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_L_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.10830599742814506,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.0
+        }
+      ],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6890830879790206,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6890830879790206,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 1.0707940476551663,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 1.0707940476551663,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m1-f-1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": -1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.2250000000000001,
+      "breast_back_clearances_u": [
+        0.4109565236558783,
+        0.4109565236558783
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.3736160479859456,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.3736160479859456,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.9846233692665978,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.9846233692665978,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-mass-hl"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m1-f-0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": -0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.3374999999999999,
+      "breast_back_clearances_u": [
+        0.5609565236558782,
+        0.5609565236558782
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.43814339707543803,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.43814339707543803,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 1.0215536600045558,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 1.0215536600045558,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m1-f0",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": 0.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.3,
+      "breast_back_clearances_u": [
+        0.7109565236558784,
+        0.7109565236558784
+      ],
+      "visible_front_face_error_u": 2.220446049250313e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5026707461649309,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5026707461649309,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 1.0584839507425134,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 1.0584839507425134,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-muscle-high"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m1-f0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": 0.5
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.2625,
+      "breast_back_clearances_u": [
+        0.8609565236558783,
+        0.8609565236558783
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5671980952544238,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5671980952544238,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 1.1200344353057763,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 1.1200344353057763,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-grid-m1-f1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": 1.0,
+        "flesh": 1.0
+      },
+      "group": "adult muscle/fat 5x5 grid",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "NEEDS_VISUAL_CONTACT",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.22499999999999998,
+      "breast_back_clearances_u": [
+        1.0109565236558782,
+        1.0109565236558782
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "arm_R_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.22080599742814488,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.0
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_L_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.22080599742814488,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.0
+        },
+        {
+          "parts": [
+            "arm_R_lower",
+            "leg_R_thigh"
+          ],
+          "family": "forearm/thigh resting contact",
+          "sat_overlap_u": 0.12971846812642918,
+          "review_family_cap_u": 0.15,
+          "excess_over_cap_u": 0.0
+        },
+        {
+          "parts": [
+            "arm_L_lower",
+            "leg_L_thigh"
+          ],
+          "family": "forearm/thigh resting contact",
+          "sat_overlap_u": 0.12971846812642918,
+          "review_family_cap_u": 0.15,
+          "excess_over_cap_u": 0.0
+        }
+      ],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6317254443439162,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6317254443439162,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 1.1815849198690396,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 1.1815849198690396,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-mass-hh"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-lean-hip-1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": -1.0
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.039999999999999925,
+      "breast_back_clearances_u": [
+        0.09999999999961662,
+        0.09999999999961662
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-lean-narrow"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-lean-hip-0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": -0.5
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999961662,
+        0.09999999999961662
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-lean-hip0",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": 0.0
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999961662,
+        0.09999999999961662
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-mass-ll"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-lean-hip0.5",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": 0.5
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999961662,
+        0.09999999999961662
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-lean-hip1",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "hip": 1.0
+      },
+      "group": "low muscle/fat hip sweep",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999961662,
+        0.09999999999961662
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b-1-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": -1.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.10000000000026943,
+        0.10000000000026943
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.30413772271867856,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.30413772271867856,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8067510752522069,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8067510752522069,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-thin-bust-small"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b-1-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": -1.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999974163,
+        0.09999999999974163
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.30413772271867856,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.30413772271867856,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5737290127129886,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5737290127129886,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b-1-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": -1.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.10000000000025377,
+        0.10000000000025377
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.3041377227186759,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.3041377227186759,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5216382411530747,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5216382411530747,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b0-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": -1.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.09999999999985532,
+        0.09999999999985532
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.760780142522901,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.760780142522901,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8179890769508833,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8179890769508833,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-thorax-low"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b0-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": -1.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.10000000000014664,
+        0.10000000000014664
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.7120261454330632,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.7120261454330632,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5784585570634713,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5784585570634713,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b0-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": -1.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999983955,
+        0.09999999999983955
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.7464407316141259,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.7464407316141259,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5044306980375786,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5044306980375786,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b1-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": -1.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.09999999999985265,
+        0.09999999999985265
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.8847801425229003,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.8847801425229003,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8269794783097839,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8269794783097839,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-thin-bust-large"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b1-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": -1.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.10000000000014397,
+        0.10000000000014397
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.836026145433062,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.836026145433062,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5529452324208024,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5529452324208024,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t-1-b1-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": -1.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999983689,
+        0.09999999999983689
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.8704407316141252,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.8704407316141252,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.4789173733949097,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.4789173733949097,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b-1-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": 0.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.3800000000000008,
+      "minimum_joint_sat_u": -3.863753761379485e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.3998608712902909,
+        0.3998608712902909
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.30413772271867723,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.30413772271867723,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8310859444758778,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8310859444758778,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-bust-small"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b-1-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": 0.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.10000000000033782,
+        0.10000000000033782
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.304137722718679,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.304137722718679,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6345238942122973,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6345238942122973,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-lean-bust-small"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b-1-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": 0.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.10000000000003073,
+        0.10000000000003073
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.304137722718679,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.304137722718679,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5824331226524833,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5824331226524833,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b0-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": 0.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.3800000000000008,
+      "minimum_joint_sat_u": -3.863753761379485e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.3109565236558782,
+        0.3109565236558782
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6173860334351398,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6173860334351398,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8369022063122875,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8369022063122875,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-standard"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b0-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": 0.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.0999999999999237,
+        0.0999999999999237
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5686320363453015,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5686320363453015,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6457618959109741,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6457618959109741,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-lean"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b0-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": 0.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999961662,
+        0.09999999999961662
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6030466225263642,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5936711243511597,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-mass-ll"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b1-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": 0.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.3800000000000008,
+      "minimum_joint_sat_u": -3.863753761379485e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.23983304554834928,
+        0.23983304554834928
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.7413860334351394,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.7413860334351394,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8369022063122875,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8369022063122875,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-bust-large"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b1-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": 0.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999992104,
+        0.09999999999992104
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.6926320363453002,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.6926320363453002,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6547522972698743,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6547522972698743,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-lean-bust-large"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t0-b1-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": 0.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.09999999999961395,
+        0.09999999999961395
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.727046622526363,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.727046622526363,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.5981007724311054,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.5981007724311054,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b-1-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": 1.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.899860871290291,
+        0.899860871290291
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.30413772271867723,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.30413772271867723,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8310859444788328,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8310859444788328,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b-1-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": 1.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.31986087129029106,
+        0.31986087129029106
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.27023792725753903,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.27023792725753903,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6685859444788327,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6685859444788327,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b-1-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": 1.0,
+        "bust": -1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.19986087129029095,
+        0.19986087129029095
+      ],
+      "visible_front_face_error_u": 4.440892098500626e-16,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.30413772271867723,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.30413772271867723,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6310859444788326,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6310859444788326,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b0-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": 1.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.8109565236558784,
+        0.8109565236558784
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.47399192434737847,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.47399192434737847,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.8369022063147664,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.8369022063147664,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [
+        "F-thorax-high"
+      ],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b0-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": 1.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.23095652365587838,
+        0.23095652365587838
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.4252379272575397,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.4252379272575397,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6768709464502827,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6768709464502827,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b0-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": 1.0,
+        "bust": 0.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.11095652365587827,
+        0.11095652365587827
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.4596525134386025,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.4596525134386025,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6399406557123251,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6399406557123251,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b1-standard",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "thorax": 1.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.1499999999999999,
+      "breast_back_clearances_u": [
+        0.7398330455483493,
+        0.7398330455483493
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5979919243473781,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5979919243473781,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.836902206314766,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.836902206314766,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b1-lean",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -0.7,
+        "flesh": -1.0,
+        "thorax": 1.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.1598330455483492,
+        0.1598330455483492
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5492379272575394,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5492379272575394,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6768709464502827,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6768709464502827,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "F-breast-t1-b1-lowboth",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "muscle": -1.0,
+        "flesh": -1.0,
+        "thorax": 1.0,
+        "bust": 1.0
+      },
+      "group": "female thorax/bust/mass cross",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "CONTACT_FREE_NUMERIC",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.89981380521931e-11,
+      "minimum_knee_edge_margin_u": 0.040000000000000036,
+      "breast_back_clearances_u": [
+        0.10000000000021037,
+        0.10000000000021037
+      ],
+      "visible_front_face_error_u": 0.0,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.5836525134386021,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.5836525134386021,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 0.6399406557123251,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 0.6399406557123251,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": []
+    },
+    {
+      "id": "M-counterexample-short-narrow-hh",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": -1.0,
+        "shoulder": -1.0,
+        "thorax": -1.0,
+        "hip": -1.0,
+        "muscle": 1.0,
+        "flesh": 1.0
+      },
+      "group": "explicit short/narrow HH counterexample",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "REJECTED_GEOMETRY",
+      "minimum_local_edge_u": 0.41999999999999993,
+      "minimum_joint_sat_u": -1.1501910535116622e-12,
+      "minimum_knee_edge_margin_u": 0.04000000000000001,
+      "breast_back_clearances_u": [],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [
+        {
+          "parts": [
+            "arm_R_lower",
+            "leg_R_thigh"
+          ],
+          "family": "forearm/thigh resting contact",
+          "sat_overlap_u": 0.08404186310223061,
+          "review_family_cap_u": 0.15,
+          "excess_over_cap_u": 0.0
+        },
+        {
+          "parts": [
+            "arm_L_lower",
+            "leg_L_thigh"
+          ],
+          "family": "forearm/thigh resting contact",
+          "sat_overlap_u": 0.08404186310223061,
+          "review_family_cap_u": 0.15,
+          "excess_over_cap_u": 0.0
+        }
+      ],
+      "rejected_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "arm_R_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.594905167834368,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.344905167834368
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_R_lower"
+          ],
+          "sat_overlap_u": 0.15343320172803931,
+          "review_family_cap_u": null
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_L_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.594905167834368,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.344905167834368
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_L_lower"
+          ],
+          "sat_overlap_u": 0.15343320172803931,
+          "review_family_cap_u": null
+        }
+      ],
+      "inherited_mounting_contacts": [],
+      "same_parameters_as_saved_ids": [],
+      "errors": [
+        "contact exceeds review-family cap abdomen/arm_R_upper: 0.594905168>0.25u",
+        "undeclared nonadjacent contact abdomen/arm_R_lower: 0.153433202u",
+        "contact exceeds review-family cap abdomen/arm_L_upper: 0.594905168>0.25u",
+        "undeclared nonadjacent contact abdomen/arm_L_lower: 0.153433202u"
+      ]
+    },
+    {
+      "id": "F-counterexample-short-narrow-hh",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": -1.0,
+        "shoulder": -1.0,
+        "thorax": -1.0,
+        "hip": -1.0,
+        "muscle": 1.0,
+        "flesh": 1.0
+      },
+      "group": "explicit short/narrow HH counterexample",
+      "pose": "measurement",
+      "saved_case_generated": false,
+      "requires_visual_review_for_new_use": true,
+      "classification": "REJECTED_GEOMETRY",
+      "minimum_local_edge_u": 0.379999999999999,
+      "minimum_joint_sat_u": -3.2104097158480727e-11,
+      "minimum_knee_edge_margin_u": 0.05100000000000002,
+      "breast_back_clearances_u": [
+        0.6690086972278488,
+        0.6690086972278488
+      ],
+      "visible_front_face_error_u": null,
+      "bounded_resting_contacts": [],
+      "rejected_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "arm_R_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.7790435510015388,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.5290435510015388
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_R_lower"
+          ],
+          "sat_overlap_u": 0.3724120663581516,
+          "review_family_cap_u": null
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_L_upper"
+          ],
+          "family": "abdomen/upper-arm resting contact",
+          "sat_overlap_u": 0.7790435510015388,
+          "review_family_cap_u": 0.25,
+          "excess_over_cap_u": 0.5290435510015388
+        },
+        {
+          "parts": [
+            "abdomen",
+            "arm_L_lower"
+          ],
+          "sat_overlap_u": 0.3724120663581516,
+          "review_family_cap_u": null
+        },
+        {
+          "parts": [
+            "arm_R_lower",
+            "leg_R_thigh"
+          ],
+          "family": "forearm/thigh resting contact",
+          "sat_overlap_u": 0.3321787512888097,
+          "review_family_cap_u": 0.15,
+          "excess_over_cap_u": 0.1821787512888097
+        },
+        {
+          "parts": [
+            "hand_R_palm",
+            "leg_R_thigh"
+          ],
+          "sat_overlap_u": 0.036853575562850516,
+          "review_family_cap_u": null
+        },
+        {
+          "parts": [
+            "hand_R_little",
+            "leg_R_thigh"
+          ],
+          "sat_overlap_u": 0.006608487965613641,
+          "review_family_cap_u": null
+        },
+        {
+          "parts": [
+            "arm_L_lower",
+            "leg_L_thigh"
+          ],
+          "family": "forearm/thigh resting contact",
+          "sat_overlap_u": 0.3321787512888097,
+          "review_family_cap_u": 0.15,
+          "excess_over_cap_u": 0.1821787512888097
+        },
+        {
+          "parts": [
+            "hand_L_palm",
+            "leg_L_thigh"
+          ],
+          "sat_overlap_u": 0.036853575562850516,
+          "review_family_cap_u": null
+        },
+        {
+          "parts": [
+            "hand_L_little",
+            "leg_L_thigh"
+          ],
+          "sat_overlap_u": 0.006608487965613641,
+          "review_family_cap_u": null
+        }
+      ],
+      "inherited_mounting_contacts": [
+        {
+          "parts": [
+            "abdomen",
+            "breast_R"
+          ],
+          "sat_overlap_u": 0.8081188383129936,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "abdomen",
+            "breast_L"
+          ],
+          "sat_overlap_u": 0.8081188383129936,
+          "limit_u": 0.95
+        },
+        {
+          "parts": [
+            "breast_R",
+            "arm_R_upper"
+          ],
+          "sat_overlap_u": 1.2133046924681976,
+          "limit_u": 1.25
+        },
+        {
+          "parts": [
+            "breast_L",
+            "arm_L_upper"
+          ],
+          "sat_overlap_u": 1.2133046924681976,
+          "limit_u": 1.25
+        }
+      ],
+      "same_parameters_as_saved_ids": [],
+      "errors": [
+        "contact exceeds review-family cap abdomen/arm_R_upper: 0.779043551>0.25u",
+        "undeclared nonadjacent contact abdomen/arm_R_lower: 0.372412066u",
+        "contact exceeds review-family cap abdomen/arm_L_upper: 0.779043551>0.25u",
+        "undeclared nonadjacent contact abdomen/arm_L_lower: 0.372412066u",
+        "contact exceeds review-family cap arm_R_lower/leg_R_thigh: 0.332178751>0.15u",
+        "undeclared nonadjacent contact hand_R_palm/leg_R_thigh: 0.0368535756u",
+        "undeclared nonadjacent contact hand_R_little/leg_R_thigh: 0.00660848797u",
+        "contact exceeds review-family cap arm_L_lower/leg_L_thigh: 0.332178751>0.15u",
+        "undeclared nonadjacent contact hand_L_palm/leg_L_thigh: 0.0368535756u",
+        "undeclared nonadjacent contact hand_L_little/leg_L_thigh: 0.00660848797u"
+      ]
+    }
+  ]
+}

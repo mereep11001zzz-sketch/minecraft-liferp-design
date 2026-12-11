@@ -1,0 +1,109 @@
+{
+  "version": "P01-01-BODY-R2",
+  "status": "PASS",
+  "scope": "Four focused CLI checks: exact saved reproduction, one finite new interpolated case, invalid input, and no overwrite. Temporary exports removed; no collection regeneration.",
+  "tool_sha256": "48ea3922e21a8dc871f9f1ff0d279217633e3d35b261da355e38f5b9667c7947",
+  "checks": [
+    {
+      "name": "known F-lean-bust-large reproduction",
+      "exit_code": 0,
+      "result": {
+        "status": "REPRODUCED",
+        "case_id": "F-lean-bust-large",
+        "source_case_id": "F-lean-bust-large",
+        "model_count": 3,
+        "output": "/tmp/liferp-single-case-audit-vxt1xg09/known",
+        "fixed_sources_and_standard_unchanged": true,
+        "formal_adoption": false,
+        "models": {
+          "measurement": {
+            "path": "models/F-lean-bust-large__measurement.bbmodel",
+            "sha256": "ea2200cad8addec44ff61c20f473745a148bb045a7f924fa5063443c1d9654a0"
+          },
+          "T": {
+            "path": "models/F-lean-bust-large__T.bbmodel",
+            "sha256": "d7914d02615d01bfdf65ba5761b79da99ef289068096502757783e8d64ac6965"
+          },
+          "seat": {
+            "path": "models/F-lean-bust-large__seat.bbmodel",
+            "sha256": "7c07330784ca93d14f260d1fb66024c30c089ceeb15d9b673c7d04379322902f"
+          }
+        }
+      },
+      "pass": true,
+      "copy_hashes_exact": true,
+      "model_sha256": {
+        "measurement": "ea2200cad8addec44ff61c20f473745a148bb045a7f924fa5063443c1d9654a0",
+        "T": "d7914d02615d01bfdf65ba5761b79da99ef289068096502757783e8d64ac6965",
+        "seat": "7c07330784ca93d14f260d1fb66024c30c089ceeb15d9b673c7d04379322902f"
+      }
+    },
+    {
+      "name": "new finite interpolated female",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS_NUMERIC_REVIEW_REQUIRED",
+        "case_id": "custom-F-25",
+        "source_case_id": null,
+        "model_count": 3,
+        "output": "/tmp/liferp-single-case-audit-vxt1xg09/custom",
+        "fixed_sources_and_standard_unchanged": true,
+        "formal_adoption": false,
+        "models": {
+          "measurement": {
+            "path": "models/custom-F-25__measurement.bbmodel",
+            "sha256": "73d202f693ad33b67af8c4714176e9eee263ec6a6518e9a442665f3ab8f46e0b"
+          },
+          "T": {
+            "path": "models/custom-F-25__T.bbmodel",
+            "sha256": "d79a4f69e6b7fef7b3ed97d160195cb721b71a7ead27819de961b9d404f3e843"
+          },
+          "seat": {
+            "path": "models/custom-F-25__seat.bbmodel",
+            "sha256": "35257319670ee8a5c2b6c8afbd6d7b67ea0a6659b990c2c154e751d22e625909"
+          }
+        }
+      },
+      "pass": true,
+      "numeric_pose_checks": [
+        {
+          "pose": "measurement",
+          "pass": true
+        },
+        {
+          "pose": "T",
+          "pass": true
+        },
+        {
+          "pose": "seat",
+          "pass": true
+        }
+      ],
+      "formal_adoption": false
+    },
+    {
+      "name": "out-of-range input rejected",
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "axis must be finite and within [-1,1]: muscle",
+        "exported": false
+      },
+      "pass": true
+    },
+    {
+      "name": "existing output rejected",
+      "exit_code": 2,
+      "result": {
+        "status": "REJECTED",
+        "reason": "output already exists; no overwrite: /tmp/liferp-single-case-audit-vxt1xg09/known",
+        "exported": false
+      },
+      "pass": true,
+      "existing_output_unchanged": true
+    }
+  ],
+  "all_saved_model_files_unchanged": true,
+  "protected_model_count": 271,
+  "temporary_exports_removed": true
+}

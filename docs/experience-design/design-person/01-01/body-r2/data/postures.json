@@ -1,0 +1,2713 @@
+{
+  "version": "P01-01-BODY-R2",
+  "type": "static_posture_comparison",
+  "pose_model_count": 6,
+  "body_case_count_added": 0,
+  "unit": "1 block = 1 m = 16 u",
+  "coordinates": "+Y up; -Z front; Y=0 floor",
+  "scope": "Six adult standard static examples only; no motion, range-of-motion or automatic posture inference.",
+  "comparison_controls": "Source standard geometry, dimensions, age, frame, muscle, body fat, breast size, arm arrangement, pelvis and foot positions fixed within each sex.",
+  "measurement_contract": "Original M10 upright and T measurement files remain unchanged. Posture bounding-box height is not stature.",
+  "poses": [
+    {
+      "id": "posture-M-natural",
+      "sex": "M",
+      "posture_key": "natural",
+      "label_ja": "自然に立つ",
+      "forward_degrees": 2.0,
+      "upper_rotation_xyz_degrees": [
+        -2.0,
+        0,
+        0
+      ],
+      "pivot_u": [
+        0.0,
+        15.8,
+        1.1
+      ],
+      "transform_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.999390827019,
+          0.034899496703
+        ],
+        [
+          -0.0,
+          -0.034899496703,
+          0.999390827019
+        ]
+      ],
+      "transformed_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ],
+      "fixed_elements": [
+        "pelvis",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          26.555031485433,
+          -0.376244474108
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          22.157711846549,
+          -0.222686688617
+        ],
+        "pelvis_center_u": [
+          0.0,
+          15.05,
+          0.0
+        ],
+        "R_shoulder_u": [
+          3.8,
+          22.157711846549,
+          -0.222686688617
+        ],
+        "L_shoulder_u": [
+          -3.8,
+          22.157711846549,
+          -0.222686688617
+        ],
+        "head_forward_of_pelvis_u": 0.376244474108,
+        "shoulder_forward_of_pelvis_u": 0.222686688617
+      },
+      "audit": {
+        "max_local_size_change_u": 3.552713678800501e-15,
+        "max_rigid_transform_vertex_error_u": 6.59529144162539e-13,
+        "fixed_pelvis_legs_feet_equal": true,
+        "UUIDs_and_UV_equal": true,
+        "embedded_texture_equal": true,
+        "sole_contacts": {
+          "R": {
+            "corners_u": [
+              [
+                0.4,
+                0.0,
+                -2.9
+              ],
+              [
+                0.4,
+                0.0,
+                1.6
+              ],
+              [
+                3.0,
+                0.0,
+                -2.9
+              ],
+              [
+                3.0,
+                0.0,
+                1.6
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          },
+          "L": {
+            "corners_u": [
+              [
+                -3.0,
+                0.0,
+                -2.9
+              ],
+              [
+                -3.0,
+                0.0,
+                1.6
+              ],
+              [
+                -0.4,
+                0.0,
+                -2.9
+              ],
+              [
+                -0.4,
+                0.0,
+                1.6
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          }
+        },
+        "abdomen_bottom_face_u": [
+          [
+            -2.65,
+            15.723221107254,
+            -1.098659819442
+          ],
+          [
+            -2.65,
+            15.8,
+            1.1
+          ],
+          [
+            2.65,
+            15.723221107254,
+            -1.098659819442
+          ],
+          [
+            2.65,
+            15.8,
+            1.1
+          ]
+        ],
+        "abdomen_bottom_contained_in_pelvis": true,
+        "abdomen_pelvis_max_bottom_inset_u": 0.076778892746,
+        "required_joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.076778892745,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.886142593963,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.228529853634,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.246255420997,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.260866490871,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.282321663166,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.507752644041,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.886142593963,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.228529853634,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.246255420997,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.260866490871,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.282321663166,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.507752644041,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "cross_group_changed_contacts": [
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "before_sat_u": 0.0,
+            "after_sat_u": 0.076778892745
+          }
+        ],
+        "no_unexpected_new_intersections": true,
+        "world_height_max_y_u": 29.65790245659779,
+        "world_ground_min_y_u": 0.0,
+        "status": "PASS"
+      },
+      "source_model": "body-r1/models/M-standard__measurement.bbmodel",
+      "source_sha256": "aff4a5eb67e0ae23f0569f1f25eba30c8c4283cc1679ab8d9f65b7839cc5c813",
+      "model_path": "models/posture-M-natural.bbmodel",
+      "model_sha256": "83e593ee52fd404b050653e8745c68f699836ad5c60012a98e92b1a15c0cfc12",
+      "explanation_ja": {
+        "状態": "同じ体格で自然に立つ",
+        "変えたもの": "上体の静止角度だけ（前傾 2°）",
+        "揃えたもの": "標準素体・箱寸法・筋肉量・体脂肪・腕の開き・骨盤と足裏の位置",
+        "見るところ": "正面で左右の対称と足裏、真横で頭・肩・骨盤の前後関係を見る。足裏は床についたまま。"
+      }
+    },
+    {
+      "id": "posture-M-upright",
+      "sex": "M",
+      "posture_key": "upright",
+      "label_ja": "背筋を伸ばす",
+      "forward_degrees": 0.0,
+      "upper_rotation_xyz_degrees": [
+        -0.0,
+        0,
+        0
+      ],
+      "pivot_u": [
+        0.0,
+        15.8,
+        1.1
+      ],
+      "transform_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "transformed_elements": [],
+      "fixed_elements": [
+        "pelvis",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          26.6,
+          0.0
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          22.2,
+          0.0
+        ],
+        "pelvis_center_u": [
+          0.0,
+          15.05,
+          0.0
+        ],
+        "R_shoulder_u": [
+          3.8,
+          22.2,
+          0.0
+        ],
+        "L_shoulder_u": [
+          -3.8,
+          22.2,
+          0.0
+        ],
+        "head_forward_of_pelvis_u": 0.0,
+        "shoulder_forward_of_pelvis_u": 0.0
+      },
+      "audit": {
+        "max_local_size_change_u": 0.0,
+        "max_rigid_transform_vertex_error_u": 4.440892098500626e-16,
+        "fixed_pelvis_legs_feet_equal": true,
+        "UUIDs_and_UV_equal": true,
+        "embedded_texture_equal": true,
+        "sole_contacts": {
+          "R": {
+            "corners_u": [
+              [
+                0.4,
+                0.0,
+                -2.9
+              ],
+              [
+                0.4,
+                0.0,
+                1.6
+              ],
+              [
+                3.0,
+                0.0,
+                -2.9
+              ],
+              [
+                3.0,
+                0.0,
+                1.6
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          },
+          "L": {
+            "corners_u": [
+              [
+                -3.0,
+                0.0,
+                -2.9
+              ],
+              [
+                -3.0,
+                0.0,
+                1.6
+              ],
+              [
+                -0.4,
+                0.0,
+                -2.9
+              ],
+              [
+                -0.4,
+                0.0,
+                1.6
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          }
+        },
+        "abdomen_bottom_face_u": [
+          [
+            -2.65,
+            15.8,
+            -1.1
+          ],
+          [
+            -2.65,
+            15.8,
+            1.1
+          ],
+          [
+            2.65,
+            15.8,
+            -1.1
+          ],
+          [
+            2.65,
+            15.8,
+            1.1
+          ]
+        ],
+        "abdomen_bottom_contained_in_pelvis": true,
+        "abdomen_pelvis_max_bottom_inset_u": 0.0,
+        "required_joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.886142593963,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.228529853635,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.246255420997,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.26086649087,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.282321663166,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.507752644041,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.886142593963,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.228529853635,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.246255420997,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.26086649087,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.282321663166,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.507752644041,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "cross_group_changed_contacts": [],
+        "no_unexpected_new_intersections": true,
+        "world_height_max_y_u": 29.6,
+        "world_ground_min_y_u": 0.0,
+        "status": "PASS"
+      },
+      "source_model": "body-r1/models/M-standard__measurement.bbmodel",
+      "source_sha256": "aff4a5eb67e0ae23f0569f1f25eba30c8c4283cc1679ab8d9f65b7839cc5c813",
+      "model_path": "models/posture-M-upright.bbmodel",
+      "model_sha256": "e7df2d3aa54fc79832ddbf52a5c922b6da95578da4e08df7e478c824070d4b8d",
+      "explanation_ja": {
+        "状態": "同じ体格で背筋を伸ばす",
+        "変えたもの": "上体の静止角度だけ（前傾 0°）",
+        "揃えたもの": "標準素体・箱寸法・筋肉量・体脂肪・腕の開き・骨盤と足裏の位置",
+        "見るところ": "正面で左右の対称と足裏、真横で頭・肩・骨盤の前後関係を見る。足裏は床についたまま。"
+      }
+    },
+    {
+      "id": "posture-M-forward",
+      "sex": "M",
+      "posture_key": "forward",
+      "label_ja": "少し前かがみ",
+      "forward_degrees": 8.0,
+      "upper_rotation_xyz_degrees": [
+        -8.0,
+        0,
+        0
+      ],
+      "pivot_u": [
+        0.0,
+        15.8,
+        1.1
+      ],
+      "transform_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.990268068742,
+          0.13917310096
+        ],
+        [
+          -0.0,
+          -0.13917310096,
+          0.990268068742
+        ]
+      ],
+      "transformed_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ],
+      "fixed_elements": [
+        "pelvis",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          26.341804731353,
+          -1.492364365984
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          21.98462522889,
+          -0.88000272176
+        ],
+        "pelvis_center_u": [
+          0.0,
+          15.05,
+          0.0
+        ],
+        "R_shoulder_u": [
+          3.8,
+          21.98462522889,
+          -0.88000272176
+        ],
+        "L_shoulder_u": [
+          -3.8,
+          21.98462522889,
+          -0.88000272176
+        ],
+        "head_forward_of_pelvis_u": 1.492364365984,
+        "shoulder_forward_of_pelvis_u": 0.88000272176
+      },
+      "audit": {
+        "max_local_size_change_u": 3.552713678800501e-15,
+        "max_rigid_transform_vertex_error_u": 5.080571255378828e-13,
+        "fixed_pelvis_legs_feet_equal": true,
+        "UUIDs_and_UV_equal": true,
+        "embedded_texture_equal": true,
+        "sole_contacts": {
+          "R": {
+            "corners_u": [
+              [
+                0.4,
+                0.0,
+                -2.9
+              ],
+              [
+                0.4,
+                0.0,
+                1.6
+              ],
+              [
+                3.0,
+                0.0,
+                -2.9
+              ],
+              [
+                3.0,
+                0.0,
+                1.6
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          },
+          "L": {
+            "corners_u": [
+              [
+                -3.0,
+                0.0,
+                -2.9
+              ],
+              [
+                -3.0,
+                0.0,
+                1.6
+              ],
+              [
+                -0.4,
+                0.0,
+                -2.9
+              ],
+              [
+                -0.4,
+                0.0,
+                1.6
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          }
+        },
+        "abdomen_bottom_face_u": [
+          [
+            -2.65,
+            15.493819177888,
+            -1.078589751231
+          ],
+          [
+            -2.65,
+            15.8,
+            1.1
+          ],
+          [
+            2.65,
+            15.493819177888,
+            -1.078589751231
+          ],
+          [
+            2.65,
+            15.8,
+            1.1
+          ]
+        ],
+        "abdomen_bottom_contained_in_pelvis": true,
+        "abdomen_pelvis_max_bottom_inset_u": 0.306180822112,
+        "required_joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.306180822112,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.886142593963,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.228529853635,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.246255420997,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.260866490871,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.282321663166,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.507752644041,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.886142593963,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.228529853635,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.246255420997,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.260866490871,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.282321663166,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.507752644041,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "cross_group_changed_contacts": [
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "before_sat_u": 0.0,
+            "after_sat_u": 0.306180822112
+          }
+        ],
+        "no_unexpected_new_intersections": true,
+        "world_height_max_y_u": 29.73012824045791,
+        "world_ground_min_y_u": 0.0,
+        "status": "PASS"
+      },
+      "source_model": "body-r1/models/M-standard__measurement.bbmodel",
+      "source_sha256": "aff4a5eb67e0ae23f0569f1f25eba30c8c4283cc1679ab8d9f65b7839cc5c813",
+      "model_path": "models/posture-M-forward.bbmodel",
+      "model_sha256": "972c9658d021d30fc748cfdb3c8e13e47ac194d260f1f50f3a4db5bdb595670b",
+      "explanation_ja": {
+        "状態": "同じ体格で少し前かがみ",
+        "変えたもの": "上体の静止角度だけ（前傾 8°）",
+        "揃えたもの": "標準素体・箱寸法・筋肉量・体脂肪・腕の開き・骨盤と足裏の位置",
+        "見るところ": "正面で左右の対称と足裏、真横で頭・肩・骨盤の前後関係を見る。足裏は床についたまま。"
+      }
+    },
+    {
+      "id": "posture-F-natural",
+      "sex": "F",
+      "posture_key": "natural",
+      "label_ja": "自然に立つ",
+      "forward_degrees": 2.0,
+      "upper_rotation_xyz_degrees": [
+        -2.0,
+        0,
+        0
+      ],
+      "pivot_u": [
+        0.0,
+        15.2,
+        1.0
+      ],
+      "transform_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.999390827019,
+          0.034899496703
+        ],
+        [
+          -0.0,
+          -0.034899496703,
+          0.999390827019
+        ]
+      ],
+      "transformed_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ],
+      "fixed_elements": [
+        "pelvis",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          25.458826021594,
+          -0.358855643055
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          21.261384548114,
+          -0.212277756904
+        ],
+        "pelvis_center_u": [
+          0.0,
+          14.45,
+          0.0
+        ],
+        "R_shoulder_u": [
+          3.4,
+          21.261384548114,
+          -0.212277756904
+        ],
+        "L_shoulder_u": [
+          -3.4,
+          21.261384548114,
+          -0.212277756904
+        ],
+        "head_forward_of_pelvis_u": 0.358855643055,
+        "shoulder_forward_of_pelvis_u": 0.212277756904
+      },
+      "audit": {
+        "max_local_size_change_u": 3.552713678800501e-15,
+        "max_rigid_transform_vertex_error_u": 6.505247956514458e-13,
+        "fixed_pelvis_legs_feet_equal": true,
+        "UUIDs_and_UV_equal": true,
+        "embedded_texture_equal": true,
+        "sole_contacts": {
+          "R": {
+            "corners_u": [
+              [
+                0.45,
+                0.0,
+                -2.7
+              ],
+              [
+                0.45,
+                0.0,
+                1.5
+              ],
+              [
+                2.85,
+                0.0,
+                -2.7
+              ],
+              [
+                2.85,
+                0.0,
+                1.5
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          },
+          "L": {
+            "corners_u": [
+              [
+                -2.85,
+                0.0,
+                -2.7
+              ],
+              [
+                -2.85,
+                0.0,
+                1.5
+              ],
+              [
+                -0.45,
+                0.0,
+                -2.7
+              ],
+              [
+                -0.45,
+                0.0,
+                1.5
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          }
+        },
+        "abdomen_bottom_face_u": [
+          [
+            -2.45,
+            15.130201006595,
+            -0.998781654038
+          ],
+          [
+            -2.45,
+            15.2,
+            1.0
+          ],
+          [
+            2.45,
+            15.130201006595,
+            -0.998781654038
+          ],
+          [
+            2.45,
+            15.2,
+            1.0
+          ]
+        ],
+        "abdomen_bottom_contained_in_pelvis": true,
+        "abdomen_pelvis_max_bottom_inset_u": 0.069798993405,
+        "required_joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.069798993405,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.736902206312,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -3.9e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": 4.2e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.22102152595,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.237357171573,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.25075065229,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.270330684687,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.376630410079,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_R"
+            ],
+            "sat_overlap_u": 2.853598980468,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.736902206312,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -3.9e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": 4.2e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.22102152595,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.237357171573,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.25075065229,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.270330684687,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.376630410079,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_L"
+            ],
+            "sat_overlap_u": 2.853598980468,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "cross_group_changed_contacts": [
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "before_sat_u": 0.0,
+            "after_sat_u": 0.069798993405
+          }
+        ],
+        "no_unexpected_new_intersections": true,
+        "world_height_max_y_u": 28.458267960386628,
+        "world_ground_min_y_u": 0.0,
+        "status": "PASS"
+      },
+      "source_model": "body-r1/models/F-standard__measurement.bbmodel",
+      "source_sha256": "328b5b4617c0fa63406ff510e36499d68e3491c8f6a03c6afcbab32d6ae47d06",
+      "model_path": "models/posture-F-natural.bbmodel",
+      "model_sha256": "98e15a199eb6f68172e5f6e69a1143bc8d63212487b226510a28d44972ec2460",
+      "explanation_ja": {
+        "状態": "同じ体格で自然に立つ",
+        "変えたもの": "上体の静止角度だけ（前傾 2°）",
+        "揃えたもの": "標準素体・箱寸法・筋肉量・体脂肪・腕の開き・骨盤と足裏の位置",
+        "見るところ": "正面で左右の対称と足裏、真横で頭・肩・骨盤の前後関係を見る。足裏は床についたまま。"
+      }
+    },
+    {
+      "id": "posture-F-upright",
+      "sex": "F",
+      "posture_key": "upright",
+      "label_ja": "背筋を伸ばす",
+      "forward_degrees": 0.0,
+      "upper_rotation_xyz_degrees": [
+        -0.0,
+        0,
+        0
+      ],
+      "pivot_u": [
+        0.0,
+        15.2,
+        1.0
+      ],
+      "transform_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "transformed_elements": [],
+      "fixed_elements": [
+        "pelvis",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          25.5,
+          0.0
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          21.3,
+          0.0
+        ],
+        "pelvis_center_u": [
+          0.0,
+          14.45,
+          0.0
+        ],
+        "R_shoulder_u": [
+          3.4,
+          21.3,
+          0.0
+        ],
+        "L_shoulder_u": [
+          -3.4,
+          21.3,
+          0.0
+        ],
+        "head_forward_of_pelvis_u": 0.0,
+        "shoulder_forward_of_pelvis_u": 0.0
+      },
+      "audit": {
+        "max_local_size_change_u": 0.0,
+        "max_rigid_transform_vertex_error_u": 2.220446049250313e-16,
+        "fixed_pelvis_legs_feet_equal": true,
+        "UUIDs_and_UV_equal": true,
+        "embedded_texture_equal": true,
+        "sole_contacts": {
+          "R": {
+            "corners_u": [
+              [
+                0.45,
+                0.0,
+                -2.7
+              ],
+              [
+                0.45,
+                0.0,
+                1.5
+              ],
+              [
+                2.85,
+                0.0,
+                -2.7
+              ],
+              [
+                2.85,
+                0.0,
+                1.5
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          },
+          "L": {
+            "corners_u": [
+              [
+                -2.85,
+                0.0,
+                -2.7
+              ],
+              [
+                -2.85,
+                0.0,
+                1.5
+              ],
+              [
+                -0.45,
+                0.0,
+                -2.7
+              ],
+              [
+                -0.45,
+                0.0,
+                1.5
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          }
+        },
+        "abdomen_bottom_face_u": [
+          [
+            -2.45,
+            15.2,
+            -1.0
+          ],
+          [
+            -2.45,
+            15.2,
+            1.0
+          ],
+          [
+            2.45,
+            15.2,
+            -1.0
+          ],
+          [
+            2.45,
+            15.2,
+            1.0
+          ]
+        ],
+        "abdomen_bottom_contained_in_pelvis": true,
+        "abdomen_pelvis_max_bottom_inset_u": 0.0,
+        "required_joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.736902206312,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -3.9e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": 4.2e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.221021525949,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.237357171573,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.25075065229,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.270330684686,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.37663041008,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_R"
+            ],
+            "sat_overlap_u": 2.853598980468,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.736902206312,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -3.9e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": 4.2e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.221021525949,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.237357171573,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.25075065229,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.270330684686,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.37663041008,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_L"
+            ],
+            "sat_overlap_u": 2.853598980468,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "cross_group_changed_contacts": [],
+        "no_unexpected_new_intersections": true,
+        "world_height_max_y_u": 28.4,
+        "world_ground_min_y_u": 0.0,
+        "status": "PASS"
+      },
+      "source_model": "body-r1/models/F-standard__measurement.bbmodel",
+      "source_sha256": "328b5b4617c0fa63406ff510e36499d68e3491c8f6a03c6afcbab32d6ae47d06",
+      "model_path": "models/posture-F-upright.bbmodel",
+      "model_sha256": "5cd034bb285269e7b88408af67f0844d06e73b04192ee132b1511d3576d4a85f",
+      "explanation_ja": {
+        "状態": "同じ体格で背筋を伸ばす",
+        "変えたもの": "上体の静止角度だけ（前傾 0°）",
+        "揃えたもの": "標準素体・箱寸法・筋肉量・体脂肪・腕の開き・骨盤と足裏の位置",
+        "見るところ": "正面で左右の対称と足裏、真横で頭・肩・骨盤の前後関係を見る。足裏は床についたまま。"
+      }
+    },
+    {
+      "id": "posture-F-forward",
+      "sex": "F",
+      "posture_key": "forward",
+      "label_ja": "少し前かがみ",
+      "forward_degrees": 8.0,
+      "upper_rotation_xyz_degrees": [
+        -8.0,
+        0,
+        0
+      ],
+      "pivot_u": [
+        0.0,
+        15.2,
+        1.0
+      ],
+      "transform_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.990268068742,
+          0.13917310096
+        ],
+        [
+          -0.0,
+          -0.13917310096,
+          0.990268068742
+        ]
+      ],
+      "transformed_elements": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ],
+      "fixed_elements": [
+        "pelvis",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "landmarks": {
+        "head_center_u": [
+          0.0,
+          25.260588007078,
+          -1.42375100863
+        ],
+        "shoulder_midpoint_u": [
+          0.0,
+          21.101462118364,
+          -0.839223984598
+        ],
+        "pelvis_center_u": [
+          0.0,
+          14.45,
+          0.0
+        ],
+        "R_shoulder_u": [
+          3.4,
+          21.101462118364,
+          -0.839223984598
+        ],
+        "L_shoulder_u": [
+          -3.4,
+          21.101462118364,
+          -0.839223984598
+        ],
+        "head_forward_of_pelvis_u": 1.42375100863,
+        "shoulder_forward_of_pelvis_u": 0.839223984598
+      },
+      "audit": {
+        "max_local_size_change_u": 3.552713678800501e-15,
+        "max_rigid_transform_vertex_error_u": 6.588497474733517e-13,
+        "fixed_pelvis_legs_feet_equal": true,
+        "UUIDs_and_UV_equal": true,
+        "embedded_texture_equal": true,
+        "sole_contacts": {
+          "R": {
+            "corners_u": [
+              [
+                0.45,
+                0.0,
+                -2.7
+              ],
+              [
+                0.45,
+                0.0,
+                1.5
+              ],
+              [
+                2.85,
+                0.0,
+                -2.7
+              ],
+              [
+                2.85,
+                0.0,
+                1.5
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          },
+          "L": {
+            "corners_u": [
+              [
+                -2.85,
+                0.0,
+                -2.7
+              ],
+              [
+                -2.85,
+                0.0,
+                1.5
+              ],
+              [
+                -0.45,
+                0.0,
+                -2.7
+              ],
+              [
+                -0.45,
+                0.0,
+                1.5
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          }
+        },
+        "abdomen_bottom_face_u": [
+          [
+            -2.45,
+            14.92165379808,
+            -0.980536137483
+          ],
+          [
+            -2.45,
+            15.2,
+            1.0
+          ],
+          [
+            2.45,
+            14.92165379808,
+            -0.980536137483
+          ],
+          [
+            2.45,
+            15.2,
+            1.0
+          ]
+        ],
+        "abdomen_bottom_contained_in_pelvis": true,
+        "abdomen_pelvis_max_bottom_inset_u": 0.27834620192,
+        "required_joints": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": -1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": 1e-12,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": 0.27834620192,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.736902206312,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -3.9e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": 4.3e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.221021525949,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.237357171572,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.25075065229,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.270330684686,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.37663041008,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_R"
+            ],
+            "sat_overlap_u": 2.853598980468,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.736902206312,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -3.9e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": 4.3e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": -0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.221021525949,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.237357171572,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.25075065229,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.270330684686,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.37663041008,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_L"
+            ],
+            "sat_overlap_u": 2.853598980468,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "cross_group_changed_contacts": [
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "before_sat_u": 0.0,
+            "after_sat_u": 0.27834620192
+          }
+        ],
+        "no_unexpected_new_intersections": true,
+        "world_height_max_y_u": 28.535967399212744,
+        "world_ground_min_y_u": 0.0,
+        "status": "PASS"
+      },
+      "source_model": "body-r1/models/F-standard__measurement.bbmodel",
+      "source_sha256": "328b5b4617c0fa63406ff510e36499d68e3491c8f6a03c6afcbab32d6ae47d06",
+      "model_path": "models/posture-F-forward.bbmodel",
+      "model_sha256": "2419132cce13d1a2180ce6f051219816b6eab86f8b12edd77241113d5fe71fe1",
+      "explanation_ja": {
+        "状態": "同じ体格で少し前かがみ",
+        "変えたもの": "上体の静止角度だけ（前傾 8°）",
+        "揃えたもの": "標準素体・箱寸法・筋肉量・体脂肪・腕の開き・骨盤と足裏の位置",
+        "見るところ": "正面で左右の対称と足裏、真横で頭・肩・骨盤の前後関係を見る。足裏は床についたまま。"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "id": "posture-M-natural",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/posture-M-natural.bbmodel",
+      "pose": "static_posture",
+      "views": [
+        "front",
+        "side"
+      ]
+    },
+    {
+      "id": "posture-M-upright",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/posture-M-upright.bbmodel",
+      "pose": "static_posture",
+      "views": [
+        "front",
+        "side"
+      ]
+    },
+    {
+      "id": "posture-M-forward",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/posture-M-forward.bbmodel",
+      "pose": "static_posture",
+      "views": [
+        "front",
+        "side"
+      ]
+    },
+    {
+      "id": "posture-F-natural",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/posture-F-natural.bbmodel",
+      "pose": "static_posture",
+      "views": [
+        "front",
+        "side"
+      ]
+    },
+    {
+      "id": "posture-F-upright",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/posture-F-upright.bbmodel",
+      "pose": "static_posture",
+      "views": [
+        "front",
+        "side"
+      ]
+    },
+    {
+      "id": "posture-F-forward",
+      "model_path": "docs/experience-design/design-person/01-01/body-r2/models/posture-F-forward.bbmodel",
+      "pose": "static_posture",
+      "views": [
+        "front",
+        "side"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,873 @@
+{
+  "version": "P01-01-BODY-R2",
+  "reviewer": "independent geometry/source audit agent",
+  "pdf": "review.pdf",
+  "pdf_sha256": "caa5188ced281b18616226ef1d51ab1812b8d9f11ed1ffbd45d4dd68e535a2f0",
+  "pdf_pages": 63,
+  "page_range": [
+    22,
+    42
+  ],
+  "reviewed_pages": 21,
+  "raster_dpi": 120,
+  "status": "PASS",
+  "blocking_issues": 0,
+  "visual_scope": "Every page 22–42 opened and inspected individually. Labels, figures, adjacent Japanese explanation, tables, cropping, updated cases and preserved cases checked. This is publication review; it does not declare formal adoption, physiological accuracy, continuous-domain validity or motion acceptance.",
+  "page_map_sha256": "09ab30f8e3253d899ae6b58109dab37b31670ea75aeb91491a8b69c1d5aebef5",
+  "measurements_sha256": "dc3890ecfeacbc5d0b5e94f22bd2b5a723db69440f0c933ea5743d832f5f9ebc",
+  "pages": [
+    {
+      "page": 22,
+      "title": "女性｜同じ身長で、量感を読み分ける",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-022.png",
+      "image_sha256": "a9eaeeaa77bb77b531a0d86330e2b6c5038c31d5bd07182295b2896e1f95ef9f",
+      "case_ids": [
+        "F-standard",
+        "F-lean",
+        "F-muscle-high",
+        "F-flesh-high"
+      ],
+      "updated_current_cases_shown": [
+        "F-lean"
+      ],
+      "unchanged_preserved_cases_shown": [
+        "F-flesh-high",
+        "F-muscle-high",
+        "F-standard"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [],
+      "findings_ja": [
+        "女性4体の正面・真横8図が揃い、身長・骨格・姿勢とバスト0の固定、細身・筋肉・体脂肪の状態差を図の近くの日本語で説明。",
+        "修正後F-leanの膝輪郭に突出や欠けはない。胴幅・奥行き・腰幅・大腿幅の表と本文は図に重ならない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 23,
+      "title": "男性｜身長だけの上下限",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-023.png",
+      "image_sha256": "9f6a6e969c2b89dc7517656ffc3d43934636113757bf694459bb10f3a9832c1c",
+      "case_ids": [
+        "M-height-low",
+        "M-height-high"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "M-height-high",
+        "M-height-low"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-height-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "M-height-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男性身長26.4u/32uを各4方向・同じ縮尺と床基準で表示。頭6u、4.4/5.33頭身の表示が対応。",
+        "右の状態・変更・固定・注目、寸法表、床線に欠けや重なりはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 24,
+      "title": "女性｜身長だけの上下限",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-024.png",
+      "image_sha256": "f2c3255f90ee31c30373d172d082272b242a061387bb51df6f36f1686bb1b3ee",
+      "case_ids": [
+        "F-height-low",
+        "F-height-high"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "F-height-high",
+        "F-height-low"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "F-height-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-height-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "女性身長25.2u/30.8uを各4方向・同じ縮尺と床基準で表示。頭5.8u、4.34/5.31頭身の表示が対応。",
+        "右の状態・変更・固定・注目、寸法表、床線に欠けや重なりはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 25,
+      "title": "男性｜肩・胸郭幅",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-025.png",
+      "image_sha256": "9dc59cf8be194ea115cb28543196ee5085ca996fe4d7e580839d3eff412c3b35",
+      "case_ids": [
+        "M-shoulder-low",
+        "M-shoulder-high"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "M-shoulder-high",
+        "M-shoulder-low"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-shoulder-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "M-shoulder-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男性の肩・胸郭幅の下限/上限を各4方向で表示し、同じ全高・姿勢で肩幅の違いが読める。",
+        "長い日本語ラベル、右欄説明、寸法表、注記は収まり、足裏の床線も見える。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 26,
+      "title": "女性｜肩・胸郭幅",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-026.png",
+      "image_sha256": "5e436314a0d3f205efd3a4a62d5951c3cd1ff99c309c98369a82e1710cc2dcd1",
+      "case_ids": [
+        "F-shoulder-low",
+        "F-shoulder-high"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "F-shoulder-high",
+        "F-shoulder-low"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "F-shoulder-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-shoulder-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "女性の肩・胸郭幅の下限/上限を各4方向で表示。左右の回転胸箱を保持し、肩幅の違いが読める。",
+        "状態・変更・固定・注目、全高28.4u/頭5.8u、表に切れや重なりはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 27,
+      "title": "男性｜胸郭奥行き",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-027.png",
+      "image_sha256": "24e49d801f1a312bb2470e53d93fd9fa8218d7db5426e984d99c97bf38a0fc4f",
+      "case_ids": [
+        "M-thorax-low",
+        "M-thorax-high"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "M-thorax-high",
+        "M-thorax-low"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-thorax-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "M-thorax-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男性の胸郭奥行きの下限/上限を各4方向で比較し、真横の厚み差が読める。",
+        "図、右欄の日本語説明、寸法表が揃い、身体接合・膝・足裏に新たな見せ方の破綻はない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 28,
+      "title": "女性｜胸郭奥行き",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-028.png",
+      "image_sha256": "5f36c10e24f538a35d304306eb6a6e0761c752f4d5552d3acaa43f41147b3be0",
+      "case_ids": [
+        "F-thorax-low",
+        "F-thorax-high"
+      ],
+      "updated_current_cases_shown": [
+        "F-thorax-low"
+      ],
+      "unchanged_preserved_cases_shown": [
+        "F-thorax-high"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "F-thorax-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-thorax-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "女性胸郭奥行きの下限/上限を各4方向で比較。F-thorax-lowの背面は修正後で、胸箱の帯状突出はない。",
+        "変更・固定・見る場所を右に記載し、胸郭の厚み差が真横で読める。表と注記に欠けはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 29,
+      "title": "男性｜腰骨格幅",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-029.png",
+      "image_sha256": "95b186c82ea5d63cc12e811ccaeacb151f4c623ac1e7ba183fcbc37a61433a52",
+      "case_ids": [
+        "M-hip-low",
+        "M-hip-high"
+      ],
+      "updated_current_cases_shown": [
+        "M-hip-low"
+      ],
+      "unchanged_preserved_cases_shown": [
+        "M-hip-high"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-hip-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "M-hip-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男性腰骨格幅の下限/上限を各4方向で比較。M-hip-lowは修正後の膝で、脛の外側が大腿から突出していない。",
+        "図横説明と下部の大腿包絡補正注記が対応し、足位置・全高を保った比較として読める。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 30,
+      "title": "女性｜腰骨格幅",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-030.png",
+      "image_sha256": "9b4f6a7b4c78bce153056d9e4d03818b6f3e08a95aba1e3ba122db1c266a95da",
+      "case_ids": [
+        "F-hip-low",
+        "F-hip-high"
+      ],
+      "updated_current_cases_shown": [
+        "F-hip-low"
+      ],
+      "unchanged_preserved_cases_shown": [
+        "F-hip-high"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "F-hip-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-hip-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "女性腰骨格幅の下限/上限を各4方向で比較。F-hip-lowは修正後の膝で、大腿と脛のつながりに欠けはない。",
+        "状態・変更・固定・注目、数値表、補正規則の注記が収まり、版の混在はない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 31,
+      "title": "男性｜同身長の胴脚配分",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-031.png",
+      "image_sha256": "6b773ca3ddb8cbd799d93289d249ec5ab3c22575e35f19e1773b89a2e6403837",
+      "case_ids": [
+        "M-leg-low",
+        "M-leg-high"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "M-leg-high",
+        "M-leg-low"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-leg-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "M-leg-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男性同身長29.6uの胴脚配分を各4方向で比較。短脚/長脚で頭・床を揃え、腰位置の違いが見える。",
+        "図横説明、腰上端・股下・座高の表、脚±0.8uの配分注記が対応し、切れずに読める。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 32,
+      "title": "女性｜同身長の胴脚配分",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-032.png",
+      "image_sha256": "d6bfc06987520880656413941bc2cb6226a496db00e24239cbf6829f07a36d5f",
+      "case_ids": [
+        "F-leg-low",
+        "F-leg-high"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "F-leg-high",
+        "F-leg-low"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "F-leg-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-leg-high",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "女性同身長28.4uの胴脚配分を各4方向で比較。頭・床を揃えた腰位置と脚長の違いが読める。",
+        "図横説明、腰上端・股下・座高の表、元の配分を保持する注記が収まる。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 33,
+      "title": "男性｜筋肉と体脂肪、それぞれの下限",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-033.png",
+      "image_sha256": "3aab5a52dbc9c2fe8184c8bd317203d93e9c515a215845d656f2a5d042d04c50",
+      "case_ids": [
+        "M-muscle-low",
+        "M-flesh-low"
+      ],
+      "updated_current_cases_shown": [
+        "M-flesh-low",
+        "M-muscle-low"
+      ],
+      "unchanged_preserved_cases_shown": [],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-muscle-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "M-flesh-low",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男性筋肉量下限/体脂肪下限を別々に各4方向で表示。基準のまま残す入力を右欄に明記。",
+        "修正後M-muscle-low/M-flesh-lowの膝外周に突出や欠けはなく、寸法表と注記に重なりはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 34,
+      "title": "女性｜筋肉と体脂肪、それぞれの下限",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-034.png",
+      "image_sha256": "ea23b9873baa28601b006df8a96e01ce0f1591116a15742d24cd48273ef66e0c",
+      "case_ids": [
+        "F-muscle-low",
+        "F-flesh-low"
+      ],
+      "updated_current_cases_shown": [
+        "F-flesh-low",
+        "F-muscle-low"
+      ],
+      "unchanged_preserved_cases_shown": [],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "F-muscle-low",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-flesh-low",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "女性筋肉量下限/体脂肪下限を別々に各4方向で表示。肩・上腕・大腿と下腹・脇腹・腰という注目箇所を記載。",
+        "修正後F-muscle-low/F-flesh-lowの背面と膝に突き抜けや欠けはない。右欄と表に切れや重なりはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 35,
+      "title": "男性｜許容域の組み合わせの端",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-035.png",
+      "image_sha256": "58911f91b13697f4afef8ec5aef161738658ed723b4ec0c8924f7c171abb52d3",
+      "case_ids": [
+        "M-tall-lean",
+        "M-short-strong"
+      ],
+      "updated_current_cases_shown": [
+        "M-tall-lean"
+      ],
+      "unchanged_preserved_cases_shown": [
+        "M-short-strong"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-tall-lean",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "M-short-strong",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男性高身長＋細身32u/低身長＋がっしり26.4uを各4方向で比較。変更入力を図の直上に併記。",
+        "M-tall-leanは現行補正版。頭6u固定、接合、床、寸法表が対応し、図・説明に欠けはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 36,
+      "title": "女性｜許容域の組み合わせの端",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-036.png",
+      "image_sha256": "0de8dc15c82490263b3047baa78f92a7f8b178f8d5dcff5ebb05b2447df9d1fd",
+      "case_ids": [
+        "F-tall-lean",
+        "F-short-strong"
+      ],
+      "updated_current_cases_shown": [
+        "F-tall-lean"
+      ],
+      "unchanged_preserved_cases_shown": [
+        "F-short-strong"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "F-tall-lean",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-short-strong",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "女性高身長＋細身30.8u/低身長＋がっしり25.2uを各4方向で比較。図直上の入力と右の状態説明が対応。",
+        "F-tall-leanは現行補正版で背中の胸箱突出はない。頭5.8u固定、膝、床、寸法表に不整合はない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 37,
+      "title": "男女｜骨格と量感が交わる境界",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-037.png",
+      "image_sha256": "2b50f4eca0acc78d5022e0bfb0b19861d2585f0d70c93876ea07b17e6617c795",
+      "case_ids": [
+        "M-mixed-edge",
+        "F-mixed-edge"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "F-mixed-edge",
+        "M-mixed-edge"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-mixed-edge",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-mixed-edge",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男女の骨格＋量感の旧境界例を各4方向で表示。胸郭-1・腰幅-0.4・筋肉+0.75・体脂肪+0.6の入力を明記。",
+        "旧合計1.35上限の撤廃と接合・輪郭・交差の判定を説明。現行で変更不要の原ケースとして掲載され、旧修正図の取り違えはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 38,
+      "title": "男性｜背面の量感と年齢の全体差",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-038.png",
+      "image_sha256": "52f1b16aa1587270935edb5b9b10351c5ba0751b759542d85f77b498fd8f97d4",
+      "case_ids": [
+        "M-lean",
+        "M-muscle-high",
+        "M-flesh-high",
+        "M-age-6",
+        "M-age-10",
+        "M-age-13",
+        "M-age-16",
+        "M-standard",
+        "M-age-70"
+      ],
+      "updated_current_cases_shown": [
+        "M-lean"
+      ],
+      "unchanged_preserved_cases_shown": [
+        "M-age-10",
+        "M-age-13",
+        "M-age-16",
+        "M-age-6",
+        "M-age-70",
+        "M-flesh-high",
+        "M-muscle-high",
+        "M-standard"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [],
+      "findings_ja": [
+        "男性細身・筋肉・体脂肪を背面/斜め6図で比較し、下段に6/10/13/16/25/70歳を同縮尺で表示。",
+        "上段の全高・骨格・腕長保持と下段の年齢配分を説明。全12図と日本語ラベル・注記に切れや重なりはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 39,
+      "title": "女性｜背面の量感と年齢の全体差",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-039.png",
+      "image_sha256": "3daca96b69c7d7d826871355b6f6602da075fe529fa51d081a5adcaddc0417d0",
+      "case_ids": [
+        "F-lean",
+        "F-muscle-high",
+        "F-flesh-high",
+        "F-age-6",
+        "F-age-10",
+        "F-age-13",
+        "F-age-16",
+        "F-standard",
+        "F-age-70"
+      ],
+      "updated_current_cases_shown": [
+        "F-lean"
+      ],
+      "unchanged_preserved_cases_shown": [
+        "F-age-10",
+        "F-age-13",
+        "F-age-16",
+        "F-age-6",
+        "F-age-70",
+        "F-flesh-high",
+        "F-muscle-high",
+        "F-standard"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [],
+      "findings_ja": [
+        "女性細身・筋肉・体脂肪を背面/斜め6図で比較。F-leanの背面は修正後で胸の帯状突出がない。",
+        "下段6/10/13/16/25/70歳も同縮尺で収まり、日本語ラベルと配分説明が対応。全12図と注記に切れや重なりはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 40,
+      "title": "年齢代表｜乳児",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-040.png",
+      "image_sha256": "ab7194ed518ff17a78e91070fa8fcd3eb0e317317c94a1042139a454b4b40db2",
+      "case_ids": [
+        "M-age-0p5",
+        "F-age-0p5"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "F-age-0p5",
+        "M-age-0p5"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-age-0p5",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-age-0p5",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男女6か月の仰臥代表を各4方向で表示。正面/背面が腹側上面/支持面側を指すことを下部で説明。",
+        "成人と同縮尺のため図は小さいが、全身、頭・体幹・四肢は判読できる。図横に状態・変更・固定・注目があり、座高は対象外と明記。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 41,
+      "title": "年齢代表｜歩行幼児",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-041.png",
+      "image_sha256": "5aa98eda99991591e97d86b5ffc0191ed2890fb28a0c800a32bc51e48a517b52",
+      "case_ids": [
+        "M-age-3",
+        "F-age-3"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "F-age-3",
+        "M-age-3"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-age-3",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-age-3",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男女3歳の歩行幼児を各4方向で表示。頭・体幹・四肢の配分と年齢で立ち方を決めない説明が隣接。",
+        "頭・足裏接地・手脚が確認できる。歩行能力や可動域の採用ではない範囲説明、寸法表、図に欠けはない。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 42,
+      "title": "年齢代表｜学童入口",
+      "status": "PASS",
+      "review_method": "Individual full-page visual inspection of 120 dpi PNG via view_image; not a contact-sheet-only review.",
+      "image_file": "page-042.png",
+      "image_sha256": "dc4b1c90776401812b7701c0b5e89bd09ba0699d6a8ca907f75e86befdc38bfc",
+      "case_ids": [
+        "M-age-6",
+        "F-age-6"
+      ],
+      "updated_current_cases_shown": [],
+      "unchanged_preserved_cases_shown": [
+        "F-age-6",
+        "M-age-6"
+      ],
+      "checks": {
+        "all_expected_figures_present": true,
+        "japanese_state_change_held_look_context_near_figures": true,
+        "no_text_clipping_or_overlap": true,
+        "current_or_explicit_preserved_model_consistent": true,
+        "anatomy_and_contacts_visually_coherent": true,
+        "dimensions_and_page_context_consistent": true
+      },
+      "dimension_row_crosschecks": [
+        {
+          "case_id": "M-age-6",
+          "printed_row_matches_measurements_json": true
+        },
+        {
+          "case_id": "F-age-6",
+          "printed_row_matches_measurements_json": true
+        }
+      ],
+      "findings_ja": [
+        "男女6歳の学童入口を各4方向で表示。頭身・脚・掌と年齢で立ち方を決めない説明が図横にある。",
+        "接合と床基準は保たれ、同年齢内の上下限は後続で扱う旨を記載。数値表・図・本文に重なりや切れはない。"
+      ],
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "version": "P01-01-BODY-R2",
+  "breast_pairs": [
+    {
+      "case_id": "F-lean",
+      "before": "before-F-lean",
+      "after": "detail-F-lean"
+    },
+    {
+      "case_id": "F-thorax-low",
+      "before": "before-F-thorax-low",
+      "after": "detail-F-thorax-low"
+    },
+    {
+      "case_id": "F-muscle-low",
+      "before": "before-F-muscle-low",
+      "after": "detail-F-muscle-low"
+    },
+    {
+      "case_id": "F-tall-lean",
+      "before": "before-F-tall-lean",
+      "after": "detail-F-tall-lean"
+    }
+  ],
+  "bust_groups": [
+    {
+      "title": "標準胸郭でバストだけを比較",
+      "ids": [
+        "F-bust-small",
+        "F-standard",
+        "F-bust-large"
+      ],
+      "held": "標準胸郭・177.5cm・筋肉0・体脂肪0・測定直立"
+    },
+    {
+      "title": "薄い胸郭でバストだけを比較",
+      "ids": [
+        "F-thin-bust-small",
+        "F-thorax-low",
+        "F-thin-bust-large"
+      ],
+      "held": "胸郭奥行き-1・177.5cm・筋肉0・体脂肪0・測定直立"
+    },
+    {
+      "title": "細身でバストだけを比較",
+      "ids": [
+        "F-lean-bust-small",
+        "F-lean",
+        "F-lean-bust-large"
+      ],
+      "held": "標準骨格・177.5cm・筋肉-0.7・体脂肪-1・測定直立"
+    }
+  ],
+  "matrix": {
+    "M": [
+      "M-mass-ll",
+      "M-mass-hl",
+      "M-mass-lh",
+      "M-mass-hh"
+    ],
+    "F": [
+      "F-mass-ll",
+      "F-mass-hl",
+      "F-mass-lh",
+      "F-mass-hh"
+    ]
+  },
+  "knees": {
+    "M": {
+      "before": "before-M-lean-narrow",
+      "after": "detail-M-lean-narrow",
+      "case_id": "M-lean-narrow"
+    },
+    "F": {
+      "before": "before-F-lean-narrow",
+      "after": "detail-F-lean-narrow",
+      "case_id": "F-lean-narrow"
+    }
+  },
+  "posture_manifest": "postures.json",
+  "current_case_count": 72,
+  "rejected": [
+    {
+      "id": "diagnostic-M-short-narrow-hh",
+      "sex": "M",
+      "age": 25,
+      "parameters": {
+        "height": -1,
+        "shoulder": -1,
+        "thorax": -1,
+        "hip": -1,
+        "muscle": 1,
+        "flesh": 1
+      },
+      "model_path": "models/diagnostic-M-short-narrow-hh.bbmodel",
+      "sha256": "814b8eca2f6ee1832661526d89138d5a7d862a0dbf3ce8728ac878e58dbecca9",
+      "status": "REJECTED_GEOMETRY",
+      "reason": "腹と上腕の接触上限超過、腹と前腕等の未許容交差。比較用で現行72ケースへ含めない。"
+    },
+    {
+      "id": "diagnostic-F-short-narrow-hh",
+      "sex": "F",
+      "age": 25,
+      "parameters": {
+        "height": -1,
+        "shoulder": -1,
+        "thorax": -1,
+        "hip": -1,
+        "muscle": 1,
+        "flesh": 1
+      },
+      "model_path": "models/diagnostic-F-short-narrow-hh.bbmodel",
+      "sha256": "bc9b4856a645c10dac084545d78ee3604a26768c90de3975d000a055eda3a8b2",
+      "status": "REJECTED_GEOMETRY",
+      "reason": "腹と上腕の接触上限超過、腹と前腕等の未許容交差。比較用で現行72ケースへ含めない。"
+    }
+  ]
+}
