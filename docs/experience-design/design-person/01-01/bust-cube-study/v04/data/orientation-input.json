@@ -1,0 +1,486 @@
+{
+  "edition": "P01-01-BUST-TOP-FACE-v04",
+  "base_commit": "67b4e385270d310d88acd1ab9a346d53a76868f8",
+  "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+  "chest_width_u": 5.8,
+  "fixed_root_height_u": 19.8,
+  "projection_definition": "chest front Z minus minimum cube Z",
+  "pivot_rule": "rotate canonical cube about chest root, then normalize world X-center and extreme Z using only X/Z translation; move pivot together",
+  "coordinates": "+Y up; -Z front; 1 block = 1 m = 16 u; rotation Rz@Ry@Rx",
+  "models": [
+    {
+      "id": "front",
+      "cube_edge_u": 2.8,
+      "center_spacing_x_u": 3.2,
+      "projection_u": 0.64,
+      "sides": {
+        "breast_R": {
+          "angles_xyz_degrees": [
+            0,
+            0,
+            0.0
+          ],
+          "root_before_normalization_u": [
+            1.6,
+            19.8,
+            -1.6
+          ],
+          "normalization_translation_u": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "editable_root_u": [
+            1.6,
+            19.8,
+            -1.6
+          ],
+          "world_center_u": [
+            1.6,
+            19.8,
+            -0.8400000000000004
+          ],
+          "bounds_u": [
+            [
+              0.20000000000000018,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              2.9999999999999996,
+              21.2,
+              0.5599999999999996
+            ]
+          ],
+          "front_face": "north",
+          "front_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "front_face_vertices_u": [
+            [
+              0.20000000000000018,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              0.20000000000000018,
+              21.2,
+              -2.24
+            ],
+            [
+              2.9999999999999996,
+              21.2,
+              -2.24
+            ],
+            [
+              2.9999999999999996,
+              18.400000000000002,
+              -2.24
+            ]
+          ],
+          "front_face_center_u": [
+            1.5999999999999999,
+            19.8,
+            -2.24
+          ]
+        },
+        "breast_L": {
+          "angles_xyz_degrees": [
+            0,
+            0,
+            0.0
+          ],
+          "root_before_normalization_u": [
+            -1.6,
+            19.8,
+            -1.6
+          ],
+          "normalization_translation_u": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "editable_root_u": [
+            -1.6,
+            19.8,
+            -1.6
+          ],
+          "world_center_u": [
+            -1.5999999999999996,
+            19.8,
+            -0.8400000000000004
+          ],
+          "bounds_u": [
+            [
+              -2.9999999999999996,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              21.2,
+              0.5599999999999996
+            ]
+          ],
+          "front_face": "north",
+          "front_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "front_face_vertices_u": [
+            [
+              -2.9999999999999996,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              -2.9999999999999996,
+              21.2,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              21.2,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              18.400000000000002,
+              -2.24
+            ]
+          ],
+          "front_face_center_u": [
+            -1.5999999999999999,
+            19.8,
+            -2.24
+          ]
+        }
+      },
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v04/working-models/F-front__measurement.bbmodel",
+      "sha256": "bd81031f6b103ae3cf5dd359bb00e2f323965b10436014f747f124aacd50fb0b",
+      "projected_front_face_gap_u": 0.40000000000000036,
+      "projected_whole_cube_gap_u": 0.40000000000000036,
+      "outboard_each_side_u": 0.09999999999999964,
+      "chest_back_clearance_u": 1.0400000000000005
+    },
+    {
+      "id": "outward",
+      "cube_edge_u": 2.8,
+      "center_spacing_x_u": 3.2,
+      "projection_u": 0.64,
+      "sides": {
+        "breast_R": {
+          "angles_xyz_degrees": [
+            0,
+            -8,
+            0.0
+          ],
+          "root_before_normalization_u": [
+            1.6,
+            19.8,
+            -1.6
+          ],
+          "normalization_translation_u": [
+            0.10577155672964977,
+            0.0,
+            0.1886139053386966
+          ],
+          "editable_root_u": [
+            1.7057715567296499,
+            19.8,
+            -1.4113860946613035
+          ],
+          "world_center_u": [
+            1.6,
+            19.8,
+            -0.65878236241771
+          ],
+          "bounds_u": [
+            [
+              0.01878236241771014,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              3.1812176375822903,
+              21.2,
+              0.9224352751645799
+            ]
+          ],
+          "front_face": "north",
+          "front_normal": [
+            0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ],
+          "front_face_vertices_u": [
+            [
+              0.4084670451058934,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              0.4084670451058934,
+              21.2,
+              -2.24
+            ],
+            [
+              3.1812176375822903,
+              21.2,
+              -1.8503153173118172
+            ],
+            [
+              3.1812176375822903,
+              18.400000000000002,
+              -1.8503153173118172
+            ]
+          ],
+          "front_face_center_u": [
+            1.7948423413440917,
+            19.8,
+            -2.0451576586559086
+          ]
+        },
+        "breast_L": {
+          "angles_xyz_degrees": [
+            0,
+            8,
+            0.0
+          ],
+          "root_before_normalization_u": [
+            -1.6,
+            19.8,
+            -1.6
+          ],
+          "normalization_translation_u": [
+            -0.10577155672964977,
+            0.0,
+            0.1886139053386966
+          ],
+          "editable_root_u": [
+            -1.7057715567296499,
+            19.8,
+            -1.4113860946613035
+          ],
+          "world_center_u": [
+            -1.6,
+            19.8,
+            -0.65878236241771
+          ],
+          "bounds_u": [
+            [
+              -3.1812176375822903,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              -0.01878236241771014,
+              21.2,
+              0.9224352751645799
+            ]
+          ],
+          "front_face": "north",
+          "front_normal": [
+            -0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ],
+          "front_face_vertices_u": [
+            [
+              -3.1812176375822903,
+              18.400000000000002,
+              -1.8503153173118172
+            ],
+            [
+              -3.1812176375822903,
+              21.2,
+              -1.8503153173118172
+            ],
+            [
+              -0.4084670451058934,
+              21.2,
+              -2.24
+            ],
+            [
+              -0.4084670451058934,
+              18.400000000000002,
+              -2.24
+            ]
+          ],
+          "front_face_center_u": [
+            -1.7948423413440917,
+            19.8,
+            -2.0451576586559086
+          ]
+        }
+      },
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v04/working-models/F-outward__measurement.bbmodel",
+      "sha256": "deadcfaa8f92e9bd1ac23e458dd1db39615783a953ff52efd627f8951614537e",
+      "projected_front_face_gap_u": 0.8169340902117868,
+      "projected_whole_cube_gap_u": 0.03756472483542028,
+      "outboard_each_side_u": 0.28121763758229035,
+      "chest_back_clearance_u": 0.6775647248354202
+    },
+    {
+      "id": "downward",
+      "cube_edge_u": 2.8,
+      "center_spacing_x_u": 3.2,
+      "projection_u": 0.64,
+      "sides": {
+        "breast_R": {
+          "angles_xyz_degrees": [
+            -15,
+            0,
+            0.0
+          ],
+          "root_before_normalization_u": [
+            1.6,
+            19.8,
+            -1.6
+          ],
+          "normalization_translation_u": [
+            0.0,
+            0.0,
+            0.3405391919685332
+          ],
+          "editable_root_u": [
+            1.6,
+            19.8,
+            -1.2594608080314669
+          ],
+          "world_center_u": [
+            1.6,
+            19.996702474277917,
+            -0.5253571800517758
+          ],
+          "bounds_u": [
+            [
+              0.20000000000000018,
+              18.282059654329696,
+              -2.24
+            ],
+            [
+              2.9999999999999996,
+              21.711345294226145,
+              1.1892856398964486
+            ]
+          ],
+          "front_face": "north",
+          "front_normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ],
+          "front_face_vertices_u": [
+            [
+              0.20000000000000018,
+              18.282059654329696,
+              -1.5153066737129421
+            ],
+            [
+              0.20000000000000018,
+              20.98665196793908,
+              -2.24
+            ],
+            [
+              2.9999999999999996,
+              20.98665196793908,
+              -2.24
+            ],
+            [
+              2.9999999999999996,
+              18.282059654329696,
+              -1.5153066737129421
+            ]
+          ],
+          "front_face_center_u": [
+            1.5999999999999999,
+            19.634355811134387,
+            -1.8776533368564712
+          ]
+        },
+        "breast_L": {
+          "angles_xyz_degrees": [
+            -15,
+            0,
+            0.0
+          ],
+          "root_before_normalization_u": [
+            -1.6,
+            19.8,
+            -1.6
+          ],
+          "normalization_translation_u": [
+            0.0,
+            0.0,
+            0.3405391919685332
+          ],
+          "editable_root_u": [
+            -1.6,
+            19.8,
+            -1.2594608080314669
+          ],
+          "world_center_u": [
+            -1.5999999999999996,
+            19.996702474277917,
+            -0.5253571800517758
+          ],
+          "bounds_u": [
+            [
+              -2.9999999999999996,
+              18.282059654329696,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              21.711345294226145,
+              1.1892856398964486
+            ]
+          ],
+          "front_face": "north",
+          "front_normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ],
+          "front_face_vertices_u": [
+            [
+              -2.9999999999999996,
+              18.282059654329696,
+              -1.5153066737129421
+            ],
+            [
+              -2.9999999999999996,
+              20.98665196793908,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              20.98665196793908,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              18.282059654329696,
+              -1.5153066737129421
+            ]
+          ],
+          "front_face_center_u": [
+            -1.5999999999999999,
+            19.634355811134387,
+            -1.8776533368564712
+          ]
+        }
+      },
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v04/working-models/F-downward__measurement.bbmodel",
+      "sha256": "a5bf07a462669e36400513bb92c3152f3378aa7e41e5545997822da0486acbc5",
+      "projected_front_face_gap_u": 0.40000000000000036,
+      "projected_whole_cube_gap_u": 0.40000000000000036,
+      "outboard_each_side_u": 0.09999999999999964,
+      "chest_back_clearance_u": 0.41071436010355145
+    }
+  ]
+}

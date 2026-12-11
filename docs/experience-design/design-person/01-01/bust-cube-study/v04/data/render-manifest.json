@@ -1,0 +1,734 @@
+{
+  "edition": "P01-01-BUST-TOP-FACE-v04",
+  "renderer": {
+    "application": "NumPy exact cuboid ray tracer",
+    "script_sha256": "8beb7c31bb0647a49294a3fc801b1367f419bd517f2631a1595d6a177a54c411",
+    "primary": "Closest of six unmodified rigid cuboid ray/slab intersections",
+    "shadows": "Exact cube intersections, fixed deterministic directional-light samples",
+    "shadow_origin_epsilon_u": 1e-05,
+    "coplanar_tie_rule": "Stable source order; shared material and normal, no geometric modification",
+    "supersample": 2,
+    "antialiasing": "2x2 primary samples averaged by exact area BOX filter; no ringing or outline"
+  },
+  "source_geometry": "Original six cubes, all six source faces unchanged; no boolean, mesh construction, bevel, smoothing, fillers, outline or retouching",
+  "coordinate_system": {
+    "up": "+Y",
+    "front": "-Z",
+    "unit": "1 block = 1 m = 16 u"
+  },
+  "material": {
+    "name": "one uniform neutral clay",
+    "base_color_linear": [
+      0.57,
+      0.59,
+      0.6
+    ]
+  },
+  "light_rig": [
+    {
+      "name": "Key",
+      "direction": [
+        -35,
+        39.8,
+        -44.9
+      ],
+      "strength": 0.57,
+      "samples_disk": [
+        [
+          0.02,
+          0.0
+        ],
+        [
+          -0.025543207215034214,
+          0.023399670193612217
+        ],
+        [
+          0.003909797268986117,
+          -0.04455012329180952
+        ],
+        [
+          0.03219555828274944,
+          0.041993404563836975
+        ],
+        [
+          -0.059082809118925717,
+          -0.010450917022758698
+        ],
+        [
+          0.055968394555368506,
+          -0.03560251130039279
+        ],
+        [
+          -0.018720332653070087,
+          0.06963870436300777
+        ],
+        [
+          -0.03570170461729778,
+          -0.06874145974169604
+        ],
+        [
+          0.07745841842272891,
+          0.028287690175223805
+        ],
+        [
+          -0.08058257736231188,
+          0.033263316516051473
+        ],
+        [
+          0.03884612710621858,
+          -0.08301191727003726
+        ],
+        [
+          0.028706299830471446,
+          0.09152020733173125
+        ],
+        [
+          -0.086521120975323,
+          -0.050140758123242646
+        ],
+        [
+          0.10149912374673842,
+          -0.02231429762829833
+        ],
+        [
+          -0.061943335227013625,
+          0.08810802018518979
+        ],
+        [
+          -0.014310344778110764,
+          -0.11043194298902648
+        ],
+        [
+          0.08785148114019226,
+          0.07404132131097099
+        ],
+        [
+          -0.11822055540952482,
+          0.004888791124958318
+        ],
+        [
+          0.08623282003396093,
+          -0.08581317351660236
+        ],
+        [
+          -0.005769309748813934,
+          0.12476664243708029
+        ],
+        [
+          -0.08205080510523798,
+          -0.09832428683485203
+        ],
+        [
+          0.12997753494627587,
+          0.017488293492780586
+        ],
+        [
+          -0.11012970248118896,
+          0.07662537850741623
+        ],
+        [
+          0.03009376917552557,
+          -0.1337698211735748
+        ],
+        [
+          0.06960532249514134,
+          0.12147056878251362
+        ],
+        [
+          -0.13607174565479774,
+          -0.04341059818127408
+        ],
+        [
+          0.13217638418017816,
+          -0.06106884201500754
+        ],
+        [
+          -0.0572621122754233,
+          0.13682488990588232
+        ],
+        [
+          -0.05110517348549375,
+          -0.14208540123115249
+        ],
+        [
+          0.13598538166335866,
+          0.0714701054558525
+        ],
+        [
+          -0.15104554339680284,
+          0.03981512049416077
+        ],
+        [
+          0.08585532932003233,
+          -0.1335247633487841
+        ]
+      ]
+    },
+    {
+      "name": "Fill",
+      "direction": [
+        45,
+        7.8,
+        -14.9
+      ],
+      "strength": 0.2,
+      "samples_disk": [
+        [
+          0.045,
+          0.0
+        ],
+        [
+          -0.05747221623382697,
+          0.05264925793562748
+        ],
+        [
+          0.008797043855218763,
+          -0.10023777740657142
+        ],
+        [
+          0.07244000613618623,
+          0.09448516026863318
+        ],
+        [
+          -0.1329363205175829,
+          -0.023514563301207072
+        ],
+        [
+          0.12592888774957914,
+          -0.08010565042588379
+        ],
+        [
+          -0.04212074846940769,
+          0.15668708481676746
+        ],
+        [
+          -0.08032883538892001,
+          -0.15466828441881608
+        ]
+      ]
+    },
+    {
+      "name": "Rim",
+      "direction": [
+        10,
+        26.8,
+        42.1
+      ],
+      "strength": 0.23,
+      "samples_disk": [
+        [
+          0.045,
+          0.0
+        ],
+        [
+          -0.05747221623382697,
+          0.05264925793562748
+        ],
+        [
+          0.008797043855218763,
+          -0.10023777740657142
+        ],
+        [
+          0.07244000613618623,
+          0.09448516026863318
+        ],
+        [
+          -0.1329363205175829,
+          -0.023514563301207072
+        ],
+        [
+          0.12592888774957914,
+          -0.08010565042588379
+        ],
+        [
+          -0.04212074846940769,
+          0.15668708481676746
+        ],
+        [
+          -0.08032883538892001,
+          -0.15466828441881608
+        ]
+      ]
+    }
+  ],
+  "ambient_linear": 0.38,
+  "camera_rule": "All four models use the same three cameras from render-jobs.json",
+  "models": [
+    {
+      "id": "v03",
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "element_count": 29,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "v03__front.png",
+          "image_sha256": "bfdf38f1ee2f85641435cbb88b27e15431278cf319eff384c6fecdc97cd01495",
+          "camera_position_u": [
+            0.0,
+            18.2,
+            -100.1
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 1311154,
+          "render_seconds": 10.023
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "v03__side.png",
+          "image_sha256": "e8da369f1d9511f177ed838c3e1a8c7156b810b1803ab5309be3a439b246ab8c",
+          "camera_position_u": [
+            100.0,
+            18.2,
+            -0.1
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 651744,
+          "render_seconds": 2.792
+        },
+        "under": {
+          "name": "under",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            0.7,
+            -0.5,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "v03__under.png",
+          "image_sha256": "10b56899c123ccbb610f852f1427c6cfa114e945aaf26e93562dc6aa02697a54",
+          "camera_position_u": [
+            53.06686305052324,
+            -19.704902178945172,
+            -75.90980435789034
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 1474342,
+          "render_seconds": 8.977
+        }
+      }
+    },
+    {
+      "id": "front",
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v04/working-models/F-front__measurement.bbmodel",
+      "source_sha256": "bd81031f6b103ae3cf5dd359bb00e2f323965b10436014f747f124aacd50fb0b",
+      "element_count": 29,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "front__front.png",
+          "image_sha256": "0864b81a0b63fc3399d2216400519b8898d6251a00a6d313018d06205abcf592",
+          "camera_position_u": [
+            0.0,
+            18.2,
+            -100.1
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 1275550,
+          "render_seconds": 10.162
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "front__side.png",
+          "image_sha256": "c5f03f90bb2b2b7771533089f5f25c74157144550df2f2cabf0c667ffdea0d56",
+          "camera_position_u": [
+            100.0,
+            18.2,
+            -0.1
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 678958,
+          "render_seconds": 3.027
+        },
+        "under": {
+          "name": "under",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            0.7,
+            -0.5,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "front__under.png",
+          "image_sha256": "c71bc76f9303eb4ba1046166cf7eae4861dfce8a043a00085f858ba632defecb",
+          "camera_position_u": [
+            53.06686305052324,
+            -19.704902178945172,
+            -75.90980435789034
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 1456179,
+          "render_seconds": 8.838
+        }
+      }
+    },
+    {
+      "id": "outward",
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v04/working-models/F-outward__measurement.bbmodel",
+      "source_sha256": "deadcfaa8f92e9bd1ac23e458dd1db39615783a953ff52efd627f8951614537e",
+      "element_count": 29,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "outward__front.png",
+          "image_sha256": "5d8d838d1d3e313ea45ff93044d2256b6f7fd3d7fa83535d8c312fc744c011ff",
+          "camera_position_u": [
+            0.0,
+            18.2,
+            -100.1
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 1303570,
+          "render_seconds": 9.964
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "outward__side.png",
+          "image_sha256": "f2f85f939bd50596eb0b03253069b01bd0ab1934995bbf4e0439cd6bca98b19e",
+          "camera_position_u": [
+            100.0,
+            18.2,
+            -0.1
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 678958,
+          "render_seconds": 3.255
+        },
+        "under": {
+          "name": "under",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            0.7,
+            -0.5,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "outward__under.png",
+          "image_sha256": "274d35eb1d4130e8660efbc918d9b359da91d3c9d12a8dc4cf89f73410ea126f",
+          "camera_position_u": [
+            53.06686305052324,
+            -19.704902178945172,
+            -75.90980435789034
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 1450209,
+          "render_seconds": 8.5
+        }
+      }
+    },
+    {
+      "id": "downward",
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v04/working-models/F-downward__measurement.bbmodel",
+      "source_sha256": "a5bf07a462669e36400513bb92c3152f3378aa7e41e5545997822da0486acbc5",
+      "element_count": 29,
+      "views": {
+        "front": {
+          "name": "front",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "downward__front.png",
+          "image_sha256": "8651c3faaf8eb3480ec0baf658e3e0d47fc6f0e112d38be490bff3e0db8691e1",
+          "camera_position_u": [
+            0.0,
+            18.2,
+            -100.1
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 1279086,
+          "render_seconds": 9.648
+        },
+        "side": {
+          "name": "side",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "downward__side.png",
+          "image_sha256": "cd5161e51b4a7c535026c536c937ba19ace080c87f6f0ff2d34d5d8599fc2265",
+          "camera_position_u": [
+            100.0,
+            18.2,
+            -0.1
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 651745,
+          "render_seconds": 2.987
+        },
+        "under": {
+          "name": "under",
+          "projection": "orthographic",
+          "width": 900,
+          "height": 900,
+          "direction": [
+            0.7,
+            -0.5,
+            -1
+          ],
+          "center": [
+            0,
+            18.2,
+            -0.1
+          ],
+          "span": 10.8,
+          "ground": false,
+          "selected_names": [
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L"
+          ],
+          "image": "downward__under.png",
+          "image_sha256": "f87ac2af2f11bd5fa7594fbef7c71dddd22140fcb7ece57934a906af35ce04d6",
+          "camera_position_u": [
+            53.06686305052324,
+            -19.704902178945172,
+            -75.90980435789034
+          ],
+          "pixels_per_u_vertical": 83.33333333333333,
+          "supersample": 2,
+          "visible_subpixels": 1440683,
+          "render_seconds": 8.849
+        }
+      }
+    }
+  ]
+}

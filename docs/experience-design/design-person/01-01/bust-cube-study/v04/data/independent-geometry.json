@@ -1,0 +1,1625 @@
+{
+  "edition": "P01-01-BUST-TOP-FACE-v04",
+  "method": "Independent saved Blockbench JSON; no generator import; all convex projection-polygon extrema for root gaps",
+  "tolerance_u": 1e-09,
+  "overall_geometric_pass": true,
+  "models": [
+    {
+      "id": "front",
+      "model": "working-models/F-front__measurement.bbmodel",
+      "sha256": "bd81031f6b103ae3cf5dd359bb00e2f323965b10436014f747f124aacd50fb0b",
+      "changed_elements": [
+        "chest",
+        "breast_R",
+        "breast_L"
+      ],
+      "checks": {
+        "baseline_matches_fixed_blob_sha256": true,
+        "only_chest_and_two_breasts_changed": true,
+        "chest_only_width_changed": true,
+        "abdomen_identical": true,
+        "no_added_groups": true,
+        "outliner_identical": true,
+        "center_distance_3_2": true,
+        "center_slot_has_rib_backdrop": true,
+        "central_ray_hits_chest_front": true
+      },
+      "center_distance_u": 3.2,
+      "projected_whole_cube_gap_u": 0.40000000000000036,
+      "projected_front_face_gap_u": 0.40000000000000036,
+      "exposed_bust_silhouette_gap": {
+        "definition": "Orthographic front projection of cube portion Z <= chest front (-1.6u); embedded rear geometry excluded; cut boundary included as closure",
+        "all_y_gap_u": 0.40000000000000036,
+        "all_y_right_x_extent_u": [
+          0.20000000000000018,
+          2.9999999999999996
+        ],
+        "all_y_left_x_extent_u": [
+          -2.9999999999999996,
+          -0.20000000000000018
+        ],
+        "sample_y_u": 19.8,
+        "sample_y_gap_u": 0.40000000000000036,
+        "sample_y_right_x_extent_u": [
+          0.20000000000000018,
+          2.9999999999999996
+        ],
+        "sample_y_left_x_extent_u": [
+          -2.9999999999999996,
+          -0.20000000000000018
+        ]
+      },
+      "front_face_center_projection_u": 0.6400000000000001,
+      "central_backdrop_ray": {
+        "x_u": 0.0,
+        "y_u": 20.0,
+        "first_z_u": -1.6
+      },
+      "sides": {
+        "breast_R": {
+          "checks": {
+            "cube_2_8_equal_edges": true,
+            "no_inflate_or_stretch": true,
+            "six_faces_kept": true,
+            "orientation_matches_requested_case": true,
+            "front_face_is_north": true,
+            "center_x_fixed": true,
+            "projection_0_64": true,
+            "no_normalization_y_translation": true,
+            "rotated_about_root_without_y_reposition": true,
+            "editable_root_on_or_inside_chest": true,
+            "editable_root_inside_cube": true,
+            "outline_outside_chest_each_side": true,
+            "no_back_penetration": true,
+            "cube_vertical_span_within_chest": true,
+            "positive_root_overlap_volume": true,
+            "no_anterior_or_lower_root_air_gap": true,
+            "no_lateral_root_air_gap": true
+          },
+          "world_center_u": [
+            1.6,
+            19.8,
+            -0.8400000000000003
+          ],
+          "editable_root_u": [
+            1.6,
+            19.8,
+            -1.6
+          ],
+          "normalization_translation_u": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "front_face_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "front_face_vertices_u": [
+            [
+              0.20000000000000018,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              0.20000000000000018,
+              21.2,
+              -2.24
+            ],
+            [
+              3.0,
+              21.2,
+              -2.24
+            ],
+            [
+              3.0,
+              18.400000000000002,
+              -2.24
+            ]
+          ],
+          "front_face_center_u": [
+            1.6,
+            19.8,
+            -2.24
+          ],
+          "front_face_center_projection_u": 0.6400000000000001,
+          "bounds_u": [
+            [
+              0.20000000000000018,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              3.0,
+              21.2,
+              0.5599999999999996
+            ]
+          ],
+          "projection_u": 0.6400000000000001,
+          "outboard_each_side_u": 0.10000000000000009,
+          "back_clearance_u": 1.0400000000000005,
+          "chest_overlap_volume_u3": 16.329599999999978,
+          "anterior_and_lower_root_gap": {
+            "domain_present": true,
+            "axis": "Z",
+            "support_face_u": -1.6,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "domain_polygon_u": [
+              [
+                0.20000000000000018,
+                18.400000000000002
+              ],
+              [
+                2.9,
+                18.400000000000002
+              ],
+              [
+                2.9,
+                21.2
+              ],
+              [
+                0.20000000000000018,
+                21.2
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  0.20000000000000018,
+                  18.400000000000002
+                ],
+                "ray_interval_u": [
+                  -2.24,
+                  0.5599999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  2.9,
+                  18.400000000000002
+                ],
+                "ray_interval_u": [
+                  -2.24,
+                  0.5599999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  2.9,
+                  21.2
+                ],
+                "ray_interval_u": [
+                  -2.24,
+                  0.5599999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  0.20000000000000018,
+                  21.2
+                ],
+                "ray_interval_u": [
+                  -2.24,
+                  0.5599999999999996
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root_gap": {
+            "domain_present": true,
+            "axis": "X",
+            "support_face_u": 2.9,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "domain_polygon_u": [
+              [
+                21.2,
+                -1.6
+              ],
+              [
+                21.2,
+                0.5599999999999996
+              ],
+              [
+                18.400000000000002,
+                0.5599999999999996
+              ],
+              [
+                18.400000000000002,
+                -1.6
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  21.2,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  21.2,
+                  0.5599999999999996
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.400000000000002,
+                  0.5599999999999996
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.400000000000002,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          }
+        },
+        "breast_L": {
+          "checks": {
+            "cube_2_8_equal_edges": true,
+            "no_inflate_or_stretch": true,
+            "six_faces_kept": true,
+            "orientation_matches_requested_case": true,
+            "front_face_is_north": true,
+            "center_x_fixed": true,
+            "projection_0_64": true,
+            "no_normalization_y_translation": true,
+            "rotated_about_root_without_y_reposition": true,
+            "editable_root_on_or_inside_chest": true,
+            "editable_root_inside_cube": true,
+            "outline_outside_chest_each_side": true,
+            "no_back_penetration": true,
+            "cube_vertical_span_within_chest": true,
+            "positive_root_overlap_volume": true,
+            "no_anterior_or_lower_root_air_gap": true,
+            "no_lateral_root_air_gap": true
+          },
+          "world_center_u": [
+            -1.6,
+            19.8,
+            -0.8400000000000003
+          ],
+          "editable_root_u": [
+            -1.6,
+            19.8,
+            -1.6
+          ],
+          "normalization_translation_u": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "front_face_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "front_face_vertices_u": [
+            [
+              -3.0,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              -3.0,
+              21.2,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              21.2,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              18.400000000000002,
+              -2.24
+            ]
+          ],
+          "front_face_center_u": [
+            -1.6,
+            19.8,
+            -2.24
+          ],
+          "front_face_center_projection_u": 0.6400000000000001,
+          "bounds_u": [
+            [
+              -3.0,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              -0.20000000000000018,
+              21.2,
+              0.5599999999999996
+            ]
+          ],
+          "projection_u": 0.6400000000000001,
+          "outboard_each_side_u": 0.10000000000000009,
+          "back_clearance_u": 1.0400000000000005,
+          "chest_overlap_volume_u3": 16.329599999999978,
+          "anterior_and_lower_root_gap": {
+            "domain_present": true,
+            "axis": "Z",
+            "support_face_u": -1.6,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "domain_polygon_u": [
+              [
+                -2.9,
+                18.400000000000002
+              ],
+              [
+                -0.20000000000000018,
+                18.400000000000002
+              ],
+              [
+                -0.20000000000000018,
+                21.2
+              ],
+              [
+                -2.9,
+                21.2
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  -2.9,
+                  18.400000000000002
+                ],
+                "ray_interval_u": [
+                  -2.24,
+                  0.5599999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -0.20000000000000018,
+                  18.400000000000002
+                ],
+                "ray_interval_u": [
+                  -2.24,
+                  0.5599999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -0.20000000000000018,
+                  21.2
+                ],
+                "ray_interval_u": [
+                  -2.24,
+                  0.5599999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -2.9,
+                  21.2
+                ],
+                "ray_interval_u": [
+                  -2.24,
+                  0.5599999999999996
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root_gap": {
+            "domain_present": true,
+            "axis": "X",
+            "support_face_u": -2.9,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "domain_polygon_u": [
+              [
+                21.2,
+                -1.6
+              ],
+              [
+                21.2,
+                0.5599999999999996
+              ],
+              [
+                18.400000000000002,
+                0.5599999999999996
+              ],
+              [
+                18.400000000000002,
+                -1.6
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  21.2,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  21.2,
+                  0.5599999999999996
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.400000000000002,
+                  0.5599999999999996
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.400000000000002,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "geometric_pass": true
+    },
+    {
+      "id": "outward",
+      "model": "working-models/F-outward__measurement.bbmodel",
+      "sha256": "deadcfaa8f92e9bd1ac23e458dd1db39615783a953ff52efd627f8951614537e",
+      "changed_elements": [
+        "chest",
+        "breast_R",
+        "breast_L"
+      ],
+      "checks": {
+        "baseline_matches_fixed_blob_sha256": true,
+        "only_chest_and_two_breasts_changed": true,
+        "chest_only_width_changed": true,
+        "abdomen_identical": true,
+        "no_added_groups": true,
+        "outliner_identical": true,
+        "center_distance_3_2": true,
+        "center_slot_has_rib_backdrop": true,
+        "central_ray_hits_chest_front": true
+      },
+      "center_distance_u": 3.2,
+      "projected_whole_cube_gap_u": 0.03756472483542028,
+      "projected_front_face_gap_u": 0.8169340902117868,
+      "exposed_bust_silhouette_gap": {
+        "definition": "Orthographic front projection of cube portion Z <= chest front (-1.6u); embedded rear geometry excluded; cut boundary included as closure",
+        "all_y_gap_u": 0.6370418217927258,
+        "all_y_right_x_extent_u": [
+          0.3185209108963629,
+          3.1812176375822903
+        ],
+        "all_y_left_x_extent_u": [
+          -3.1812176375822903,
+          -0.3185209108963629
+        ],
+        "sample_y_u": 19.8,
+        "sample_y_gap_u": 0.6370418217927258,
+        "sample_y_right_x_extent_u": [
+          0.3185209108963629,
+          3.1812176375822903
+        ],
+        "sample_y_left_x_extent_u": [
+          -3.1812176375822903,
+          -0.3185209108963629
+        ]
+      },
+      "front_face_center_projection_u": 0.4451576586559085,
+      "central_backdrop_ray": {
+        "x_u": 0.0,
+        "y_u": 20.0,
+        "first_z_u": -1.6
+      },
+      "sides": {
+        "breast_R": {
+          "checks": {
+            "cube_2_8_equal_edges": true,
+            "no_inflate_or_stretch": true,
+            "six_faces_kept": true,
+            "orientation_matches_requested_case": true,
+            "front_face_is_north": true,
+            "center_x_fixed": true,
+            "projection_0_64": true,
+            "no_normalization_y_translation": true,
+            "rotated_about_root_without_y_reposition": true,
+            "editable_root_on_or_inside_chest": true,
+            "editable_root_inside_cube": true,
+            "outline_outside_chest_each_side": true,
+            "no_back_penetration": true,
+            "cube_vertical_span_within_chest": true,
+            "positive_root_overlap_volume": true,
+            "no_anterior_or_lower_root_air_gap": true,
+            "no_lateral_root_air_gap": true
+          },
+          "world_center_u": [
+            1.6,
+            19.8,
+            -0.6587823624177103
+          ],
+          "editable_root_u": [
+            1.7057715567296499,
+            19.8,
+            -1.4113860946613035
+          ],
+          "normalization_translation_u": [
+            0.10577155672964977,
+            0.0,
+            0.1886139053386966
+          ],
+          "front_face_normal": [
+            0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ],
+          "front_face_vertices_u": [
+            [
+              0.4084670451058934,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              0.4084670451058934,
+              21.2,
+              -2.24
+            ],
+            [
+              3.1812176375822903,
+              21.2,
+              -1.850315317311817
+            ],
+            [
+              3.1812176375822903,
+              18.400000000000002,
+              -1.850315317311817
+            ]
+          ],
+          "front_face_center_u": [
+            1.7948423413440917,
+            19.8,
+            -2.0451576586559086
+          ],
+          "front_face_center_projection_u": 0.4451576586559085,
+          "bounds_u": [
+            [
+              0.01878236241771014,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              3.1812176375822903,
+              21.2,
+              0.9224352751645797
+            ]
+          ],
+          "projection_u": 0.6400000000000001,
+          "outboard_each_side_u": 0.28121763758229035,
+          "back_clearance_u": 0.6775647248354204,
+          "chest_overlap_volume_u3": 17.824647360583036,
+          "anterior_and_lower_root_gap": {
+            "domain_present": true,
+            "axis": "Z",
+            "support_face_u": -1.6,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "domain_polygon_u": [
+              [
+                0.3185209108963629,
+                18.400000000000002
+              ],
+              [
+                2.9000000000000004,
+                18.400000000000002
+              ],
+              [
+                2.9,
+                21.2
+              ],
+              [
+                0.3185209108963629,
+                21.2
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  0.3185209108963629,
+                  18.400000000000002
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.5748760982720696
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  2.9000000000000004,
+                  18.400000000000002
+                ],
+                "ray_interval_u": [
+                  -1.8898378788306662,
+                  0.15065214654162568
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  2.9,
+                  21.2
+                ],
+                "ray_interval_u": [
+                  -1.8898378788306665,
+                  0.15065214654162887
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  0.3185209108963629,
+                  21.2
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.5748760982720696
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root_gap": {
+            "domain_present": true,
+            "axis": "X",
+            "support_face_u": 2.9,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "domain_polygon_u": [
+              [
+                21.2,
+                -1.6
+              ],
+              [
+                21.2,
+                0.15065214654162742
+              ],
+              [
+                18.400000000000002,
+                0.15065214654162742
+              ],
+              [
+                18.400000000000002,
+                -1.6
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  21.2,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.3185209108963629,
+                  3.1460381139484936
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  21.2,
+                  0.15065214654162742
+                ],
+                "ray_interval_u": [
+                  0.07248279694786929,
+                  2.9
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.400000000000002,
+                  0.15065214654162742
+                ],
+                "ray_interval_u": [
+                  0.07248279694786929,
+                  2.9
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.400000000000002,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.3185209108963629,
+                  3.1460381139484936
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          }
+        },
+        "breast_L": {
+          "checks": {
+            "cube_2_8_equal_edges": true,
+            "no_inflate_or_stretch": true,
+            "six_faces_kept": true,
+            "orientation_matches_requested_case": true,
+            "front_face_is_north": true,
+            "center_x_fixed": true,
+            "projection_0_64": true,
+            "no_normalization_y_translation": true,
+            "rotated_about_root_without_y_reposition": true,
+            "editable_root_on_or_inside_chest": true,
+            "editable_root_inside_cube": true,
+            "outline_outside_chest_each_side": true,
+            "no_back_penetration": true,
+            "cube_vertical_span_within_chest": true,
+            "positive_root_overlap_volume": true,
+            "no_anterior_or_lower_root_air_gap": true,
+            "no_lateral_root_air_gap": true
+          },
+          "world_center_u": [
+            -1.6,
+            19.8,
+            -0.6587823624177103
+          ],
+          "editable_root_u": [
+            -1.7057715567296499,
+            19.8,
+            -1.4113860946613035
+          ],
+          "normalization_translation_u": [
+            -0.10577155672964977,
+            0.0,
+            0.1886139053386966
+          ],
+          "front_face_normal": [
+            -0.13917310096006544,
+            0.0,
+            -0.9902680687415704
+          ],
+          "front_face_vertices_u": [
+            [
+              -3.1812176375822903,
+              18.400000000000002,
+              -1.850315317311817
+            ],
+            [
+              -3.1812176375822903,
+              21.2,
+              -1.850315317311817
+            ],
+            [
+              -0.4084670451058934,
+              21.2,
+              -2.24
+            ],
+            [
+              -0.4084670451058934,
+              18.400000000000002,
+              -2.24
+            ]
+          ],
+          "front_face_center_u": [
+            -1.7948423413440917,
+            19.8,
+            -2.0451576586559086
+          ],
+          "front_face_center_projection_u": 0.4451576586559085,
+          "bounds_u": [
+            [
+              -3.1812176375822903,
+              18.400000000000002,
+              -2.24
+            ],
+            [
+              -0.01878236241771014,
+              21.2,
+              0.9224352751645797
+            ]
+          ],
+          "projection_u": 0.6400000000000001,
+          "outboard_each_side_u": 0.28121763758229035,
+          "back_clearance_u": 0.6775647248354204,
+          "chest_overlap_volume_u3": 17.824647360583032,
+          "anterior_and_lower_root_gap": {
+            "domain_present": true,
+            "axis": "Z",
+            "support_face_u": -1.6,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "domain_polygon_u": [
+              [
+                -2.9,
+                18.400000000000002
+              ],
+              [
+                -0.3185209108963629,
+                18.400000000000002
+              ],
+              [
+                -0.3185209108963629,
+                21.2
+              ],
+              [
+                -2.9000000000000004,
+                21.2
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  -2.9,
+                  18.400000000000002
+                ],
+                "ray_interval_u": [
+                  -1.8898378788306665,
+                  0.15065214654162887
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -0.3185209108963629,
+                  18.400000000000002
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.5748760982720696
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -0.3185209108963629,
+                  21.2
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.5748760982720696
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -2.9000000000000004,
+                  21.2
+                ],
+                "ray_interval_u": [
+                  -1.8898378788306662,
+                  0.15065214654162568
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root_gap": {
+            "domain_present": true,
+            "axis": "X",
+            "support_face_u": -2.9,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "domain_polygon_u": [
+              [
+                21.2,
+                -1.6
+              ],
+              [
+                21.2,
+                0.15065214654162742
+              ],
+              [
+                18.400000000000002,
+                0.15065214654162742
+              ],
+              [
+                18.400000000000002,
+                -1.6
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  21.2,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.1460381139484936,
+                  -0.3185209108963629
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  21.2,
+                  0.15065214654162742
+                ],
+                "ray_interval_u": [
+                  -2.9,
+                  -0.07248279694786929
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.400000000000002,
+                  0.15065214654162742
+                ],
+                "ray_interval_u": [
+                  -2.9,
+                  -0.07248279694786929
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.400000000000002,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.1460381139484936,
+                  -0.3185209108963629
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "geometric_pass": true
+    },
+    {
+      "id": "downward",
+      "model": "working-models/F-downward__measurement.bbmodel",
+      "sha256": "a5bf07a462669e36400513bb92c3152f3378aa7e41e5545997822da0486acbc5",
+      "changed_elements": [
+        "chest",
+        "breast_R",
+        "breast_L"
+      ],
+      "checks": {
+        "baseline_matches_fixed_blob_sha256": true,
+        "only_chest_and_two_breasts_changed": true,
+        "chest_only_width_changed": true,
+        "abdomen_identical": true,
+        "no_added_groups": true,
+        "outliner_identical": true,
+        "center_distance_3_2": true,
+        "center_slot_has_rib_backdrop": true,
+        "central_ray_hits_chest_front": true
+      },
+      "center_distance_u": 3.2,
+      "projected_whole_cube_gap_u": 0.40000000000000036,
+      "projected_front_face_gap_u": 0.40000000000000036,
+      "exposed_bust_silhouette_gap": {
+        "definition": "Orthographic front projection of cube portion Z <= chest front (-1.6u); embedded rear geometry excluded; cut boundary included as closure",
+        "all_y_gap_u": 0.40000000000000036,
+        "all_y_right_x_extent_u": [
+          0.20000000000000018,
+          2.9999999999999996
+        ],
+        "all_y_left_x_extent_u": [
+          -2.9999999999999996,
+          -0.20000000000000018
+        ],
+        "sample_y_u": 19.8,
+        "sample_y_gap_u": 0.40000000000000036,
+        "sample_y_right_x_extent_u": [
+          0.20000000000000018,
+          2.9999999999999996
+        ],
+        "sample_y_left_x_extent_u": [
+          -2.9999999999999996,
+          -0.20000000000000018
+        ]
+      },
+      "front_face_center_projection_u": 0.27765333685647064,
+      "central_backdrop_ray": {
+        "x_u": 0.0,
+        "y_u": 20.0,
+        "first_z_u": -1.6
+      },
+      "sides": {
+        "breast_R": {
+          "checks": {
+            "cube_2_8_equal_edges": true,
+            "no_inflate_or_stretch": true,
+            "six_faces_kept": true,
+            "orientation_matches_requested_case": true,
+            "front_face_is_north": true,
+            "center_x_fixed": true,
+            "projection_0_64": true,
+            "no_normalization_y_translation": true,
+            "rotated_about_root_without_y_reposition": true,
+            "editable_root_on_or_inside_chest": true,
+            "editable_root_inside_cube": true,
+            "outline_outside_chest_each_side": true,
+            "no_back_penetration": true,
+            "cube_vertical_span_within_chest": true,
+            "positive_root_overlap_volume": true,
+            "no_anterior_or_lower_root_air_gap": true,
+            "no_lateral_root_air_gap": true
+          },
+          "world_center_u": [
+            1.6,
+            19.996702474277917,
+            -0.5253571800517751
+          ],
+          "editable_root_u": [
+            1.6,
+            19.8,
+            -1.2594608080314669
+          ],
+          "normalization_translation_u": [
+            0.0,
+            0.0,
+            0.3405391919685332
+          ],
+          "front_face_normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ],
+          "front_face_vertices_u": [
+            [
+              0.20000000000000018,
+              18.282059654329693,
+              -1.5153066737129421
+            ],
+            [
+              0.20000000000000018,
+              20.986651967939082,
+              -2.2399999999999993
+            ],
+            [
+              3.0,
+              20.986651967939082,
+              -2.2399999999999993
+            ],
+            [
+              3.0,
+              18.282059654329693,
+              -1.5153066737129421
+            ]
+          ],
+          "front_face_center_u": [
+            1.6,
+            19.634355811134387,
+            -1.8776533368564707
+          ],
+          "front_face_center_projection_u": 0.27765333685647064,
+          "bounds_u": [
+            [
+              0.20000000000000018,
+              18.282059654329693,
+              -2.2399999999999993
+            ],
+            [
+              3.0,
+              21.71134529422614,
+              1.189285639896449
+            ]
+          ],
+          "projection_u": 0.6399999999999992,
+          "outboard_each_side_u": 0.10000000000000009,
+          "back_clearance_u": 0.410714360103551,
+          "chest_overlap_volume_u3": 18.956159999999972,
+          "anterior_and_lower_root_gap": {
+            "domain_present": true,
+            "axis": "Z",
+            "support_face_u": -1.6,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "domain_polygon_u": [
+              [
+                0.20000000000000018,
+                18.598139451095
+              ],
+              [
+                2.9,
+                18.598139451095
+              ],
+              [
+                2.9,
+                21.158139451095
+              ],
+              [
+                0.20000000000000018,
+                21.158139451095
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  0.20000000000000018,
+                  18.598139451095
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000003,
+                  -0.3356808129387744
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  2.9,
+                  18.598139451095
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000003,
+                  -0.3356808129387744
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  2.9,
+                  21.158139451095
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.6128233725245597
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  0.20000000000000018,
+                  21.158139451095
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.6128233725245597
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root_gap": {
+            "domain_present": true,
+            "axis": "X",
+            "support_face_u": 2.9,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "domain_polygon_u": [
+              [
+                18.282059654329696,
+                -1.515306673712942
+              ],
+              [
+                18.598139451095005,
+                -1.6
+              ],
+              [
+                21.158139451095,
+                -1.6
+              ],
+              [
+                21.71134529422614,
+                0.46459231360939285
+              ],
+              [
+                19.006752980616753,
+                1.1892856398964502
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  18.282059654329696,
+                  -1.515306673712942
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.598139451095005,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  21.158139451095,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  21.71134529422614,
+                  0.46459231360939285
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  19.006752980616753,
+                  1.1892856398964502
+                ],
+                "ray_interval_u": [
+                  0.20000000000000018,
+                  2.9999999999999996
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          }
+        },
+        "breast_L": {
+          "checks": {
+            "cube_2_8_equal_edges": true,
+            "no_inflate_or_stretch": true,
+            "six_faces_kept": true,
+            "orientation_matches_requested_case": true,
+            "front_face_is_north": true,
+            "center_x_fixed": true,
+            "projection_0_64": true,
+            "no_normalization_y_translation": true,
+            "rotated_about_root_without_y_reposition": true,
+            "editable_root_on_or_inside_chest": true,
+            "editable_root_inside_cube": true,
+            "outline_outside_chest_each_side": true,
+            "no_back_penetration": true,
+            "cube_vertical_span_within_chest": true,
+            "positive_root_overlap_volume": true,
+            "no_anterior_or_lower_root_air_gap": true,
+            "no_lateral_root_air_gap": true
+          },
+          "world_center_u": [
+            -1.6,
+            19.996702474277917,
+            -0.5253571800517751
+          ],
+          "editable_root_u": [
+            -1.6,
+            19.8,
+            -1.2594608080314669
+          ],
+          "normalization_translation_u": [
+            0.0,
+            0.0,
+            0.3405391919685332
+          ],
+          "front_face_normal": [
+            0.0,
+            -0.25881904510252074,
+            -0.9659258262890683
+          ],
+          "front_face_vertices_u": [
+            [
+              -3.0,
+              18.282059654329693,
+              -1.5153066737129421
+            ],
+            [
+              -3.0,
+              20.986651967939082,
+              -2.2399999999999993
+            ],
+            [
+              -0.20000000000000018,
+              20.986651967939082,
+              -2.2399999999999993
+            ],
+            [
+              -0.20000000000000018,
+              18.282059654329693,
+              -1.5153066737129421
+            ]
+          ],
+          "front_face_center_u": [
+            -1.6,
+            19.634355811134387,
+            -1.8776533368564707
+          ],
+          "front_face_center_projection_u": 0.27765333685647064,
+          "bounds_u": [
+            [
+              -3.0,
+              18.282059654329693,
+              -2.2399999999999993
+            ],
+            [
+              -0.20000000000000018,
+              21.71134529422614,
+              1.189285639896449
+            ]
+          ],
+          "projection_u": 0.6399999999999992,
+          "outboard_each_side_u": 0.10000000000000009,
+          "back_clearance_u": 0.410714360103551,
+          "chest_overlap_volume_u3": 18.956159999999972,
+          "anterior_and_lower_root_gap": {
+            "domain_present": true,
+            "axis": "Z",
+            "support_face_u": -1.6,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "domain_polygon_u": [
+              [
+                -2.9,
+                18.598139451095
+              ],
+              [
+                -0.20000000000000018,
+                18.598139451095
+              ],
+              [
+                -0.20000000000000018,
+                21.158139451095
+              ],
+              [
+                -2.9,
+                21.158139451095
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  -2.9,
+                  18.598139451095
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000003,
+                  -0.3356808129387744
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -0.20000000000000018,
+                  18.598139451095
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000003,
+                  -0.3356808129387744
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -0.20000000000000018,
+                  21.158139451095
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.6128233725245597
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  -2.9,
+                  21.158139451095
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.6128233725245597
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root_gap": {
+            "domain_present": true,
+            "axis": "X",
+            "support_face_u": -2.9,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "domain_polygon_u": [
+              [
+                18.282059654329696,
+                -1.515306673712942
+              ],
+              [
+                18.598139451095005,
+                -1.6
+              ],
+              [
+                21.158139451095,
+                -1.6
+              ],
+              [
+                21.71134529422614,
+                0.46459231360939285
+              ],
+              [
+                19.006752980616753,
+                1.1892856398964502
+              ]
+            ],
+            "maximum_air_gap_u": 0.0,
+            "evaluations": [
+              {
+                "projected_coordinates_u": [
+                  18.282059654329696,
+                  -1.515306673712942
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  18.598139451095005,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  21.158139451095,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  21.71134529422614,
+                  0.46459231360939285
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projected_coordinates_u": [
+                  19.006752980616753,
+                  1.1892856398964502
+                ],
+                "ray_interval_u": [
+                  -2.9999999999999996,
+                  -0.20000000000000018
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "geometric_pass": true
+    }
+  ],
+  "known_microgap_regression": {
+    "source": "../v03/models/F-current__measurement.bbmodel",
+    "sha256": "05ba72a86cf1520aba66fc40a4ab8426c3f9474f79d1555de0ced4b25b529ced",
+    "known_maximum_lower_root_gap_u": 0.01883429175394946,
+    "independently_recovered_gap_u": 0.018834291753944576,
+    "absolute_difference_u": 4.884981308350689e-15,
+    "pass": true,
+    "purpose": "Checks that the same ray-domain verifier detects the known minute v03 gap instead of accepting all inputs."
+  },
+  "limits": [
+    "Static adult female measurement posture only. Appearance, silhouette quality and user acceptance are separate.",
+    "Ray-gap tests certify the anterior and side root support domains against the unchanged-height/depth chest. Outboard solid undersides are not classified as holes merely because they are visible.",
+    "All three cubes stay vertically inside chest bounds. No extrapolation is made to thinner chest, altered spacing, smaller forward projection, animation, clothes, GUI import or game rendering.",
+    "The top face is the saved north face. Projection means foremost vertex/edge extent, not top-face-center distance; the latter differs with orientation.",
+    "Whole-cube projected gap includes embedded geometry and is not the visible center spacing. Exposed silhouette gap clips to the anterior halfspace before projection; north-face gap, whole-cube gap and exposed silhouette gap are recorded separately."
+  ],
+  "discarded_preliminary_numeric_setting": {
+    "cube_edge_u": 2.8,
+    "down_angle_degrees": -12.0,
+    "projection_u": 0.64,
+    "analytic_maximum_lower_root_gap_u": 0.057847265710273876,
+    "minimum_down_angle_for_zero_gap_degrees": 13.212980360158582,
+    "status": "Not one of the three delivered trial models; used only to select a geometry-valid initial downward angle."
+  }
+}
