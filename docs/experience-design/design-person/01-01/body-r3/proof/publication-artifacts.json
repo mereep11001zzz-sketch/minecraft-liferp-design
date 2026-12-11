@@ -1,0 +1,1841 @@
+{
+  "version": "P01-01-BODY-R3",
+  "scope": "Stable publication files; publication-audit.md and fixed-commit-reopen.json are appendable save-verification records and are excluded to avoid circular hashing.",
+  "files": [
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/.gitignore",
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+      "bytes": 19
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/README.md",
+      "sha256": "b2d919f265dccd1d17a327b3bbe2e3fa171eef002fa5a241fd91e7dddcdf8d2c",
+      "bytes": 5081
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/composition-design.md",
+      "sha256": "78ae94584ee373f51125fc2f97c59c7a626482714ebd992349372e13d0e370d6",
+      "bytes": 11134
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/atlas-layout.json",
+      "sha256": "dd9ec8d74b39b4f2c3b1f607e678c2907436d18d3f33d1acd94b71538065d755",
+      "bytes": 25755
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/box-dimensions.csv",
+      "sha256": "10b29c3a73decc10a03b58d74c948ede32c228ee61a0c4615dbc178771184c2c",
+      "bytes": 1232830
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/case-parameters.json",
+      "sha256": "d537666bdec404b849264d6da2eebb4357bc7c57e757d612739773b620b0ff8a",
+      "bytes": 897052
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/cases.json",
+      "sha256": "8c036086c17ac707ffe304d618f40b330124559535d29d82e45635bf9a494c83",
+      "bytes": 128183
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/geometry-deltas.json",
+      "sha256": "003f95451901c07106c09c219ce5c2f6f88c757e9f1e1393f3849c78b21e856a",
+      "bytes": 1948535
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/measurements.csv",
+      "sha256": "41468f7dfae21ce528ffdfd9401de9a140e54ad203df9acfe817d5edd91a973a",
+      "bytes": 33048
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/measurements.json",
+      "sha256": "9b1b875aea46f6efcc252304150e3dc3f0de149a5e68aa21256fa805dde35d91",
+      "bytes": 107931
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/postures.json",
+      "sha256": "07150cd73623b36185106dcb21a490d1ca32352cc4c77993ae2528c606a53f2f",
+      "bytes": 493678
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/render-jobs.json",
+      "sha256": "fa238bd68e8be0248d93697c5e9eb7379381bd78b9cf57192d13f4cce22181c8",
+      "bytes": 82412
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/review-plan.json",
+      "sha256": "431ad8c45c3205df454bba0753e1a22c9e33950bb2b1bab721dcacfd1dcbc2b1",
+      "bytes": 1546
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/revision-edits.json",
+      "sha256": "7c05d3a7fc28e5d88e2f85cef6572209144754460e4a066ef0c2c39d20236b51",
+      "bytes": 1456856
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/section-render-records.json",
+      "sha256": "4ff6f3948b10fa389c53d728b6045203977868dd7ac86382b4748456310888cd",
+      "bytes": 37506
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/uv-diagnostics.json",
+      "sha256": "825f39f615c9e2e98471645e004fc57e8b1e15f2e16ae55722a8f8a9f496eab8",
+      "bytes": 63814
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/data/uv-faces.csv",
+      "sha256": "a27cd7daa27d1b40c35ca60079d7698997c8132e914f6ecf593759f18fa62859",
+      "bytes": 1499297
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/design.md",
+      "sha256": "f12a165ade18bca922f3f30216d28233b27ca51f4c645152d2c12eaca0c1288e",
+      "bytes": 9272
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p01-F-standard.jpg",
+      "sha256": "b87288b20b3e2a21ebfc5dc429b5f1f01ad1c8e83082533e266375d62125cae8",
+      "bytes": 67778
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p01-M-standard.jpg",
+      "sha256": "2a3abc183fa9b129d320e4234819bef51ffc1234ab776dea89dd066173290ca5",
+      "bytes": 69445
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p02-bust-close.jpg",
+      "sha256": "5584d99f66aa24bd5ef8e3acb8bc6d02a030e5d567dfac12d985b60d03c6add1",
+      "bytes": 161008
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p03-bust-sections.jpg",
+      "sha256": "6e81058d97b620d9b3d932c9e68bde46f5234e7d7d28d242ba99d0aa864311d0",
+      "bytes": 118281
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p03-small-before-after.jpg",
+      "sha256": "f65e19711d887ccaf3ee43b6c057634ec2e32b1b940e94a68fbd162491ceaaec",
+      "bytes": 52235
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p04-bust-close.jpg",
+      "sha256": "40309093ae6c44b36510a5e09a703b05b56b83f927ae8264285e42cf10145617",
+      "bytes": 164936
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p05-bust-sections.jpg",
+      "sha256": "9abb251cb43046098cb4ef0818a702244f8b6ba2b580eab169a265ab7c78fa15",
+      "bytes": 118162
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p05-small-before-after.jpg",
+      "sha256": "2c4ff5dfa6edf4a101923d9cf015c3e5f3a67c9cbc669b87178f6ceda5616d8d",
+      "bytes": 52887
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p06-bust-close.jpg",
+      "sha256": "f5a5099de0aed113a8985f35923b97f47088138c1699ff1b942b20befb07a5c5",
+      "bytes": 161341
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p07-bust-sections.jpg",
+      "sha256": "af73d8fcaafb8a826b3ed53e57f7c93789bd478d4dda3c91fe5f4a370138c0e0",
+      "bytes": 117274
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p07-small-before-after.jpg",
+      "sha256": "4e32ca73608f17b173966043d11b65c4b01e9e7e1e5a589ecbb2124e596fb726",
+      "bytes": 52957
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p08-M-matrix-near.jpg",
+      "sha256": "4ef72d78a79ef4d470a2d9ace2826aad69060efbdf06987790fc00aa5bbf4626",
+      "bytes": 159292
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p09-F-matrix-near.jpg",
+      "sha256": "ff31dec7a774260609af1806d63dcfa5a32b1a262dfba5491f2ebe7167551682",
+      "bytes": 156986
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p10-M-matrix-play4.jpg",
+      "sha256": "93d119e759e2c8021a563bf573c00bf031849dcdb24bd020c3ffcc1a8004c768",
+      "bytes": 102916
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p11-M-matrix-play4side.jpg",
+      "sha256": "579004a4e187f1717e029b930ee5d3f3afeb12214273397c168ccf0af22a5162",
+      "bytes": 105164
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p12-F-matrix-play4.jpg",
+      "sha256": "1a1efbcc534d7752ff7a105ec9d7634f8b3123aa975f9c4522636d2190f9dc7b",
+      "bytes": 102282
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p13-F-matrix-play4side.jpg",
+      "sha256": "9e2f6f059bd1a5ce4ece9d74409e0041db42876dbb5dd435a8ce5a3418925957",
+      "bytes": 104752
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p14-M-matrix-reverse.jpg",
+      "sha256": "98e26c9a2d4e2b2479595b6598db58232046f49b10f5002751465be92a7d6f8f",
+      "bytes": 182137
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p15-F-matrix-reverse.jpg",
+      "sha256": "f7b9534178197836c6d4118cd21afd72e8a79b936865ea1cdbe5232ba9438e90",
+      "bytes": 176969
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p16-M-knee-close.jpg",
+      "sha256": "cae58a518e1a2c358467e77ccc3202d3f9691a8d5905b57a1ed67fbe567b0cd7",
+      "bytes": 90047
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p17-F-knee-close.jpg",
+      "sha256": "9214d1b32a3298032d965501c3a4e908e6c1e3d523108a80f181c5c10ac3a4a8",
+      "bytes": 88488
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p18-M-posture-overview-0.jpg",
+      "sha256": "8da5df09d1af7174f56ff9df05633cf939fc511b5790670f81e24c7788a9784b",
+      "bytes": 122413
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p18-M-posture-overview-1.jpg",
+      "sha256": "29715b8a96ff138a9e76141b5f3c0e5365b7cd4d96ae2b10596f6c6b394b8dde",
+      "bytes": 133857
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p19-F-posture-overview-0.jpg",
+      "sha256": "76d396317fe35693dfa13a9f74369fa377d242d32f96f29723de325dbc2010c2",
+      "bytes": 121077
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p19-F-posture-overview-1.jpg",
+      "sha256": "1b13f1ce1f401ddc7b091f8dfe20b5f18e5420ff454bf6da94dda3faefef055d",
+      "bytes": 132843
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p20-posture-M-flesh-high-natural.jpg",
+      "sha256": "bee56384fc24ef8beb002ce9c923a4d640c0d9ba1b5499235d68ba6c97cfc62f",
+      "bytes": 48911
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p20-posture-M-lean-natural.jpg",
+      "sha256": "f028c6d89192b95df8c8bb8c6d0254dc08cd532c0837fbc509359d893eaa9709",
+      "bytes": 44146
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p20-posture-M-standard-natural.jpg",
+      "sha256": "a686f8a7ee6c9f50ffedd108879219b4af224a5548655eefb0609c99245e1eaa",
+      "bytes": 44788
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p21-posture-M-flesh-high-upright.jpg",
+      "sha256": "7b2d85b2e21073b157c7cf5dd859c41bd2c3b6886e2b88a52472ab5f59e02ac9",
+      "bytes": 50870
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p21-posture-M-lean-upright.jpg",
+      "sha256": "d40af56971dfdcd221a83bee322fc17d3ee34664789026741de7bfa2f329b90a",
+      "bytes": 47293
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p21-posture-M-standard-upright.jpg",
+      "sha256": "13f7d443f16ed841845d58beccf4ce0bdbb39c2889011166af15672214ac2017",
+      "bytes": 48117
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p22-posture-M-flesh-high-forward.jpg",
+      "sha256": "b3c7fe2c0a459f5797f237a0f41d9007aeb3c1bbfe3dba551e5ecab1ab3e76a0",
+      "bytes": 49135
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p22-posture-M-lean-forward.jpg",
+      "sha256": "dcebbccebd8bb668c88470b4b312ca97999b7608de94e759392637511a4bc902",
+      "bytes": 46289
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p22-posture-M-standard-forward.jpg",
+      "sha256": "7b6046897f10a80e9ae663263611e3f237f3654c5549b8bcc2fb06fec0a298ee",
+      "bytes": 46655
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p23-posture-M-flesh-high-imposing.jpg",
+      "sha256": "87b2a03adce51ae56c9c3c6fb5ae4570bdde9508a8ac56f87bee9d834034e0e2",
+      "bytes": 52724
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p23-posture-M-lean-imposing.jpg",
+      "sha256": "4e39d21c456b215ba4ea515eac6f63b253149da12259cade4c4c4f830438047a",
+      "bytes": 50898
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p23-posture-M-standard-imposing.jpg",
+      "sha256": "d95a43c177fe4a2740f1a69d24c85568da46ad1230243e7c5f1a9e51aafc28f2",
+      "bytes": 52045
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p24-posture-M-flesh-high-weight_shift.jpg",
+      "sha256": "c389cb01a2243bca2c9e6539c74d95468aa1b2bf66fca0d36fee629b046761bd",
+      "bytes": 55263
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p24-posture-M-lean-weight_shift.jpg",
+      "sha256": "3167aa3763b9f63718226cfc290dab15971a564d107fc1566da3205f52354fa9",
+      "bytes": 52872
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p24-posture-M-standard-weight_shift.jpg",
+      "sha256": "b2b8e20aa023f20bb26871e57e64f9ac4759d86f6e6d6be0d18ba49e4a5daf49",
+      "bytes": 53984
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p25-posture-M-flesh-high-braced.jpg",
+      "sha256": "7734b01cd94e281a215391462c01a6f67a71f171c11aa4b19bdf14a42cae06f7",
+      "bytes": 55951
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p25-posture-M-lean-braced.jpg",
+      "sha256": "01d5f1cd716a61f0f41d164865df84c029eba4f872b0dc1dbab044215846a9d3",
+      "bytes": 51253
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p25-posture-M-standard-braced.jpg",
+      "sha256": "518208f50d5aad7ee1150d1b21bf97c1880c8eb226866402b1c0e84a422729de",
+      "bytes": 52071
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p26-posture-F-flesh-high-natural.jpg",
+      "sha256": "1da0a5c223840d11575bf8b9496cbf305e4f4ee32cda00db082d1da39a430c56",
+      "bytes": 48791
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p26-posture-F-lean-natural.jpg",
+      "sha256": "24f6872e0e7c0a2346b95389b797fe5c1871ab6d251452417e1502d8ff7799cc",
+      "bytes": 43583
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p26-posture-F-standard-natural.jpg",
+      "sha256": "296e1cd9957437746b7801b172dcb12d801ef10652f95201c53476b8f414d759",
+      "bytes": 44557
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p27-posture-F-flesh-high-upright.jpg",
+      "sha256": "e1a785771df17c7e396a5838ef77fb32cddb1782cb0cd2b418d2f81f2d2b0628",
+      "bytes": 50129
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p27-posture-F-lean-upright.jpg",
+      "sha256": "45c3dce805fc2f7660077b6f3a265537ff0d779c6c46ba01b902510f10efc77f",
+      "bytes": 46815
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p27-posture-F-standard-upright.jpg",
+      "sha256": "61ca1c41798d220dd1cb615b5387f19401962475b73464f91972edc6d136f24c",
+      "bytes": 47530
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p28-posture-F-flesh-high-forward.jpg",
+      "sha256": "2ff9449dc65ca06dfbd6e62c7bb9a667c53e170b6978e992cd03741e30177dcf",
+      "bytes": 48783
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p28-posture-F-lean-forward.jpg",
+      "sha256": "6e20966628773dc62365eaeb7e188ac05a13b65e078f6ab437a5b207a201b5bd",
+      "bytes": 46184
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p28-posture-F-standard-forward.jpg",
+      "sha256": "95a3553c839893f6dac9ef8a23711939849c2a927c5647518d5977839e1a7d32",
+      "bytes": 46762
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p29-posture-F-flesh-high-imposing.jpg",
+      "sha256": "ddc30540dd81ef23bb3aa24b419641eb9660a5decdd8dc2f457a2e663f3f17f1",
+      "bytes": 52130
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p29-posture-F-lean-imposing.jpg",
+      "sha256": "33d2c7ea445ecb6d257fafa43feb201c3c716c273620b48644cb6d3ab17c65a5",
+      "bytes": 49966
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p29-posture-F-standard-imposing.jpg",
+      "sha256": "7860c17f3d98ff93617c9c70b6f5db7bda8ba2dfb9f2ad25c289dadfe0d84efe",
+      "bytes": 52060
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p30-F-T.jpg",
+      "sha256": "f2ab9dc0609d4ec424b8f50fa784b60261a62e54ebc9361d9355eb586bf9a7dd",
+      "bytes": 21188
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p30-F-measure.jpg",
+      "sha256": "15b04da0bfbd60a3b15b4e0103ec13814ec46f0b4e0ab6f51dcd82eaf2e7b0ea",
+      "bytes": 18081
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p30-M-T.jpg",
+      "sha256": "1bce04d5581838447d3097ec3beb14bc6555a539d2f735c255ef97e986a6c1e0",
+      "bytes": 21489
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p30-M-measure.jpg",
+      "sha256": "689f27ef5d9887366dbadda15b87f237b6d241f833ba333314ceefa965a58a22",
+      "bytes": 18480
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p30-posture-F-flesh-high-weight_shift.jpg",
+      "sha256": "3bf44342455b67144c1243844be59ca2f825b05f8fe331ac3303c5c42b86ca0b",
+      "bytes": 54205
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p30-posture-F-lean-weight_shift.jpg",
+      "sha256": "b7a2a16b2970042bfd33b3977d592c70d0d5b9d8b09cdaec9d83bfde0c9ed51e",
+      "bytes": 52472
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p30-posture-F-standard-weight_shift.jpg",
+      "sha256": "3cdfdfbf2c331577424b82792f095688cb251493fdc2b7627d3c70b496a19ff3",
+      "bytes": 53696
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p31-F-seat.jpg",
+      "sha256": "e2094d587df24231ce257ecb52bd15a923c6a66a258647cfc0d71dc4dd70b208",
+      "bytes": 43806
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p31-M-seat.jpg",
+      "sha256": "f50d0c437d650bc7b4a10f4b6d7f766211175144be71b8b9e8401fa51dae1fbd",
+      "bytes": 44044
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p31-posture-F-flesh-high-braced.jpg",
+      "sha256": "1c7c8a174b3794060a4fdf76cb046561a1554b67fd45452e5e7fd404ebb7aa18",
+      "bytes": 55270
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p31-posture-F-lean-braced.jpg",
+      "sha256": "d3dd25eb365fff55b1cd3219aef17d041289185cb9388f29f3c307034fb2617b",
+      "bytes": 50846
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p31-posture-F-standard-braced.jpg",
+      "sha256": "5d46b7dd88954bdfd889854f025498f3ce6cdfb820c80c877b0db884544e01d2",
+      "bytes": 51174
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p32-age-seats.jpg",
+      "sha256": "d025bc671736a519348b389879e8abe52090683de311e6cc33b03869018156dd",
+      "bytes": 136590
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p32-high-high.jpg",
+      "sha256": "f89c8e06f4b99721938c3b1c8e8a283ff95677cfc02a0eac83e982269009ceaf",
+      "bytes": 80612
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p33-geometry-cases.jpg",
+      "sha256": "7ee094a4ecf004b361731039816737b928b57c4d30f3e86c8a657ae5a20a7721",
+      "bytes": 91128
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p33-hand-context.jpg",
+      "sha256": "3a7cb4cca4054eb282681fb771cdc4b52dfeeaa1b89e2297047946805b089589",
+      "bytes": 23788
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p33-hand-details.jpg",
+      "sha256": "7e2e90179dd78d837037dab255ed09a654d0aebf57e1ea6396fc4bcef28c448f",
+      "bytes": 131017
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p34-M-body.jpg",
+      "sha256": "c58fd0f32e13d06073ba28ad4bc38982f94111961b13f4cbbb77f39682a43f5c",
+      "bytes": 129535
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p35-F-body.jpg",
+      "sha256": "a171ba1a6a9f616dc2c09592f89c2ee3f8849466b7f1f51dbe810a19c7e0b628",
+      "bytes": 127348
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p35-standard-uv.png",
+      "sha256": "2d97728b24faf4a244ca567938dbd48a73478d64b805305a327c6b49438e1962",
+      "bytes": 171637
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p36-M-height-high.jpg",
+      "sha256": "70ac2d8cd2e6d339e32356276afa28b098c03ce3ee08b0acac0de3b5163ca69c",
+      "bytes": 71646
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p36-M-height-low.jpg",
+      "sha256": "88a510961a6fe4017be6a1c2864ec97ed7d4c73529d531dbfb944794c0a816c0",
+      "bytes": 65581
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p36-edge-uv.png",
+      "sha256": "1ec88f9c5f87a0b4869a469307716191f7d4932a9b5ae28bf208054648b479c5",
+      "bytes": 267182
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p37-F-height-high.jpg",
+      "sha256": "f6f0c11ad806b6fd04c73aaca00081c2d5a838fdef001d0f10e8022a22a56e87",
+      "bytes": 69704
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p37-F-height-low.jpg",
+      "sha256": "eb64d857ea326550f169b51912c1cb487dade9ed256502cf314cf2436bf50276",
+      "bytes": 63660
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p38-M-shoulder-high.jpg",
+      "sha256": "921383f240c0081c56b7b14ff1252a9fdc9c3b231e4cff520b75aacbe7579e3f",
+      "bytes": 77060
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p38-M-shoulder-low.jpg",
+      "sha256": "c077940b63485dffd195965aeedbfa08e74526a13581cf65cf61208666c7c83d",
+      "bytes": 75532
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p39-F-shoulder-high.jpg",
+      "sha256": "bde45db80e70d8a18c1f4029255707d9fdb40b4cb4537054737d1ea7129ca215",
+      "bytes": 74905
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p39-F-shoulder-low.jpg",
+      "sha256": "a8fdb9b5708a8aed3384baa587367fcf14e4ee734e8ef68e67f76a7b4acc6a37",
+      "bytes": 73517
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p40-M-thorax-high.jpg",
+      "sha256": "a937c19ac2a9e2f7c4dc2c7a52482bf1e3538714434923b065bf969b0ee43894",
+      "bytes": 76486
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p40-M-thorax-low.jpg",
+      "sha256": "b6bebe59cdc629b13e6f58437409059ca7b0df01be7409d4c0af7baeeaa3303a",
+      "bytes": 75955
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p41-F-thorax-high.jpg",
+      "sha256": "933e1bf24880f519f8156a5a4d04014c1a90e6ddb151b88d99c820341f702fa3",
+      "bytes": 74807
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p41-F-thorax-low.jpg",
+      "sha256": "9b45fa3936deccfd8b120ede25c83b9c0f06833e85c94f32664afba638153b09",
+      "bytes": 74324
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p41-standard-measure-small.jpg",
+      "sha256": "52063e709d70a1a37f035279463d2084494389e26dd9a989c654a862fac77cdc",
+      "bytes": 45223
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p42-M-hip-high.jpg",
+      "sha256": "8e4ecfd2de674bc1d6b0a7ac0deec1a4458650e3613849dd48b5c7abb6c22da6",
+      "bytes": 74627
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p42-M-hip-low.jpg",
+      "sha256": "4333311d0c0953daffc721a043aa890f3869ea32d235c3154ed067e46f77d16d",
+      "bytes": 73658
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p43-F-hip-high.jpg",
+      "sha256": "dcaa1035b1a0540f4f11689d753627b209d33453755f386913c80ea60f4c8353",
+      "bytes": 73186
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p43-F-hip-low.jpg",
+      "sha256": "2324e670ed98de2bbf62eb1427adf02a0f84967e7a257b7320407bd763a1940c",
+      "bytes": 72445
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p43-source-compare.jpg",
+      "sha256": "c794ce2f308aa5b8fc4d3fd315d828b16630e76c7529a8854dd339934c439cd9",
+      "bytes": 63868
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p44-M-leg-high.jpg",
+      "sha256": "5baa9fa60aab36dbf0be720c4cb191962d512734fc3a9d1cc34326eaade01eb0",
+      "bytes": 68067
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p44-M-leg-low.jpg",
+      "sha256": "0ece0c480f5b973a13d14a91c7795b8be927e7277ca32d925830a7ef0820319d",
+      "bytes": 67091
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p44-handoff.jpg",
+      "sha256": "e2cca893caa9a60bd92f1df9c1553d422a688fac6a8705e3ece8ac01a97d641b",
+      "bytes": 48027
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p45-F-leg-high.jpg",
+      "sha256": "7a9c696339c5e5047f02d4df5ac6c45a5fea0eab10bb699c7e5337e19b10cdda",
+      "bytes": 66134
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p45-F-leg-low.jpg",
+      "sha256": "134b18c74ce167f7f08acfa2039a01dba58e1ac9709addece7c7b02c0f46816d",
+      "bytes": 65275
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p46-M-flesh-low.jpg",
+      "sha256": "7958fb9450a4c839fee27862de3bdc36429c95324eb4e235e4c84fd77cc9ff33",
+      "bytes": 73182
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p46-M-muscle-low.jpg",
+      "sha256": "e79eb3b1e4e3aaebae39c3e6cbea46652a3299c3060ae5db60327be914482f89",
+      "bytes": 73278
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p47-F-flesh-low.jpg",
+      "sha256": "b38cbe74372907bb7515bc14593f130373227d0393e8b4681e0e51dd991db481",
+      "bytes": 70787
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p47-F-muscle-low.jpg",
+      "sha256": "a58010d1210674347f5374ba69a25f38588114f03caa62320af1bba9921c2c38",
+      "bytes": 70654
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p48-M-short-strong.jpg",
+      "sha256": "9d7c797eb73ffa9f6c00865785e3989e2de8bfda58834e4e841aee33cac9dd21",
+      "bytes": 77091
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p48-M-tall-lean.jpg",
+      "sha256": "d984ee475e5a0bc3407151fb34ac66542f9aefa339402b877abe801010d713b8",
+      "bytes": 76548
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p49-F-short-strong.jpg",
+      "sha256": "af252f4f3f4492199994dbc4ddbbdc23363567f5fcaa37266a36828da807de20",
+      "bytes": 75148
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p49-F-tall-lean.jpg",
+      "sha256": "7a3bb22b00b0795d093646d1304e07ef45ec1aa1e6d08580318047e9bc3e1745",
+      "bytes": 74711
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p50-F-mixed-edge.jpg",
+      "sha256": "eed057ca922e987068eddf43e9f7b3130fafe5d4de96383dfff981b870a4dc47",
+      "bytes": 79676
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p50-M-mixed-edge.jpg",
+      "sha256": "eac8693ded9d10bd09709168cced946663154cb0f8e909727a05b9d5ee022626",
+      "bytes": 81488
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p51-M-ages.jpg",
+      "sha256": "4b27c3ad47419c01c1031bc486915e00d5bc5c673192f079ada8e1a81a4f3eee",
+      "bytes": 101316
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p51-M-reverse.jpg",
+      "sha256": "2c501c4cff73addaffb80d7937a5664cc758b3feebded56506e1dbfcfd23814f",
+      "bytes": 114584
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p52-F-ages.jpg",
+      "sha256": "22ad840d1b0b22347c22b4755edf24167dd89a8dddf2c375da944a479de6b985",
+      "bytes": 99525
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p52-F-reverse.jpg",
+      "sha256": "e999710a349573429e80f0fc17a123085eb68d562b6ba245b5c308e4bc085cfe",
+      "bytes": 110750
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p53-F-age-0p5.jpg",
+      "sha256": "95d4af2c14f09b7fd8893fff147f2767331e5b597aab4c035b8b7addbdcfc0df",
+      "bytes": 41210
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p53-M-age-0p5.jpg",
+      "sha256": "40ba6c272ddb6f8e6ae33fbbe055a922b21f4b8e7a6f06c677945ec366ef161f",
+      "bytes": 41778
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p54-F-age-3.jpg",
+      "sha256": "6541f9de2016a151e518528a9ca552e16b6fd399a90efcb5705ec420cdbe7586",
+      "bytes": 49513
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p54-M-age-3.jpg",
+      "sha256": "0768d4a12173343dd0ebea73ffb09d4d7adb82e0a176d6ad95bacbf14a00eb35",
+      "bytes": 49604
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p55-F-age-6.jpg",
+      "sha256": "81868dbda8335d4632ee1a11d4931f3b33093d67077c1a8bc8853f903b6eab6c",
+      "bytes": 53259
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p55-M-age-6.jpg",
+      "sha256": "8c9d7f68951194cbf84ece177ab8c68acb04ae6677ba3e3b0ca501858f3f3e82",
+      "bytes": 54411
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p56-F-age-10.jpg",
+      "sha256": "4c1eccdede76e736691c8954fa5ff7e1b2b3ef4672139567aee223afe927baec",
+      "bytes": 55429
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p56-M-age-10.jpg",
+      "sha256": "bcf2aa58c72f165c64faffd412de0319904396f038cb0d5c02244402f2839d5f",
+      "bytes": 57328
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p57-F-age-13.jpg",
+      "sha256": "2385fb9e342c81b96d08f8d2025b807d2455c931b76eb67aaab0187d4dc879ad",
+      "bytes": 65334
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p57-M-age-13.jpg",
+      "sha256": "0387402e7da272d23e5b9f44bef325e9796b741bda656c5b75bb71992d2221dd",
+      "bytes": 65956
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p58-F-age-16.jpg",
+      "sha256": "6fbee423af308ac5ee574c20051a2429c78bd144193faa5a6b145ca09d6d19fe",
+      "bytes": 63737
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p58-M-age-16.jpg",
+      "sha256": "4216c655b2e348b0e01a4ccddaa9e5f762cc42b3d970e958087f269b436e2527",
+      "bytes": 65441
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p59-F-age-70.jpg",
+      "sha256": "64cf834e9ac79d3b3745dd6f531def549a9ada5cd486f3b528bdffdefe627e09",
+      "bytes": 65711
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p59-M-age-70.jpg",
+      "sha256": "913ae4bc12f62b7d34c0ede1ae842350db3dcc7fcea808097d4436e97a719d7c",
+      "bytes": 67607
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p60-M-age-10-high.jpg",
+      "sha256": "ac8b23cfec98f0cb946635d931d182f3f43c0b38d3deceb1c50af8c3e1feb6b2",
+      "bytes": 68081
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p60-M-age-10-low.jpg",
+      "sha256": "b8fc61af51bbff4ef22d61e694d0a94a2e5c93f39ace9381e6f055481a14adbd",
+      "bytes": 64577
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p61-F-age-10-high.jpg",
+      "sha256": "64e4fde9d12248f4d4bfec11d1484fc0b34ebee7e819a82f3e64bdf674b463e8",
+      "bytes": 67124
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p61-F-age-10-low.jpg",
+      "sha256": "db1abac2911d0b900fdc880689b57e6ca0c10bf10f7fbec2b95dc9c04bec3740",
+      "bytes": 63210
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p66-uv-context.jpg",
+      "sha256": "88023ee7ec7d3fe775ba65fe39ba3cdaff8f1c5e12e9a78a534349657f15dd8d",
+      "bytes": 60364
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p69-M-play2-8.jpg",
+      "sha256": "0ab8c587173cca640b20939022f01d7359d3fca9d0b18fc25a0b6004d1d02d99",
+      "bytes": 31424
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p69-M-play4.jpg",
+      "sha256": "89920a912c4b842e944d179e02bc4992ba06e0f64a556b26825d6fa3368235c5",
+      "bytes": 58522
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p70-F-play2-8.jpg",
+      "sha256": "8bceb2936c1eee4ab24dd066d7e6ad0d0263ccf55cbd81e13cf49234a571e38b",
+      "bytes": 31175
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p70-F-play4.jpg",
+      "sha256": "0c34b331d6998b3b56bf2d7c477f5c07047c6581617915c50c09ac48c811e607",
+      "bytes": 58183
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p71-M-agedist.jpg",
+      "sha256": "ca33fa45ad396f3c4b972dc699fedaba34e3b717b50cfa8cb71b7a3af62f2b0f",
+      "bytes": 41872
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p71-M-mixdist.jpg",
+      "sha256": "93964cdc24d0a6962019c2b509a232f26d4ee0d4c78660878f40b401e157b07f",
+      "bytes": 100643
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p72-F-agedist.jpg",
+      "sha256": "a5183d5bf9f1c9e3a4756cb94f5b30e3ec6f87886efd687749072a11410204e5",
+      "bytes": 41582
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/p72-F-mixdist.jpg",
+      "sha256": "e1dbae306d77b010ad7d8e59d7b25268869d88044acddc1043354716827bdf1c",
+      "bytes": 99613
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/figures/r3-input-boundary.jpg",
+      "sha256": "9213cbd88a9ce9332edffffab0e1ec510e8fbf11728f80703b4315ed18680fbb",
+      "bytes": 26460
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/measurement-contract.md",
+      "sha256": "42653fe854bf18afe9982adf6036af1852dbc7392ea3d195516b469b08761291",
+      "bytes": 2051
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-age-70__T.bbmodel",
+      "sha256": "33d60eb7c9ffe3bbfda05e9c673e863380e89a685b320ffb2387b68abcf498d1",
+      "bytes": 47240
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-age-70__measurement.bbmodel",
+      "sha256": "2f16c1893e0e279fb208870d6bc0ce4b10e9dec1a619995d17a322ea4fb57f2b",
+      "bytes": 48392
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-age-70__seat.bbmodel",
+      "sha256": "9d870ceaefb4eec9cfb46871eccb20e430d7d16afcfcf408ca204ea5a31ae1fa",
+      "bytes": 47317
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-bust-small__T.bbmodel",
+      "sha256": "b9684bd7411624248249c547b21e90fdffcb11089b578efda028342ae03e16e0",
+      "bytes": 47036
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-bust-small__measurement.bbmodel",
+      "sha256": "0edf8770ca07a7a184cfe7a30fa9c1f9847a0935ed2c477938b0c7dc5a3498bd",
+      "bytes": 47980
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-bust-small__seat.bbmodel",
+      "sha256": "8e24ea83b33ec7e60a8411b8ae77f46ae34f2314526f1f6a85de014f27516c34",
+      "bytes": 47123
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-flesh-high__T.bbmodel",
+      "sha256": "e976535d70d2c66195ce7a1e4c4601817d26b8b0303864c10306f3fcc2a4d924",
+      "bytes": 47176
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-flesh-high__measurement.bbmodel",
+      "sha256": "69fdff95d24510c5ac2ee84bcaf2b4603da531992a3b80a254651efc623a2bbc",
+      "bytes": 48384
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-flesh-high__seat.bbmodel",
+      "sha256": "c43b214b153217ac145372b7d94476e50246e054688f77cc4ad28deae56d6a9a",
+      "bytes": 47254
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-flesh-low__T.bbmodel",
+      "sha256": "763c6f90545bb7a87843eb06e9377703a6128c35e3830e309741026fa7ea58be",
+      "bytes": 47179
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-flesh-low__measurement.bbmodel",
+      "sha256": "02a5aa19322acfb628904d1ffc354872e0c0d9e88463365e4d5765efb12820fd",
+      "bytes": 48387
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-flesh-low__seat.bbmodel",
+      "sha256": "ddd9c8e3b804269b793c6173754354ea84761b20589c08f477766a6e9d6f48c7",
+      "bytes": 47256
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-large__T.bbmodel",
+      "sha256": "98559ffe50c5ee87054c9dcaf2876ddd3f7315509742ff4c69bfe2cd1b846462",
+      "bytes": 47215
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-large__measurement.bbmodel",
+      "sha256": "065172c6339879e751727cef08327f3e9e976b9559a71ee4351b0892737e55fe",
+      "bytes": 48411
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-large__seat.bbmodel",
+      "sha256": "e60c8fbd8c7c908d3b52ba5b879fadea22e22dd4aaaf54574a71c33d7335db85",
+      "bytes": 47292
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-small__T.bbmodel",
+      "sha256": "c90950aea7b312674532afaccf686250fb7a807636352eb2f7bde8924ade074d",
+      "bytes": 47132
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-small__measurement.bbmodel",
+      "sha256": "6c2556204de3cab55d63514dd697217c6df2712258e64f6e16eba640b18dab1d",
+      "bytes": 48328
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-bust-small__seat.bbmodel",
+      "sha256": "7b645343e1ade34d74e2e276fa2954d18b6e48e0cc18e56eba7245eaaf7d1391",
+      "bytes": 47215
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-narrow__T.bbmodel",
+      "sha256": "8cca6eb4e6b69ba6dc1778bb74838917fb735dc820c4639cc95d53ef51c840af",
+      "bytes": 47181
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-narrow__measurement.bbmodel",
+      "sha256": "7e8c9a83988a445662c8e0976c1636dbf16e6b38c0d9b5d83d2866e5d98c1b55",
+      "bytes": 48389
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean-narrow__seat.bbmodel",
+      "sha256": "bee596976b559c800ba10c87e76dc5d7fb28b63511c14477ed7bda2ba753ea0a",
+      "bytes": 47262
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean__T.bbmodel",
+      "sha256": "6bcb05044ccfb98506eabe68046ccfd582b90cb7d445476070b0fbdc2f6e3857",
+      "bytes": 47191
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean__measurement.bbmodel",
+      "sha256": "ad24c10609a1e8f2415d73b91bbbb671ad047c6e04d1d994c71239696a183fef",
+      "bytes": 48387
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-lean__seat.bbmodel",
+      "sha256": "89ee31a5b2f92c35d8717e1a88e180b0e3a50785a6c71c0b22d07968526b0a01",
+      "bytes": 47268
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-hh__T.bbmodel",
+      "sha256": "add6075a90ae46d7048757ea83eb28ad63c790bcee318973ad3025b36541533e",
+      "bytes": 47137
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-hh__measurement.bbmodel",
+      "sha256": "31a929bf26879c7ddd90edb7580d8ba39679c9f4139ce670466945dbc48dc531",
+      "bytes": 48341
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-hh__seat.bbmodel",
+      "sha256": "8d40fbd3839f3fe86077be6fea6c11b35659ded9a12d5a6f84445c211f438a1d",
+      "bytes": 47219
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-hl__T.bbmodel",
+      "sha256": "3146f865a779e87a5fe1817110818bbd44f768d8a8029f9bf8041893b131963e",
+      "bytes": 47137
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-hl__measurement.bbmodel",
+      "sha256": "1a573072fecea8429d300d3df3a4a4ad393780485138f91a4c069c3497e351e8",
+      "bytes": 48341
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-hl__seat.bbmodel",
+      "sha256": "87e626800ffce49fe199e26562e3d4c6e985773b03fe2a88df23da442665a514",
+      "bytes": 47222
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-lh__T.bbmodel",
+      "sha256": "005583124db1e4c3b13383c9666efbda97388f86d29d477903838824924e84fb",
+      "bytes": 47164
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-lh__measurement.bbmodel",
+      "sha256": "71cccba7ebfbea496c00cac5126bb59fcdecc00557702c81d8d80185d39eb751",
+      "bytes": 48372
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-lh__seat.bbmodel",
+      "sha256": "1a8594d69c07ca8eed904e7091e57d1d3e8307d5eb20d39a388306d8c0d3993b",
+      "bytes": 47250
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-ll__T.bbmodel",
+      "sha256": "e3da866928c0a831798b8723ade7d31cd3bb3de75e48ab17bc8bf5207d9a75d8",
+      "bytes": 47165
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-ll__measurement.bbmodel",
+      "sha256": "8edbdbbecb93251f2fde96b1997e1dcbe47092715fd442b283c18f1adf4ec123",
+      "bytes": 48373
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mass-ll__seat.bbmodel",
+      "sha256": "b43948ef0e7045490a0d7fceff16c912692fd7283aa2739c14faf585cc7e060b",
+      "bytes": 47246
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mixed-edge__T.bbmodel",
+      "sha256": "53fb0c6e24127b3c8e0bbc397bbbb94bfa8c0d246870d720d63941b5f1234941",
+      "bytes": 47245
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mixed-edge__measurement.bbmodel",
+      "sha256": "8871be1f1afcd480cf6a1828d970cdab08a19a546259a15960df1ed66615c790",
+      "bytes": 48435
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-mixed-edge__seat.bbmodel",
+      "sha256": "836068a1107563b3a74a828c83274fa507692aa6f064b56c527f00df90b8de06",
+      "bytes": 47365
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-muscle-high__T.bbmodel",
+      "sha256": "15cba67b5d8a3fd43c71a2255737707c73982fce9e9dd3a5b55d752d45426ccb",
+      "bytes": 47123
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-muscle-high__measurement.bbmodel",
+      "sha256": "5f6a0a92d12e8822c078752c73938e7a06d263986f8f3bed1d58833bb108e923",
+      "bytes": 48327
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-muscle-high__seat.bbmodel",
+      "sha256": "93dd96838a41927b8ceb103b054a57f97286e29daeeb0aa6699a91f89fbb2c4e",
+      "bytes": 47200
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-muscle-low__T.bbmodel",
+      "sha256": "54188e03a48ccbd44fe08bb194102de7188de9913d82c1e72f4249cb7bcc26dc",
+      "bytes": 47141
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-muscle-low__measurement.bbmodel",
+      "sha256": "5370a7a3951b794023c857802db3b3ad83dc93245546f1107197587123427188",
+      "bytes": 48349
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-muscle-low__seat.bbmodel",
+      "sha256": "485da74e0c80bd8649fd950e14f6d5720710e92c5a25306fa8ccfbf0dfc4d902",
+      "bytes": 47218
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-short-strong__T.bbmodel",
+      "sha256": "b572fda41ab0b4483b8e709f04d57194b34e8e121dca707600340adeb7f23ce8",
+      "bytes": 47450
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-short-strong__T_checker.bbmodel",
+      "sha256": "5988dd7ffc55effcde53706a0ee8bbbbb3f570ac7c2e410d69a07b95615aaaaf",
+      "bytes": 47542
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-short-strong__T_lines.bbmodel",
+      "sha256": "2a045af023daf378c93c77708807684710c2647190d865b038832bb7fd61d99a",
+      "bytes": 47622
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-short-strong__measurement.bbmodel",
+      "sha256": "96e19186e15b83e1d662b4a9840b222e6587a9c24cdffe8d224d4f4906150a12",
+      "bytes": 48596
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-short-strong__seat.bbmodel",
+      "sha256": "23dc46588b90658645ea14a2a220f51db0d9f3bf20e26d8075a0ef222192bacc",
+      "bytes": 48155
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-tall-lean__T.bbmodel",
+      "sha256": "4ed624a95928078f1df9cfa6d6d1ec3793018f61d0ed469ac71bd869eb3a7f37",
+      "bytes": 47381
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-tall-lean__measurement.bbmodel",
+      "sha256": "3f50ce97b93923291d44d5878e39de9e778b79aaf4476ab840078baaafcb1ee3",
+      "bytes": 48477
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-tall-lean__seat.bbmodel",
+      "sha256": "d430d6dc7d1e4c78de5f1f015b60f78bfbf110fc3d9df9ae1b605a6440264841",
+      "bytes": 48106
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-thin-bust-small__T.bbmodel",
+      "sha256": "d7cc83ae87af29e1dd2e10afaa69b9cade926c9c7be077f35ff87e6a18f2dcaf",
+      "bytes": 47054
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-thin-bust-small__measurement.bbmodel",
+      "sha256": "20585152eeb8a9c164ab87f4732f1b5307642f14123c91d51c4bceeda3088f9e",
+      "bytes": 48266
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/F-thin-bust-small__seat.bbmodel",
+      "sha256": "ce03934482381816632ad8282e4c3617c45667e7f115a546acf05ce32c7d885d",
+      "bytes": 47141
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-age-70__T.bbmodel",
+      "sha256": "157b383449c6b9038a58eae050fd08ee193d75ae39beabeefd33b62ba6761270",
+      "bytes": 43913
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-age-70__measurement.bbmodel",
+      "sha256": "d3e0cb8a64e12fd08fa29b30bc8630b05c252ff0be014c88136ce828629eb843",
+      "bytes": 44977
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-age-70__seat.bbmodel",
+      "sha256": "ee9c7ddd7f138667791deaa4548f0b4dbe01a230467f7921f234d07f6b1b133d",
+      "bytes": 43995
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-flesh-high__T.bbmodel",
+      "sha256": "eea798d2bdf94f7458ae2e737f5f75bb26d395e4c67fb94f1d01102d9f4dfade",
+      "bytes": 43819
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-flesh-high__measurement.bbmodel",
+      "sha256": "5abab61cf4c7eaf2319455a5a2dbcab19673e8e1b7d208ff9fa6ca1b2a5c46fb",
+      "bytes": 44943
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-flesh-high__seat.bbmodel",
+      "sha256": "95e8aa9a02bd06e5f6f3a8960088fa24c0ac21be5ba94d4bb9e8cfd4f94e6b83",
+      "bytes": 43901
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-flesh-low__T.bbmodel",
+      "sha256": "246602a61eff4c27a55b017f1c80247505d5808e1f820fb7c893fe87d2ebab19",
+      "bytes": 43786
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-flesh-low__measurement.bbmodel",
+      "sha256": "6cb3f847acfa3985c214a073575c3b6cac4ba3ec82b9e8ed7692cd3e9001699a",
+      "bytes": 44910
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-flesh-low__seat.bbmodel",
+      "sha256": "463661983482bf6318ae2f981b0eee018ed01952bfd80bff70611070a7b1edac",
+      "bytes": 43868
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-lean-narrow__T.bbmodel",
+      "sha256": "2a58a8f22ccfdc8d18ef9bf96430d587057909ee274cdcd814c55567f1e59106",
+      "bytes": 43822
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-lean-narrow__measurement.bbmodel",
+      "sha256": "d17257a0dfe47437d60730abfc1021bdec53e84967a5a750a1d29ca849fdb41f",
+      "bytes": 44938
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-lean-narrow__seat.bbmodel",
+      "sha256": "f9bdc1b7e56c5b4239ba5905b21ab259dba4e492818c605b697039c6cb955934",
+      "bytes": 43908
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-lean__T.bbmodel",
+      "sha256": "77f21a5c12fcd9647e302b20c47656af493c247784815456fb8c1a563df3591d",
+      "bytes": 43816
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-lean__measurement.bbmodel",
+      "sha256": "84d5ba4c0940f3b48301417c6774a9f2d8f31d460b129e3c05bca951cb5d28bf",
+      "bytes": 44924
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-lean__seat.bbmodel",
+      "sha256": "74e77bb1384d185acd3fe927671473d7dfb009bb7efbe0233e0e5be09a56cba0",
+      "bytes": 43898
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-hh__T.bbmodel",
+      "sha256": "53b93a47891e8469faacd62bca6cb4797054aff40471bf7be24c9a1d9b51409f",
+      "bytes": 43816
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-hh__measurement.bbmodel",
+      "sha256": "8ab14ce3cc5c4edfa4a5da39c2a1f5862e7d82f91765e53fdaf32ace2047de1b",
+      "bytes": 44932
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-hh__seat.bbmodel",
+      "sha256": "cf78018026aca7f770d3da8140d89dfad50f6fabeca9f9d8f558b0e7c45aee47",
+      "bytes": 43902
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-hl__T.bbmodel",
+      "sha256": "0731e1c76b6cf7b780e3dbc7a84d19bc370e3ae5da44e680e3f9c906d9f0b22b",
+      "bytes": 43792
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-hl__measurement.bbmodel",
+      "sha256": "f59230f323e4d7ba0acb0db851027016c3f6d6dfc0def6de1e01319de8f0ba33",
+      "bytes": 44908
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-hl__seat.bbmodel",
+      "sha256": "10795639b25a66a27732d60ccb6aedb65861642b6e80aaf6c4c9db2e0a2fb857",
+      "bytes": 43882
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-lh__T.bbmodel",
+      "sha256": "5226fe78bf72b2ca574e1866b7367d7184a33526aa3402a1d5121aa153a3e8b7",
+      "bytes": 43803
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-lh__measurement.bbmodel",
+      "sha256": "e8a10e30c157b8dc5f72d11b929df1318fe939f42e3b0e61ce1c987b19c5a25a",
+      "bytes": 44919
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-lh__seat.bbmodel",
+      "sha256": "dd0fcb48483f6867e3f8a28e07c56c49187862fb3987047d9020ccdfe50b1c47",
+      "bytes": 43893
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-ll__T.bbmodel",
+      "sha256": "ee9817bbfa0486e6a675ce0b4cbcc4ff8c64d96dc6d4ffcf42f11d463befece5",
+      "bytes": 43786
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-ll__measurement.bbmodel",
+      "sha256": "1045e66954d8ce41572402e7389ef404d3076d1b52baeb57103dcf8278c236a1",
+      "bytes": 44902
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mass-ll__seat.bbmodel",
+      "sha256": "92a5f17b663314a4f3da476c94f76dfedc84bd267e51ad991912e803cb226f3f",
+      "bytes": 43872
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mixed-edge__T.bbmodel",
+      "sha256": "ac61f89812195a979419b0678729cf5332ff0ef6a5cf4e430651cbd19055be3b",
+      "bytes": 43912
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mixed-edge__measurement.bbmodel",
+      "sha256": "fdbde092562d4da1b48af7a135704b0078a4e9e9c1ba78d0c2d3f03fe87a5863",
+      "bytes": 45020
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-mixed-edge__seat.bbmodel",
+      "sha256": "703460c1866f8b64c2c103aeeeb6ff99aa52d7cee04312c1044fd1262f44bf7f",
+      "bytes": 44120
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-muscle-high__T.bbmodel",
+      "sha256": "eeb2e89be712bd390c39b8194e1044fae0323b93478373695f623d20c005bfec",
+      "bytes": 43792
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-muscle-high__measurement.bbmodel",
+      "sha256": "3a3b2513bc09674e227bd194b3e27314864e13a5e1f5a8bb3af447ff4f6e926d",
+      "bytes": 44908
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-muscle-high__seat.bbmodel",
+      "sha256": "d50dc47adcf11dab7b3d32af8735523b6ab55ead347b769d0c5dbee98b374ebd",
+      "bytes": 43874
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-muscle-low__T.bbmodel",
+      "sha256": "602e39291a2691bbd258a0bd6400d99feeeb5515ef4c9773b92826fdc793122a",
+      "bytes": 43784
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-muscle-low__measurement.bbmodel",
+      "sha256": "e21f7313069ed45f47b83b118f00119a3b41f687447b0f3da8013f548e2d103c",
+      "bytes": 44900
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-muscle-low__seat.bbmodel",
+      "sha256": "5d59204e7b67c48c9453b158a1c004516cd8c8a216f1d5826f8ed9face97be58",
+      "bytes": 43866
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-short-strong__T.bbmodel",
+      "sha256": "1a43553c018c92bdf896b5a35c6733d6bbb7502bdb517f91aec196e72bdf55c8",
+      "bytes": 44441
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-short-strong__measurement.bbmodel",
+      "sha256": "792a540751a278847765f8984152104b807c030d57d83d2276646c2ede2a321c",
+      "bytes": 45221
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-short-strong__seat.bbmodel",
+      "sha256": "9b5e8834373e6d0884f49fea43ca7322e8f139284516567ce7683dbfc7badca4",
+      "bytes": 45189
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-tall-lean__T.bbmodel",
+      "sha256": "03f1c6aa79ece48eed1a0d03a7037ae897ab7bc8465ece2c05d3b7ea640c53a9",
+      "bytes": 44365
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-tall-lean__T_checker.bbmodel",
+      "sha256": "3348d5ab5aa80a80275543ac3f087e09dbe2fd93f483fb8cac534326eebdbf03",
+      "bytes": 44464
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-tall-lean__T_lines.bbmodel",
+      "sha256": "6ceb2026adbc3d87c7e7049c749f12a60b4da16c8cb2da22821e18e30aa63f0d",
+      "bytes": 44512
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-tall-lean__measurement.bbmodel",
+      "sha256": "ddecce371d6463789f612e93e41f325c4f4206859a065d82af39cb6881660953",
+      "bytes": 45109
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/M-tall-lean__seat.bbmodel",
+      "sha256": "60dc72299219840f75ff6821aaa33a20c6c0617087fc8827dd724c8a5fb209e0",
+      "bytes": 45123
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/README.md",
+      "sha256": "edca9603245affd79aedc988da9e4004a3aaf61c4ed7bd5190f3db08e9b5cebf",
+      "bytes": 22071
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-flesh-high-braced.bbmodel",
+      "sha256": "e15c4cf2f0048f766a5c84d7f21dc8b89db8a30161a8e71c0ea42dff7fa971e1",
+      "bytes": 49773
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-flesh-high-forward.bbmodel",
+      "sha256": "c725149b8c1e35f4447424bf42728753c51eba7bb4904bbd17c3980d1c95aa9e",
+      "bytes": 49694
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-flesh-high-imposing.bbmodel",
+      "sha256": "338d3cc4c8086be5e9053fb41dac86487dbe0b52e11b6c807a3c1c8b79977e2b",
+      "bytes": 49731
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-flesh-high-natural.bbmodel",
+      "sha256": "31ea66cb2b90bc320ec1ad3c8a5ea0fb6fa22c4f49e39dc4b4e01c19d83828ea",
+      "bytes": 49682
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-flesh-high-upright.bbmodel",
+      "sha256": "20caa5872ab86898d74cb941260d1a829fa132fb9c1560024758096222983cb7",
+      "bytes": 48433
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-flesh-high-weight_shift.bbmodel",
+      "sha256": "c41453aae9103de6b8169d7981d1d1cd0a4e4f12bdf828e1c97743f6fbe8f43d",
+      "bytes": 49711
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-lean-braced.bbmodel",
+      "sha256": "b3a8798f1cdf7636102078493522d861ecf31a04445d5fa1297c1175fddfbd5b",
+      "bytes": 49774
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-lean-forward.bbmodel",
+      "sha256": "3e5c9d0d852cdf52bf2569135d9931d409401093d64a24d10b198d388c596dfd",
+      "bytes": 49670
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-lean-imposing.bbmodel",
+      "sha256": "e238691b4d9ac67a05f35e2a4ae4dcb2644796bbec85709b578e289648610153",
+      "bytes": 49683
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-lean-natural.bbmodel",
+      "sha256": "bc997fb288c6a3f43a712bfa460da673ec2e8b780ab18b1c51f3041c4539e3e4",
+      "bytes": 49673
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-lean-upright.bbmodel",
+      "sha256": "bf2e25ae55157777cc391d6dea7e90d8c1f67fc0485f3a0b12fcc2a7f759c05f",
+      "bytes": 48436
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-lean-weight_shift.bbmodel",
+      "sha256": "7b5108230ceefe175be1f54f391d13837658b114f81b943dcaba0ff32623762a",
+      "bytes": 49696
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-standard-braced.bbmodel",
+      "sha256": "3545afa92c93de15d4638d03c5a5ce039c958918117c6e8b2f2039c7d289ca4e",
+      "bytes": 49653
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-standard-forward.bbmodel",
+      "sha256": "80a601fbcffb3f76d52b9890a46ee549b6b8f46c8f1e73f88dcdacfdbab4645a",
+      "bytes": 49492
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-standard-imposing.bbmodel",
+      "sha256": "37e5460766b409e360e1baf45c22ad3eff8e36c2b6425a786bf233148f09c48a",
+      "bytes": 49539
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-standard-natural.bbmodel",
+      "sha256": "a9577711ce6d76dacbbc84fe81851845d05c90720d3c9a89e377953250dd535c",
+      "bytes": 49501
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-standard-upright.bbmodel",
+      "sha256": "cf1986e0f903d12f0601a7a887046efe11a1c47ba998332cb30eda18f9b9fe80",
+      "bytes": 48012
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-standard-weight_shift.bbmodel",
+      "sha256": "fbbbe09c7c71c1f461624a78c43bd15109da40fbdb13ee35fa40b28c3bc2214d",
+      "bytes": 49561
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-flesh-high-braced.bbmodel",
+      "sha256": "4ce7a2ad0fbf7a339f86e121a036fdd4dbfd9cceaabe5f11372802681d7516da",
+      "bytes": 46524
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-flesh-high-forward.bbmodel",
+      "sha256": "8158dedcb34f1b01d583d3db979713ed18223612aac8641c29cdc8c9c18efd32",
+      "bytes": 46385
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-flesh-high-imposing.bbmodel",
+      "sha256": "60520af60dc778d8dba6b4eccc44134b8dc6601560b3df89e8c2273c5200090d",
+      "bytes": 46374
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-flesh-high-natural.bbmodel",
+      "sha256": "d3be05b0553fc6b1fe6bb5d2f2c5efa80678e9a4d382c46876b55e316ef73213",
+      "bytes": 46341
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-flesh-high-upright.bbmodel",
+      "sha256": "9e2cdf9adccf56ee0b3ec8d46447759c44df689e44a04f9c84befa6938c8ce61",
+      "bytes": 44984
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-flesh-high-weight_shift.bbmodel",
+      "sha256": "e0c7300eca3f7c8d98101200eb340d13cfa9873998b30bada151504b53832b7d",
+      "bytes": 46401
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-lean-braced.bbmodel",
+      "sha256": "8e5cb7df937c2a7e2d7e1b080c850ca2dab9f33908f0f8b3a3840fea43063b5e",
+      "bytes": 46470
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-lean-forward.bbmodel",
+      "sha256": "4223e095c47946c891289b0c1253c4efd91ab31d65a33173ccdfe941d2026d8d",
+      "bytes": 46343
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-lean-imposing.bbmodel",
+      "sha256": "39b64758c0c31ca4f6266f37b02fdf5c654360efde4b96d7d4040ee100a7533e",
+      "bytes": 46350
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-lean-natural.bbmodel",
+      "sha256": "66c467904742b34169ec11104dbff0d1df057bd76fd5765a714f06bf0f338a9e",
+      "bytes": 46329
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-lean-upright.bbmodel",
+      "sha256": "10ef686864caf204e0038e5ece02d70f987f186f250ba5c4799845dfba8cb9da",
+      "bytes": 44965
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-lean-weight_shift.bbmodel",
+      "sha256": "3367fba4ceb45b2388eb0112c442fbe45968eba2b910c94a941d0240ca3dc70e",
+      "bytes": 46359
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-standard-braced.bbmodel",
+      "sha256": "b7b906404cc1e528f4325c7297341f8b11da1b8b9addfb9c0bda8c8010f16d01",
+      "bytes": 46420
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-standard-forward.bbmodel",
+      "sha256": "3b814a841e4c3be264c32263b3c0b0e9f6a1c1686fd3681ee83b81401b6c344e",
+      "bytes": 46286
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-standard-imposing.bbmodel",
+      "sha256": "b7d432f8218be2667d246219b7ceb634937c08fe35950295568d7d8d60819f02",
+      "bytes": 46287
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-standard-natural.bbmodel",
+      "sha256": "34f5065cddaf710f3ee895f3f0f2bc6226fa224fdd10fb9d398c34e8787fb8a9",
+      "bytes": 46274
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-standard-upright.bbmodel",
+      "sha256": "a04c1ae3dc4489074072d57fc556d3a1e34a1cfc24104821bf0585773464fd25",
+      "bytes": 44766
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/models/posture-M-standard-weight_shift.bbmodel",
+      "sha256": "9af90be999e1ec4a77a59b3b9f83b9d3af42acb3927250f6e5b92daec590c296",
+      "bytes": 46284
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/page-map.json",
+      "sha256": "c8f075dcdf4012d22b8121e52f4e203a6cb4b36df331052d9de905f86b6797d1",
+      "bytes": 79063
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/phase-impact.md",
+      "sha256": "610ea5bbba6345c0d3f5a7200d331508a0b5ee2a75ba61835204ce9cc92e4064",
+      "bytes": 13423
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/posture-design.md",
+      "sha256": "c2a75aeb2e4abed38a0875b3fac9bb82174b547231e02cf7f5208ba45b3b5cf7",
+      "bytes": 9713
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/authoring-tool-audit.json",
+      "sha256": "507421bd52491bf6229d03f28e224ceb8399b43b6e41f2c1b241e1da2d18cbd0",
+      "bytes": 13066
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/composition-measurement-audit.json",
+      "sha256": "9e96db775b3aebe2e535031948dee79de586e2913ea45c62411edc71fdbcdf72",
+      "bytes": 50094
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/pdf-figure-manifest.json",
+      "sha256": "1ebc95bb9be4d92f97be40d3154c7ca5116432ea5737e8f6c0bcbd67dee5fdb5",
+      "bytes": 500232
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/pdf-generation.json",
+      "sha256": "7411ab5c87748e6f329076ce1f03c0a42a41213a89411627755510ecde4a7d8a",
+      "bytes": 2245
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/pdf-layout-audit.json",
+      "sha256": "68e3b5733863d1c2173ed645f1406f45a6b12594eb7634f682102b247738eff7",
+      "bytes": 407375
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/pdf-raster-manifest.json",
+      "sha256": "f618f06d88a62465dee769bfce4298e548e05e19af5319ccbafcd3e8025d9e50",
+      "bytes": 22661
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/pdf-render-manifest.json",
+      "sha256": "1cfc03f45d20735427b09faaa4e77b6609ef108b618b22c4be8768a0de2b38b2",
+      "bytes": 1162394
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/pdf-visual-review.json",
+      "sha256": "232eed90189d341fa4430b2df1e4a84d5d52d5cc97647ec82ba8cd5ff598e003",
+      "bytes": 68614
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/posture-audit.json",
+      "sha256": "8ee187210ad69c565d74cc28386b4145029742eee7ed63fa4fc9c607c8eb53fd",
+      "bytes": 348852
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/posture-pilot-visual-review.json",
+      "sha256": "63fbdcf86921b411049a79c381313d1746b9d60c872daf6b7ef20feeb85ef962",
+      "bytes": 6499
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/revision-geometry-audit.json",
+      "sha256": "201b53abeeedf9fb1cbaa30330067ce56dbe0b13449200e762252e012e4d433c",
+      "bytes": 1317755
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/source-preservation.json",
+      "sha256": "20dc3331963027173387e89fc8a778f78ecb2a335ffbca669938e088a62900fb",
+      "bytes": 111385
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/visual-reviews/composition-pdf-review.json",
+      "sha256": "dc3336b4d1529dc9d53149cd2b189fa77bbf286f0bc07527d9b3835d3a3a0eb0",
+      "bytes": 22405
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/visual-reviews/independent-pdf-review.json",
+      "sha256": "8bbbc027cab6168f5c85b00237daa85824253cd7290e4ea434d20f2837dc40cc",
+      "bytes": 17725
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/visual-reviews/postures-pdf-review.json",
+      "sha256": "6d05efbf0077801e153c1273c6a0611023b8db729df1eaabc05c322a6176f103",
+      "bytes": 23191
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/proof/visual-reviews/root-pdf-review.json",
+      "sha256": "b15f273ec61fe3140bd96cdeeee690f2779e91425936b02b614910e44a72d23b",
+      "bytes": 8691
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/references.md",
+      "sha256": "27e42712a2b98ef5758cd8220bc5163c89991665a9983d7bf3ed1eb67b51f948",
+      "bytes": 1232
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/review.pdf",
+      "sha256": "f92a2afd372638422d7c0101c65e59c426a31983a19c4cd1538b399ede8e76e9",
+      "bytes": 11796921
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-age-70-plain.png",
+      "sha256": "487fd789e2638bc4eb8baaf5343fb0866dc77d74fc2473b0a6dac20c0bbc926b",
+      "bytes": 526
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-bust-small-plain.png",
+      "sha256": "b6ccf7db7b4b42e09773d136cd2a8c8ece7b1cad570a4c71de7adee99472ec80",
+      "bytes": 514
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-flesh-high-plain.png",
+      "sha256": "122e6add3eb8154675dd9625bd368833fd2e04cbe881d502cd05b81e20275dc3",
+      "bytes": 556
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-flesh-low-plain.png",
+      "sha256": "6ffdf4fc10c86da89bd3d7cc21561aaf116e2581cb18dda73507326d8c0ec48e",
+      "bytes": 540
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-lean-bust-large-plain.png",
+      "sha256": "6ffdf4fc10c86da89bd3d7cc21561aaf116e2581cb18dda73507326d8c0ec48e",
+      "bytes": 540
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-lean-bust-small-plain.png",
+      "sha256": "5ba67da1d148115f6259f29ec4f8540682b4c929071ae185a139c9ad8f8284fd",
+      "bytes": 525
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-lean-narrow-plain.png",
+      "sha256": "36b7016851973f97d26e4abe46ff1fb4582a831c523cbedec819fbb43f4379fe",
+      "bytes": 537
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-lean-plain.png",
+      "sha256": "6ffdf4fc10c86da89bd3d7cc21561aaf116e2581cb18dda73507326d8c0ec48e",
+      "bytes": 540
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-mass-hh-plain.png",
+      "sha256": "cb567db5eec3e310691e41c37449621807405212f7ae94070335ec265f42998e",
+      "bytes": 540
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-mass-hl-plain.png",
+      "sha256": "1a4a57b8ec58c505108717953203d6cc7819163a75fa51abb68f5b6d622a4efc",
+      "bytes": 539
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-mass-lh-plain.png",
+      "sha256": "7c95a62b0e35d92ba6f7844aa5e7d08dfee1827bc54b5905cee5d2fddcee9c3d",
+      "bytes": 562
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-mass-ll-plain.png",
+      "sha256": "6ffdf4fc10c86da89bd3d7cc21561aaf116e2581cb18dda73507326d8c0ec48e",
+      "bytes": 540
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-mixed-edge-plain.png",
+      "sha256": "861eae480614765f3d9b67b1e92c0b67b1fada24be4017c875eb44f70580aee0",
+      "bytes": 546
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-muscle-high-plain.png",
+      "sha256": "b625cef9803d62c06d83d0fbd7b41c597e20387c89892bb81f2c74c486b37234",
+      "bytes": 526
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-muscle-low-plain.png",
+      "sha256": "6ad096e154d18915ea30cc1a92f918f7c7152e3594f5e143db1882aab61f5bc7",
+      "bytes": 531
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-short-strong-checker.png",
+      "sha256": "ab198534c2a8fd2c2e4f4a0fa2245391cb11c42afa2b61f00437adfe0e3d2645",
+      "bytes": 605
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-short-strong-lines.png",
+      "sha256": "e97b5148a437efdac9cb33db020a89a2311afec03c84d4774d8e5d6e32044bfd",
+      "bytes": 667
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-short-strong-plain.png",
+      "sha256": "4b93a2f42de3bb77ce64ee2a9c130236f07df952c64422b63174db082b056dce",
+      "bytes": 538
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-tall-lean-plain.png",
+      "sha256": "6e160cc14525a3963bec1b886c9cd5a7504fc582e1c54c14c42e1689848f27c4",
+      "bytes": 544
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/F-thin-bust-small-plain.png",
+      "sha256": "b6ccf7db7b4b42e09773d136cd2a8c8ece7b1cad570a4c71de7adee99472ec80",
+      "bytes": 514
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-age-70-plain.png",
+      "sha256": "6391d291d207f79012f4f2171d94957290989f3a6f2086f2033069649203d847",
+      "bytes": 539
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-flesh-high-plain.png",
+      "sha256": "d73191c52772dcdcbef3785d492e863b315162a33ab0723c52dfe1e93ace7bad",
+      "bytes": 554
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-flesh-low-plain.png",
+      "sha256": "8fc2bf881c11f622b81c83effc3afd07aba13a2e89d97ae68a990ef3ae902083",
+      "bytes": 534
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-lean-narrow-plain.png",
+      "sha256": "3d6db25b49c4438d43f90129f897c5a43fd2ac0fdd1d9c3522a6188ad2a4ffec",
+      "bytes": 539
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-lean-plain.png",
+      "sha256": "8fc2bf881c11f622b81c83effc3afd07aba13a2e89d97ae68a990ef3ae902083",
+      "bytes": 534
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-mass-hh-plain.png",
+      "sha256": "eb0c9e9568fea4ccfe5307e86135d95d44582fbfe2d301fa4721ba6f35ef9e1b",
+      "bytes": 559
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-mass-hl-plain.png",
+      "sha256": "808c29c9725ad38c5671b7bd585a41e9c27a5600d5904c34d6fe6f51d6a3c899",
+      "bytes": 538
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-mass-lh-plain.png",
+      "sha256": "4810c77dff17866ff5464202f52368ed819791da734ca79e71c76d05b8d4d1f2",
+      "bytes": 552
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-mass-ll-plain.png",
+      "sha256": "8fc2bf881c11f622b81c83effc3afd07aba13a2e89d97ae68a990ef3ae902083",
+      "bytes": 534
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-mixed-edge-plain.png",
+      "sha256": "600109af30ab2ec5159135c48d651bc9f7eee30acf70de378bf33a7df33e816c",
+      "bytes": 539
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-muscle-high-plain.png",
+      "sha256": "2b4353a6c5ce49e6288e5456748b9f73eec8f2f1d7ae88eb0cde8027c7cc6757",
+      "bytes": 530
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-muscle-low-plain.png",
+      "sha256": "c5c7eca1436c180c1fb42ea620427cb640a7e45d18420c7a8d8fa6501adbcf70",
+      "bytes": 532
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-short-strong-plain.png",
+      "sha256": "89384f48a8c78c495f99be72d5614370c5efa2f5c6e39882197984590ed1b55d",
+      "bytes": 521
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-tall-lean-checker.png",
+      "sha256": "2dbb97cda4bca6ba5af8a50a4c5a87b2dbd7a015791962e1dff742ed929da11f",
+      "bytes": 591
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-tall-lean-lines.png",
+      "sha256": "072244e7d807719df5eb92bbfa8ee4ac9ed79b2498f4f47ff998fb77316adb35",
+      "bytes": 628
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/textures/M-tall-lean-plain.png",
+      "sha256": "21f6f98cd870966ba37bfc20e39e6c4903c8a1664289b6aa9137be876e4a9725",
+      "bytes": 521
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/build_review.py",
+      "sha256": "8df4b11dec73b7df5f5c6e35e3bc02a6dab3491ace69cd2d055838a5e4341d9b",
+      "bytes": 74548
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/build_revision.py",
+      "sha256": "f2a1510f16e40e3e46ff22563bd1efe62e25f0e4f83d671f510c1c628d5c5c66",
+      "bytes": 10201
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/composition_rules.py",
+      "sha256": "9dc8d0f365f94f2218410aeec67e5520f8b88537c9029b00a7be69b7fb62dfda",
+      "bytes": 9347
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/create_case.py",
+      "sha256": "2783d204434e371bf504b8328251c9dd05ac3ae67357e59c3d954581799f8414",
+      "bytes": 13513
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/posture_rules.py",
+      "sha256": "e87d5558d05b72a0b5ce5d3a8c820758a60cdb1cfd603241049e7833dfe7473f",
+      "bytes": 20223
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/prepare_renders.py",
+      "sha256": "637bac696cfcec38ed6b745192d4244965231c6e333dbabf44a19cd85f362aa4",
+      "bytes": 3969
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/rendering.md",
+      "sha256": "bb8a44af83352fdbe45a29a7119bb89bb8ab98781288754e665135616b4c6afd",
+      "bytes": 3386
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/verify_retrieved.py",
+      "sha256": "919ea6c58e48934a0266d9ddd83eb0283ae889d75d4dc752c4fc7871fabfa038",
+      "bytes": 5525
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r3/tools/verify_revision.py",
+      "sha256": "3b2d719047b6e19d8e69744af5848d7ec48cc46980e12e7ecd16ea08f18fe750",
+      "bytes": 33285
+    },
+    {
+      "path": "README.md",
+      "sha256": "bb8ea5dded035f95a6d3aae49b154112e2b4eb5007e7112bf831e6cd32270cef",
+      "bytes": 20262
+    },
+    {
+      "path": "docs/experience-design/progress.md",
+      "sha256": "560b505d228030eb536edb9b6969230abf57b799c50b82795472fc584b5ebaba",
+      "bytes": 21203
+    },
+    {
+      "path": "docs/experience-design/phase-01-person.md",
+      "sha256": "735a19dd36211b894d2fa85d47a09e2a39b45470e70c0c156c1b397b1f077e2d",
+      "bytes": 20632
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/README.md",
+      "sha256": "86093762938900d5aa78dca1b5a3bf8fb39cf8fb6445617f968c5616a93ccd2e",
+      "bytes": 44692
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "version": "P01-01-BODY-R3",
+  "reviewer": "design_audit",
+  "pdf_sha256": "8040ff3a564633d28467128e996da25b8778d383a6a7f46163bae2ebbaedad64",
+  "inspected_pdf_sha256": "8040ff3a564633d28467128e996da25b8778d383a6a7f46163bae2ebbaedad64",
+  "reviewed_at_utc": "2026-12-11T09:51:00.968662+00:00",
+  "scope": {
+    "pages": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "count": 24
+  },
+  "method": "Actual individual rendered-page visual inspection through view_image, not text extraction. Each per-page RGB pixel hash is rechecked against the original and final render records. The later PDF layout fix changed no rendered pixels on these 24 pages.",
+  "limits": "Layout and visible content review only; numerical geometry and source preservation are covered by separate proof files.",
+  "result": "PASS",
+  "issues": [],
+  "page_reviews": [
+    {
+      "page": 34,
+      "title": "男性｜同じ身長で、量感を読み分ける",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-34.png",
+      "png_sha256": "a4abe03da980c3f96ea9dfdd615da82f8d030fc9bfa1986f3e1f16119ac274b5",
+      "pixel_sha256": "f5eaacbbc5b05f08cd9a6a0b4e37b92c15411ed4d15770bf83559411cb048cea",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "標準・細身・筋肉・体脂肪の正面／真横8図を個別に確認。筋肉例の胸幅と上腕、脂肪例の脇腹・下腹・太ももの増量が現行形状として読める。",
+        "胴幅5.3／4.5／5.3／6.9、胴奥行き2.2／1.33／2.2／4の表と図の関係が明瞭。各列の日本語注目点、床線、頁番号に欠けなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 35,
+      "title": "女性｜同じ身長で、量感を読み分ける",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-35.png",
+      "png_sha256": "9c6a5b8c7d8414e12f1d49e9ce1bbe8aa37ecc014c7255e0af26ca96c4a47dfd",
+      "pixel_sha256": "012705e9c3861afea2efa0dff3354e889b5ee16c2cbd4f53213100e97f8f271e",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "4体格の正面／真横を確認。筋肉例の肩・胸の横幅、脂肪例の腹・腰・太ももの厚みを区別でき、バストは固定の見え方。",
+        "胴幅4.9／4.1／4.9／6.5、奥行き2／1.13／2／3.8が読める。日本語説明と比較表に切れ・重なりなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 36,
+      "title": "男性｜身長だけの上下限",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-36.png",
+      "png_sha256": "17c2e6360234673ac887ba235da2223ecb45a7bc37565cf222e3b941f3c7896c",
+      "pixel_sha256": "c79d9ccf020722ab8b18d9e0e63b490922fa4ae5598faffba2461098e63ea9f3",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "低身長26.4uと高身長32uを正面・真横・背面・斜めの計8図で確認。頭幅と図の縮尺は整合し、長さだけの差として読める。",
+        "状態／変更／固定／注目の説明、目線・腰・股下・座高の表を視認。図枠・足元・本文に切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 37,
+      "title": "女性｜身長だけの上下限",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-37.png",
+      "png_sha256": "38d394f3b23005416c660dd2c11119718750b5ae4cc61e0b023077f651cc4ce7",
+      "pixel_sha256": "bdd43e7d6ebeaa7eb344664d07f58147c3099968a23ec7d2f7c79e3d3288d009",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "25.2u／30.8uの上下限を4方向ずつ確認。頭と横幅を維持した長さ差、標準バストの形を確認。",
+        "横の日本語説明と表の全項目が読める。図同士の重なり、欠け、切れを認めない。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 38,
+      "title": "男性｜肩・胸郭幅",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-38.png",
+      "png_sha256": "2a559cad332602f9e8b64ebb46752d37da877b9f1d7cbf9bae1044219905066b",
+      "pixel_sha256": "5843a8651dba87c47a89bdd480baf2ab3b1577744c86becdb198b7593ed95977",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "肩幅の下限／上限で胸の横幅と腕の取付位置が変わり、身長・腰・脚は同じに見える。正面／背面で左右の腕がつながっている。",
+        "胸幅±0.8u、腕取付左右±0.4uの説明、固定項目、寸法表が表示範囲内に収まる。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 39,
+      "title": "女性｜肩・胸郭幅",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-39.png",
+      "png_sha256": "5f9d30f17b0114433e0568fc70bca153727d3e36d27da5f30248329781597f17",
+      "pixel_sha256": "477e69a7e4d8cfb01964c9631dec27920b0390cee5adff357df0b8ff569e517f",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "肩幅の上下限を4方向で確認。胸郭幅に沿う左右のバスト箱、腕の取付と同じ身長を確認。",
+        "固定する量感と腰、胸幅連動の説明が読める。見出し・図名・寸法表に切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 40,
+      "title": "男性｜胸郭奥行き",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-40.png",
+      "png_sha256": "4fd5b179c9bbda96ba16f6cc33c827a7439b67391647403484601d6f8524d073",
+      "pixel_sha256": "10f60636bba9d103b4124ef7976283033b0f0ce2f8cd7061d525e00ad26177c5",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "胸郭の薄い／厚い例を真横中心に確認。前後の厚み差を読め、正面幅や全高は揃っている。",
+        "±0.5uと中心固定の説明、図の横の注目点、下部の表にレイアウト不良なし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 41,
+      "title": "女性｜胸郭奥行き",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-41.png",
+      "png_sha256": "7176804f1deb5c26f9c9f6a6d5fffbc0ab1264afe36360d0935e8d8345aaa92b",
+      "pixel_sha256": "595747c780e1bf24d0145d441f9a6042a25dae49d121b24e95eeaad3e5b22401",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "胸郭の上下限を4方向で確認。真横の厚みとバストの前側接合、背面に胸の突き抜けが見えないことを確認。",
+        "胸郭奥行き±0.5u、前後中心固定、女性胸接合連動の説明が図の状態に対応。テキスト切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 42,
+      "title": "男性｜腰骨格幅",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-42.png",
+      "png_sha256": "d8b05c6bbc2e443f87abc0d4f5b2723240c19c5b3a6378f5e1de99fe3e45d119",
+      "pixel_sha256": "95047e8cd25c13396912e70785c95fff8ef3a4d088af708615581310294bf6c2",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "腰幅上下限で脚の横配置が連動し、頭・胸・身長は揃う。正面と背面で膝・すね・足まで連続している。",
+        "±12%の腰骨格幅、筋肉・脂肪からの分離を説明。日本語欄と寸法表は可読。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 43,
+      "title": "女性｜腰骨格幅",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-43.png",
+      "png_sha256": "343a5ac72f9d627581409f87270b3857d63a2e345cd843405b22caef4f72deba",
+      "pixel_sha256": "a6a390e4c0d4f7bd25b542855e982b01163fa9534bc529dbdac07a726bfdeded",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "腰骨格の細い／広い例を4方向で確認。脚取付と足幅が連動し、胸・頭の寸法は共通に見える。",
+        "膝輪郭の補正と量感からの分離の説明を視認。図・表・文字に欠けを認めない。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 44,
+      "title": "男性｜同身長の胴脚配分",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-44.png",
+      "png_sha256": "261206b9d79d6b617a2d0f2502c7fac59f8da2425d019bdddbd9bfe0ae21d50e",
+      "pixel_sha256": "0f2389ff31a7b7574f51e1841d8bd3bbc26af5e274a2ea8dec81eedf5b4cec80",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "胴長／脚長の2体を同縮尺・同全高で確認。腰と膝の高さが変わることを正面／横で読める。",
+        "29.6u共通、腰上端15／16.6u、座高17.5／15.9uの表が可読。日本語説明に切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 45,
+      "title": "女性｜同身長の胴脚配分",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-45.png",
+      "png_sha256": "de31dbc0c3838149d1394df5ce130f38179eb84684264a42e859e77e40fe41e7",
+      "pixel_sha256": "8371ffcda45fcf85c6d537b0b9e41b4cea7592029ce349bd53840741d719384a",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "胴長／脚長の4方向比較を確認。同全高28.4uと異なる腰・膝位置が明瞭。",
+        "腰上端14.4／16u、座高16.8／15.2uの表と配分説明を確認。胸・頭・手足の図が欠けていない。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 46,
+      "title": "男性｜筋肉と体脂肪、それぞれの下限",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-46.png",
+      "png_sha256": "061350a60726ddaa3c8a99174f5669be7dd68dd57403e7b645f8448072b7945a",
+      "pixel_sha256": "75ab6d400769d0352b42fdfb06b0bf350d520c2ac1169defa6b7ba4b7c033caf",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "筋肉のみ少ない例と脂肪のみ少ない例を4方向で確認。脂肪下限の胴は現行の薄い腹で、2入力を区別できる。",
+        "図上の筋肉−1／体脂肪−1、図横の固定項目、下の独立入力の説明と座高表が読める。切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 47,
+      "title": "女性｜筋肉と体脂肪、それぞれの下限",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-47.png",
+      "png_sha256": "7b1166df03c92b43bb3efb588d3c0631c3842f24454c1c8df22f654be72d2c3a",
+      "pixel_sha256": "3508e571fb556aadc412ae9f3bdaa4f7eb9e1e6d41eab8fff6c5d71272dc1d69",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "筋肉下限／体脂肪下限の現行図を4方向で確認。標準バストの形を保ち、後者の腹の細さ・薄さが読める。",
+        "各ケースの状態・変更・固定・注目、寸法表、下部説明に重なりや欠けなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 48,
+      "title": "男性｜許容域の組み合わせの端",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-48.png",
+      "png_sha256": "a500218388a4842cc39505c5d012d17d7e66cadfcbf36155a18d29b1c7ac25b8",
+      "pixel_sha256": "5eb6b3591b49f99dbc8fe8b8e51d8c543ca29a3e122f5d8f8b0f9cc1e60e96a4",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "高身長＋細身と低身長＋がっしりを同縮尺4方向で確認。細い胴・太い肩胸／太ももが現行形状で、長さ差も明瞭。",
+        "入力の数値、32／26.4u、座高17.407／16.07uが読める。長い日本語説明を含め欄外への切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 49,
+      "title": "女性｜許容域の組み合わせの端",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-49.png",
+      "png_sha256": "706635a7cd081155fd023d439399f41a90c437275b156a657642cdd6fce68841",
+      "pixel_sha256": "7455d47d0f790e9af3f0c6405ef90f10b7acda19206e7f78ccd59dbfa0fb31e7",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "高身長＋細身と低身長＋がっしりを確認。後者の広い胸郭と肩、厚い太もも、共通の無地表現が読める。",
+        "30.8／25.2u、座高16.707／15.27uと入力欄を視認。図名・説明・表の文字切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 50,
+      "title": "男女｜骨格と量感が交わる境界",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-50.png",
+      "png_sha256": "c1361f33d7cc008d6382586bd553f26ca2a4734826ecebe15d643493079c5e91",
+      "pixel_sha256": "87ba5d1d3be42d8e4908295e260b5b0b95a75f3f20a87c17d93494b5340c1c7f",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi; additional enlarged title and figure-label detail crops",
+      "result": "PASS",
+      "observations": [
+        "M/F mixed-edgeの4方向を確認。広い筋肉胸、現行の腹・腰と厚い太ももが表示される。",
+        "旧合計1.35上限の撤廃と実接合での判定を説明。長い図名と女性F-mixed-edge見出しは拡大画像でも確認し、切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 51,
+      "title": "男性｜背面の量感と年齢の全体差",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-51.png",
+      "png_sha256": "71ea1357cf720a558bf9ba28480363c53003f5bea14fed5b3bff6cab926f03ed",
+      "pixel_sha256": "25e4d40b0808dd1d3fdcee149c1ff9b695e6ac81aefd9f4f30c5f4c7a35a3258",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "細身／筋肉／体脂肪の背面・斜め6図を確認。背中・脇腹の現行脂肪形状と筋肉の広い胸肩が識別できる。",
+        "下段6／10／13／16／25／70歳を同縮尺で確認。70歳の全高維持と筋肉−0.35／脂肪+0.15の説明を視認。図・文字に切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 52,
+      "title": "女性｜背面の量感と年齢の全体差",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-52.png",
+      "png_sha256": "2a573d6bea590f27c812914758ff5de13ca6674169fdb413a6fb4efddf91b5bb",
+      "pixel_sha256": "8fa11657cdec42b95b8536c722ac0a42e577186723d6e8b0bfc29819eb1df2cd",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "背面3体で胸の突き抜けを認めず、筋肉胸幅と脂肪胴幅が現行形状。斜め3体で固定バストと腹・脚差を読める。",
+        "年齢6体の全体差と70歳の入力説明を確認。右説明欄・下段の図名・本文は可読。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 53,
+      "title": "年齢代表｜乳児",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-53.png",
+      "png_sha256": "19c8cdbf134a1a0b9af6279eae3738006102b92e4a64a8b5b14128a85f60029d",
+      "pixel_sha256": "57fcd3b40d424c5b4a639af5b089fdf2530b054737b22d542d77d431c76315dd",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "男女6か月の仰臥モデルを4方向で確認。体軸10.8／10.6uと大きい頭、短い四肢を表示。",
+        "正面が腹側上面視、背面が支持面側、独立座高対象外との説明があり、座高欄も対象外。図や本文に切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 54,
+      "title": "年齢代表｜歩行幼児",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-54.png",
+      "png_sha256": "99840033945e78dfad1fbdb7bcd73b5e20df0d2cf3c466b5208dd79d5e6179ca",
+      "pixel_sha256": "f7652ff3b75614306a9850d6db6854dca7e9ed2bbe2ed3f9d1b203b46e55af3b",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "男女3歳の同縮尺4方向を確認。足底支持、体幹／脚／頭の比率が見える。",
+        "15.2／15uと頭身表記、年齢で立ち方は決めない説明、寸法表が読める。文字やモデルの切れなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 55,
+      "title": "年齢代表｜学童入口",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-55.png",
+      "png_sha256": "c10d686f1a8525de7e2d7ebd21e2323b743b845f5b49d5c6feefc479a9943881",
+      "pixel_sha256": "7522861356785dc99cfd3439a2dfb1dfa87a5a84fa709d8ac8c2506e0242dc36",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "男女6歳の4方向を確認。頭・脚・掌の比率と接地線を見られる。",
+        "19.2／19uの寸法と、同年齢の身長個体差は別の身長入力という説明が整然と収まる。切れ・重なりなし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 56,
+      "title": "年齢代表｜小学生",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-56.png",
+      "png_sha256": "1b86d72ec0648af2abb0b2214227262777f7106663ef51fc4621bbc3b3f65030",
+      "pixel_sha256": "068137106b32f55cf6e29743cb67bdf3cddbad1bf600259e8207097abb2708c3",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "男女10歳の4方向を確認。全高22.4uが共通で、頭比率の違いと脚の比率が読める。",
+        "既定の開始区分との対応、6歳との比率アンカーの違いを説明。寸法表・図名・本文の可読性に問題なし。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    },
+    {
+      "page": 57,
+      "title": "年齢代表｜中学生・補間",
+      "image": "/workspace/scratch/0734f6ac8598/pdf-proof/page-57.png",
+      "png_sha256": "1c1e3c55a5100f4e4de32ef26ec726040f5146f131c2699aa903ea84c2b8ce8d",
+      "pixel_sha256": "7509bf6f9807aef1349efd29f4a9018e8bf1461988528e2c3d80e703a528942c",
+      "size": [
+        1404,
+        1985
+      ],
+      "viewed_individually": true,
+      "method": "view_image full page at 120 dpi",
+      "result": "PASS",
+      "observations": [
+        "男女13歳の4方向を確認。25.4／25uの全高と中間的な頭・体幹・脚比率が見える。",
+        "10〜16歳の補間点であり開始区分追加ではない説明を視認。図・表・横の日本語説明は切れずに収まる。"
+      ],
+      "issues": [],
+      "unchanged_from_inspected_pdf": true
+    }
+  ],
+  "verified_pixel_equivalent_pdf_sha256": "d5a985d06fc8c1f3a4b8165a7209b70d4a0ec089aec9e79fbe52d2c5036ead5e",
+  "pixel_equivalence": {
+    "changed_pages_in_reviewed_range": [],
+    "verified_count": 24,
+    "source_record": "pdf-proof-before-layout-fix/render-record.json",
+    "comparison_record": "pdf-proof/render-record.json"
+  }
+}

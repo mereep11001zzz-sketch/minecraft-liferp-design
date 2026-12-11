@@ -4,17 +4,17 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-**P01-01-BODY-R2：胸の突き抜け、独立したバスト差、筋肉量と体脂肪、静止姿勢のレビューを反映した設計比較版。正式採用はレビュー待ち。** 男性B-M2 v16・女性B-F2 v17を保持。保存済み56ケースは11ケースだけ差分更新し、45ケースを元のまま参照する。体格比較16ケースを追加して現行72ケース・216身体原本参照とし、同じ標準体格の静止姿勢6点を別に持つ。
+**P01-01-BODY-R3：小さめバスト、筋肉と脂肪の見え分け、水平な正面視線を保つ6姿勢を反映した設計比較版。正式採用はレビュー待ち。** 標準B-M2 v16・B-F2 v17を保持。保存72体格の32だけ差分更新し、40は原本を参照する。現行216身体原本参照と、標準・細身・高脂肪に適用した36静止姿勢を別に持つ。
 
-[本版の索引](docs/experience-design/design-person/01-01/body-r2/README.md) ／ [設計書](docs/experience-design/design-person/01-01/body-r2/design.md) ／ [比較PDF・63頁](docs/experience-design/design-person/01-01/body-r2/review.pdf) ／ [全体格・姿勢の編集原本](docs/experience-design/design-person/01-01/body-r2/models/README.md) ／ [測定契約](docs/experience-design/design-person/01-01/body-r2/measurement-contract.md)。最初は **2〜5頁（胸の修正前後）→6〜8頁（バスト差）→9・10頁（筋肉量×体脂肪）→17・18頁（静止姿勢）**。4m比較は11〜14頁、膝は15・16頁、許容条件と不許容実例は19・20頁。
+[本版の索引](docs/experience-design/design-person/01-01/body-r3/README.md) ／ [設計書](docs/experience-design/design-person/01-01/body-r3/design.md) ／ [比較PDF・76頁](docs/experience-design/design-person/01-01/body-r3/review.pdf) ／ [編集原本](docs/experience-design/design-person/01-01/body-r3/models/README.md) ／ [測定契約](docs/experience-design/design-person/01-01/body-r3/measurement-contract.md)。最初は **2〜7頁（小さめと断面）→8・9頁（筋肉量×体脂肪）→18・19頁（6姿勢）**。4mは10〜13頁、姿勢の3体格への適用は20〜31頁。
 
-資料の版・原本ハッシュ・全頁の目視検版・固定コミットからの再取得は[刊行記録](docs/experience-design/design-person/01-01/body-r2/publication-audit.md)に対応付ける。[影響確認](docs/experience-design/design-person/01-01/body-r2/phase-impact.md)は設計26フェーズ＋実装5セットへの参照条件を示す。次はこの比較版の見え方のレビュー。01-02、MOD実装、Codex起動、正式採用は今回行わない。
+原本ハッシュ・全頁目視・固定コミットからの再取得は[刊行記録](docs/experience-design/design-person/01-01/body-r3/publication-audit.md)。[影響確認](docs/experience-design/design-person/01-01/body-r3/phase-impact.md)は採用後の受け渡し先を示す。次は今回版の見え方のレビュー。正式採用・01-02・MOD実装・Codex起動には進めない。
 
-前版の[未変更のBODY-R1・44頁と原本](docs/experience-design/design-person/01-01/body-r1/README.md)は履歴として保存する。現行モデルの選択はBODY-R2のケース台帳を使う。
+前版の[BODY-R2・63頁と照合済み原本](docs/experience-design/design-person/01-01/body-r2/README.md)と[BODY-R1](docs/experience-design/design-person/01-01/body-r1/README.md)は保持。現行モデルはBODY-R3のケース台帳が選ぶ。
 
 ### 作業履歴｜P01-01-COMP-R1の棚卸し
 
-以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。現在の資料とレビュー対象は上記BODY-R2を参照する。
+以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。現在の資料とレビュー対象は上記BODY-R3を参照する。
 
 **P01-01-COMP-R1：完成条件7項目と成人15案の棚卸しを整理。01-01全体は未完成。** 最新の標準候補は男性B-M2 v16・女性B-F2 v17で、採用未判定。旧成人15案は別系列の比較履歴として、11案を差分規則の再検証候補、4案を参考に分類した。最新2体の56箱×2姿勢＝112行の寸法と、336面の整数UVを読み取り照合した。
 
@@ -76,7 +76,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ### v12の比較履歴
 
-以下はv12当時の記録。現在の年齢・体格・UV契約は冒頭のBODY-R1、当時の形状差分はv17を参照する。
+以下はv12当時の記録。現在の年齢・体格・UV契約は冒頭のBODY-R3、当時の形状差分はv17を参照する。
 
 **01-01：直前のレビュー版v11を引き継ぐ、採用前の最終レビュー反映版v12。** 男女とも胴を下から1.0u短くし、腰を1.0u上げ、太ももを付け根側へ1.0u伸ばす。膝・すね・足裏・全高は保持。胴と腰の幅・奥行きに段差を付け、女性胸は胸郭幅6.4uの半分に当たる各3.2u立方体へ。腕は肩・手首を保持した関節間50：50とし、男女別の太さと太化済みの手を引き継ぐ。
 
@@ -90,7 +90,7 @@ v12は編集原本4点・図版12枚・比較PDF15頁。4原本の静止形状�
 
 ### v11の比較履歴
 
-以下はv11当時の記録。現在の寸法・比率・採用状態は冒頭のBODY-R1を参照する。
+以下はv11当時の記録。現在の寸法・比率・採用状態は冒頭のBODY-R3を参照する。
 
 **01-01：直前のレビュー版v10を引き継ぐ、採用前の統合修正版v11。** 男女とも太ももを保持して腰だけを小さくし、女性胸の前への出幅を減らす。肩位置、腕脚の長さ配分、上腕の細化、男性の前腕と指の太化、女性のくびれ弱化は反映済みのため維持する。
 

@@ -1,0 +1,478 @@
+{
+  "version": "P01-01-BODY-R3",
+  "reviewer": "postures agent",
+  "review_date_jst": "2026-12-11",
+  "status": "PASS",
+  "pdf_sha256": "f92a2afd372638422d7c0101c65e59c426a31983a19c4cd1538b399ede8e76e9",
+  "pdf_pages": 76,
+  "render_record_sha256": "347b00d27276e67d023a967e667f8f0011f618e124357f233fa64eebcd731c28",
+  "raster_dpi": 120,
+  "scope": {
+    "first_page": 18,
+    "last_page": 31,
+    "pages_individually_viewed": 14,
+    "views": "Both sexes standard six-pose overviews and all 36 standard/lean/flesh-high pose models in front and side views.",
+    "excluded_claims": "This is static visual design and PDF layout review, not physical COM, motion, range-of-motion or formal adoption approval."
+  },
+  "method": "Every final page-18.png through page-31.png was opened individually with view_image. Titles, Japanese descriptions, body/pose IDs, gaze arrows, feet and support labels, waist/knee joins, silhouettes and footer were visually checked. Both PNG file hashes and RGB pixel hashes were recalculated and matched the final render-record. PDF file SHA was independently recalculated.",
+  "resolved_issues": [
+    {
+      "prior_pdf_sha256": "8040ff3a564633d28467128e996da25b8778d383a6a7f46163bae2ebbaedad64",
+      "pages": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "issue": "First and middle support captions clipped by next row; foot-name/support baselines too close.",
+      "resolution": "Expanded image footer canvas and row spacing, separate support baseline; re-viewed every final page and confirmed all captions visible."
+    },
+    {
+      "pages": [
+        21,
+        25,
+        27,
+        31
+      ],
+      "issue": "Upright/braced look-for note ended with lone punctuation line.",
+      "resolution": "Shortened note text now fits; all four actual final pages inspected."
+    }
+  ],
+  "pages": [
+    {
+      "page": 18,
+      "title": "男性／標準6姿勢一覧",
+      "image": "page-18.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "男性標準の6姿勢を正面・真横の12図で確認。自然立ち・直立・前傾、胸を張る・片足支持・身構えの差を確認。頭の水平、足裏の床線、腰と膝の閉じた接合が見える。",
+      "png_sha256": "7ac545466094767e8e1507f68117f084e4ac87b545d0f4663aa042047b6f49d6",
+      "pixel_sha256": "fcd1e44c8b4b681e5c28ee4cfb920721065445942cf3f6e6583412a1bb760102",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-M-standard-natural",
+        "posture-M-standard-upright",
+        "posture-M-standard-forward",
+        "posture-M-standard-imposing",
+        "posture-M-standard-weight_shift",
+        "posture-M-standard-braced"
+      ],
+      "layout_observation_ja": "全6姿勢の正面・真横と、目線・床・左右足・支持の注記を確認。日本語説明、凡例、頁番号の欠けなし。"
+    },
+    {
+      "page": 19,
+      "title": "女性／標準6姿勢一覧",
+      "image": "page-19.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "女性標準の6姿勢を正面・真横の12図で確認。バスト形は姿勢間で保たれ、胸を張ると身構えるの位置・足幅・腕の差が見える。頭の水平、足裏、腰と膝の接合に視覚的破綻なし。",
+      "png_sha256": "fa45824708d3c679af87fde712497198c9b8fa90c8c011c7da4841f579e047c2",
+      "pixel_sha256": "0545f3980621b567fc16ce237df384ba2379942130c9fcdba0688c86bcdf4ba0",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-F-standard-natural",
+        "posture-F-standard-upright",
+        "posture-F-standard-forward",
+        "posture-F-standard-imposing",
+        "posture-F-standard-weight_shift",
+        "posture-F-standard-braced"
+      ],
+      "layout_observation_ja": "全6姿勢の正面・真横と、目線・床・左右足・支持の注記を確認。日本語説明、凡例、頁番号の欠けなし。"
+    },
+    {
+      "page": 20,
+      "title": "男性／自然立ち",
+      "image": "page-20.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "標準・細身・体脂肪多めの自然立ち。肩と膝の緩み、水平な頭、床に接した両足を確認。腰・膝の白い隙間なし。",
+      "png_sha256": "e65a4b67f47f510bb552e5e1cade55655d1e398810d90fd193ce8598067ec463",
+      "pixel_sha256": "cb3d439ce1f273e3121005513936b08f415410cb8b271d9363ed79bfe7db6229",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-M-standard-natural",
+        "posture-M-lean-natural",
+        "posture-M-flesh-high-natural"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。"
+    },
+    {
+      "page": 21,
+      "title": "男性／背筋を伸ばす",
+      "image": "page-21.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "3体格の直立。真横で頭・胸・骨盤が揃い、膝が伸びる。胸を余分に押し出していない。",
+      "png_sha256": "a09627dff07aab47e985f843905275000ea18165dc931502b950a929a3f1aa13",
+      "pixel_sha256": "b687fcdc4b0214706381af3415a81e386797daa271a692aa3902a6b3fccb9a46",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-M-standard-upright",
+        "posture-M-lean-upright",
+        "posture-M-flesh-high-upright"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。 短くした「見るところ」の文が1行で完結し、句点だけの行は解消。"
+    },
+    {
+      "page": 22,
+      "title": "男性／少し前かがみ",
+      "image": "page-22.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "3体格の前傾。真横で胴が傾き、骨盤が後ろ、頭だけは水平正面。腰・膝・首の接合は閉じている。",
+      "png_sha256": "dccfc0fac98796e557948aa8f369a14bfd609f53ca53cf192582ad5e6334773e",
+      "pixel_sha256": "9bfad8fb93cf4bbb75432b7f4fce72c3e1f8d72b7d314bfbba41a7e4ff110b09",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-M-standard-forward",
+        "posture-M-lean-forward",
+        "posture-M-flesh-high-forward"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。"
+    },
+    {
+      "page": 23,
+      "title": "男性／胸を張って威圧感のある立ち方",
+      "image": "page-23.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "3体格の胸を張る姿勢。足幅と肩が開き、胸が骨盤より前へ出る。頭は水平で、顎を上げる表現はない。",
+      "png_sha256": "aad329979f23790ed94c392322ddd80477da83db6a019604b4528aa6e4eb8491",
+      "pixel_sha256": "0b594d09a5228c43f4628f678008b723dccd83ed50d05d501a28cdc9671ad05d",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-M-standard-imposing",
+        "posture-M-lean-imposing",
+        "posture-M-flesh-high-imposing"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。"
+    },
+    {
+      "page": 24,
+      "title": "男性／片足に重さを預ける",
+      "image": "page-24.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "3体格の片足支持。正面で骨盤が本人右へ寄り、肩に反対方向の傾き。支持脚と緩めた膝の差、腰の接合を確認。",
+      "png_sha256": "febfd23531be21c02f229f41fd21f33d620dd938391d83ca80b9557f0c6af0cf",
+      "pixel_sha256": "5f620ea2714484f05e487da5c996b5823f91647f4363b9b31ec9d8f48017a2bf",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-M-standard-weight_shift",
+        "posture-M-lean-weight_shift",
+        "posture-M-flesh-high-weight_shift"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。"
+    },
+    {
+      "page": 25,
+      "title": "男性／身構える",
+      "image": "page-25.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "3体格の身構え。低い腰、前後の足と緩んだ両膝、前へ出る腕を確認。腹と太腿、膝後面に新しいめり込みや空隙の輪郭なし。",
+      "png_sha256": "256b0d33bbdc9bc0525dfe2b858aeea6074cd6f7a9d0ee1e9fff070366f79343",
+      "pixel_sha256": "7b885e5b3a89a1d5a8e19f9fd4a4d934de835d66a248d7167e802f7afc6e0462",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-M-standard-braced",
+        "posture-M-lean-braced",
+        "posture-M-flesh-high-braced"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。 短くした「見るところ」の文が1行で完結し、句点だけの行は解消。"
+    },
+    {
+      "page": 26,
+      "title": "女性／自然立ち",
+      "image": "page-26.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "女性3体格の自然立ち。胸の寸法を保った姿勢、水平な頭と両足接地、腰・膝の閉じた接合を確認。",
+      "png_sha256": "5b83fc9d48a20ae1d607027fc0e79c56c1c96036a96e023f6d38aa7b135ab3f9",
+      "pixel_sha256": "bcbc1eb4a7fa4de9193dbc2d91f7971a13aba6e66016eb00f4b8efceb2c798f7",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-F-standard-natural",
+        "posture-F-lean-natural",
+        "posture-F-flesh-high-natural"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。"
+    },
+    {
+      "page": 27,
+      "title": "女性／背筋を伸ばす",
+      "image": "page-27.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "女性3体格の直立。頭・胸・骨盤が縦に揃い、胸を張る姿勢から区別できる。膝がまっすぐで両足接地。",
+      "png_sha256": "53103a58fba442d9ce4db7d172312a74d2f053795f15d321fbaae6da1d5e2837",
+      "pixel_sha256": "9f77c908501236c9f747eabf52101167c7d555fd8e04b2ae1e743024c8b52338",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-F-standard-upright",
+        "posture-F-lean-upright",
+        "posture-F-flesh-high-upright"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。 短くした「見るところ」の文が1行で完結し、句点だけの行は解消。"
+    },
+    {
+      "page": 28,
+      "title": "女性／少し前かがみ",
+      "image": "page-28.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "女性3体格の前傾。上体と頭の向きが別に調整されている。胸と腹の輪郭、腰と膝の接合に破綻なし。",
+      "png_sha256": "401face3405a0ab87fcbc3b079f13331e2167a5191e51220d6b48e5561ed60bf",
+      "pixel_sha256": "e7335fa0613c13b550906c3ca3de1b3391b2240afc50679949e192be9efe3517",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-F-standard-forward",
+        "posture-F-lean-forward",
+        "posture-F-flesh-high-forward"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。"
+    },
+    {
+      "page": 29,
+      "title": "女性／胸を張って威圧感のある立ち方",
+      "image": "page-29.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "女性3体格の胸を張る姿勢。胸の前方位置、開いた肩・足幅が直立から区別でき、バスト自体の拡大には見えない。",
+      "png_sha256": "5067ac8ea8ce1996b3a8336ccf72ef787bdc9e66c134ff27a4c436936f3060be",
+      "pixel_sha256": "c09c829e9208955bda55d55510948ea48f0d4b9f837ab1c96ae41ba517ba6f37",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-F-standard-imposing",
+        "posture-F-lean-imposing",
+        "posture-F-flesh-high-imposing"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。"
+    },
+    {
+      "page": 30,
+      "title": "女性／片足に重さを預ける",
+      "image": "page-30.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "女性3体格の片足支持。骨盤の右寄せ、肩の傾き、緩めた左膝が図と日本語で対応。白い腰の隙間なし。",
+      "png_sha256": "08a1bbf5b72f2eddd935270a4c7912b77e50a6f2f5c316a256aca0edb90f597c",
+      "pixel_sha256": "ab7d0ed9f30e2a2bcb1711534cf4a48aa253315dee78f4e306619186ec9d6779",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-F-standard-weight_shift",
+        "posture-F-lean-weight_shift",
+        "posture-F-flesh-high-weight_shift"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。"
+    },
+    {
+      "page": 31,
+      "title": "女性／身構える",
+      "image": "page-31.png",
+      "actually_viewed": true,
+      "geometry_visual": "PASS",
+      "observation_ja": "女性3体格の身構え。胸を張る姿勢より低い腰と緩んだ膝、前後の足を確認。胸・腹・太腿と膝の接合に不自然な切れ込みなし。",
+      "png_sha256": "5f665faa627fb31c131559a845fd2a7138a6bd445cd1f83830ff947e7296ef80",
+      "pixel_sha256": "c2bcfbc37381aa4a43ec916bab30d466de554657cde021bfa6d88550cb1aea01",
+      "status": "PASS",
+      "layout": "PASS",
+      "viewed_final_pdf_raster_individually": true,
+      "checks": {
+        "japanese_state_change_held_look_labels": "PASS",
+        "title_id_body_view_match": "PASS",
+        "gaze_forward_horizontal": "PASS",
+        "floor_contact_and_support_labels": "PASS",
+        "waist_and_knee_visible_seams": "PASS",
+        "visible_arm_torso_and_bust_contours": "PASS",
+        "no_clipped_text_or_overlapping_row_captions": "PASS",
+        "page_number_version_date": "PASS"
+      },
+      "findings": [],
+      "model_ids": [
+        "posture-F-standard-braced",
+        "posture-F-lean-braced",
+        "posture-F-flesh-high-braced"
+      ],
+      "layout_observation_ja": "上・中・下の全段で右足／左足と支持・接地の文が別の行に収まり、次段画像に隠れない。図の横の状態・変更・固定・見るところ、IDと骨盤座標を読める。 短くした「見るところ」の文が1行で完結し、句点だけの行は解消。"
+    }
+  ],
+  "unresolved_findings": []
+}
