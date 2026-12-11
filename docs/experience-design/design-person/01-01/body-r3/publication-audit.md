@@ -72,7 +72,71 @@ f92a2afd372638422d7c0101c65e59c426a31983a19c4cd1538b399ede8e76e9
 
 ## 6. 保存後の固定コミットからの再取得
 
-保存コミットの確定後、別の取得先からPDF・現行原本・標準4原本を開き直し、この節へ結果と固定リンクを追記する。この時点では保存後再取得を済みとしていない。
+### 保存点と取得方法
+
+確認日：**2026-12-11 JST**。再開時のGitHub `main` は **`bab29157a1463634ed9493ef21a2ea3ab00204b3`** で、指定保存点以降の後続保存はなかった。本節は未実施の記載だったため、同じ固定コミットのraw URLから、元の制作データとは別の新規ディレクトリ `body-r3-retrieved-raw` へPDF・現行編集原本・標準4原本を取り直した。既存の作業ファイルのコピーや、生成処理の再実行ではない。
+
+照合するGit treeは **`a65309c261a18ef5ecf5940e632e246188a73c91`**。GitHubから取得した固定treeのblob SHA-1・ファイルサイズと、取り直したファイルから計算した値を照合した。
+
+- [成果を保存した固定コミット](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/bab29157a1463634ed9493ef21a2ea3ab00204b3)
+- [BODY-R3索引・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/README.md)
+- [76頁PDF・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/review.pdf)
+- [現行編集原本索引・固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/models/README.md)
+
+### PDFと全76頁の描画
+
+取り直したPDFは **76頁・11,796,921 bytes**。SHA-256は、[PDF生成記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/proof/pdf-generation.json)・[最終目視記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/proof/pdf-visual-review.json)・[全頁描画台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/proof/pdf-raster-manifest.json)に記録された検版済み版と一致した。
+
+```text
+f92a2afd372638422d7c0101c65e59c426a31983a19c4cd1538b399ede8e76e9
+```
+
+| 照合項目 | 結果 |
+|---|---|
+| PDFのSHA-256・頁数・バイト数 | すべて一致 |
+| 固定treeに対するPDFのGit blob SHA-1 | `0dc235ac755bd775638c40e44be335805db0810d` と一致 |
+| 全76頁の画像化 | 76 / 76頁成功 |
+| 各頁の画像サイズ | 76 / 76頁一致（1404×1985px） |
+| 各頁PNGファイルのSHA-256 | 76 / 76頁一致 |
+| 各頁の非圧縮RGB画素SHA-256 | 76 / 76頁一致 |
+| 描画失敗・頁画像の不一致 | 0 |
+
+描画照合は **2026-12-11 19:29 JST** に完了。保存時と同じPyMuPDF 1.26.6 / MuPDF 1.26.11を使用し、`page.get_pixmap(matrix=fitz.Matrix(120/72, 120/72), colorspace=fitz.csRGB, alpha=False)` で全頁を描画した。実効120dpi、PNGの解像度メタデータは既定の96dpiで、保存台帳とPNGファイル自体も一致する。最終目視記録にある76頁分の最終PNG・画素ハッシュも、同じ描画台帳と全件一致した。
+
+全頁については、**保存時に個別目視された最終頁画像との完全一致を再取得後に確認した記録**である。今回あらためて全76頁を独立に目視したとの主張にはしない。再取得した2・18頁は実画像でも開き直した。PDFの組版・再生成、モデルからの図版再描画は行っていない。
+
+### 現行編集原本と標準4原本
+
+[ケース台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/data/cases.json)・[姿勢台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/data/postures.json)・[独立幾何検査の原本対応](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/proof/revision-geometry-audit.json)・[標準原本の保全台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/proof/source-preservation.json)の保存済みSHA-256を期待値にした。これら4台帳自体も固定raw URLから再取得し、Git treeのblob SHA-1・バイト数と照合済み。再取得した台帳から読み直した期待値も、最初にGitHub経由で取得した期待値一覧と全件一致する。
+
+| 対象 | 重複を除いた件数 | 検版SHA-256一致・JSON再読取り |
+|---|---:|---|
+| 現行72体格×3身体原本 | 216 | 216 / 216一致・成功 |
+| 6姿勢×男女×標準・細身・高脂肪 | 36 | 36 / 36一致・成功 |
+| 現行UV診断 | 4 | 4 / 4一致・成功 |
+| 男性B-M2 v16・女性B-F2 v17の標準原本 | 4 | 4 / 4一致・成功 |
+| **合計** | **260** | **260 / 260一致・成功** |
+
+身体216点の参照元は **BODY-R1 105点・BODY-R2 15点・BODY-R3 96点**。現行原本索引の256リンクは、身体216・姿勢36・UV4の全対象と過不足なく一致する。これに標準4点を加えた260点はすべて別ファイルで、継承原本や姿勢を重複加算していない。
+
+原本照合は **2026-12-11 19:30 JST** に完了。全260点を固定URLから取得し、新しい取得先へ保存した実ファイルを読み直した。検版SHA-256、固定treeのGit blob SHA-1、ファイルサイズがすべて一致し、JSON再読取りも全点成功。取得失敗・ハッシュ不一致・対象漏れは **0**。身体216点の期待SHA-256はケース台帳と独立幾何検査でも全件一致している。
+
+標準4原本の固定リンクと確認したSHA-256：
+
+| 標準原本 | SHA-256 |
+|---|---|
+| [男性B-M2 v16・開き手](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel) | `b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f` |
+| [男性B-M2 v16・腕下げ](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel) | `e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764` |
+| [女性B-F2 v17・開き手](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_open_plain_v17.bbmodel) | `832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e` |
+| [女性B-F2 v17・腕下げ](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_relaxed_down_plain_v17.bbmodel) | `3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633` |
+
+この原本確認は保存ファイルの再取得・JSON再読取り・ハッシュ同一性の検証であり、Blockbench GUI操作や形状検査の再実行ではない。設計・モデル・図版・PDFは再生成・変更していない。
+
+### レビューへ渡す状態
+
+**保存後照合はPASS。刊行上の再取得確認は完了し、正式採用はレビュー待ち。** 最初は [固定版PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/bab29157a1463634ed9493ef21a2ea3ab00204b3/docs/experience-design/design-person/01-01/body-r3/review.pdf) の **2〜7頁（小さめ）→ 8・9頁（筋肉×脂肪）→ 18・19頁（男女6姿勢）**を見る。標準・細身・高脂肪への姿勢適用は20〜31頁。
+
+本作業は本刊行記録の第6節の更新で終了する。正式採用・01-02・MOD実装・Codex起動は実施していない。
 
 ## 確認範囲
 
