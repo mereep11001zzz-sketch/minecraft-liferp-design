@@ -1,0 +1,199 @@
+{
+  "edition": "v15",
+  "pdf_sha256": "3a0cfc0da4f91b3adbaaace2d7deb1039a9f54156a2c539fd62485c065d66517",
+  "pages": 14,
+  "status": "PASS",
+  "blocking_issues": [],
+  "all_pages_rendered": true,
+  "all_pages_actually_viewed_or_exactly_identical_to_viewed_render": true,
+  "method": "PyMuPDF Matrix(1.25,1.25) RGB PNG. Individual page inspection, not contact-sheet-only or extraction-only. Changed pages10/13 re-inspected.",
+  "corrected_during_review": [
+    {
+      "page": 10,
+      "change": "1px帯の実位置は側面の中央寄りの行。最下行という本文を訂正。モデル・画像変更なし。"
+    },
+    {
+      "page": 13,
+      "change": "未変更のE/W面を奥行き×高さと明記。数値変更なし。"
+    }
+  ],
+  "per_page": [
+    {
+      "page": 1,
+      "reviewer": "documentation",
+      "render_sha256": "5b66dae4681e5c62ef3f5ec08fd43118f2394274345fce9ac384ead72077f970",
+      "final_render_actually_viewed": true,
+      "result": "PASS",
+      "observations": "最終PNGを実際に目視。表紙の日本語、5行の変更寸法表、2→5→6頁の案内、下端注記と頁番号に文字切れ・重なり・欠字なし。",
+      "issues": []
+    },
+    {
+      "page": 2,
+      "reviewer": "geometry_review",
+      "render_sha256": "9489494c688560d3839f8b6d41cf3620cf8f5eb824521f62cb2c6d8ad966d30e",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": [
+        "Actually opened page-02.png individually with view_image. All six panels are present: front, top and oblique, with v14 left and v15 right.",
+        "The v15 open palm and forearm outlines meet without the old cross-section step. All five fingers and their roots remain visible in front and oblique panels. Top view exposes the thickness increase.",
+        "Palm length and finger silhouette match across each pair. The close-up intentionally crops the proximal forearm at the panel edge; hand/finger geometry is not clipped. Japanese heading, dimensional caption, version labels and footer are legible and do not collide."
+      ],
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 3,
+      "reviewer": "geometry_review",
+      "render_sha256": "7ec3ab6df3a1a4d8e5253fa66501606893d3e8c4008e93d59d9424db8a9a447c",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": [
+        "Actually opened page-03.png individually with view_image. Six panels show lowered-hand front, side and oblique views, with v14 left and v15 right.",
+        "The wrist cross-section is visibly flush in the candidate in all views. Side view clearly retains the five separated digits; frontal finger occlusion is natural for the saved wrist rotation.",
+        "The caption explicitly states that the upper forearm is outside the close-up frame. Fingertips stay inside the panels; no text or image omission, overlap or unexpected crop is visible."
+      ],
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 4,
+      "reviewer": "geometry_review",
+      "render_sha256": "dfe4ae9da59de8737009c84237312c8a1d9e2d48babead1c821f52025a78554c",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": [
+        "Actually opened page-04.png individually with view_image. The left open hand, left lowered hand and full male body appear in three comparison rows.",
+        "Left wrist enlargement mirrors the right-hand result. In the candidate, the palm and forearm silhouette is continuous, while all digit lengths and poses remain unchanged.",
+        "The small full-body comparison visibly preserves head, height, shoulder/arm position and legs. Each pair uses equal scale; the figure margins and text are clear with no clipping."
+      ],
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 5,
+      "reviewer": "geometry_review",
+      "render_sha256": "00cd110025b0a3229a095ce4f0fa6fb1c105f3411ffa273a4e06fb8721489dea",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": [
+        "Actually opened page-05.png individually with view_image. Six female full-body views are present: front, exact side and oblique; v14 above and v15 below.",
+        "All bodies, heads, hands and feet are entirely inside their panels. Within each view the paired models share scale and corresponding floor/head positions.",
+        "The front view shows a restrained narrowing of chest and abdomen with the pelvis unchanged. Side and oblique views show the slightly smaller chest cubes still connected to the ribcage. The blank face and neutral gray display have no features or skin painting.",
+        "Title, explanatory paragraph and row/column labels are readable. The modest difference is appropriately subtle at full-body scale; page 6 supplies the close-up."
+      ],
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 6,
+      "reviewer": "geometry_review",
+      "render_sha256": "3a0a019eb91f9bdc88a2a96fc268e31c49c54628a2133e9fa4d90495ed785c39",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": [
+        "Actually opened page-06.png individually with view_image. Female torso front, exact side and oblique comparisons are present in two rows with matching scale.",
+        "Front views show the two breast cubes and their shared upper/front edges; the slight abdomen narrowing leaves a shallow waist step. The pelvis and vertical torso levels match.",
+        "Side and oblique views show the chest cubes embedded continuously into the ribcage and overlapping the upper abdomen as in the source. The downward rotation remains legible; no floating attachment is visible.",
+        "The caption correctly distinguishes 0.2u chest/abdomen width reductions, 3.1u cube edges and 0.05u inward X-pivot movements. No cut-off text or clipped model is present."
+      ],
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 7,
+      "reviewer": "independent_audit",
+      "render_sha256": "cfbc36a1dcc499b2a3285863a124baa841310e73d308777407271d4998936122",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": "左右でv14/v15、上下で1pxチェック/1px線。5指・掌・前腕の配置と倍率が揃い、v15の掌幅/厚みと手首の段差解消が読める。診断帯の非連続を接続不良としない本文が付く。4図すべてあり、本文/見出し/英字ラベル/頁番号に切れや重なりなし。前腕の右端は手首拡大の意図した切出し。",
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 8,
+      "reviewer": "independent_audit",
+      "render_sha256": "ff373dd5aeef7a08d1abd08e21fcb7769eb74aaff0162b535e35cdf2af2d840a",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": "下ろした静止手のv14/v15を同じ倍率で確認。掌の横幅と厚みが前腕に揃う差がチェック/1px線の双方で読める。短辺1pxの指が帯で全面色になる説明も一致。本文/図/頁番号の欠落や切れなし。前腕上端は手首拡大の意図した切出し。",
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 9,
+      "reviewer": "independent_audit",
+      "render_sha256": "4e285849c35878f04c18375d6e7e41c4d660e2edd3528c9a55d048353189f1eb",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": "胸郭・胴の正面/真横/斜めを上v14・下v15で比較。各列の倍率は揃い、胸の回転した箱と微減した胴幅が読める。胸郭6×4px・胴5×3px・胸各面3×3pxという本文は実UVに一致。6図と全ラベルが見切れなく配置。",
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 10,
+      "reviewer": "root",
+      "render_sha256": "ca170a0bda81365f7f7c16ce8fa381345cd21c66ae3d9794a3afa557221815bc",
+      "final_render_actually_viewed": true,
+      "result": "PASS",
+      "observations": [
+        "本文を「各箱の側面に置いた1px帯」に訂正した最終版を実際に目視。前後の3方向、実際の線位置、日本語本文とラベルに欠落・切れなし。"
+      ],
+      "issues": []
+    },
+    {
+      "page": 11,
+      "reviewer": "independent_audit",
+      "render_sha256": "f2f8e40f90cb5ed7fda0338a41b65e393154e543614c86f7f056afb0b41db16d",
+      "final_render_actually_viewed": false,
+      "result": "PASS",
+      "observations": "男女各48×96pxのチェック/線アトラス計4図と空の顔8×8枠2図を実際に確認。面間の余白、同じ顔UV[8,8,16,16]、均一グレーが読める。顔格子が資料用補助線で原本には描かれない説明がある。全ラベル/本文/頁番号に欠落や切れなし。",
+      "issues": [],
+      "previous_render_actually_viewed": true,
+      "exact_PNG_byte_identity_to_final": true,
+      "method": "Individual PNG actually inspected, then exact saved-PNG byte identity with final render verified."
+    },
+    {
+      "page": 12,
+      "reviewer": "documentation",
+      "render_sha256": "bffa5c5012f907babddf96ee65a863bf06583e7e214c7924dd7eae19ae58a139",
+      "final_render_actually_viewed": true,
+      "result": "PASS",
+      "observations": "最終PNGを実際に目視。寸法表9行の前後値が保存原本・設計書と一致。下段の男性手首、女性胸郭と肩、女性胸と胴の3説明に重なり・切れなし。支点と回転・保持条件が読める。",
+      "issues": []
+    },
+    {
+      "page": 13,
+      "reviewer": "documentation",
+      "render_sha256": "738f646ac7fb443582b964c508de3dd36831d433324ce6338a64cdf11dfe89b3",
+      "final_render_actually_viewed": true,
+      "result": "PASS",
+      "observations": "最終PNGを実際に目視。変更6箱36面が全て表にあり、数値列とUV端点列の対応、最終行と下端例文、頁番号に日本語欠字・表切れ・重なりなし。冒頭のE/W面の寸法不変は奥行き×高さと明確化済み。",
+      "issues": []
+    },
+    {
+      "page": 14,
+      "reviewer": "documentation",
+      "render_sha256": "81286e780d62a3746f5a26c23b94372c66df77b9dbd86bfd1e631767dae64eef",
+      "final_render_actually_viewed": true,
+      "result": "PASS",
+      "observations": "最終PNGを実際に目視。検証範囲表、原本の4リンク、再現手順、GUI等未実施の注記は日本語グリフ正常、文字切れ・重なりなし。",
+      "issues": []
+    }
+  ]
+}

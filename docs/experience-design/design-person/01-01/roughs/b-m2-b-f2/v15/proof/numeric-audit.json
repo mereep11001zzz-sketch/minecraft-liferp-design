@@ -1,0 +1,1208 @@
+{
+  "edition": "v15",
+  "source_commit": "68ebafc97b6d4024465fd3047a0ca74aae231025",
+  "status": "PASS",
+  "method": "Independent saved-file comparisons; exact transformed box corners, full 15-axis OBB SAT and convex-polyhedron intersection; actual embedded PNG texels and signed UV rectangles. No generator import.",
+  "tolerance_u": 1e-07,
+  "failures": [],
+  "sources": [
+    {
+      "code": "B-M2",
+      "pose": "open",
+      "path": "v14/models/LifeRP_B-M2_open_plain_v14.bbmodel",
+      "sha256": "78d7d3cbfaed2decf85732353ed42f466c5b7c308dd4f425eeacafaa63a7ca30",
+      "git_blob": "801b47fa6af916ec865a48802ce30720bb1adb5a",
+      "matches_immutable_git_blob": true
+    },
+    {
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "path": "v14/models/LifeRP_B-M2_relaxed_down_plain_v14.bbmodel",
+      "sha256": "72d76a5637f251341aa4b8f3ef63eabdeaa6074f4c89dd4989ef2b66d50efa0c",
+      "git_blob": "add269a6d01a408e6f60c8936d6050bb34fac06b",
+      "matches_immutable_git_blob": true
+    },
+    {
+      "code": "B-F2",
+      "pose": "open",
+      "path": "v14/models/LifeRP_B-F2_open_plain_v14.bbmodel",
+      "sha256": "13351b2706d267465f1e09813c4431de2989001b4a83598105c262928eefebdc",
+      "git_blob": "02901ea50e092d612a302a21693929a5ffa171c7",
+      "matches_immutable_git_blob": true
+    },
+    {
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "path": "v14/models/LifeRP_B-F2_relaxed_down_plain_v14.bbmodel",
+      "sha256": "f92e00ad19e77593476a8efa81bf96b3621d3233f1a15351edb8c0cfccb040da",
+      "git_blob": "099f8c58a3368437d5ba0a26f6ff950322f12021",
+      "matches_immutable_git_blob": true
+    }
+  ],
+  "models": [
+    {
+      "path": "models/LifeRP_B-M2_open_plain_v15.bbmodel",
+      "sha256": "8bcb364f6f8f75e68cfa1a0f1e34cade97f8bbdfe732e2457f1731a53f336b0e",
+      "code": "B-M2",
+      "pose": "open",
+      "variant": "plain",
+      "cube_count": 27,
+      "geometry_sha256": "1a5dc051cf0b6ea17e37d16e0ae7deba1f845c0a8c61487c3d88974ed87880cf"
+    },
+    {
+      "path": "models/LifeRP_B-M2_open_checker_v15.bbmodel",
+      "sha256": "950ae1b4e523386e9cccc6eca66896430e480edb1b2a130603db513a88cb19c9",
+      "code": "B-M2",
+      "pose": "open",
+      "variant": "checker",
+      "cube_count": 27,
+      "geometry_sha256": "1a5dc051cf0b6ea17e37d16e0ae7deba1f845c0a8c61487c3d88974ed87880cf"
+    },
+    {
+      "path": "models/LifeRP_B-M2_open_lines_v15.bbmodel",
+      "sha256": "6a2021d181708fb1ae0b7996cf2f2f846c21acc4958f290e1f8fa8c35157bf66",
+      "code": "B-M2",
+      "pose": "open",
+      "variant": "lines",
+      "cube_count": 27,
+      "geometry_sha256": "1a5dc051cf0b6ea17e37d16e0ae7deba1f845c0a8c61487c3d88974ed87880cf"
+    },
+    {
+      "path": "models/LifeRP_B-M2_relaxed_down_plain_v15.bbmodel",
+      "sha256": "8b0b74138c42816bb529f6499d8db77a420d2cb72ea9fa4148ae3faede0f98f5",
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "variant": "plain",
+      "cube_count": 27,
+      "geometry_sha256": "be822aecb2d1fecf91ec42baf2a80698a163d32dc48cbeabcd9bb4ea14cfa00f"
+    },
+    {
+      "path": "models/LifeRP_B-M2_relaxed_down_checker_v15.bbmodel",
+      "sha256": "6ebfc8c501f8a93bb1ea0991ef3b0c957e1a923c13de0438e16878d1791bc87e",
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "variant": "checker",
+      "cube_count": 27,
+      "geometry_sha256": "be822aecb2d1fecf91ec42baf2a80698a163d32dc48cbeabcd9bb4ea14cfa00f"
+    },
+    {
+      "path": "models/LifeRP_B-M2_relaxed_down_lines_v15.bbmodel",
+      "sha256": "8081b573efc710082f07b8aadf199295dc5da80adaa4bd99d47b96d72eae2652",
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "variant": "lines",
+      "cube_count": 27,
+      "geometry_sha256": "be822aecb2d1fecf91ec42baf2a80698a163d32dc48cbeabcd9bb4ea14cfa00f"
+    },
+    {
+      "path": "models/LifeRP_B-F2_open_plain_v15.bbmodel",
+      "sha256": "3b67e1fb3c5cc6c187f44dddfb3e8410e8e835b464cd901b9455f199913dc46f",
+      "code": "B-F2",
+      "pose": "open",
+      "variant": "plain",
+      "cube_count": 29,
+      "geometry_sha256": "69d6e52b8d10915b5ee8f815b27e3395d926893424ce9bc50f8dc2b971ceb6f1"
+    },
+    {
+      "path": "models/LifeRP_B-F2_open_checker_v15.bbmodel",
+      "sha256": "75cb6fd000df474d4dc53332e571601f8ebfe0fbe865f3806c6a24cbe20ca1b1",
+      "code": "B-F2",
+      "pose": "open",
+      "variant": "checker",
+      "cube_count": 29,
+      "geometry_sha256": "69d6e52b8d10915b5ee8f815b27e3395d926893424ce9bc50f8dc2b971ceb6f1"
+    },
+    {
+      "path": "models/LifeRP_B-F2_open_lines_v15.bbmodel",
+      "sha256": "2a5341b67388149ffed5218b76286922ca85cea8f096ca1e138cf2b6162723df",
+      "code": "B-F2",
+      "pose": "open",
+      "variant": "lines",
+      "cube_count": 29,
+      "geometry_sha256": "69d6e52b8d10915b5ee8f815b27e3395d926893424ce9bc50f8dc2b971ceb6f1"
+    },
+    {
+      "path": "models/LifeRP_B-F2_relaxed_down_plain_v15.bbmodel",
+      "sha256": "84eaa417c335741a5ce785e6ed51fbb7aadb2411b12cd31cf35e20f104083d44",
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "variant": "plain",
+      "cube_count": 29,
+      "geometry_sha256": "76fc1c244dc93a252a15b59431dfa6bb01653bddbe2aacaceddd4f543ba64a69"
+    },
+    {
+      "path": "models/LifeRP_B-F2_relaxed_down_checker_v15.bbmodel",
+      "sha256": "2900fc1f27b3fe658025a6ea8a02d6a247f9d71a29a76a66a116db9e1d0d5fd3",
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "variant": "checker",
+      "cube_count": 29,
+      "geometry_sha256": "76fc1c244dc93a252a15b59431dfa6bb01653bddbe2aacaceddd4f543ba64a69"
+    },
+    {
+      "path": "models/LifeRP_B-F2_relaxed_down_lines_v15.bbmodel",
+      "sha256": "4a7b393e0add07842144d5a016263624db7c24e5ce8f557672f8a2e95448b399",
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "variant": "lines",
+      "cube_count": 29,
+      "geometry_sha256": "76fc1c244dc93a252a15b59431dfa6bb01653bddbe2aacaceddd4f543ba64a69"
+    }
+  ],
+  "geometry": [
+    {
+      "code": "B-M2",
+      "pose": "open",
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_L_palm"
+      ],
+      "all_other_element_geometry_and_metadata_preserved": true,
+      "feet_y_u": 0.0,
+      "top_y_u": 29.6,
+      "joins": [
+        {
+          "side": "R",
+          "palm_size_local_xyz_u": [
+            1.25,
+            2.0,
+            1.9
+          ],
+          "forearm_wrist_width_depth_u": [
+            2.000000000000001,
+            1.9
+          ],
+          "wrist_corner_max_error_u": 0.0,
+          "fingers": [
+            {
+              "finger": "index",
+              "sat_separation_u": -0.17646611731005546,
+              "overlap_volume_u3": 0.03582425086479836,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "middle",
+              "sat_separation_u": -0.15099055081101875,
+              "overlap_volume_u3": 0.03532841637028676,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "ring",
+              "sat_separation_u": -0.15099055081101875,
+              "overlap_volume_u3": 0.035328416370286955,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "little",
+              "sat_separation_u": -0.17646611731005502,
+              "overlap_volume_u3": 0.035824250864798256,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "thumb",
+              "sat_separation_u": -0.39052622690600736,
+              "overlap_volume_u3": 0.08972693228102745,
+              "root_pivot_inside_palm": true
+            }
+          ]
+        },
+        {
+          "side": "L",
+          "palm_size_local_xyz_u": [
+            1.25,
+            2.0,
+            1.9
+          ],
+          "forearm_wrist_width_depth_u": [
+            2.000000000000001,
+            1.9
+          ],
+          "wrist_corner_max_error_u": 0.0,
+          "fingers": [
+            {
+              "finger": "index",
+              "sat_separation_u": -0.17646611731005546,
+              "overlap_volume_u3": 0.03582425086479803,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "middle",
+              "sat_separation_u": -0.15099055081101875,
+              "overlap_volume_u3": 0.035328416370287115,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "ring",
+              "sat_separation_u": -0.15099055081101875,
+              "overlap_volume_u3": 0.03532841637028679,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "little",
+              "sat_separation_u": -0.17646611731005502,
+              "overlap_volume_u3": 0.03582425086479839,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "thumb",
+              "sat_separation_u": -0.39052622690600736,
+              "overlap_volume_u3": 0.08972693228102745,
+              "root_pivot_inside_palm": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "changed_elements": [
+        "hand_R_palm",
+        "hand_L_palm"
+      ],
+      "all_other_element_geometry_and_metadata_preserved": true,
+      "feet_y_u": 0.0,
+      "top_y_u": 29.6,
+      "joins": [
+        {
+          "side": "R",
+          "palm_size_local_xyz_u": [
+            1.25,
+            2.0,
+            1.9
+          ],
+          "forearm_wrist_width_depth_u": [
+            2.0000000000000004,
+            1.9
+          ],
+          "wrist_corner_max_error_u": 1.5659404410107856e-11,
+          "fingers": [
+            {
+              "finger": "index",
+              "sat_separation_u": -0.2285298536346423,
+              "overlap_volume_u3": 0.036574667974404576,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "middle",
+              "sat_separation_u": -0.24625542099680775,
+              "overlap_volume_u3": 0.03754991085611361,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "ring",
+              "sat_separation_u": -0.26086649087029157,
+              "overlap_volume_u3": 0.038332632374714896,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "little",
+              "sat_separation_u": -0.28232166316595486,
+              "overlap_volume_u3": 0.03930656604859326,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "thumb",
+              "sat_separation_u": -0.5077526440411093,
+              "overlap_volume_u3": 0.15005312384473915,
+              "root_pivot_inside_palm": true
+            }
+          ]
+        },
+        {
+          "side": "L",
+          "palm_size_local_xyz_u": [
+            1.25,
+            2.0,
+            1.9
+          ],
+          "forearm_wrist_width_depth_u": [
+            2.0000000000000004,
+            1.9
+          ],
+          "wrist_corner_max_error_u": 1.5659404410107856e-11,
+          "fingers": [
+            {
+              "finger": "index",
+              "sat_separation_u": -0.2285298536346423,
+              "overlap_volume_u3": 0.03657466797440456,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "middle",
+              "sat_separation_u": -0.24625542099680775,
+              "overlap_volume_u3": 0.03754991085611367,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "ring",
+              "sat_separation_u": -0.26086649087029157,
+              "overlap_volume_u3": 0.03833263237471502,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "little",
+              "sat_separation_u": -0.28232166316595486,
+              "overlap_volume_u3": 0.039306566048593256,
+              "root_pivot_inside_palm": true
+            },
+            {
+              "finger": "thumb",
+              "sat_separation_u": -0.5077526440411093,
+              "overlap_volume_u3": 0.15005312384473912,
+              "root_pivot_inside_palm": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B-F2",
+      "pose": "open",
+      "changed_elements": [
+        "chest",
+        "abdomen",
+        "breast_R",
+        "breast_L"
+      ],
+      "all_other_element_geometry_and_metadata_preserved": true,
+      "feet_y_u": 0.0,
+      "top_y_u": 28.4,
+      "joins": [
+        {
+          "side": "R",
+          "breast_size_u": [
+            3.1,
+            3.1000000000000014,
+            3.1
+          ],
+          "breast_origin_u": [
+            1.65,
+            20.318801985,
+            0.4
+          ],
+          "shoulder_to_chest": {
+            "sat_separation_u": -2.220446049250313e-15,
+            "intersection_volume_u3": 0.0
+          },
+          "breast_to_chest": {
+            "sat_separation_u": -2.8535989804678072,
+            "intersection_volume_u3": 19.754771150450512
+          },
+          "breast_to_abdomen": {
+            "sat_separation_u": -0.7894589643404533,
+            "intersection_volume_u3": 1.5524529882243714
+          }
+        },
+        {
+          "side": "L",
+          "breast_size_u": [
+            3.1,
+            3.1000000000000014,
+            3.1
+          ],
+          "breast_origin_u": [
+            -1.65,
+            20.318801985,
+            0.4
+          ],
+          "shoulder_to_chest": {
+            "sat_separation_u": -2.220446049250313e-15,
+            "intersection_volume_u3": 0.0
+          },
+          "breast_to_chest": {
+            "sat_separation_u": -2.8535989804678072,
+            "intersection_volume_u3": 19.754771150450512
+          },
+          "breast_to_abdomen": {
+            "sat_separation_u": -0.7894589643404533,
+            "intersection_volume_u3": 1.5524529882243712
+          }
+        }
+      ],
+      "torso_widths_u": {
+        "chest": 6.2,
+        "abdomen": 4.9,
+        "pelvis": 5.3
+      },
+      "abdomen_to_pelvis_inset_each_side_u": 0.19999999999999973
+    },
+    {
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "changed_elements": [
+        "chest",
+        "abdomen",
+        "breast_R",
+        "breast_L"
+      ],
+      "all_other_element_geometry_and_metadata_preserved": true,
+      "feet_y_u": 0.0,
+      "top_y_u": 28.4,
+      "joins": [
+        {
+          "side": "R",
+          "breast_size_u": [
+            3.1,
+            3.1000000000000014,
+            3.1
+          ],
+          "breast_origin_u": [
+            1.65,
+            20.318801985,
+            0.4
+          ],
+          "shoulder_to_chest": {
+            "sat_separation_u": -0.7369022063122874,
+            "intersection_volume_u3": 3.0137777947838265
+          },
+          "breast_to_chest": {
+            "sat_separation_u": -2.8535989804678072,
+            "intersection_volume_u3": 19.754771150450512
+          },
+          "breast_to_abdomen": {
+            "sat_separation_u": -0.7894589643404533,
+            "intersection_volume_u3": 1.5524529882243714
+          }
+        },
+        {
+          "side": "L",
+          "breast_size_u": [
+            3.1,
+            3.1000000000000014,
+            3.1
+          ],
+          "breast_origin_u": [
+            -1.65,
+            20.318801985,
+            0.4
+          ],
+          "shoulder_to_chest": {
+            "sat_separation_u": -0.7369022063122874,
+            "intersection_volume_u3": 3.013777794783828
+          },
+          "breast_to_chest": {
+            "sat_separation_u": -2.8535989804678072,
+            "intersection_volume_u3": 19.754771150450512
+          },
+          "breast_to_abdomen": {
+            "sat_separation_u": -0.7894589643404533,
+            "intersection_volume_u3": 1.5524529882243712
+          }
+        }
+      ],
+      "torso_widths_u": {
+        "chest": 6.2,
+        "abdomen": 4.9,
+        "pelvis": 5.3
+      },
+      "abdomen_to_pelvis_inset_each_side_u": 0.19999999999999973
+    }
+  ],
+  "uv": [
+    {
+      "code": "B-M2",
+      "face_count": 162,
+      "atlas_px": [
+        48,
+        96
+      ],
+      "minimum_face_gap_px": 1,
+      "face_front_uv": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "plain_rgba": [
+        160,
+        160,
+        160,
+        255
+      ],
+      "all_uv_endpoints_identical_to_v14": true,
+      "physical_dimension_changed_faces": [
+        {
+          "element": "hand_R_palm",
+          "face": "north",
+          "before_u": [
+            1.25,
+            1.8000000000000007
+          ],
+          "after_u": [
+            1.25,
+            2.0
+          ],
+          "pixels": [
+            1,
+            2
+          ],
+          "u_per_px": [
+            1.25,
+            1.0
+          ]
+        },
+        {
+          "element": "hand_R_palm",
+          "face": "east",
+          "before_u": [
+            1.7,
+            1.8000000000000007
+          ],
+          "after_u": [
+            1.9,
+            2.0
+          ],
+          "pixels": [
+            2,
+            2
+          ],
+          "u_per_px": [
+            0.95,
+            1.0
+          ]
+        },
+        {
+          "element": "hand_R_palm",
+          "face": "south",
+          "before_u": [
+            1.25,
+            1.8000000000000007
+          ],
+          "after_u": [
+            1.25,
+            2.0
+          ],
+          "pixels": [
+            1,
+            2
+          ],
+          "u_per_px": [
+            1.25,
+            1.0
+          ]
+        },
+        {
+          "element": "hand_R_palm",
+          "face": "west",
+          "before_u": [
+            1.7,
+            1.8000000000000007
+          ],
+          "after_u": [
+            1.9,
+            2.0
+          ],
+          "pixels": [
+            2,
+            2
+          ],
+          "u_per_px": [
+            0.95,
+            1.0
+          ]
+        },
+        {
+          "element": "hand_R_palm",
+          "face": "up",
+          "before_u": [
+            1.25,
+            1.7
+          ],
+          "after_u": [
+            1.25,
+            1.9
+          ],
+          "pixels": [
+            1,
+            2
+          ],
+          "u_per_px": [
+            1.25,
+            0.95
+          ]
+        },
+        {
+          "element": "hand_R_palm",
+          "face": "down",
+          "before_u": [
+            1.25,
+            1.7
+          ],
+          "after_u": [
+            1.25,
+            1.9
+          ],
+          "pixels": [
+            1,
+            2
+          ],
+          "u_per_px": [
+            1.25,
+            0.95
+          ]
+        },
+        {
+          "element": "hand_L_palm",
+          "face": "north",
+          "before_u": [
+            1.25,
+            1.8000000000000007
+          ],
+          "after_u": [
+            1.25,
+            2.0
+          ],
+          "pixels": [
+            1,
+            2
+          ],
+          "u_per_px": [
+            1.25,
+            1.0
+          ]
+        },
+        {
+          "element": "hand_L_palm",
+          "face": "east",
+          "before_u": [
+            1.7,
+            1.8000000000000007
+          ],
+          "after_u": [
+            1.9,
+            2.0
+          ],
+          "pixels": [
+            2,
+            2
+          ],
+          "u_per_px": [
+            0.95,
+            1.0
+          ]
+        },
+        {
+          "element": "hand_L_palm",
+          "face": "south",
+          "before_u": [
+            1.25,
+            1.8000000000000007
+          ],
+          "after_u": [
+            1.25,
+            2.0
+          ],
+          "pixels": [
+            1,
+            2
+          ],
+          "u_per_px": [
+            1.25,
+            1.0
+          ]
+        },
+        {
+          "element": "hand_L_palm",
+          "face": "west",
+          "before_u": [
+            1.7,
+            1.8000000000000007
+          ],
+          "after_u": [
+            1.9,
+            2.0
+          ],
+          "pixels": [
+            2,
+            2
+          ],
+          "u_per_px": [
+            0.95,
+            1.0
+          ]
+        },
+        {
+          "element": "hand_L_palm",
+          "face": "up",
+          "before_u": [
+            1.25,
+            1.7
+          ],
+          "after_u": [
+            1.25,
+            1.9
+          ],
+          "pixels": [
+            1,
+            2
+          ],
+          "u_per_px": [
+            1.25,
+            0.95
+          ]
+        },
+        {
+          "element": "hand_L_palm",
+          "face": "down",
+          "before_u": [
+            1.25,
+            1.7
+          ],
+          "after_u": [
+            1.25,
+            1.9
+          ],
+          "pixels": [
+            1,
+            2
+          ],
+          "u_per_px": [
+            1.25,
+            0.95
+          ]
+        }
+      ],
+      "changed_face_count": 12,
+      "checker_pixels": "Alternating each adjacent U/V texel on every face.",
+      "line_pixels": "Exactly one horizontal texture row on each side face; caps unmarked.",
+      "seam_limit": "Face-front 8x8 differs from 6x6 neighbours; cap/net cut checker phases are not an all-seams continuity claim."
+    },
+    {
+      "code": "B-F2",
+      "face_count": 174,
+      "atlas_px": [
+        48,
+        96
+      ],
+      "minimum_face_gap_px": 1,
+      "face_front_uv": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "plain_rgba": [
+        160,
+        160,
+        160,
+        255
+      ],
+      "all_uv_endpoints_identical_to_v14": true,
+      "physical_dimension_changed_faces": [
+        {
+          "element": "chest",
+          "face": "north",
+          "before_u": [
+            6.4,
+            3.6000000000000014
+          ],
+          "after_u": [
+            6.2,
+            3.6000000000000014
+          ],
+          "pixels": [
+            6,
+            4
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            0.9000000000000004
+          ]
+        },
+        {
+          "element": "chest",
+          "face": "south",
+          "before_u": [
+            6.4,
+            3.6000000000000014
+          ],
+          "after_u": [
+            6.2,
+            3.6000000000000014
+          ],
+          "pixels": [
+            6,
+            4
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            0.9000000000000004
+          ]
+        },
+        {
+          "element": "chest",
+          "face": "up",
+          "before_u": [
+            6.4,
+            3.2
+          ],
+          "after_u": [
+            6.2,
+            3.2
+          ],
+          "pixels": [
+            6,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0666666666666667
+          ]
+        },
+        {
+          "element": "chest",
+          "face": "down",
+          "before_u": [
+            6.4,
+            3.2
+          ],
+          "after_u": [
+            6.2,
+            3.2
+          ],
+          "pixels": [
+            6,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0666666666666667
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "north",
+          "before_u": [
+            5.1,
+            3.0
+          ],
+          "after_u": [
+            4.9,
+            3.0
+          ],
+          "pixels": [
+            5,
+            3
+          ],
+          "u_per_px": [
+            0.9800000000000001,
+            1.0
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "south",
+          "before_u": [
+            5.1,
+            3.0
+          ],
+          "after_u": [
+            4.9,
+            3.0
+          ],
+          "pixels": [
+            5,
+            3
+          ],
+          "u_per_px": [
+            0.9800000000000001,
+            1.0
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before_u": [
+            5.1,
+            2.6
+          ],
+          "after_u": [
+            4.9,
+            2.6
+          ],
+          "pixels": [
+            5,
+            3
+          ],
+          "u_per_px": [
+            0.9800000000000001,
+            0.8666666666666667
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before_u": [
+            5.1,
+            2.6
+          ],
+          "after_u": [
+            4.9,
+            2.6
+          ],
+          "pixels": [
+            5,
+            3
+          ],
+          "u_per_px": [
+            0.9800000000000001,
+            0.8666666666666667
+          ]
+        },
+        {
+          "element": "breast_R",
+          "face": "north",
+          "before_u": [
+            3.1999999999999997,
+            3.200000000000003
+          ],
+          "after_u": [
+            3.1,
+            3.1000000000000014
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333339
+          ]
+        },
+        {
+          "element": "breast_R",
+          "face": "east",
+          "before_u": [
+            3.1999999999999997,
+            3.200000000000003
+          ],
+          "after_u": [
+            3.1,
+            3.1000000000000014
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333339
+          ]
+        },
+        {
+          "element": "breast_R",
+          "face": "south",
+          "before_u": [
+            3.1999999999999997,
+            3.200000000000003
+          ],
+          "after_u": [
+            3.1,
+            3.1000000000000014
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333339
+          ]
+        },
+        {
+          "element": "breast_R",
+          "face": "west",
+          "before_u": [
+            3.1999999999999997,
+            3.200000000000003
+          ],
+          "after_u": [
+            3.1,
+            3.1000000000000014
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333339
+          ]
+        },
+        {
+          "element": "breast_R",
+          "face": "up",
+          "before_u": [
+            3.1999999999999997,
+            3.1999999999999997
+          ],
+          "after_u": [
+            3.1,
+            3.1
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333334
+          ]
+        },
+        {
+          "element": "breast_R",
+          "face": "down",
+          "before_u": [
+            3.1999999999999997,
+            3.1999999999999997
+          ],
+          "after_u": [
+            3.1,
+            3.1
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333334
+          ]
+        },
+        {
+          "element": "breast_L",
+          "face": "north",
+          "before_u": [
+            3.1999999999999997,
+            3.200000000000003
+          ],
+          "after_u": [
+            3.1,
+            3.1000000000000014
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333339
+          ]
+        },
+        {
+          "element": "breast_L",
+          "face": "east",
+          "before_u": [
+            3.1999999999999997,
+            3.200000000000003
+          ],
+          "after_u": [
+            3.1,
+            3.1000000000000014
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333339
+          ]
+        },
+        {
+          "element": "breast_L",
+          "face": "south",
+          "before_u": [
+            3.1999999999999997,
+            3.200000000000003
+          ],
+          "after_u": [
+            3.1,
+            3.1000000000000014
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333339
+          ]
+        },
+        {
+          "element": "breast_L",
+          "face": "west",
+          "before_u": [
+            3.1999999999999997,
+            3.200000000000003
+          ],
+          "after_u": [
+            3.1,
+            3.1000000000000014
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333339
+          ]
+        },
+        {
+          "element": "breast_L",
+          "face": "up",
+          "before_u": [
+            3.1999999999999997,
+            3.1999999999999997
+          ],
+          "after_u": [
+            3.1,
+            3.1
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333334
+          ]
+        },
+        {
+          "element": "breast_L",
+          "face": "down",
+          "before_u": [
+            3.1999999999999997,
+            3.1999999999999997
+          ],
+          "after_u": [
+            3.1,
+            3.1
+          ],
+          "pixels": [
+            3,
+            3
+          ],
+          "u_per_px": [
+            1.0333333333333334,
+            1.0333333333333334
+          ]
+        }
+      ],
+      "changed_face_count": 20,
+      "checker_pixels": "Alternating each adjacent U/V texel on every face.",
+      "line_pixels": "Exactly one horizontal texture row on each side face; caps unmarked.",
+      "seam_limit": "Face-front 8x8 differs from 6x6 neighbours; cap/net cut checker phases are not an all-seams continuity claim."
+    }
+  ],
+  "summary": {
+    "originals": 12,
+    "independent_geometry_states": 4,
+    "distinct_uv_faces": 336,
+    "geometric_changed_cube_count_both_codes": 6,
+    "dimension_changed_face_count": 32
+  },
+  "scope": "Static geometry and texture files only. Visual appearance, Blockbench GUI import, animation and MOD operation are separate checks."
+}

@@ -1,5 +1,15 @@
 # LifeRP 01-01｜B-M2・B-F2 無地素体ラフ
 
+**01-01 v15：男性の掌、女性の胸郭・胴だけを無地で比べる採用前の次版。** 修正元は `68ebafc` のv14。男性の掌を前腕の手首面と同じ幅2.0×厚み1.9uへ、女性の胸郭幅6.2u・胴幅4.9u・左右胸各3.1uへ。等身・頭・脚・腕の長さ、指と親指の支点、腰は引き継ぐ。
+
+[比較PDF（A3縦14頁）](v15/review.pdf)は **2頁（男性の開き手）→5頁（女性の全身）**から。3頁は腕下ろしの手首、6頁は女性の胸郭・胴の正面・真横・斜め。前後を同じ縮尺・照明の無地グレーで並べる。7〜11頁はチェック・1px線・アトラス、12〜13頁は寸法・変更面台帳、14頁は原本と検証範囲。
+
+顔8×8は空の無地。全身は48×96pxと整数UVを引き継ぎ、変更した面の実寸と画素密度を更新する。男女×2姿勢×無地／チェック／1px線の12原本。顔・髪・服・肌の描き込みは含めない。
+
+[設計書・寸法表](v15/design.md) ／ [12編集原本](v15/models/README.md) ／ [比較図版](v15/figures/) ／ [全336面CSV](v15/uv-faces.csv) ／ [変更6箱36面CSV](v15/uv-changed-faces.csv) ／ [刊行・検版記録](v15/publication-audit.md)。数値検査、図版・PDFの目視、固定コミット再取得の確認範囲は刊行記録で個別に扱う。採用確定・MOD実装は行わない。
+
+## v14の比較履歴・v15の直接修正元
+
 **01-01 v14：現在の等身・頭の大きさ・箱構成を保つ、顔8×8と全身整数UVの採用前比較。** 修正元は `538d232` のv13。男女の形状・小数寸法・関節支点を保持し、UVと塗り原本だけを更新した。
 
 [比較PDF（A3縦24頁）](v14/review.pdf)は **2頁（顔8×8と透過レイヤー）→7・8頁（男女の全身試し塗り）**から。3・4頁は顔の3状態×3方向、5・6頁は全身の3状態×3方向、9・10頁は2/4/8m相当、11〜13頁は境界・細い面、14・15頁はテンプレートと共通ルール、16〜23頁は全336面台帳。
@@ -22,7 +32,8 @@
 
 | 版／区分 | 内容 | 入口 |
 |---|---|---|
-| v14 現在の採用前比較 | 造形を保持。顔正面8×8、全身48×96整数UV・最小1px余白、透過レイヤーと仮服 | [24頁PDF](v14/review.pdf)、[設計](v14/design.md)、[12原本](v14/models/README.md)、[テンプレート](v14/templates/README.md)、[共通ルール](v14/common-uv-rules.md) |
+| v15 現在の採用前比較 | 男性掌を前腕断面へ、女性胸郭・胴を各0.2u絞り胸各3.1u。無地とUV診断、顔8×8は空欄 | [14頁PDF](v15/review.pdf)、[設計書](v15/design.md)、[12原本](v15/models/README.md)、[図版](v15/figures/)、[変更36面](v15/uv-changed-faces.csv) |
+| v14 比較履歴・v15の直接修正元 | 造形を保持。顔正面8×8、全身48×96整数UV・最小1px余白、透過レイヤーと仮服 | [24頁PDF](v14/review.pdf)、[設計](v14/design.md)、[12原本](v14/models/README.md)、[テンプレート](v14/templates/README.md)、[共通ルール](v14/common-uv-rules.md) |
 | v13 比較履歴・v14の直接修正元 | v12から胴X幅だけ縮小。全336面を1u=1pxのBox配置へ。小数の面・腰1.5u・指の制約を明記 | [PDF23頁](v13/review.pdf)、[設計書](v13/design.md)、[4原本・8表示ファイル](v13/models/README.md)、[8比較図](v13/figures/)、[UV展開](v13/uv/README.md)、[全336面CSV](v13/uv-faces.csv)、[刊行監査](v13/publication-audit.md) |
 | v12 比較履歴・v13の直接修正元 | v11から胴の短縮と太ももの同量延長、胴・腰の段差、女性胸各3.2u、腕関節間50：50 | [設計書](v12/design.md)、[PDF](v12/review.pdf)、[4編集原本](v12/models/)、[全変更箱CSV](v12/changed-boxes.csv)、[刊行監査](v12/publication-audit.md) |
 | v12 原本由来画像12枚 | 全身3方向・黒輪郭、胴腰と太ももの延長、女性胸、男女の腕、左右の開き手、概要 | [男性全身](v12/figures/B-M2-full-body-comparison.png)、[女性全身](v12/figures/B-F2-full-body-comparison.png)、[男性黒輪郭](v12/figures/B-M2-silhouette-comparison.png)、[女性黒輪郭](v12/figures/B-F2-silhouette-comparison.png)、[男性胴腰腿](v12/figures/B-M2-pelvis-comparison.png)、[女性胴腰腿](v12/figures/B-F2-pelvis-comparison.png)、[女性胸](v12/figures/B-F2-torso-comparison.png)、[男性腕](v12/figures/B-M2-arms-comparison.png)、[女性腕](v12/figures/B-F2-arms-comparison.png)、[男性両手](v12/figures/B-M2-open-hands-comparison.png)、[女性両手](v12/figures/B-F2-open-hands-comparison.png)、[概要](v12/figures/v12-overview.png) |
@@ -51,7 +62,7 @@
 
 ## v12の編集原本と確認範囲（比較履歴）
 
-以下はv12当時の記録。現行v13は冒頭の原本一覧・UV図を参照する。
+以下はv12当時の記録。現行v15は冒頭の原本一覧・UV資料を参照する。
 
 直接の修正元はGitHub `main` の `a975d880d90d763bf01179d1d96b00afae0843ad` にあるv11の4原本。資料保存点 `1dde281166e7c8d19a17de320b2a771f898b412f` と同じバイト列の原本を引き継ぐ。[修正元とハッシュ](v12/source-register.md) ／ [v12当時の統合指示](v12/request.md)。
 
