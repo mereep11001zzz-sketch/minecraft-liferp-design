@@ -1,0 +1,105 @@
+{
+  "edition": "v17",
+  "reviewed_at_utc": "2026-12-11T03:33:32.706939+00:00",
+  "client_date": "2026-12-11 JST",
+  "pdf_sha256": "32ea5b57c9e79d6f07fb4df4695263788a4c57c1c785377845bc4b3c36fe94ba",
+  "page_count": 7,
+  "all_pages_visually_opened": true,
+  "method": "Independent reviewers actually opened all final PNG pages: inspect_source pages1/2/3/6; audit_models pages4/5/7. Root additionally opened final page2 and the right-arm/male-reference figure. Each review is tied to the final PDF and page SHA-256. No corrections required.",
+  "corrections": [],
+  "per_page": [
+    {
+      "page": 1,
+      "title": "女性の前腕の太さだけ調整 / v17",
+      "render_sha256": "d1cde8c901a3e5a99b7c4707e79eaedaf6b27d2cc6f9d745489bd4412ab6225e",
+      "status": "PASS",
+      "reviewer": "inspect_source independent visual QA",
+      "notes": [
+        "Male right and left reference table lists upper arm width/depth 2.1x2.1u and forearm 2.0x1.9u, matching inspected source models.",
+        "Both male ratios are correctly stated as 20/21=95.238095% width and 19/21=90.476190% thickness. Female v16 ratios77.5%/72.5% and v17 ratios match the displayed dimensions.",
+        "Female target values are shown to six decimals as1.904762x1.809524u; the exact40/21x38/21u and12-decimal saved endpoint precision are stated below.",
+        "The text explicitly defines width as pre-rotation localX and thickness as localZ, avoiding ambiguity from the lowered arm pose.",
+        "Three male reference views are fully inside their panels; palms/fingers are not clipped. Figure labels identify malev16 as an unchanged reference.",
+        "Header, table, first-page reading guidance, Japanese glyphs and footer are legible with no clipping or missing characters observed."
+      ]
+    },
+    {
+      "page": 2,
+      "title": "B-F2 右腕 / 前腕の断面だけ調整",
+      "render_sha256": "89998e0f3f8dc68dba764a1adc0fdfd0d52aaee0bb3f2bf8be4fd1bd03c4e508",
+      "status": "PASS",
+      "reviewer": "inspect_source independent visual QA",
+      "notes": [
+        "Female right-arm comparison has v16 before on the top row and v17 candidate on the bottom, with front, outer-side and oblique columns clearly labeled.",
+        "Corresponding upper arms have matching apparent size and pose; wrist/finger placement matches within each pair, consistent with identical framing and scale.",
+        "The forearm is visibly wider/thicker in v17, while the palm and fingers retain their smaller source form. The wrist step is visible and not hidden.",
+        "No white air gap is visible at either elbow or wrist; dark lines at joints appear as face/shading boundaries.",
+        "All arm and finger geometry remains inside the frame. No text clipping, absent panels or broken Japanese glyphs observed.",
+        "Caption dimensions1.55x1.45u to1.904762x1.809524u and preserved4.0u forearm length are consistent with the generation measurements."
+      ]
+    },
+    {
+      "page": 3,
+      "title": "B-F2 左腕 / 右腕と同じ比率を適用",
+      "render_sha256": "8fe6c2308a9ce8912df66c033b97d574ab589a75b7b34d7d42e78cced23a0433",
+      "status": "PASS",
+      "reviewer": "inspect_source independent visual QA",
+      "notes": [
+        "Female left-arm comparison follows the same top-v16/bottom-v17 and three-view order as page2.",
+        "Left-arm pose and mirrored hand presentation remain consistent; the enlargement matches the right-arm treatment and has the same paired scale.",
+        "The unchanged palm creates a visible wrist step, which the caption explicitly acknowledges. No white separation at elbow or wrist is visible.",
+        "Fingertips, thumb, upper-arm edges and all captions fit inside their intended panels. Japanese text and footer are intact."
+      ]
+    },
+    {
+      "page": 4,
+      "title": "女性の全身 / 前腕以外の形を保持",
+      "render_sha256": "ae807361efeb3ccc147c9bd503552867656ae04a5402f69267e2dc5a36d7fe86",
+      "status": "PASS",
+      "reviewer": "independent audit_models agent",
+      "notes": [
+        "Actually viewed six full-body panels. Top v16, bottom v17, front/side/oblique ordering correct; same pose and framing. Before1.55x1.45 and after1.904762x1.809524 labels agree with saved models. Heads, hands and feet fully within panels. Only female forearm cross sections visibly change. No missing images, clipping or bad glyphs."
+      ]
+    },
+    {
+      "page": 5,
+      "title": "肘と手首 / 接触を保ち、掌の寸法を維持",
+      "render_sha256": "17751853fd5ddd9b1f458a1dfd70c3d6268831f29a1341454cc3a7661b325162",
+      "status": "PASS",
+      "reviewer": "independent audit_models agent",
+      "notes": [
+        "Actually viewed four centered end-face contact diagrams (not world-axis projections). Elbow upper-arm outer square2x2 and smaller forearm correctly represent before and after; wrist retained palm1.55x1.45 inside enlarged forearm correct. Width/depth steps before .225/.275 at elbow and0/0at wrist, after .047619/.095238 and .177381/.179762 all correct. Contact areas3.446712 and2.2475u2 agree with independent transformed-face audit. Text expressly says nominal0u within tolerance1x10^-8u including original rounded coordinates. No clipping or glyph issues."
+      ]
+    },
+    {
+      "page": 6,
+      "title": "UV / 前腕で必要になった範囲だけ補う",
+      "render_sha256": "188958d8c166ccd5d8e42aa557779ee477041b2a4518498915278e960b765396",
+      "status": "PASS",
+      "reviewer": "inspect_source independent visual QA",
+      "notes": [
+        "All eight UV diagnostic panels are present: right arm on top, left below; before/after checker and before/after1px-line columns.",
+        "Pairs use consistent framing and scale; thicker forearms and retained palm/finger shapes are visible.",
+        "Caption correctly limits the UV coordinate changes to female forearm east/west/up/down faces, extending thickness allocation1px to2px inside the existing48x96atlas.",
+        "Text accurately states24new pixels per texture and retention of previously used pixels; it does not falsely claim unchanged complete PNGbytes.",
+        "No obviously transparent or black unfilled expansion strip is visible in the gray/line diagnostic surfaces. Checker and line limits at island cuts are disclosed.",
+        "All panels and explanatory text are legible without clipping or missing glyphs."
+      ]
+    },
+    {
+      "page": 7,
+      "title": "変更UV・実測値 / 編集原本と確認範囲",
+      "render_sha256": "9af0eac620c2f1b42aa7c9ab5c2bff5dd9737e38893b089d9f64363cfe6a8113",
+      "status": "PASS",
+      "reviewer": "independent audit_models agent",
+      "notes": [
+        "Actually viewed eight-row UV ledger. Right/left E/W/UP/DN endpoints and reversed cap coordinates match saved files. Eight UV changes vs twelve physical face changes clearly distinguished; N/S retain2x4px while physical width changes. Stored12decimal dimensions correct.267checks/0failures,6female candidates and6male source references,27unchanged female elements all match audit. Model navigation and plain/open/relaxed_down words intact. No clipped lines or garbled glyphs."
+      ]
+    }
+  ],
+  "remaining_visual_defects": [],
+  "limitations": [
+    "Static source-derived images and PDF only; no GUI, animation or runtime claim.",
+    "Precise dimensions, camera equality and pixel preservation depend on numerical and hash audits, not pictures alone."
+  ]
+}

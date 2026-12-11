@@ -1,0 +1,5176 @@
+{
+  "edition": "v17",
+  "source_commit": "b42f7be1ed75e7387c18abb28658470c83c97e14",
+  "method": "Independent inspection of saved JSON/PNG files, fixed git objects, UV ledgers and rotated box contacts; no generator imports.",
+  "scope": "Six female model variants; six unchanged male v16 reference models; static model geometry only.",
+  "tolerance_u": 1e-08,
+  "measurement_comparison_tolerance": 2e-09,
+  "model_count": 6,
+  "male_reference_model_count": 6,
+  "unique_geometry_pose_count": 2,
+  "unique_sex_face_count": 336,
+  "unique_changed_uv_face_count": 8,
+  "unique_physical_changed_face_count": 12,
+  "check_count": 267,
+  "passed_count": 267,
+  "failure_count": 0,
+  "all_checks_passed": true,
+  "measured_reference": {
+    "male_upper_width_depth_u": [
+      2.1,
+      2.1
+    ],
+    "male_lower_width_depth_u": [
+      2.0,
+      1.9
+    ],
+    "width_ratio_fraction": "20/21",
+    "depth_ratio_fraction": "19/21",
+    "female_target_width_fraction": "40/21",
+    "female_target_depth_fraction": "38/21",
+    "female_target_width_depth_u": [
+      1.9047619047619047,
+      1.8095238095238095
+    ]
+  },
+  "models": [
+    {
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "pose": "open",
+      "variant": "plain",
+      "source_sha256": "a655721881cd073bcee355eddceffb6546f853df206ba34946e080bd16c7501c",
+      "source_git_blob": "b51f3f9ed969bad9cec2a8f53d528a23cc374647",
+      "candidate_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+      "candidate_git_blob": "ca8f08b7dbd31f2533b6b31e5918b4caa82be192",
+      "side_metrics": [
+        {
+          "side": "R",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            7.4,
+            19.3,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        },
+        {
+          "side": "L",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            -7.4,
+            19.3,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        }
+      ],
+      "before_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000043,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.2475000000000063,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000043,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.2475000000000063,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "after_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.9047619047620046,
+          "contact_depth_u": 1.809523809524,
+          "contact_area_u2": 3.4467120181411333,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.9047619047620046,
+          "contact_depth_u": 1.809523809524,
+          "contact_area_u2": 3.4467120181411333,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "changed_uv_faces": [
+        {
+          "element": "arm_R_lower",
+          "face": "east",
+          "before": [
+            35,
+            64,
+            36,
+            68
+          ],
+          "after": [
+            35,
+            64,
+            37,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "west",
+          "before": [
+            41,
+            64,
+            42,
+            68
+          ],
+          "after": [
+            41,
+            64,
+            43,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "up",
+          "before": [
+            40,
+            62,
+            38,
+            61
+          ],
+          "after": [
+            40,
+            63,
+            38,
+            61
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "down",
+          "before": [
+            43,
+            61,
+            41,
+            62
+          ],
+          "after": [
+            43,
+            61,
+            41,
+            63
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "east",
+          "before": [
+            1,
+            73,
+            2,
+            77
+          ],
+          "after": [
+            1,
+            73,
+            3,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "west",
+          "before": [
+            7,
+            73,
+            8,
+            77
+          ],
+          "after": [
+            7,
+            73,
+            9,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "up",
+          "before": [
+            6,
+            71,
+            4,
+            70
+          ],
+          "after": [
+            6,
+            72,
+            4,
+            70
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "down",
+          "before": [
+            9,
+            70,
+            7,
+            71
+          ],
+          "after": [
+            9,
+            70,
+            7,
+            72
+          ]
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "before_sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "after_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce"
+        },
+        {
+          "variant": "checker",
+          "before_sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "after_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82"
+        },
+        {
+          "variant": "lines",
+          "before_sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "after_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005"
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/8/faces/down/uv/3",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/east/uv/2",
+          "before": 36,
+          "after": 37
+        },
+        {
+          "path": "/elements/8/faces/up/uv/1",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/west/uv/2",
+          "before": 42,
+          "after": 43
+        },
+        {
+          "path": "/elements/8/from/0",
+          "before": 6.625,
+          "after": 6.447619047619
+        },
+        {
+          "path": "/elements/8/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/8/to/0",
+          "before": 8.175,
+          "after": 8.352380952381
+        },
+        {
+          "path": "/elements/8/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/elements/16/faces/down/uv/3",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/east/uv/2",
+          "before": 2,
+          "after": 3
+        },
+        {
+          "path": "/elements/16/faces/up/uv/1",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/west/uv/2",
+          "before": 8,
+          "after": 9
+        },
+        {
+          "path": "/elements/16/from/0",
+          "before": -8.175,
+          "after": -8.352380952381
+        },
+        {
+          "path": "/elements/16/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/16/to/0",
+          "before": -6.625,
+          "after": -6.447619047619
+        },
+        {
+          "path": "/elements/16/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v16_open_plain",
+          "after": "liferp_b_f2_v17_open_plain"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v16 open plain - static unadopted comparison",
+          "after": "LifeRP B-F2 v17 open plain - static unadopted comparison"
+        },
+        {
+          "path": "/textures/0/source",
+          "before_string_sha256": "837fd6d8dc635c4d9c8cafb19ea66e8f01d412cb2e4d63430e2b0d40a0528500",
+          "after_string_sha256": "305620edc2a4d6daace445caab0da5c86065dfeed29e61928169ec47c5209956"
+        },
+        {
+          "path": "/textures/1/source",
+          "before_string_sha256": "e691e4c3f4e80ac97fdcb24ffa98268b05e917c0dcc36aabd0637fd18fc8d393",
+          "after_string_sha256": "91b40ff5927e3f6d0886486677b28a84855650f7d50096147c7df2a1b1505924"
+        },
+        {
+          "path": "/textures/2/source",
+          "before_string_sha256": "6c43ae7dbc0171d5b8176b92b4bf86d1343b24c2cf85dbdc98489b9452ad2239",
+          "after_string_sha256": "4196af0b6a2c14311954c1ac58582b5535d9a8b3a03682c55cfb9d06ea8c8540"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "pose": "open",
+      "variant": "checker",
+      "source_sha256": "6effac084e4fa66b6dfc2d7a89723c73f4e69f9a4deb1881f74cccb724f1ad20",
+      "source_git_blob": "1d14725f630fd01e3fdda5d56cc3db3a28f54d12",
+      "candidate_sha256": "4c4cf20090e4a5a501f3510fa4a1963019078181923270049c70dd655ad22a30",
+      "candidate_git_blob": "30039298f9d6a42604d63cd0b1d5fb39f9fff744",
+      "side_metrics": [
+        {
+          "side": "R",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            7.4,
+            19.3,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        },
+        {
+          "side": "L",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            -7.4,
+            19.3,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        }
+      ],
+      "before_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000043,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.2475000000000063,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000043,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.2475000000000063,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "after_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.9047619047620046,
+          "contact_depth_u": 1.809523809524,
+          "contact_area_u2": 3.4467120181411333,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.9047619047620046,
+          "contact_depth_u": 1.809523809524,
+          "contact_area_u2": 3.4467120181411333,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "changed_uv_faces": [
+        {
+          "element": "arm_R_lower",
+          "face": "east",
+          "before": [
+            35,
+            64,
+            36,
+            68
+          ],
+          "after": [
+            35,
+            64,
+            37,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "west",
+          "before": [
+            41,
+            64,
+            42,
+            68
+          ],
+          "after": [
+            41,
+            64,
+            43,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "up",
+          "before": [
+            40,
+            62,
+            38,
+            61
+          ],
+          "after": [
+            40,
+            63,
+            38,
+            61
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "down",
+          "before": [
+            43,
+            61,
+            41,
+            62
+          ],
+          "after": [
+            43,
+            61,
+            41,
+            63
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "east",
+          "before": [
+            1,
+            73,
+            2,
+            77
+          ],
+          "after": [
+            1,
+            73,
+            3,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "west",
+          "before": [
+            7,
+            73,
+            8,
+            77
+          ],
+          "after": [
+            7,
+            73,
+            9,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "up",
+          "before": [
+            6,
+            71,
+            4,
+            70
+          ],
+          "after": [
+            6,
+            72,
+            4,
+            70
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "down",
+          "before": [
+            9,
+            70,
+            7,
+            71
+          ],
+          "after": [
+            9,
+            70,
+            7,
+            72
+          ]
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "before_sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "after_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce"
+        },
+        {
+          "variant": "checker",
+          "before_sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "after_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82"
+        },
+        {
+          "variant": "lines",
+          "before_sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "after_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005"
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/8/faces/down/uv/3",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/east/uv/2",
+          "before": 36,
+          "after": 37
+        },
+        {
+          "path": "/elements/8/faces/up/uv/1",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/west/uv/2",
+          "before": 42,
+          "after": 43
+        },
+        {
+          "path": "/elements/8/from/0",
+          "before": 6.625,
+          "after": 6.447619047619
+        },
+        {
+          "path": "/elements/8/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/8/to/0",
+          "before": 8.175,
+          "after": 8.352380952381
+        },
+        {
+          "path": "/elements/8/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/elements/16/faces/down/uv/3",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/east/uv/2",
+          "before": 2,
+          "after": 3
+        },
+        {
+          "path": "/elements/16/faces/up/uv/1",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/west/uv/2",
+          "before": 8,
+          "after": 9
+        },
+        {
+          "path": "/elements/16/from/0",
+          "before": -8.175,
+          "after": -8.352380952381
+        },
+        {
+          "path": "/elements/16/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/16/to/0",
+          "before": -6.625,
+          "after": -6.447619047619
+        },
+        {
+          "path": "/elements/16/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v16_open_checker",
+          "after": "liferp_b_f2_v17_open_checker"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v16 open checker - static unadopted comparison",
+          "after": "LifeRP B-F2 v17 open checker - static unadopted comparison"
+        },
+        {
+          "path": "/textures/0/source",
+          "before_string_sha256": "837fd6d8dc635c4d9c8cafb19ea66e8f01d412cb2e4d63430e2b0d40a0528500",
+          "after_string_sha256": "305620edc2a4d6daace445caab0da5c86065dfeed29e61928169ec47c5209956"
+        },
+        {
+          "path": "/textures/1/source",
+          "before_string_sha256": "e691e4c3f4e80ac97fdcb24ffa98268b05e917c0dcc36aabd0637fd18fc8d393",
+          "after_string_sha256": "91b40ff5927e3f6d0886486677b28a84855650f7d50096147c7df2a1b1505924"
+        },
+        {
+          "path": "/textures/2/source",
+          "before_string_sha256": "6c43ae7dbc0171d5b8176b92b4bf86d1343b24c2cf85dbdc98489b9452ad2239",
+          "after_string_sha256": "4196af0b6a2c14311954c1ac58582b5535d9a8b3a03682c55cfb9d06ea8c8540"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "pose": "open",
+      "variant": "lines",
+      "source_sha256": "aa3a3365c9d88d0481a614e3805538c990b207159fbc01da8c73afc179b1f7b7",
+      "source_git_blob": "ea025acb53e844d1cf2b480e9eb634f76d21155a",
+      "candidate_sha256": "cffe261512595e5487b7e03238dc789fa1793fc28d050b310839c96a2f8b3126",
+      "candidate_git_blob": "feec7028fc48c3d278d42fb0eb6b4a89ccaeb7ec",
+      "side_metrics": [
+        {
+          "side": "R",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            7.4,
+            19.3,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        },
+        {
+          "side": "L",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            -7.4,
+            19.3,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        }
+      ],
+      "before_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000043,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.2475000000000063,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000043,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.2475000000000063,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "after_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.9047619047620046,
+          "contact_depth_u": 1.809523809524,
+          "contact_area_u2": 3.4467120181411333,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 0.0,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 8.881784197001252e-16,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.9047619047620046,
+          "contact_depth_u": 1.809523809524,
+          "contact_area_u2": 3.4467120181411333,
+          "max_sat_separation_u": -8.881784197001252e-16,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 0.0,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 0.0,
+          "center_distance_u": 3.552713678800501e-15,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.45,
+          "contact_area_u2": 2.247500000000001,
+          "max_sat_separation_u": 0.0,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "changed_uv_faces": [
+        {
+          "element": "arm_R_lower",
+          "face": "east",
+          "before": [
+            35,
+            64,
+            36,
+            68
+          ],
+          "after": [
+            35,
+            64,
+            37,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "west",
+          "before": [
+            41,
+            64,
+            42,
+            68
+          ],
+          "after": [
+            41,
+            64,
+            43,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "up",
+          "before": [
+            40,
+            62,
+            38,
+            61
+          ],
+          "after": [
+            40,
+            63,
+            38,
+            61
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "down",
+          "before": [
+            43,
+            61,
+            41,
+            62
+          ],
+          "after": [
+            43,
+            61,
+            41,
+            63
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "east",
+          "before": [
+            1,
+            73,
+            2,
+            77
+          ],
+          "after": [
+            1,
+            73,
+            3,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "west",
+          "before": [
+            7,
+            73,
+            8,
+            77
+          ],
+          "after": [
+            7,
+            73,
+            9,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "up",
+          "before": [
+            6,
+            71,
+            4,
+            70
+          ],
+          "after": [
+            6,
+            72,
+            4,
+            70
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "down",
+          "before": [
+            9,
+            70,
+            7,
+            71
+          ],
+          "after": [
+            9,
+            70,
+            7,
+            72
+          ]
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "before_sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "after_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce"
+        },
+        {
+          "variant": "checker",
+          "before_sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "after_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82"
+        },
+        {
+          "variant": "lines",
+          "before_sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "after_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005"
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/8/faces/down/uv/3",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/east/uv/2",
+          "before": 36,
+          "after": 37
+        },
+        {
+          "path": "/elements/8/faces/up/uv/1",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/west/uv/2",
+          "before": 42,
+          "after": 43
+        },
+        {
+          "path": "/elements/8/from/0",
+          "before": 6.625,
+          "after": 6.447619047619
+        },
+        {
+          "path": "/elements/8/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/8/to/0",
+          "before": 8.175,
+          "after": 8.352380952381
+        },
+        {
+          "path": "/elements/8/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/elements/16/faces/down/uv/3",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/east/uv/2",
+          "before": 2,
+          "after": 3
+        },
+        {
+          "path": "/elements/16/faces/up/uv/1",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/west/uv/2",
+          "before": 8,
+          "after": 9
+        },
+        {
+          "path": "/elements/16/from/0",
+          "before": -8.175,
+          "after": -8.352380952381
+        },
+        {
+          "path": "/elements/16/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/16/to/0",
+          "before": -6.625,
+          "after": -6.447619047619
+        },
+        {
+          "path": "/elements/16/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v16_open_lines",
+          "after": "liferp_b_f2_v17_open_lines"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v16 open lines - static unadopted comparison",
+          "after": "LifeRP B-F2 v17 open lines - static unadopted comparison"
+        },
+        {
+          "path": "/textures/0/source",
+          "before_string_sha256": "837fd6d8dc635c4d9c8cafb19ea66e8f01d412cb2e4d63430e2b0d40a0528500",
+          "after_string_sha256": "305620edc2a4d6daace445caab0da5c86065dfeed29e61928169ec47c5209956"
+        },
+        {
+          "path": "/textures/1/source",
+          "before_string_sha256": "e691e4c3f4e80ac97fdcb24ffa98268b05e917c0dcc36aabd0637fd18fc8d393",
+          "after_string_sha256": "91b40ff5927e3f6d0886486677b28a84855650f7d50096147c7df2a1b1505924"
+        },
+        {
+          "path": "/textures/2/source",
+          "before_string_sha256": "6c43ae7dbc0171d5b8176b92b4bf86d1343b24c2cf85dbdc98489b9452ad2239",
+          "after_string_sha256": "4196af0b6a2c14311954c1ac58582b5535d9a8b3a03682c55cfb9d06ea8c8540"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "pose": "relaxed_down",
+      "variant": "plain",
+      "source_sha256": "52c1668df66f67f1ab2647055bdb7af60f68ae3d92c902e15ff26d93eb0a5c04",
+      "source_git_blob": "dc3f420769b3401edfc70b171a826ad8d58bef9b",
+      "candidate_sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+      "candidate_git_blob": "0f46cd77a5609b2996768e24b88364e0b57ea513",
+      "side_metrics": [
+        {
+          "side": "R",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            4.094592710600001,
+            15.360768987899998,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        },
+        {
+          "side": "L",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            -4.094592710600001,
+            15.360768987899998,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        }
+      ],
+      "before_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 3.552713678800501e-15,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330309701e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000005,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 4.248512652793579e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410205947e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.449999999959732,
+          "contact_area_u2": 2.247499999937585,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 3.552713678800501e-15,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330309701e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000005,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 4.248512652793579e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410205947e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.449999999959732,
+          "contact_area_u2": 2.247499999937585,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "after_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330338744e-11,
+          "contact_width_u": 1.9047619047620001,
+          "contact_depth_u": 1.8095238095239994,
+          "contact_area_u2": 3.446712018141124,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 4.248335017109639e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410332291e-11,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000014,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330338744e-11,
+          "contact_width_u": 1.9047619047620001,
+          "contact_depth_u": 1.8095238095239994,
+          "contact_area_u2": 3.446712018141124,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 4.248335017109639e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410332291e-11,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000014,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "changed_uv_faces": [
+        {
+          "element": "arm_R_lower",
+          "face": "east",
+          "before": [
+            35,
+            64,
+            36,
+            68
+          ],
+          "after": [
+            35,
+            64,
+            37,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "west",
+          "before": [
+            41,
+            64,
+            42,
+            68
+          ],
+          "after": [
+            41,
+            64,
+            43,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "up",
+          "before": [
+            40,
+            62,
+            38,
+            61
+          ],
+          "after": [
+            40,
+            63,
+            38,
+            61
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "down",
+          "before": [
+            43,
+            61,
+            41,
+            62
+          ],
+          "after": [
+            43,
+            61,
+            41,
+            63
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "east",
+          "before": [
+            1,
+            73,
+            2,
+            77
+          ],
+          "after": [
+            1,
+            73,
+            3,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "west",
+          "before": [
+            7,
+            73,
+            8,
+            77
+          ],
+          "after": [
+            7,
+            73,
+            9,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "up",
+          "before": [
+            6,
+            71,
+            4,
+            70
+          ],
+          "after": [
+            6,
+            72,
+            4,
+            70
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "down",
+          "before": [
+            9,
+            70,
+            7,
+            71
+          ],
+          "after": [
+            9,
+            70,
+            7,
+            72
+          ]
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "before_sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "after_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce"
+        },
+        {
+          "variant": "checker",
+          "before_sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "after_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82"
+        },
+        {
+          "variant": "lines",
+          "before_sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "after_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005"
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/8/faces/down/uv/3",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/east/uv/2",
+          "before": 36,
+          "after": 37
+        },
+        {
+          "path": "/elements/8/faces/up/uv/1",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/west/uv/2",
+          "before": 42,
+          "after": 43
+        },
+        {
+          "path": "/elements/8/from/0",
+          "before": 3.3195927106,
+          "after": 3.142211758219
+        },
+        {
+          "path": "/elements/8/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/8/to/0",
+          "before": 4.8695927106,
+          "after": 5.046973662981
+        },
+        {
+          "path": "/elements/8/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/elements/16/faces/down/uv/3",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/east/uv/2",
+          "before": 2,
+          "after": 3
+        },
+        {
+          "path": "/elements/16/faces/up/uv/1",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/west/uv/2",
+          "before": 8,
+          "after": 9
+        },
+        {
+          "path": "/elements/16/from/0",
+          "before": -4.8695927106,
+          "after": -5.046973662981
+        },
+        {
+          "path": "/elements/16/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/16/to/0",
+          "before": -3.3195927106,
+          "after": -3.142211758219
+        },
+        {
+          "path": "/elements/16/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v16_relaxed_down_plain",
+          "after": "liferp_b_f2_v17_relaxed_down_plain"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v16 relaxed_down plain - static unadopted comparison",
+          "after": "LifeRP B-F2 v17 relaxed_down plain - static unadopted comparison"
+        },
+        {
+          "path": "/textures/0/source",
+          "before_string_sha256": "837fd6d8dc635c4d9c8cafb19ea66e8f01d412cb2e4d63430e2b0d40a0528500",
+          "after_string_sha256": "305620edc2a4d6daace445caab0da5c86065dfeed29e61928169ec47c5209956"
+        },
+        {
+          "path": "/textures/1/source",
+          "before_string_sha256": "e691e4c3f4e80ac97fdcb24ffa98268b05e917c0dcc36aabd0637fd18fc8d393",
+          "after_string_sha256": "91b40ff5927e3f6d0886486677b28a84855650f7d50096147c7df2a1b1505924"
+        },
+        {
+          "path": "/textures/2/source",
+          "before_string_sha256": "6c43ae7dbc0171d5b8176b92b4bf86d1343b24c2cf85dbdc98489b9452ad2239",
+          "after_string_sha256": "4196af0b6a2c14311954c1ac58582b5535d9a8b3a03682c55cfb9d06ea8c8540"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "pose": "relaxed_down",
+      "variant": "checker",
+      "source_sha256": "a94439e15b373a923c9d1372b4c5a41ba3cf040708a45973b301bb8fe14624f0",
+      "source_git_blob": "90c6d3bd91ebea37dd2e0a6960819b17fd7f9d92",
+      "candidate_sha256": "57a0aac15bd747245f04536beb9cf0fd880400cb625093130318034672703ad3",
+      "candidate_git_blob": "10a9776280b99653881b38176cb695c57337143a",
+      "side_metrics": [
+        {
+          "side": "R",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            4.094592710600001,
+            15.360768987899998,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        },
+        {
+          "side": "L",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            -4.094592710600001,
+            15.360768987899998,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        }
+      ],
+      "before_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 3.552713678800501e-15,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330309701e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000005,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 4.248512652793579e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410205947e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.449999999959732,
+          "contact_area_u2": 2.247499999937585,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 3.552713678800501e-15,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330309701e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000005,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 4.248512652793579e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410205947e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.449999999959732,
+          "contact_area_u2": 2.247499999937585,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "after_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330338744e-11,
+          "contact_width_u": 1.9047619047620001,
+          "contact_depth_u": 1.8095238095239994,
+          "contact_area_u2": 3.446712018141124,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 4.248335017109639e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410332291e-11,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000014,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330338744e-11,
+          "contact_width_u": 1.9047619047620001,
+          "contact_depth_u": 1.8095238095239994,
+          "contact_area_u2": 3.446712018141124,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 4.248335017109639e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410332291e-11,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000014,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "changed_uv_faces": [
+        {
+          "element": "arm_R_lower",
+          "face": "east",
+          "before": [
+            35,
+            64,
+            36,
+            68
+          ],
+          "after": [
+            35,
+            64,
+            37,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "west",
+          "before": [
+            41,
+            64,
+            42,
+            68
+          ],
+          "after": [
+            41,
+            64,
+            43,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "up",
+          "before": [
+            40,
+            62,
+            38,
+            61
+          ],
+          "after": [
+            40,
+            63,
+            38,
+            61
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "down",
+          "before": [
+            43,
+            61,
+            41,
+            62
+          ],
+          "after": [
+            43,
+            61,
+            41,
+            63
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "east",
+          "before": [
+            1,
+            73,
+            2,
+            77
+          ],
+          "after": [
+            1,
+            73,
+            3,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "west",
+          "before": [
+            7,
+            73,
+            8,
+            77
+          ],
+          "after": [
+            7,
+            73,
+            9,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "up",
+          "before": [
+            6,
+            71,
+            4,
+            70
+          ],
+          "after": [
+            6,
+            72,
+            4,
+            70
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "down",
+          "before": [
+            9,
+            70,
+            7,
+            71
+          ],
+          "after": [
+            9,
+            70,
+            7,
+            72
+          ]
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "before_sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "after_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce"
+        },
+        {
+          "variant": "checker",
+          "before_sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "after_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82"
+        },
+        {
+          "variant": "lines",
+          "before_sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "after_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005"
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/8/faces/down/uv/3",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/east/uv/2",
+          "before": 36,
+          "after": 37
+        },
+        {
+          "path": "/elements/8/faces/up/uv/1",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/west/uv/2",
+          "before": 42,
+          "after": 43
+        },
+        {
+          "path": "/elements/8/from/0",
+          "before": 3.3195927106,
+          "after": 3.142211758219
+        },
+        {
+          "path": "/elements/8/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/8/to/0",
+          "before": 4.8695927106,
+          "after": 5.046973662981
+        },
+        {
+          "path": "/elements/8/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/elements/16/faces/down/uv/3",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/east/uv/2",
+          "before": 2,
+          "after": 3
+        },
+        {
+          "path": "/elements/16/faces/up/uv/1",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/west/uv/2",
+          "before": 8,
+          "after": 9
+        },
+        {
+          "path": "/elements/16/from/0",
+          "before": -4.8695927106,
+          "after": -5.046973662981
+        },
+        {
+          "path": "/elements/16/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/16/to/0",
+          "before": -3.3195927106,
+          "after": -3.142211758219
+        },
+        {
+          "path": "/elements/16/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v16_relaxed_down_checker",
+          "after": "liferp_b_f2_v17_relaxed_down_checker"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v16 relaxed_down checker - static unadopted comparison",
+          "after": "LifeRP B-F2 v17 relaxed_down checker - static unadopted comparison"
+        },
+        {
+          "path": "/textures/0/source",
+          "before_string_sha256": "837fd6d8dc635c4d9c8cafb19ea66e8f01d412cb2e4d63430e2b0d40a0528500",
+          "after_string_sha256": "305620edc2a4d6daace445caab0da5c86065dfeed29e61928169ec47c5209956"
+        },
+        {
+          "path": "/textures/1/source",
+          "before_string_sha256": "e691e4c3f4e80ac97fdcb24ffa98268b05e917c0dcc36aabd0637fd18fc8d393",
+          "after_string_sha256": "91b40ff5927e3f6d0886486677b28a84855650f7d50096147c7df2a1b1505924"
+        },
+        {
+          "path": "/textures/2/source",
+          "before_string_sha256": "6c43ae7dbc0171d5b8176b92b4bf86d1343b24c2cf85dbdc98489b9452ad2239",
+          "after_string_sha256": "4196af0b6a2c14311954c1ac58582b5535d9a8b3a03682c55cfb9d06ea8c8540"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "pose": "relaxed_down",
+      "variant": "lines",
+      "source_sha256": "17f9482dbacc4fdceeef4678da0c7d699c213f5f22c7a1b6ea8a3f59a7a1f675",
+      "source_git_blob": "239faa44a674014d7a84e53f9e37e10f75554b1e",
+      "candidate_sha256": "5ab757f734fd98f3e34f440be58dc11f836713ec237d79919fe173db699eb0b2",
+      "candidate_git_blob": "0ce383a064fa66cc1e954cf053142980082fb427",
+      "side_metrics": [
+        {
+          "side": "R",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            4.094592710600001,
+            15.360768987899998,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        },
+        {
+          "side": "L",
+          "before_dimensions_u": [
+            1.55,
+            4.0,
+            1.45
+          ],
+          "after_dimensions_u": [
+            1.904761904762,
+            4.0,
+            1.809523809524
+          ],
+          "center_local_u": [
+            -4.094592710600001,
+            15.360768987899998,
+            0.0
+          ],
+          "width_ratio": 0.952380952381,
+          "depth_ratio": 0.904761904762,
+          "elbow_steps_each_side_u": [
+            0.04761904761900004,
+            0.09523809523799998
+          ],
+          "wrist_steps_each_side_u": [
+            0.17738095238099993,
+            0.17976190476200005
+          ]
+        }
+      ],
+      "before_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 3.552713678800501e-15,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330309701e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000005,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 4.248512652793579e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410205947e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.449999999959732,
+          "contact_area_u2": 2.247499999937585,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 3.552713678800501e-15,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330309701e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000005,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 4.248512652793579e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410205947e-11,
+          "contact_width_u": 1.5500000000000003,
+          "contact_depth_u": 1.449999999959732,
+          "contact_area_u2": 2.247499999937585,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "after_contacts": [
+        {
+          "joint": "elbow",
+          "side": "R",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330338744e-11,
+          "contact_width_u": 1.9047619047620001,
+          "contact_depth_u": 1.8095238095239994,
+          "contact_area_u2": 3.446712018141124,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "R",
+          "plane_center_gap_u": 4.248335017109639e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410332291e-11,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000014,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "elbow",
+          "side": "L",
+          "plane_center_gap_u": 3.863576125695545e-11,
+          "face_planarity_error_u": 0.0,
+          "in_plane_alignment_error_u": 8.881784197001252e-16,
+          "center_distance_u": 8.487984330338744e-11,
+          "contact_width_u": 1.9047619047620001,
+          "contact_depth_u": 1.8095238095239994,
+          "contact_area_u2": 3.446712018141124,
+          "max_sat_separation_u": 3.863220854327665e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        },
+        {
+          "joint": "wrist",
+          "side": "L",
+          "plane_center_gap_u": 4.248335017109639e-11,
+          "face_planarity_error_u": 1.7763568394002505e-15,
+          "in_plane_alignment_error_u": 1.1102230246251565e-16,
+          "center_distance_u": 5.853489410332291e-11,
+          "contact_width_u": 1.5500000000000007,
+          "contact_depth_u": 1.4500000000000002,
+          "contact_area_u2": 2.2475000000000014,
+          "max_sat_separation_u": -4.248512652793579e-11,
+          "sat_axes_evaluated": 12,
+          "nominal_gap_u_at_tolerance": 0
+        }
+      ],
+      "changed_uv_faces": [
+        {
+          "element": "arm_R_lower",
+          "face": "east",
+          "before": [
+            35,
+            64,
+            36,
+            68
+          ],
+          "after": [
+            35,
+            64,
+            37,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "west",
+          "before": [
+            41,
+            64,
+            42,
+            68
+          ],
+          "after": [
+            41,
+            64,
+            43,
+            68
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "up",
+          "before": [
+            40,
+            62,
+            38,
+            61
+          ],
+          "after": [
+            40,
+            63,
+            38,
+            61
+          ]
+        },
+        {
+          "element": "arm_R_lower",
+          "face": "down",
+          "before": [
+            43,
+            61,
+            41,
+            62
+          ],
+          "after": [
+            43,
+            61,
+            41,
+            63
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "east",
+          "before": [
+            1,
+            73,
+            2,
+            77
+          ],
+          "after": [
+            1,
+            73,
+            3,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "west",
+          "before": [
+            7,
+            73,
+            8,
+            77
+          ],
+          "after": [
+            7,
+            73,
+            9,
+            77
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "up",
+          "before": [
+            6,
+            71,
+            4,
+            70
+          ],
+          "after": [
+            6,
+            72,
+            4,
+            70
+          ]
+        },
+        {
+          "element": "arm_L_lower",
+          "face": "down",
+          "before": [
+            9,
+            70,
+            7,
+            71
+          ],
+          "after": [
+            9,
+            70,
+            7,
+            72
+          ]
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "before_sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "after_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce"
+        },
+        {
+          "variant": "checker",
+          "before_sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "after_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82"
+        },
+        {
+          "variant": "lines",
+          "before_sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "after_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005"
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/8/faces/down/uv/3",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/east/uv/2",
+          "before": 36,
+          "after": 37
+        },
+        {
+          "path": "/elements/8/faces/up/uv/1",
+          "before": 62,
+          "after": 63
+        },
+        {
+          "path": "/elements/8/faces/west/uv/2",
+          "before": 42,
+          "after": 43
+        },
+        {
+          "path": "/elements/8/from/0",
+          "before": 3.3195927106,
+          "after": 3.142211758219
+        },
+        {
+          "path": "/elements/8/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/8/to/0",
+          "before": 4.8695927106,
+          "after": 5.046973662981
+        },
+        {
+          "path": "/elements/8/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/elements/16/faces/down/uv/3",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/east/uv/2",
+          "before": 2,
+          "after": 3
+        },
+        {
+          "path": "/elements/16/faces/up/uv/1",
+          "before": 71,
+          "after": 72
+        },
+        {
+          "path": "/elements/16/faces/west/uv/2",
+          "before": 8,
+          "after": 9
+        },
+        {
+          "path": "/elements/16/from/0",
+          "before": -4.8695927106,
+          "after": -5.046973662981
+        },
+        {
+          "path": "/elements/16/from/2",
+          "before": -0.725,
+          "after": -0.904761904762
+        },
+        {
+          "path": "/elements/16/to/0",
+          "before": -3.3195927106,
+          "after": -3.142211758219
+        },
+        {
+          "path": "/elements/16/to/2",
+          "before": 0.725,
+          "after": 0.904761904762
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v16_relaxed_down_lines",
+          "after": "liferp_b_f2_v17_relaxed_down_lines"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v16 relaxed_down lines - static unadopted comparison",
+          "after": "LifeRP B-F2 v17 relaxed_down lines - static unadopted comparison"
+        },
+        {
+          "path": "/textures/0/source",
+          "before_string_sha256": "837fd6d8dc635c4d9c8cafb19ea66e8f01d412cb2e4d63430e2b0d40a0528500",
+          "after_string_sha256": "305620edc2a4d6daace445caab0da5c86065dfeed29e61928169ec47c5209956"
+        },
+        {
+          "path": "/textures/1/source",
+          "before_string_sha256": "e691e4c3f4e80ac97fdcb24ffa98268b05e917c0dcc36aabd0637fd18fc8d393",
+          "after_string_sha256": "91b40ff5927e3f6d0886486677b28a84855650f7d50096147c7df2a1b1505924"
+        },
+        {
+          "path": "/textures/2/source",
+          "before_string_sha256": "6c43ae7dbc0171d5b8176b92b4bf86d1343b24c2cf85dbdc98489b9452ad2239",
+          "after_string_sha256": "4196af0b6a2c14311954c1ac58582b5535d9a8b3a03682c55cfb9d06ea8c8540"
+        }
+      ]
+    }
+  ],
+  "male_sources": [
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel",
+      "sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+      "git_blob": "70bb06caa79b9ee0134412bc80e57d0c61178239",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_checker_v16.bbmodel",
+      "sha256": "547181a1dac85c2dafeb7655951d42842212bfc0ae5767118db914ffd89c8894",
+      "git_blob": "ae38787c34fa48bb5199b77729dc96728c762045",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_lines_v16.bbmodel",
+      "sha256": "af623b2b83c4ea3827f834a3a4e76a81853fa811c413ca40e94d0c082b3e085b",
+      "git_blob": "285cc9fca3a237cc695e61f672a401c2692dd911",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+      "git_blob": "0f9e58ad0d9a0fd28a7973db7564cca72d74f1eb",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "sha256": "a57d4376ec9100be01cf2d9e548ee24d30049285744587e27b65a2f2a18f7830",
+      "git_blob": "9d904a0d01418b0936006f0e5446d3967aadc6ce",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "sha256": "d8b3e034b205e58deb296be03b8538532549ca420cdf32b561bfc8ed56ed218c",
+      "git_blob": "35b65d0c6633859ef85f3e2a787d5c0819197b26",
+      "matches_fixed_commit": true
+    }
+  ],
+  "source_files": [
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel",
+      "sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+      "git_blob": "70bb06caa79b9ee0134412bc80e57d0c61178239",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_checker_v16.bbmodel",
+      "sha256": "547181a1dac85c2dafeb7655951d42842212bfc0ae5767118db914ffd89c8894",
+      "git_blob": "ae38787c34fa48bb5199b77729dc96728c762045",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_lines_v16.bbmodel",
+      "sha256": "af623b2b83c4ea3827f834a3a4e76a81853fa811c413ca40e94d0c082b3e085b",
+      "git_blob": "285cc9fca3a237cc695e61f672a401c2692dd911",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+      "git_blob": "0f9e58ad0d9a0fd28a7973db7564cca72d74f1eb",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "sha256": "a57d4376ec9100be01cf2d9e548ee24d30049285744587e27b65a2f2a18f7830",
+      "git_blob": "9d904a0d01418b0936006f0e5446d3967aadc6ce",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "sha256": "d8b3e034b205e58deb296be03b8538532549ca420cdf32b561bfc8ed56ed218c",
+      "git_blob": "35b65d0c6633859ef85f3e2a787d5c0819197b26",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/textures/B-M2-plain-48x96.png",
+      "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+      "git_blob": "ec8b0e816afa220e59ec31ca08cd0dcf5d36599e",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/textures/B-M2-checker-48x96.png",
+      "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+      "git_blob": "5f00bb1de9cd4cc8a7ea13bc633acbee312348ce",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/textures/B-M2-lines-48x96.png",
+      "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+      "git_blob": "8f610dd482cc2c9f6c02f70973ee3670807228eb",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-F2_open_plain_v16.bbmodel",
+      "sha256": "a655721881cd073bcee355eddceffb6546f853df206ba34946e080bd16c7501c",
+      "git_blob": "b51f3f9ed969bad9cec2a8f53d528a23cc374647",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-F2_open_checker_v16.bbmodel",
+      "sha256": "6effac084e4fa66b6dfc2d7a89723c73f4e69f9a4deb1881f74cccb724f1ad20",
+      "git_blob": "1d14725f630fd01e3fdda5d56cc3db3a28f54d12",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-F2_open_lines_v16.bbmodel",
+      "sha256": "aa3a3365c9d88d0481a614e3805538c990b207159fbc01da8c73afc179b1f7b7",
+      "git_blob": "ea025acb53e844d1cf2b480e9eb634f76d21155a",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-F2_relaxed_down_plain_v16.bbmodel",
+      "sha256": "52c1668df66f67f1ab2647055bdb7af60f68ae3d92c902e15ff26d93eb0a5c04",
+      "git_blob": "dc3f420769b3401edfc70b171a826ad8d58bef9b",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-F2_relaxed_down_checker_v16.bbmodel",
+      "sha256": "a94439e15b373a923c9d1372b4c5a41ba3cf040708a45973b301bb8fe14624f0",
+      "git_blob": "90c6d3bd91ebea37dd2e0a6960819b17fd7f9d92",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-F2_relaxed_down_lines_v16.bbmodel",
+      "sha256": "17f9482dbacc4fdceeef4678da0c7d699c213f5f22c7a1b6ea8a3f59a7a1f675",
+      "git_blob": "239faa44a674014d7a84e53f9e37e10f75554b1e",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/textures/B-F2-plain-48x96.png",
+      "sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+      "git_blob": "e6fd1ef8cbf8bebb896bb5f1dfb2bcafc3b8656d",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/textures/B-F2-checker-48x96.png",
+      "sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+      "git_blob": "422f8a90a24b4d40cba3c758ecbc6925f58d0df0",
+      "matches_fixed_commit": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/textures/B-F2-lines-48x96.png",
+      "sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+      "git_blob": "c5a72c9cc8e1e339ce58408cce4237e18f88f446",
+      "matches_fixed_commit": true
+    }
+  ],
+  "texture_checks": [
+    {
+      "variant": "plain",
+      "changed_pixel_count": 24,
+      "changed_pixels": [
+        [
+          2,
+          73
+        ],
+        [
+          2,
+          74
+        ],
+        [
+          2,
+          75
+        ],
+        [
+          2,
+          76
+        ],
+        [
+          4,
+          71
+        ],
+        [
+          5,
+          71
+        ],
+        [
+          7,
+          71
+        ],
+        [
+          8,
+          71
+        ],
+        [
+          8,
+          73
+        ],
+        [
+          8,
+          74
+        ],
+        [
+          8,
+          75
+        ],
+        [
+          8,
+          76
+        ],
+        [
+          36,
+          64
+        ],
+        [
+          36,
+          65
+        ],
+        [
+          36,
+          66
+        ],
+        [
+          36,
+          67
+        ],
+        [
+          38,
+          62
+        ],
+        [
+          39,
+          62
+        ],
+        [
+          41,
+          62
+        ],
+        [
+          42,
+          62
+        ],
+        [
+          42,
+          64
+        ],
+        [
+          42,
+          65
+        ],
+        [
+          42,
+          66
+        ],
+        [
+          42,
+          67
+        ]
+      ],
+      "before_sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+      "after_sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce"
+    },
+    {
+      "variant": "checker",
+      "changed_pixel_count": 24,
+      "changed_pixels": [
+        [
+          2,
+          73
+        ],
+        [
+          2,
+          74
+        ],
+        [
+          2,
+          75
+        ],
+        [
+          2,
+          76
+        ],
+        [
+          4,
+          71
+        ],
+        [
+          5,
+          71
+        ],
+        [
+          7,
+          71
+        ],
+        [
+          8,
+          71
+        ],
+        [
+          8,
+          73
+        ],
+        [
+          8,
+          74
+        ],
+        [
+          8,
+          75
+        ],
+        [
+          8,
+          76
+        ],
+        [
+          36,
+          64
+        ],
+        [
+          36,
+          65
+        ],
+        [
+          36,
+          66
+        ],
+        [
+          36,
+          67
+        ],
+        [
+          38,
+          62
+        ],
+        [
+          39,
+          62
+        ],
+        [
+          41,
+          62
+        ],
+        [
+          42,
+          62
+        ],
+        [
+          42,
+          64
+        ],
+        [
+          42,
+          65
+        ],
+        [
+          42,
+          66
+        ],
+        [
+          42,
+          67
+        ]
+      ],
+      "before_sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+      "after_sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82"
+    },
+    {
+      "variant": "lines",
+      "changed_pixel_count": 24,
+      "changed_pixels": [
+        [
+          2,
+          73
+        ],
+        [
+          2,
+          74
+        ],
+        [
+          2,
+          75
+        ],
+        [
+          2,
+          76
+        ],
+        [
+          4,
+          71
+        ],
+        [
+          5,
+          71
+        ],
+        [
+          7,
+          71
+        ],
+        [
+          8,
+          71
+        ],
+        [
+          8,
+          73
+        ],
+        [
+          8,
+          74
+        ],
+        [
+          8,
+          75
+        ],
+        [
+          8,
+          76
+        ],
+        [
+          36,
+          64
+        ],
+        [
+          36,
+          65
+        ],
+        [
+          36,
+          66
+        ],
+        [
+          36,
+          67
+        ],
+        [
+          38,
+          62
+        ],
+        [
+          39,
+          62
+        ],
+        [
+          41,
+          62
+        ],
+        [
+          42,
+          62
+        ],
+        [
+          42,
+          64
+        ],
+        [
+          42,
+          65
+        ],
+        [
+          42,
+          66
+        ],
+        [
+          42,
+          67
+        ]
+      ],
+      "before_sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+      "after_sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005"
+    }
+  ],
+  "checks": [
+    {
+      "check": "exactly_six_female_models_no_male_copies",
+      "passed": true
+    },
+    {
+      "check": "exactly_three_female_pngs",
+      "passed": true
+    },
+    {
+      "check": "measured_male_reference_ratios",
+      "passed": true,
+      "detail": {
+        "width_fraction": "20/21",
+        "depth_fraction": "19/21"
+      }
+    },
+    {
+      "check": "male_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "male_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "male_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "male_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "male_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "male_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "male_cross_sections_identical_in_every_source",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "male_texture_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "B-M2-plain-48x96.png"
+    },
+    {
+      "check": "male_texture_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "B-M2-checker-48x96.png"
+    },
+    {
+      "check": "male_texture_reference_exactly_matches_source_commit",
+      "passed": true,
+      "model": "B-M2-lines-48x96.png"
+    },
+    {
+      "check": "female_source_exactly_matches_fixed_commit",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "only_authorized_json_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "element_order_names_and_uuids_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "all_27_other_element_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "groups_outliner_animations_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "face_8x8_frame_and_v16_abdomen_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_geometry_coordinates_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000043,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.2475000000000063,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.9047619047620046,
+        "contact_depth_u": 1.809523809524,
+        "contact_area_u2": 3.4467120181411333,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000043,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.2475000000000063,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.9047619047620046,
+        "contact_depth_u": 1.809523809524,
+        "contact_area_u2": 3.4467120181411333,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "uv_orientations_and_min_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "integer_positive_uvs_in_bounds_disjoint_with_1px_gutters",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel",
+      "detail": {
+        "faces": 174,
+        "face_pairs": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v17.bbmodel"
+    },
+    {
+      "check": "female_source_exactly_matches_fixed_commit",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "only_authorized_json_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "element_order_names_and_uuids_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "all_27_other_element_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "groups_outliner_animations_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "face_8x8_frame_and_v16_abdomen_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_geometry_coordinates_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000043,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.2475000000000063,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.9047619047620046,
+        "contact_depth_u": 1.809523809524,
+        "contact_area_u2": 3.4467120181411333,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000043,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.2475000000000063,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.9047619047620046,
+        "contact_depth_u": 1.809523809524,
+        "contact_area_u2": 3.4467120181411333,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "uv_orientations_and_min_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "integer_positive_uvs_in_bounds_disjoint_with_1px_gutters",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel",
+      "detail": {
+        "faces": 174,
+        "face_pairs": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v17.bbmodel"
+    },
+    {
+      "check": "female_source_exactly_matches_fixed_commit",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "only_authorized_json_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "element_order_names_and_uuids_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "all_27_other_element_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "groups_outliner_animations_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "face_8x8_frame_and_v16_abdomen_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_geometry_coordinates_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000043,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.2475000000000063,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.9047619047620046,
+        "contact_depth_u": 1.809523809524,
+        "contact_area_u2": 3.4467120181411333,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 0.0,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000043,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.2475000000000063,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 8.881784197001252e-16,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.9047619047620046,
+        "contact_depth_u": 1.809523809524,
+        "contact_area_u2": 3.4467120181411333,
+        "max_sat_separation_u": -8.881784197001252e-16,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 0.0,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 0.0,
+        "center_distance_u": 3.552713678800501e-15,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.45,
+        "contact_area_u2": 2.247500000000001,
+        "max_sat_separation_u": 0.0,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "uv_orientations_and_min_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "integer_positive_uvs_in_bounds_disjoint_with_1px_gutters",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel",
+      "detail": {
+        "faces": 174,
+        "face_pairs": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v17.bbmodel"
+    },
+    {
+      "check": "female_source_exactly_matches_fixed_commit",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "only_authorized_json_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "element_order_names_and_uuids_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "all_27_other_element_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "groups_outliner_animations_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "face_8x8_frame_and_v16_abdomen_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_geometry_coordinates_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 3.552713678800501e-15,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330309701e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000005,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 4.248512652793579e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410205947e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.449999999959732,
+        "contact_area_u2": 2.247499999937585,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330338744e-11,
+        "contact_width_u": 1.9047619047620001,
+        "contact_depth_u": 1.8095238095239994,
+        "contact_area_u2": 3.446712018141124,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 4.248335017109639e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410332291e-11,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000014,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 3.552713678800501e-15,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330309701e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000005,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 4.248512652793579e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410205947e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.449999999959732,
+        "contact_area_u2": 2.247499999937585,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330338744e-11,
+        "contact_width_u": 1.9047619047620001,
+        "contact_depth_u": 1.8095238095239994,
+        "contact_area_u2": 3.446712018141124,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 4.248335017109639e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410332291e-11,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000014,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "uv_orientations_and_min_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "integer_positive_uvs_in_bounds_disjoint_with_1px_gutters",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+      "detail": {
+        "faces": 174,
+        "face_pairs": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v17.bbmodel"
+    },
+    {
+      "check": "female_source_exactly_matches_fixed_commit",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "only_authorized_json_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "element_order_names_and_uuids_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "all_27_other_element_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "groups_outliner_animations_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "face_8x8_frame_and_v16_abdomen_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_geometry_coordinates_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 3.552713678800501e-15,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330309701e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000005,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 4.248512652793579e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410205947e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.449999999959732,
+        "contact_area_u2": 2.247499999937585,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330338744e-11,
+        "contact_width_u": 1.9047619047620001,
+        "contact_depth_u": 1.8095238095239994,
+        "contact_area_u2": 3.446712018141124,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 4.248335017109639e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410332291e-11,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000014,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 3.552713678800501e-15,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330309701e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000005,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 4.248512652793579e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410205947e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.449999999959732,
+        "contact_area_u2": 2.247499999937585,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330338744e-11,
+        "contact_width_u": 1.9047619047620001,
+        "contact_depth_u": 1.8095238095239994,
+        "contact_area_u2": 3.446712018141124,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 4.248335017109639e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410332291e-11,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000014,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "uv_orientations_and_min_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "integer_positive_uvs_in_bounds_disjoint_with_1px_gutters",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel",
+      "detail": {
+        "faces": 174,
+        "face_pairs": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v17.bbmodel"
+    },
+    {
+      "check": "female_source_exactly_matches_fixed_commit",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "only_authorized_json_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "element_order_names_and_uuids_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "all_27_other_element_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "groups_outliner_animations_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "face_8x8_frame_and_v16_abdomen_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_geometry_coordinates_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 3.552713678800501e-15,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330309701e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000005,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 4.248512652793579e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410205947e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.449999999959732,
+        "contact_area_u2": 2.247499999937585,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "R",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330338744e-11,
+        "contact_width_u": 1.9047619047620001,
+        "contact_depth_u": 1.8095238095239994,
+        "contact_area_u2": 3.446712018141124,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_R_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "R",
+        "plane_center_gap_u": 4.248335017109639e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410332291e-11,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000014,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_R",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "female_upper_reference_remains_2x2_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "lower_cross_sections_follow_exact_male_ratios_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "lower_length_center_pivot_rotation_preserved_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "elbow_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "fixed_palm_wrist_steps_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 3.552713678800501e-15,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330309701e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000005,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "before_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 4.248512652793579e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410205947e-11,
+        "contact_width_u": 1.5500000000000003,
+        "contact_depth_u": 1.449999999959732,
+        "contact_area_u2": 2.247499999937585,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_elbow",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "joint": "elbow",
+        "side": "L",
+        "plane_center_gap_u": 3.863576125695545e-11,
+        "face_planarity_error_u": 0.0,
+        "in_plane_alignment_error_u": 8.881784197001252e-16,
+        "center_distance_u": 8.487984330338744e-11,
+        "contact_width_u": 1.9047619047620001,
+        "contact_depth_u": 1.8095238095239994,
+        "contact_area_u2": 3.446712018141124,
+        "max_sat_separation_u": 3.863220854327665e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "after_coplanar_positive_contact_no_sat_gap_L_wrist",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "joint": "wrist",
+        "side": "L",
+        "plane_center_gap_u": 4.248335017109639e-11,
+        "face_planarity_error_u": 1.7763568394002505e-15,
+        "in_plane_alignment_error_u": 1.1102230246251565e-16,
+        "center_distance_u": 5.853489410332291e-11,
+        "contact_width_u": 1.5500000000000007,
+        "contact_depth_u": 1.4500000000000002,
+        "contact_area_u2": 2.2475000000000014,
+        "max_sat_separation_u": -4.248512652793579e-11,
+        "sat_axes_evaluated": 12,
+        "nominal_gap_u_at_tolerance": 0
+      }
+    },
+    {
+      "check": "candidate_contact_areas_L",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "exactly_eight_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "uv_orientations_and_min_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "integer_positive_uvs_in_bounds_disjoint_with_1px_gutters",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel",
+      "detail": {
+        "faces": 174,
+        "face_pairs": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "embedded_png_matches_external_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "texture_metadata_unchanged_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v17.bbmodel"
+    },
+    {
+      "check": "eight_unique_uv_faces_and_twelve_physical_faces",
+      "passed": true
+    },
+    {
+      "check": "exactly_24_new_uv_pixels",
+      "passed": true
+    },
+    {
+      "check": "texture_source_exactly_matches_fixed_commit_plain",
+      "passed": true
+    },
+    {
+      "check": "only_24_new_pixels_change_plain",
+      "passed": true,
+      "detail": {
+        "changed_count": 24
+      }
+    },
+    {
+      "check": "all_24_pixels_previously_transparent_now_opaque_plain",
+      "passed": true
+    },
+    {
+      "check": "new_pixels_continue_existing_diagnostic_plain",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "texture_source_exactly_matches_fixed_commit_checker",
+      "passed": true
+    },
+    {
+      "check": "only_24_new_pixels_change_checker",
+      "passed": true,
+      "detail": {
+        "changed_count": 24
+      }
+    },
+    {
+      "check": "all_24_pixels_previously_transparent_now_opaque_checker",
+      "passed": true
+    },
+    {
+      "check": "new_pixels_continue_existing_diagnostic_checker",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "texture_source_exactly_matches_fixed_commit_lines",
+      "passed": true
+    },
+    {
+      "check": "only_24_new_pixels_change_lines",
+      "passed": true,
+      "detail": {
+        "changed_count": 24
+      }
+    },
+    {
+      "check": "all_24_pixels_previously_transparent_now_opaque_lines",
+      "passed": true
+    },
+    {
+      "check": "new_pixels_continue_existing_diagnostic_lines",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ledger_has_336_unique_faces",
+      "passed": true
+    },
+    {
+      "check": "ledger_changed_faces_match_saved_uvs",
+      "passed": true
+    },
+    {
+      "check": "ledger_physical_faces_match_saved_dimensions",
+      "passed": true
+    },
+    {
+      "check": "all_ledger_measurements_and_flags_match_saved_models",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "uv-faces_csv_matches_json",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "uv-changed-faces_csv_matches_json",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "uv-physical-changed-faces_csv_matches_json",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "Static contacts only; movement not evaluated.",
+    "Existing approximately 1e-10u pose-coordinate rounding remains and is reported, not silently corrected.",
+    "Blockbench GUI import and Minecraft runtime not executed.",
+    "Checker parity across UV cuts is not claimed continuous."
+  ]
+}
