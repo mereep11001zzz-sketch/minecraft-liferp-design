@@ -60,7 +60,20 @@ PDFに埋め込んだ10比較・断面図は抽出RGB画素が原図と完全一
 
 ## 6. 固定コミットからの再取得
 
-保存直後に、固定コミットからPDF・編集原本・ZIP・図版・数値資料を別の取得先へ読み直し、保存前のハッシュと照合する。この節は再取得の完了後に、実際の保存点・結果・固定リンクを追記する。
+**再取得確認済み。資料保存点は `b980bf78b6fa155baa66f691dd216013ba1dc4a4`。** 固定コミットのraw URLから、PDF・編集原本・ZIP・図版・数値資料・入口を別の取得先へHTTPで読み直した。全194ファイルの大きさとGit blob SHA-1が保存前と一致し、配布物マニフェスト189件のSHA-256も全件一致した。GitHubのツリー `ba077b00fa8001797c3724d63dc7d972e1702e4b` は検版・梱包時のローカルツリーと同一。
+
+| 再取得した対象 | 確認結果 |
+|---|---|
+| PDF | 3,217,458 bytes、上記SHA-256一致。全16頁をMuPDFで再描画し、検版版と全頁RGB画素が一致。各頁の不採用文言も読み取り確認 |
+| 編集原本25点 | 全件JSONを開き直し、cases.jsonのSHA-256一致。左右2個の6面立方体を保持 |
+| 編集原本ZIP | 301,584 bytes。SHA-256 `531007815383fb26138f3b03d94ff97634dd166ae0e41bcf9d9a5e766951bdb1`。43エントリ、内部ハッシュ42件一致、25原本は個別保存ファイルと一致、破損0 |
+| 図版・入力・数値検証・コード | 保存前と全件ハッシュ一致。再取得による再生成・補正なし |
+| 変更範囲 | v05の追加とルートREADME・01-01索引・フェーズ01正本の入口更新のみ |
+| 保護原本 | B-F2 v17、BODY-R5、v03、v04の各ディレクトリのGitツリーは親保存点と同一 |
+
+同じ資料保存点の固定リンク：[16頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b980bf78b6fa155baa66f691dd216013ba1dc4a4/docs/experience-design/design-person/01-01/bust-cube-study/v05/review.pdf) ／ [25原本の一覧](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b980bf78b6fa155baa66f691dd216013ba1dc4a4/docs/experience-design/design-person/01-01/bust-cube-study/v05/models/README.md) ／ [原本ZIP](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b980bf78b6fa155baa66f691dd216013ba1dc4a4/docs/experience-design/design-person/01-01/bust-cube-study/v05/editable-models.zip) ／ [配置式](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b980bf78b6fa155baa66f691dd216013ba1dc4a4/docs/experience-design/design-person/01-01/bust-cube-study/v05/design.md) ／ [成立範囲](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b980bf78b6fa155baa66f691dd216013ba1dc4a4/docs/experience-design/design-person/01-01/bust-cube-study/v05/data/ranges.json)。
+
+全ファイル・頁別の照合結果は [固定コミット検証記録](data/fixed-commit-verification.json)。本節と同記録の追記は後続コミットで行い、資料本体のblobは変えない。現在の固定版から相対リンクで開くPDF・原本も、上記で検証した内容と同じ。
 
 ファイル単位の保存前基準は [配布物マニフェスト](data/artifact-manifest.json)。マニフェスト自身と、後から確認結果を追記する本記録・固定コミット検証記録は循環参照を避けるため対象から外す。原本・図・PDF・入力・検証・組版コードは含める。
 
