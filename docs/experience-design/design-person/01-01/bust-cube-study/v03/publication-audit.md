@@ -43,11 +43,27 @@ PDFはA3横8頁。最終PDF本体をPyMuPDF 1.26.6・倍率1.45で全頁描画�
 | 配布物 | 内容 | bytes | SHA-256 |
 |---|---|---:|---|
 | `review.pdf` | 日本語注釈付きA3横8頁 | 5,525,568 | `335ba919c96e030438a83d5e3278be1e48ec77dd738243372cbca4d084f288e5` |
+| `editable-models.zip` | 編集原本2点・寸法表・入力条件・検証記録 | 21,547 | `73656a290f86682a0ace79987d586eda1a407577a16eacfc11d3e5aa8cf83a3c` |
 
-編集原本2点は `editable-models.zip` にも収録。ZIPを開き直し、個別配布の原本とのバイト一致を照合する。[配布物の値](data/package-verification.json)、[全保存物の一覧](data/artifact-manifest.json)。一覧自身・本記録・再取得記録は循環参照を避けて一覧の対象外とする。
+編集原本2点は `editable-models.zip` にも収録。ZIPを開き直し、個別配布の原本とのバイト一致を照合済み。[配布物の値](data/package-verification.json)、[全保存物の一覧](data/artifact-manifest.json)。一覧自身・本記録・再取得記録は循環参照を避けて一覧の対象外とする。
 
-ルートREADME、進捗表、設計01正本、01-01索引を同じ刊行コミットで更新する。[26設計・5実装の影響確認](phase-impact.md)。外観採用・01-02・MOD実装・動作・服の接触は未実施。
+ルートREADME、進捗表、設計01正本、01-01索引を同じ刊行コミットで更新済み。[26設計・5実装の影響確認](phase-impact.md)。外観採用・01-02・MOD実装・動作・服の接触は未実施。
 
 ## 6. 固定保存点からの再取得
 
-刊行後、GitHubの固定コミットからPDF・原本・図版・再現手順を別の取得先へ取り直して照合する。完了結果と固定リンクをこの節へ追記する。現時点のこの記述だけで再取得済みとは扱わない。
+2026-12-12 JST、比較ブランチ `work/bust-connection-v03` の刊行保存点 **`1b0db2d969cd9681eb106b3f54dd786d29abe6f2`** から再取得を完了した。親は継承元v02の `ebe8e344d66fbc4ab3d2b01587f68d6b03373110`。GitHubの刊行ツリー `7e4b53ef92e8ca260955a7bca18563f394cfba15` は、検版済みローカルのツリーと一致する。`main` への統合は行っていない。
+
+作業コピーの再利用をせず、固定コミットのHTTPS URLから別の取得先へ57ファイル・合計18,559,934 bytesを取り直した。成果物一覧の51ファイル、一覧自身、刊行記録、4つの入口文書の全てでサイズとSHA-256が一致した。[機械可読の再取得記録](data/retrieval-audit.json)。
+
+- PDF：5,525,568 bytes、SHA-256 `335ba919c96e030438a83d5e3278be1e48ec77dd738243372cbca4d084f288e5`。再取得PDFの全8頁を描画し、検版済みの8枚のPNGと全てハッシュ一致。
+- 編集原本：2点をJSONとして開き直し、各29箱を確認。個別配布とZIP内の原本はバイト一致。
+- 図版・寸法表・独立検証・再現手順：固定保存点から取得した全対象ファイルが検版時のハッシュと一致。
+
+固定リンク：
+
+- [比較資料の索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1b0db2d969cd9681eb106b3f54dd786d29abe6f2/docs/experience-design/design-person/01-01/bust-cube-study/v03/README.md)
+- [8頁の比較PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1b0db2d969cd9681eb106b3f54dd786d29abe6f2/docs/experience-design/design-person/01-01/bust-cube-study/v03/review.pdf)
+- [編集原本ZIP](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1b0db2d969cd9681eb106b3f54dd786d29abe6f2/docs/experience-design/design-person/01-01/bust-cube-study/v03/editable-models.zip)
+- [個別の編集原本](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/tree/1b0db2d969cd9681eb106b3f54dd786d29abe6f2/docs/experience-design/design-person/01-01/bust-cube-study/v03/models)
+
+この節と再取得記録のみを刊行後の追記とし、PDF・原本・図版を再生成していない。最初に見る順番は1頁→3頁→4・5頁。7頁に外観上の未解決点と描画・実装の確認範囲を記した。
