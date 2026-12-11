@@ -37,4 +37,8 @@ JSON再読込・数値検査・画像描画を実施。Blockbench GUI実開き�
 
 ## GitHub保存後の開き直し
 
-資料をまとめたコミットの保存後、固定コミットからPDF・原本・図版を独立取得し、バイト一致と再読込・全頁描画を確認して、この節へ結果を追記する。
+資料保存点：[`c8beed020f1ce190af95029a569c0b7a1704e70c`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/c8beed020f1ce190af95029a569c0b7a1704e70c)。この同じコミットへ比較PDF、図版、原本、README・01-01索引・版別索引・01正本・進捗表を保存した。
+
+全61ファイルを固定コミットのHTTPS URLから独立取得し、保存前のSHA-256・Git blob・バイト数と一致を確認した。PDFを開き直して全14頁を再描画し、目視検版した最終PNGと全頁一致。12編集原本をJSONとして開き、36内蔵PNG、外部PNG16枚、CSV336面も再読込した。[固定版の再取得記録](proof/fixed-reopen.json)。
+
+この確認記録の追加では、PDF・図版・モデル・UVの内容は変更しない。上記のGUI・可動・MOD未検証という範囲も変わらない。
