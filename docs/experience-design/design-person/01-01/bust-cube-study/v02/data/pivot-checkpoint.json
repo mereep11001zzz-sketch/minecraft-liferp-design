@@ -1,0 +1,282 @@
+{
+  "edition": "P01-01-BUST-PIVOT-v02",
+  "stage": "pivot",
+  "world_transform": "Rz @ Ry @ Rx; +Y up, -Z front; 16u=1m",
+  "source_commit": "744a28c4ea47c4e8d810d9d87fa2bb280452db1f",
+  "seed_sha256": "2cdaab31a61f0ef39c3cdae2cec01164e309902b3d228f6834e356e4253985c7",
+  "cases": [
+    {
+      "id": "pivot-preserved",
+      "label_ja": "基準・支点だけ移設",
+      "body": "standard",
+      "pitch": -15.0,
+      "projection": 0.64,
+      "role": "保存済みv01と同じ輪郭。見た目判定の合格案ではない。",
+      "source_path": "docs/experience-design/design-person/01-01/body-r5/models/F-bust-small__measurement.bbmodel",
+      "source_sha256": "d4b1d098386311edc0f8689dfacd1f462a9783f8c011873eff0e0481128f6f7f",
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v02/models/F-pivot-preserved__measurement.bbmodel",
+      "model_sha256": "05ba72a86cf1520aba66fc40a4ab8426c3f9474f79d1555de0ced4b25b529ced",
+      "repivot": {
+        "breast_R": {
+          "local_coordinate_correction_u": [
+            0.0,
+            0.21603779718265215,
+            0.13903001354578837
+          ],
+          "max_world_vertex_displacement_u": 3.552713678800501e-15
+        },
+        "breast_L": {
+          "local_coordinate_correction_u": [
+            0.0,
+            0.21603779718265215,
+            0.13903001354578837
+          ],
+          "max_world_vertex_displacement_u": 3.552713678800501e-15
+        }
+      },
+      "breasts": {
+        "breast_R": {
+          "from_u": [
+            0.2,
+            18.43603779718265,
+            -2.100969986454212
+          ],
+          "to_u": [
+            2.6,
+            20.83603779718265,
+            0.29903001354578806
+          ],
+          "pivot_u": [
+            1.4,
+            20.2,
+            -1.3500000000000005
+          ],
+          "rotation_degrees": [
+            -15.0,
+            0.0,
+            0.0
+          ],
+          "size_u": [
+            2.4,
+            2.400000000000002,
+            2.4000000000000004
+          ],
+          "world_vertices_u": [
+            [
+              0.19999999999999996,
+              18.301778016906233,
+              -1.6188342917539498
+            ],
+            [
+              0.19999999999999996,
+              18.922943725152283,
+              0.6993876913398145
+            ],
+            [
+              0.19999999999999996,
+              20.62,
+              -2.24
+            ],
+            [
+              0.19999999999999996,
+              21.24116570824605,
+              0.07822198309376405
+            ],
+            [
+              2.6,
+              18.301778016906233,
+              -1.6188342917539498
+            ],
+            [
+              2.6,
+              18.922943725152283,
+              0.6993876913398145
+            ],
+            [
+              2.6,
+              20.62,
+              -2.24
+            ],
+            [
+              2.6,
+              21.24116570824605,
+              0.07822198309376405
+            ]
+          ],
+          "world_min_u": [
+            0.19999999999999996,
+            18.301778016906233,
+            -2.24
+          ],
+          "world_max_u": [
+            2.6,
+            21.24116570824605,
+            0.6993876913398145
+          ],
+          "projection_u": 0.6400000000000001,
+          "front_edge_endpoints_u": [
+            [
+              0.19999999999999996,
+              20.62,
+              -2.24
+            ],
+            [
+              2.6,
+              20.62,
+              -2.24
+            ]
+          ],
+          "front_edge_height_difference_u": 0.0,
+          "front_edge_z_difference_u": 0.0,
+          "front_edge_height_u": 20.62,
+          "chest_clearances": {
+            "left_u": 3.3,
+            "right_u": 0.5,
+            "bottom_u": 0.10177801690623411,
+            "top_u": 0.5588342917539499,
+            "back_u": 0.9006123086601856
+          },
+          "checks": {
+            "equal_cube_sides": true,
+            "horizontal_front_edge": true,
+            "pivot_inside_chest": true,
+            "pivot_inside_cube": true,
+            "all_nonfront_bounds_in_chest": true,
+            "positive_front_projection": true,
+            "cube_intersects_chest": true
+          },
+          "geometry_pass": true,
+          "uncompensated_projection_u": 0.6399999999999997,
+          "world_z_compensation_u": -3.3306690738754696e-16,
+          "world_y_translation_u": 0.0,
+          "world_x_translation_u": 0.0,
+          "thorax_registration_z_u": 0.0
+        },
+        "breast_L": {
+          "from_u": [
+            -2.6,
+            18.43603779718265,
+            -2.100969986454212
+          ],
+          "to_u": [
+            -0.2,
+            20.83603779718265,
+            0.29903001354578806
+          ],
+          "pivot_u": [
+            -1.4,
+            20.2,
+            -1.3500000000000005
+          ],
+          "rotation_degrees": [
+            -15.0,
+            -0.0,
+            0.0
+          ],
+          "size_u": [
+            2.4,
+            2.400000000000002,
+            2.4000000000000004
+          ],
+          "world_vertices_u": [
+            [
+              -2.6,
+              18.301778016906233,
+              -1.6188342917539498
+            ],
+            [
+              -2.6,
+              18.922943725152283,
+              0.6993876913398145
+            ],
+            [
+              -2.6,
+              20.62,
+              -2.24
+            ],
+            [
+              -2.6,
+              21.24116570824605,
+              0.07822198309376405
+            ],
+            [
+              -0.19999999999999996,
+              18.301778016906233,
+              -1.6188342917539498
+            ],
+            [
+              -0.19999999999999996,
+              18.922943725152283,
+              0.6993876913398145
+            ],
+            [
+              -0.19999999999999996,
+              20.62,
+              -2.24
+            ],
+            [
+              -0.19999999999999996,
+              21.24116570824605,
+              0.07822198309376405
+            ]
+          ],
+          "world_min_u": [
+            -2.6,
+            18.301778016906233,
+            -2.24
+          ],
+          "world_max_u": [
+            -0.19999999999999996,
+            21.24116570824605,
+            0.6993876913398145
+          ],
+          "projection_u": 0.6400000000000001,
+          "front_edge_endpoints_u": [
+            [
+              -2.6,
+              20.62,
+              -2.24
+            ],
+            [
+              -0.19999999999999996,
+              20.62,
+              -2.24
+            ]
+          ],
+          "front_edge_height_difference_u": 0.0,
+          "front_edge_z_difference_u": 0.0,
+          "front_edge_height_u": 20.62,
+          "chest_clearances": {
+            "left_u": 0.5,
+            "right_u": 3.3,
+            "bottom_u": 0.10177801690623411,
+            "top_u": 0.5588342917539499,
+            "back_u": 0.9006123086601856
+          },
+          "checks": {
+            "equal_cube_sides": true,
+            "horizontal_front_edge": true,
+            "pivot_inside_chest": true,
+            "pivot_inside_cube": true,
+            "all_nonfront_bounds_in_chest": true,
+            "positive_front_projection": true,
+            "cube_intersects_chest": true
+          },
+          "geometry_pass": true,
+          "uncompensated_projection_u": 0.6399999999999997,
+          "world_z_compensation_u": -3.3306690738754696e-16,
+          "world_y_translation_u": 0.0,
+          "world_x_translation_u": -0.0,
+          "thorax_registration_z_u": 0.0
+        }
+      },
+      "changed_elements": [
+        "breast_R",
+        "breast_L"
+      ],
+      "non_breast_elements_unchanged": true,
+      "all_29_elements_are_cubes": true,
+      "geometry_pass": true
+    }
+  ]
+}
