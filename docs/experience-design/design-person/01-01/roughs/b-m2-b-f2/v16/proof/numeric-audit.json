@@ -1,0 +1,4835 @@
+{
+  "edition": "v16",
+  "source_commit": "a50db0b7861843d8cea28abb2317787bfb6942ed",
+  "method": "Independent saved-file comparison; no generator imports or generated metric inputs.",
+  "scope": "Static editable cuboids, exact embedded texture bytes and explicit UV rectangles; no GUI or MOD execution.",
+  "model_count": 12,
+  "unique_geometry_pose_count": 4,
+  "unique_sex_face_count": 336,
+  "unique_changed_uv_face_count": 8,
+  "changed_uv_face_records_across_12_models": 48,
+  "check_count": 320,
+  "passed_count": 320,
+  "failure_count": 0,
+  "all_checks_passed": true,
+  "failures": [],
+  "models": [
+    {
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel",
+      "code": "B-M2",
+      "pose": "open",
+      "variant": "plain",
+      "source": "v15/models/LifeRP_B-M2_open_plain_v15.bbmodel",
+      "source_sha256": "8bcb364f6f8f75e68cfa1a0f1e34cade97f8bbdfe732e2457f1731a53f336b0e",
+      "source_git_blob": "e087fe8b0ee2fe7bd54f585c1a00c646b0ddfab8",
+      "candidate": "models/LifeRP_B-M2_open_plain_v16.bbmodel",
+      "candidate_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+      "candidate_git_blob": "70bb06caa79b9ee0134412bc80e57d0c61178239",
+      "abdomen_before_dimensions_u": [
+        5.3,
+        3.2,
+        2.8
+      ],
+      "abdomen_after_dimensions_u": [
+        5.3,
+        3.2,
+        2.2
+      ],
+      "pelvis_dimensions_u": [
+        5.5,
+        1.5,
+        2.4
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.4,
+          "after": -1.1
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.4,
+          "after": 1.1
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_m2_v15_open_plain",
+          "after": "liferp_b_m2_v16_open_plain"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-M2 v15 open plain - static unadopted comparison",
+          "after": "LifeRP B-M2 v16 open plain - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel",
+      "code": "B-M2",
+      "pose": "open",
+      "variant": "checker",
+      "source": "v15/models/LifeRP_B-M2_open_checker_v15.bbmodel",
+      "source_sha256": "950ae1b4e523386e9cccc6eca66896430e480edb1b2a130603db513a88cb19c9",
+      "source_git_blob": "547093c2347140677903d07fb861be45936b31ea",
+      "candidate": "models/LifeRP_B-M2_open_checker_v16.bbmodel",
+      "candidate_sha256": "547181a1dac85c2dafeb7655951d42842212bfc0ae5767118db914ffd89c8894",
+      "candidate_git_blob": "ae38787c34fa48bb5199b77729dc96728c762045",
+      "abdomen_before_dimensions_u": [
+        5.3,
+        3.2,
+        2.8
+      ],
+      "abdomen_after_dimensions_u": [
+        5.3,
+        3.2,
+        2.2
+      ],
+      "pelvis_dimensions_u": [
+        5.5,
+        1.5,
+        2.4
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.4,
+          "after": -1.1
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.4,
+          "after": 1.1
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_m2_v15_open_checker",
+          "after": "liferp_b_m2_v16_open_checker"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-M2 v15 open checker - static unadopted comparison",
+          "after": "LifeRP B-M2 v16 open checker - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel",
+      "code": "B-M2",
+      "pose": "open",
+      "variant": "lines",
+      "source": "v15/models/LifeRP_B-M2_open_lines_v15.bbmodel",
+      "source_sha256": "6a2021d181708fb1ae0b7996cf2f2f846c21acc4958f290e1f8fa8c35157bf66",
+      "source_git_blob": "c6b39ae949c5ef08021cba282256a3ae03e4fe9b",
+      "candidate": "models/LifeRP_B-M2_open_lines_v16.bbmodel",
+      "candidate_sha256": "af623b2b83c4ea3827f834a3a4e76a81853fa811c413ca40e94d0c082b3e085b",
+      "candidate_git_blob": "285cc9fca3a237cc695e61f672a401c2692dd911",
+      "abdomen_before_dimensions_u": [
+        5.3,
+        3.2,
+        2.8
+      ],
+      "abdomen_after_dimensions_u": [
+        5.3,
+        3.2,
+        2.2
+      ],
+      "pelvis_dimensions_u": [
+        5.5,
+        1.5,
+        2.4
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.4,
+          "after": -1.1
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.4,
+          "after": 1.1
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_m2_v15_open_lines",
+          "after": "liferp_b_m2_v16_open_lines"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-M2 v15 open lines - static unadopted comparison",
+          "after": "LifeRP B-M2 v16 open lines - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "variant": "plain",
+      "source": "v15/models/LifeRP_B-M2_relaxed_down_plain_v15.bbmodel",
+      "source_sha256": "8b0b74138c42816bb529f6499d8db77a420d2cb72ea9fa4148ae3faede0f98f5",
+      "source_git_blob": "be7190ae853e4d64b2c2f985a7243d5ee97368a3",
+      "candidate": "models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "candidate_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+      "candidate_git_blob": "0f9e58ad0d9a0fd28a7973db7564cca72d74f1eb",
+      "abdomen_before_dimensions_u": [
+        5.3,
+        3.2,
+        2.8
+      ],
+      "abdomen_after_dimensions_u": [
+        5.3,
+        3.2,
+        2.2
+      ],
+      "pelvis_dimensions_u": [
+        5.5,
+        1.5,
+        2.4
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.4,
+          "after": -1.1
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.4,
+          "after": 1.1
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_m2_v15_relaxed_down_plain",
+          "after": "liferp_b_m2_v16_relaxed_down_plain"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-M2 v15 relaxed_down plain - static unadopted comparison",
+          "after": "LifeRP B-M2 v16 relaxed_down plain - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "variant": "checker",
+      "source": "v15/models/LifeRP_B-M2_relaxed_down_checker_v15.bbmodel",
+      "source_sha256": "6ebfc8c501f8a93bb1ea0991ef3b0c957e1a923c13de0438e16878d1791bc87e",
+      "source_git_blob": "6fa3bfb081720a2e1336fb27fad9c6b5376b9863",
+      "candidate": "models/LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "candidate_sha256": "a57d4376ec9100be01cf2d9e548ee24d30049285744587e27b65a2f2a18f7830",
+      "candidate_git_blob": "9d904a0d01418b0936006f0e5446d3967aadc6ce",
+      "abdomen_before_dimensions_u": [
+        5.3,
+        3.2,
+        2.8
+      ],
+      "abdomen_after_dimensions_u": [
+        5.3,
+        3.2,
+        2.2
+      ],
+      "pelvis_dimensions_u": [
+        5.5,
+        1.5,
+        2.4
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.4,
+          "after": -1.1
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.4,
+          "after": 1.1
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_m2_v15_relaxed_down_checker",
+          "after": "liferp_b_m2_v16_relaxed_down_checker"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-M2 v15 relaxed_down checker - static unadopted comparison",
+          "after": "LifeRP B-M2 v16 relaxed_down checker - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "code": "B-M2",
+      "pose": "relaxed_down",
+      "variant": "lines",
+      "source": "v15/models/LifeRP_B-M2_relaxed_down_lines_v15.bbmodel",
+      "source_sha256": "8081b573efc710082f07b8aadf199295dc5da80adaa4bd99d47b96d72eae2652",
+      "source_git_blob": "921a1c92add6b72e27b12ef15e118b6ce913be0e",
+      "candidate": "models/LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "candidate_sha256": "d8b3e034b205e58deb296be03b8538532549ca420cdf32b561bfc8ed56ed218c",
+      "candidate_git_blob": "35b65d0c6633859ef85f3e2a787d5c0819197b26",
+      "abdomen_before_dimensions_u": [
+        5.3,
+        3.2,
+        2.8
+      ],
+      "abdomen_after_dimensions_u": [
+        5.3,
+        3.2,
+        2.2
+      ],
+      "pelvis_dimensions_u": [
+        5.5,
+        1.5,
+        2.4
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.4,
+          "after": -1.1
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.4,
+          "after": 1.1
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_m2_v15_relaxed_down_lines",
+          "after": "liferp_b_m2_v16_relaxed_down_lines"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-M2 v15 relaxed_down lines - static unadopted comparison",
+          "after": "LifeRP B-M2 v16 relaxed_down lines - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel",
+      "code": "B-F2",
+      "pose": "open",
+      "variant": "plain",
+      "source": "v15/models/LifeRP_B-F2_open_plain_v15.bbmodel",
+      "source_sha256": "3b67e1fb3c5cc6c187f44dddfb3e8410e8e835b464cd901b9455f199913dc46f",
+      "source_git_blob": "c0162a184cc1af691857bb60ac27656eb0d7d598",
+      "candidate": "models/LifeRP_B-F2_open_plain_v16.bbmodel",
+      "candidate_sha256": "a655721881cd073bcee355eddceffb6546f853df206ba34946e080bd16c7501c",
+      "candidate_git_blob": "b51f3f9ed969bad9cec2a8f53d528a23cc374647",
+      "abdomen_before_dimensions_u": [
+        4.9,
+        3.0,
+        2.6
+      ],
+      "abdomen_after_dimensions_u": [
+        4.9,
+        3.0,
+        2.0
+      ],
+      "pelvis_dimensions_u": [
+        5.3,
+        1.5,
+        2.2
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.3,
+          "after": -1.0
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.3,
+          "after": 1.0
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v15_open_plain",
+          "after": "liferp_b_f2_v16_open_plain"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v15 open plain - static unadopted comparison",
+          "after": "LifeRP B-F2 v16 open plain - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel",
+      "code": "B-F2",
+      "pose": "open",
+      "variant": "checker",
+      "source": "v15/models/LifeRP_B-F2_open_checker_v15.bbmodel",
+      "source_sha256": "75cb6fd000df474d4dc53332e571601f8ebfe0fbe865f3806c6a24cbe20ca1b1",
+      "source_git_blob": "e97c6de6681927d0f91f217417f997686882333f",
+      "candidate": "models/LifeRP_B-F2_open_checker_v16.bbmodel",
+      "candidate_sha256": "6effac084e4fa66b6dfc2d7a89723c73f4e69f9a4deb1881f74cccb724f1ad20",
+      "candidate_git_blob": "1d14725f630fd01e3fdda5d56cc3db3a28f54d12",
+      "abdomen_before_dimensions_u": [
+        4.9,
+        3.0,
+        2.6
+      ],
+      "abdomen_after_dimensions_u": [
+        4.9,
+        3.0,
+        2.0
+      ],
+      "pelvis_dimensions_u": [
+        5.3,
+        1.5,
+        2.2
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.3,
+          "after": -1.0
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.3,
+          "after": 1.0
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v15_open_checker",
+          "after": "liferp_b_f2_v16_open_checker"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v15 open checker - static unadopted comparison",
+          "after": "LifeRP B-F2 v16 open checker - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel",
+      "code": "B-F2",
+      "pose": "open",
+      "variant": "lines",
+      "source": "v15/models/LifeRP_B-F2_open_lines_v15.bbmodel",
+      "source_sha256": "2a5341b67388149ffed5218b76286922ca85cea8f096ca1e138cf2b6162723df",
+      "source_git_blob": "554149d1259bf66de551654dd3fa1405507f8479",
+      "candidate": "models/LifeRP_B-F2_open_lines_v16.bbmodel",
+      "candidate_sha256": "aa3a3365c9d88d0481a614e3805538c990b207159fbc01da8c73afc179b1f7b7",
+      "candidate_git_blob": "ea025acb53e844d1cf2b480e9eb634f76d21155a",
+      "abdomen_before_dimensions_u": [
+        4.9,
+        3.0,
+        2.6
+      ],
+      "abdomen_after_dimensions_u": [
+        4.9,
+        3.0,
+        2.0
+      ],
+      "pelvis_dimensions_u": [
+        5.3,
+        1.5,
+        2.2
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.3,
+          "after": -1.0
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.3,
+          "after": 1.0
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v15_open_lines",
+          "after": "liferp_b_f2_v16_open_lines"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v15 open lines - static unadopted comparison",
+          "after": "LifeRP B-F2 v16 open lines - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel",
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "variant": "plain",
+      "source": "v15/models/LifeRP_B-F2_relaxed_down_plain_v15.bbmodel",
+      "source_sha256": "84eaa417c335741a5ce785e6ed51fbb7aadb2411b12cd31cf35e20f104083d44",
+      "source_git_blob": "9fdf7868ea7b0182d01b19d655e4d107a0c9d653",
+      "candidate": "models/LifeRP_B-F2_relaxed_down_plain_v16.bbmodel",
+      "candidate_sha256": "52c1668df66f67f1ab2647055bdb7af60f68ae3d92c902e15ff26d93eb0a5c04",
+      "candidate_git_blob": "dc3f420769b3401edfc70b171a826ad8d58bef9b",
+      "abdomen_before_dimensions_u": [
+        4.9,
+        3.0,
+        2.6
+      ],
+      "abdomen_after_dimensions_u": [
+        4.9,
+        3.0,
+        2.0
+      ],
+      "pelvis_dimensions_u": [
+        5.3,
+        1.5,
+        2.2
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.3,
+          "after": -1.0
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.3,
+          "after": 1.0
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v15_relaxed_down_plain",
+          "after": "liferp_b_f2_v16_relaxed_down_plain"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v15 relaxed_down plain - static unadopted comparison",
+          "after": "LifeRP B-F2 v16 relaxed_down plain - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel",
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "variant": "checker",
+      "source": "v15/models/LifeRP_B-F2_relaxed_down_checker_v15.bbmodel",
+      "source_sha256": "2900fc1f27b3fe658025a6ea8a02d6a247f9d71a29a76a66a116db9e1d0d5fd3",
+      "source_git_blob": "fd5d380753a06f81f559c1568f68dd869c64645e",
+      "candidate": "models/LifeRP_B-F2_relaxed_down_checker_v16.bbmodel",
+      "candidate_sha256": "a94439e15b373a923c9d1372b4c5a41ba3cf040708a45973b301bb8fe14624f0",
+      "candidate_git_blob": "90c6d3bd91ebea37dd2e0a6960819b17fd7f9d92",
+      "abdomen_before_dimensions_u": [
+        4.9,
+        3.0,
+        2.6
+      ],
+      "abdomen_after_dimensions_u": [
+        4.9,
+        3.0,
+        2.0
+      ],
+      "pelvis_dimensions_u": [
+        5.3,
+        1.5,
+        2.2
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.3,
+          "after": -1.0
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.3,
+          "after": 1.0
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v15_relaxed_down_checker",
+          "after": "liferp_b_f2_v16_relaxed_down_checker"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v15 relaxed_down checker - static unadopted comparison",
+          "after": "LifeRP B-F2 v16 relaxed_down checker - static unadopted comparison"
+        }
+      ]
+    },
+    {
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel",
+      "code": "B-F2",
+      "pose": "relaxed_down",
+      "variant": "lines",
+      "source": "v15/models/LifeRP_B-F2_relaxed_down_lines_v15.bbmodel",
+      "source_sha256": "4a7b393e0add07842144d5a016263624db7c24e5ce8f557672f8a2e95448b399",
+      "source_git_blob": "61f47118c1da2baa75e6e9b744247495a125a722",
+      "candidate": "models/LifeRP_B-F2_relaxed_down_lines_v16.bbmodel",
+      "candidate_sha256": "17f9482dbacc4fdceeef4678da0c7d699c213f5f22c7a1b6ea8a3f59a7a1f675",
+      "candidate_git_blob": "239faa44a674014d7a84e53f9e37e10f75554b1e",
+      "abdomen_before_dimensions_u": [
+        4.9,
+        3.0,
+        2.6
+      ],
+      "abdomen_after_dimensions_u": [
+        4.9,
+        3.0,
+        2.0
+      ],
+      "pelvis_dimensions_u": [
+        5.3,
+        1.5,
+        2.2
+      ],
+      "uv_changed_faces": [
+        {
+          "element": "abdomen",
+          "face": "east",
+          "before": [
+            14,
+            46,
+            17,
+            49
+          ],
+          "after": [
+            14,
+            46,
+            16,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "west",
+          "before": [
+            24,
+            46,
+            27,
+            49
+          ],
+          "after": [
+            24,
+            46,
+            26,
+            49
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "up",
+          "before": [
+            23,
+            45,
+            18,
+            42
+          ],
+          "after": [
+            23,
+            44,
+            18,
+            42
+          ]
+        },
+        {
+          "element": "abdomen",
+          "face": "down",
+          "before": [
+            29,
+            42,
+            24,
+            45
+          ],
+          "after": [
+            29,
+            42,
+            24,
+            44
+          ]
+        }
+      ],
+      "before_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "after_joints": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ],
+      "textures": [
+        {
+          "variant": "plain",
+          "sha256": "e496fabd2433d046a82fac1f36ea588abc40559db25439b11300f9ba46ec83df",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "checker",
+          "sha256": "1e94855aea7c2a8bba675fbb1d9e953b9a983740d135af7f798e85cd5576a7ba",
+          "size_px": [
+            48,
+            96
+          ]
+        },
+        {
+          "variant": "lines",
+          "sha256": "14316888919ca94b5da4744d921561589861beb755cacbe866855810d40f4c1b",
+          "size_px": [
+            48,
+            96
+          ]
+        }
+      ],
+      "all_actual_leaf_changes": [
+        {
+          "path": "/elements/3/faces/down/uv/3",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/east/uv/2",
+          "before": 17,
+          "after": 16
+        },
+        {
+          "path": "/elements/3/faces/up/uv/1",
+          "before": 45,
+          "after": 44
+        },
+        {
+          "path": "/elements/3/faces/west/uv/2",
+          "before": 27,
+          "after": 26
+        },
+        {
+          "path": "/elements/3/from/2",
+          "before": -1.3,
+          "after": -1.0
+        },
+        {
+          "path": "/elements/3/to/2",
+          "before": 1.3,
+          "after": 1.0
+        },
+        {
+          "path": "/model_identifier",
+          "before": "liferp_b_f2_v15_relaxed_down_lines",
+          "after": "liferp_b_f2_v16_relaxed_down_lines"
+        },
+        {
+          "path": "/name",
+          "before": "LifeRP B-F2 v15 relaxed_down lines - static unadopted comparison",
+          "after": "LifeRP B-F2 v16 relaxed_down lines - static unadopted comparison"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "check": "exactly_twelve_editable_model_files",
+      "passed": true,
+      "detail": 12
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          5.3,
+          3.2,
+          2.8
+        ],
+        "after_u": [
+          5.3,
+          3.2,
+          2.2
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel",
+      "detail": {
+        "face_count": 162,
+        "pair_count": 13041,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          5.3,
+          3.2,
+          2.8
+        ],
+        "after_u": [
+          5.3,
+          3.2,
+          2.2
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel",
+      "detail": {
+        "face_count": 162,
+        "pair_count": 13041,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          5.3,
+          3.2,
+          2.8
+        ],
+        "after_u": [
+          5.3,
+          3.2,
+          2.2
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel",
+      "detail": {
+        "face_count": 162,
+        "pair_count": 13041,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          5.3,
+          3.2,
+          2.8
+        ],
+        "after_u": [
+          5.3,
+          3.2,
+          2.2
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "detail": {
+        "face_count": 162,
+        "pair_count": 13041,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          5.3,
+          3.2,
+          2.8
+        ],
+        "after_u": [
+          5.3,
+          3.2,
+          2.2
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "detail": {
+        "face_count": 162,
+        "pair_count": 13041,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          5.3,
+          3.2,
+          2.8
+        ],
+        "after_u": [
+          5.3,
+          3.2,
+          2.2
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "detail": {
+        "face_count": 162,
+        "pair_count": 13041,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.8,
+          "contact_area_u2": 14.84,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.4,
+          "contact_area_u2": 12.72,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 19.0,
+          "upper_bottom_y_u": 19.0,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.8,
+          "upper_bottom_y_u": 15.8,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 5.3,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 11.66,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-M2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          4.9,
+          3.0,
+          2.6
+        ],
+        "after_u": [
+          4.9,
+          3.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel",
+      "detail": {
+        "face_count": 174,
+        "pair_count": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_plain_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          4.9,
+          3.0,
+          2.6
+        ],
+        "after_u": [
+          4.9,
+          3.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel",
+      "detail": {
+        "face_count": 174,
+        "pair_count": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_checker_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          4.9,
+          3.0,
+          2.6
+        ],
+        "after_u": [
+          4.9,
+          3.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel",
+      "detail": {
+        "face_count": 174,
+        "pair_count": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_open_lines_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          4.9,
+          3.0,
+          2.6
+        ],
+        "after_u": [
+          4.9,
+          3.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel",
+      "detail": {
+        "face_count": 174,
+        "pair_count": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_plain_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          4.9,
+          3.0,
+          2.6
+        ],
+        "after_u": [
+          4.9,
+          3.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel",
+      "detail": {
+        "face_count": 174,
+        "pair_count": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_checker_v16.bbmodel"
+    },
+    {
+      "check": "only_authorized_model_fields_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel",
+      "detail": []
+    },
+    {
+      "check": "top_level_keys_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "edition_metadata_identifies_v16",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "element_order_and_identifiers_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "element_count_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_dimensions",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel",
+      "detail": {
+        "before_u": [
+          4.9,
+          3.0,
+          2.6
+        ],
+        "after_u": [
+          4.9,
+          3.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "check": "abdomen_depth_center_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_front_and_back_inset_each_0_3u",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_pivot_and_rotation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "pelvis_full_record_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_0_2u_shallower_than_existing_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "every_other_element_fully_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "groups_outliner_and_animation_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "head_face_frame_8x8_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "entire_embedded_texture_records_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "atlas_resolution_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_plain",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_checker",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "embedded_png_exact_and_valid_lines",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "only_four_abdomen_uv_faces_changed",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "uv_orientation_and_minimum_corner_preserved",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "integer_uv_bounds_nonoverlap_and_1px_gap",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel",
+      "detail": {
+        "face_count": 174,
+        "pair_count": 15051,
+        "minimum_axis_separation_px": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "before_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.6,
+          "contact_area_u2": 12.74,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.2,
+          "contact_area_u2": 10.78,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "after_static_joints_have_zero_gap_and_positive_contact",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel",
+      "detail": [
+        {
+          "joint": "abdomen_to_chest",
+          "lower_top_y_u": 18.2,
+          "upper_bottom_y_u": 18.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        },
+        {
+          "joint": "pelvis_to_abdomen",
+          "lower_top_y_u": 15.2,
+          "upper_bottom_y_u": 15.2,
+          "vertical_gap_u": 0.0,
+          "contact_width_x_u": 4.9,
+          "contact_depth_z_u": 2.0,
+          "contact_area_u2": 9.8,
+          "axis_aligned_static_boxes": true
+        }
+      ]
+    },
+    {
+      "check": "abdomen_footprint_inside_chest",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "abdomen_footprint_inside_pelvis",
+      "passed": true,
+      "model": "LifeRP_B-F2_relaxed_down_lines_v16.bbmodel"
+    },
+    {
+      "check": "eight_unique_uv_faces_changed_across_sexes",
+      "passed": true,
+      "detail": 8
+    },
+    {
+      "check": "external_texture_bytes_preserved_B-M2-plain-48x96.png",
+      "passed": true
+    },
+    {
+      "check": "external_texture_bytes_preserved_B-M2-checker-48x96.png",
+      "passed": true
+    },
+    {
+      "check": "external_texture_bytes_preserved_B-M2-lines-48x96.png",
+      "passed": true
+    },
+    {
+      "check": "external_texture_bytes_preserved_B-F2-plain-48x96.png",
+      "passed": true
+    },
+    {
+      "check": "external_texture_bytes_preserved_B-F2-checker-48x96.png",
+      "passed": true
+    },
+    {
+      "check": "external_texture_bytes_preserved_B-F2-lines-48x96.png",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Static model contacts only; articulation is not evaluated.",
+    "Blockbench application GUI import and Minecraft runtime are not executed.",
+    "Checker parity across UV cut edges is not claimed continuous."
+  ]
+}
