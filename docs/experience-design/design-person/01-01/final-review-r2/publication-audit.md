@@ -10,6 +10,8 @@ R1 `8e5c1b186dcb0016f8de5a17e5c9f615a20c761d` を起点に、同じ `work/bust-d
 
 実原本からの比較図と画像検版の保存点は `97241bf57f7fb8c709e4a4ff125b62259c7a065a`。保存原本の形・回転・UVを使ったレンダー、年齢・胸・影響姿勢の比較、基準角と胸郭の断面を保存した。
 
+日本語100頁PDF、画像付き索引、原本パッケージ、採否、Phase 01とルートREADMEを揃えた保存点は `94c26c44eea2be92ff400746b58d15c0698ebdae`。PDF内の原本・図への720リンクをこの内容へ固定し、描画を変えずに保存した点は `9a7a0901574d0cf145c068d72374a5e38c806356`。
+
 ## 2. 原本と規則
 
 統合測定112ケース、静止64姿勢、候補・静止334原本＋UV診断8原本、不成立9原本。新規は76原本で、保存済み原本の全件再生成は行っていない。[統合監査](data/combined-audit.json) / [原本マニフェスト](data/model-manifest.json)
@@ -37,7 +39,16 @@ R1 `8e5c1b186dcb0016f8de5a17e5c9f615a20c761d` を起点に、同じ `work/bust-d
 
 ## 5. 固定保存点からの再取得
 
-刊行後、固定コミットから索引・PDF・図・編集原本を取り直し、検版版のSHA-256と比較する。実施後に固定リンク、対象数、PDF全頁の再描画照合を追記する。
+**固定内容の再取得は実施済み。** 2026-12-13 04:12 JST、`9a7a0901574d0cf145c068d72374a5e38c806356` を別の独立Gitディレクトリへネットワークから取得した。元作業コピーのobject alternatesや共有オブジェクトストアを使わず、HEAD一致・追跡ファイルの変更なしを確認した。
+
+- 索引・PDF・図・編集原本・入力台帳・規則・ZIP・Phase 01・ルートREADMEを含む **1,393ファイル** のサイズとSHA-256が、保存前の照合表と全件一致。エラー0。
+- 原本の照合範囲は登録351点と、再現・標準照合に使う既存4原本の計355点。追加4点はBODY-R1の女性低身長Tポーズ、v06 D標準、v09 D下辺修正版、女性B-F2 v17であり、候補数へ足していない。
+- 再取得した100頁PDFのSHA-256は第4節と一致。全100頁を再描画し、頁寸法とRGB画素ハッシュが検版済み版と一致した。
+- [実際の再取得記録](data/fixed-retrieval.json)は固定コミットと対象パス・期待値・取得値を列挙する。この記録自身と、この結果を反映した後続の説明・台帳は、その1,393ファイルを取得した後の追記である。
+
+GitHubの同じ固定保存点で、[画像付き索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/9a7a0901574d0cf145c068d72374a5e38c806356/docs/experience-design/design-person/01-01/final-review-r2/README.md)の12比較画像が読み込まれ、[100頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/9a7a0901574d0cf145c068d72374a5e38c806356/docs/experience-design/design-person/01-01/final-review-r2/review.pdf)の表紙が日本語で表示されることをブラウザで確認した。[薄胸候補の測定原本](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/9a7a0901574d0cf145c068d72374a5e38c806356/docs/experience-design/design-person/01-01/final-review-r2/models/bust-thin-s280-explicit-opening0p5__measurement.bbmodel)も同じ固定点でファイル名・Rawリンクを確認した。[GitHub表示確認の記録](data/github-ui-check.json)
+
+GitHubのファイル表示・PDF表示・取得後の数値照合は、Blockbench実アプリの開く→別名保存→再読込を代行しない。実アプリの完了数は引き続き **0/96**。
 
 ## 6. 全体の判定
 

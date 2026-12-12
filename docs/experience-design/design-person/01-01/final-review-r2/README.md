@@ -24,7 +24,7 @@ R1の270原本を照合して保持し、不足した組合せと修正の影響
 
 [編集原本・候補342点のZIP](editable-models.zip) ／ [不成立診断9点の別ZIP](rejected-diagnostics.zip) ／ [個別.bbmodelの索引](models/README.md) ／ [全原本ID・SHA-256](data/model-manifest.json)
 
-1ブロック＝1m＝16u、床Y=0、左右中心X=0、前方−Z。寸法は保存原本から算出し、図の見かけから逆算しない。入力は[112ケースの明示入力](data/input-parameters-combined.csv)、各箱の寸法・支点・回転は[部位寸法9,720行](data/part-dimensions-combined.csv.gz)、UVは[58,320面台帳](data/uv-faces-combined.csv.gz)。大きいCSVはgzip、ZIPには展開したCSVも同梱している。[再現手順と構成](package-README.md)
+1ブロック＝1m＝16u、床Y=0、左右中心X=0、前方−Z。寸法は保存原本から算出し、図の見かけから逆算しない。入力は[112ケースの明示入力](data/input-parameters-combined.csv)、各箱の寸法・支点・回転は[部位寸法9,720行](data/part-dimensions-combined.csv.gz)、UVは[候補58,320面＋不成立診断1,566面の台帳](data/uv-faces-combined.csv.gz)。大きいCSVはgzip、ZIPには展開したCSVも同梱している。[再現手順と構成](package-README.md)
 
 | 集計 | R1から継承 | R2追加 | 現在の合計 |
 |---|---:|---:|---:|
@@ -111,6 +111,8 @@ JSON・頂点・UV検査のPASSを実アプリPASSへ読み替えない。この
 ## 7｜同じ保存点で読むための記録
 
 [7完成条件の証拠対応](data/criteria-evidence.json) ／ [採否・未成立・必須残件](decision-register.md) ／ [全頁検版](data/pdf-proof.json) ／ [刊行・固定保存記録](publication-audit.md)
+
+固定内容 `9a7a0901574d0cf145c068d72374a5e38c806356` を独立取得し、1,393ファイルのサイズ・SHA-256とPDF全100頁の再描画を照合した。[再取得の実記録](data/fixed-retrieval.json) / [GitHub上の12比較画像・PDF表紙・原本リンク確認](data/github-ui-check.json)。この結果を追記した後続資料と、照合対象の内容コミットを区別して記録する。
 
 継承点は同じ作業ブランチ work/bust-deformation-v05 のR1 8e5c1b186dcb0016f8de5a17e5c9f615a20c761d。mainは7d661358c497f54c7fb5433826ce6929d6701178。R1の270原本・315保存図を照合して保持した。[継承監査](inherited-audit.md)
 

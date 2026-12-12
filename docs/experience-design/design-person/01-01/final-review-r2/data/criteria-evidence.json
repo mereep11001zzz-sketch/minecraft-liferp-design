@@ -101,7 +101,7 @@
    "appearance_gate":"REVIEW_REQUIRED",
    "formal_adoption":false,
    "completion_gate":false,
-   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。"
+   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否は要判断。固定内容の取得確認はC7記録のコミット/対象範囲だけであり、後続追記資料の自己検証ではない。"
   },
   {
    "criterion":2,
@@ -139,7 +139,7 @@
    "appearance_gate":"REVIEW_REQUIRED",
    "formal_adoption":false,
    "completion_gate":false,
-   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。"
+   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否は要判断。固定内容の取得確認はC7記録のコミット/対象範囲だけであり、後続追記資料の自己検証ではない。"
   },
   {
    "criterion":3,
@@ -195,7 +195,7 @@
    "appearance_gate":"REVIEW_REQUIRED",
    "formal_adoption":false,
    "completion_gate":false,
-   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。"
+   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否は要判断。固定内容の取得確認はC7記録のコミット/対象範囲だけであり、後続追記資料の自己検証ではない。"
   },
   {
    "criterion":4,
@@ -229,7 +229,7 @@
    "appearance_gate":"REVIEW_REQUIRED",
    "formal_adoption":false,
    "completion_gate":false,
-   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。"
+   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否は要判断。固定内容の取得確認はC7記録のコミット/対象範囲だけであり、後続追記資料の自己検証ではない。"
   },
   {
    "criterion":5,
@@ -251,7 +251,7 @@
    "appearance_gate":"REVIEW_REQUIRED",
    "formal_adoption":false,
    "completion_gate":false,
-   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。"
+   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否は要判断。固定内容の取得確認はC7記録のコミット/対象範囲だけであり、後続追記資料の自己検証ではない。"
   },
   {
    "criterion":6,
@@ -273,7 +273,7 @@
    "appearance_gate":"REVIEW_REQUIRED",
    "formal_adoption":false,
    "completion_gate":false,
-   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。"
+   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否は要判断。固定内容の取得確認はC7記録のコミット/対象範囲だけであり、後続追記資料の自己検証ではない。"
   },
   {
    "criterion":7,
@@ -295,13 +295,13 @@
     "PASS_PDF_VISUAL_PROOF":1,
     "PASS_PACKAGE_READBACK":1,
     "PASS_LOCAL_DOCUMENT_TARGETS":1,
-    "PENDING_FIXED_COMMIT_RETRIEVAL":1
+    "PASS_FIXED_CONTENT_RETRIEVAL":1
    },
    "application_gate":"PENDING_REQUIRED",
    "appearance_gate":"REVIEW_REQUIRED",
    "formal_adoption":false,
    "completion_gate":false,
-   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。"
+   "remaining_ja":"必須実アプリ96件は全未実施。保存候補の外観採否は要判断。固定内容の取得確認はC7記録のコミット/対象範囲だけであり、後続追記資料の自己検証ではない。"
   }
  ],
  "evidence_row_count":84,
@@ -25434,8 +25434,8 @@
    "criteria":[
     7
    ],
-   "requirement_ja":"GitHub固定リンクの画像/PDF/編集原本を再取得",
-   "scope_ja":"現review.pdfと一致する有効な固定取得記録が未確認のため未完了。判定理由: record_missing_or_unreadable",
+   "requirement_ja":"固定コミットの画像/PDF/編集原本を再取得して内容を照合",
+   "scope_ja":"固定コミット 9a7a0901574d0cf145c068d72374a5e38c806356 の記録対象1393ファイルに限定して一致。再取得PDFのSHAは現review.pdfと一致し、100頁のRGBと寸法も一致。",
    "case_ids":[],
    "pose_ids":[],
    "model_refs":[],
@@ -25457,19 +25457,68 @@
     }
    ],
    "numeric_result":{
-    "status":"PENDING_FIXED_COMMIT_RETRIEVAL",
+    "status":"PASS_FIXED_CONTENT_RETRIEVAL",
     "evidence_refs":[
+     {
+      "path":"docs/experience-design/design-person/01-01/final-review-r2/data/fixed-retrieval.json",
+      "relative_path":"fixed-retrieval.json",
+      "json_pointer":"/fixed_commit"
+     },
+     {
+      "path":"docs/experience-design/design-person/01-01/final-review-r2/data/fixed-retrieval.json",
+      "relative_path":"fixed-retrieval.json",
+      "json_pointer":"/summary"
+     },
+     {
+      "path":"docs/experience-design/design-person/01-01/final-review-r2/data/fixed-retrieval.json",
+      "relative_path":"fixed-retrieval.json",
+      "json_pointer":"/files"
+     },
+     {
+      "path":"docs/experience-design/design-person/01-01/final-review-r2/data/fixed-retrieval.json",
+      "relative_path":"fixed-retrieval.json",
+      "json_pointer":"/files/1374"
+     },
+     {
+      "path":"docs/experience-design/design-person/01-01/final-review-r2/data/fixed-retrieval.json",
+      "relative_path":"fixed-retrieval.json",
+      "json_pointer":"/pdf/pages"
+     },
+     {
+      "path":"docs/experience-design/design-person/01-01/final-review-r2/data/fixed-retrieval.json",
+      "relative_path":"fixed-retrieval.json",
+      "json_pointer":"/scope_limits"
+     },
      {
       "path":"docs/experience-design/design-person/01-01/final-review-r2/publication-audit.md",
       "relative_path":"../publication-audit.md"
      }
     ],
-    "scope_ja":"現review.pdfと一致する有効な固定取得記録が未確認のため未完了。判定理由: record_missing_or_unreadable",
+    "scope_ja":"固定コミット 9a7a0901574d0cf145c068d72374a5e38c806356 の記録対象1393ファイルに限定して一致。再取得PDFのSHAは現review.pdfと一致し、100頁のRGBと寸法も一致。",
     "not_application_roundtrip":true,
-    "fixed_content_gate":{
-     "pass":false,
-     "status":"PENDING_FIXED_COMMIT_RETRIEVAL",
-     "reason":"record_missing_or_unreadable"
+    "fixed_content_scope":{
+     "pass":true,
+     "status":"PASS_FIXED_CONTENT_RETRIEVAL",
+     "fixed_commit":"9a7a0901574d0cf145c068d72374a5e38c806356",
+     "verified_pdf_sha256":"5841498df9f1f7f6bd46b5d761c4afe47c9854aeaba346bb6850bd7e8a4119ea",
+     "verified_file_count":1393,
+     "pdf_file_record_index":1374,
+     "verified_page_count":100,
+     "record_scope_limits":[
+      "Verifies bytes in the independently retrieved fixed checkout; the caller performs clone/fetch.",
+      "Does not open GitHub in a browser or prove interactive UI behavior.",
+      "RGB equality ties the fetched PDF to the existing 100-page proof; it is not a new visual review.",
+      "No model, image or PDF is modified; no page PNG is written.",
+      "File/JSON/hash checks do not satisfy the mandatory Blockbench application roundtrip."
+     ],
+     "later_record_itself_independently_retrieved":false,
+     "later_criteria_file_independently_retrieved":false,
+     "record_ref":{
+      "path":"docs/experience-design/design-person/01-01/final-review-r2/data/fixed-retrieval.json",
+      "relative_path":"fixed-retrieval.json"
+     },
+     "local_record_sha256":"5872ab92a0f155c82f033351ef38d7819d5c89b525419a4da37e43bd6fb1bf15",
+     "local_record_hash_purpose_ja":"今回参照した証拠ファイルの同定。証拠ファイル自身が固定コミットから再取得されたという意味ではない。"
     }
    },
    "appearance_result":{
@@ -25489,7 +25538,7 @@
     },
     "note_ja":"実アプリは全96対象で未実施。選外の継承原本をこの行だけで新たな実アプリ必須対象に増やさず、JSON検査から合格を推定しない。"
    },
-   "limitation_ja":"ブランチURLだけを固定リンクとして扱わない。PASS_FIXED_RETRIEVAL、正確な固定コミット、全100頁RGB一致、検証PDF SHAと現review.pdfの一致を満たす記録が揃うまでPENDINGを保つ。",
+   "limitation_ja":"取得済みの固定コミットとfiles/scope_limitsに列挙した範囲だけの判定。後から作成したfixed-retrieval.json、今回更新するcriteria、後続コミット自身を再取得済みとはしない。ブラウザの表示動作や実アプリ96件の再保存確認は証明しない。",
    "complete_requirement_gate":false,
    "formal_adoption":false
   }
@@ -25504,19 +25553,32 @@
   "reopen_completed":0,
   "passed":0
  },
- "fixed_commit_retrieval":"PENDING_FOLLOWUP",
+ "fixed_commit_retrieval":"PASS_FIXED_CONTENT_RETRIEVAL",
  "fixed_retrieval_evaluation":{
-  "pass":false,
-  "status":"PENDING_FIXED_COMMIT_RETRIEVAL",
-  "reason":"record_missing_or_unreadable"
+  "pass":true,
+  "status":"PASS_FIXED_CONTENT_RETRIEVAL",
+  "fixed_commit":"9a7a0901574d0cf145c068d72374a5e38c806356",
+  "verified_pdf_sha256":"5841498df9f1f7f6bd46b5d761c4afe47c9854aeaba346bb6850bd7e8a4119ea",
+  "verified_file_count":1393,
+  "pdf_file_record_index":1374,
+  "verified_page_count":100,
+  "record_scope_limits":[
+   "Verifies bytes in the independently retrieved fixed checkout; the caller performs clone/fetch.",
+   "Does not open GitHub in a browser or prove interactive UI behavior.",
+   "RGB equality ties the fetched PDF to the existing 100-page proof; it is not a new visual review.",
+   "No model, image or PDF is modified; no page PNG is written.",
+   "File/JSON/hash checks do not satisfy the mandatory Blockbench application roundtrip."
+  ],
+  "later_record_itself_independently_retrieved":false,
+  "later_criteria_file_independently_retrieved":false
  },
  "all_input_combinations_verified":false,
  "formal_adoption":false,
  "complete_final_review_gate":false,
  "validation":{
   "pass":true,
-  "target_paths_checked":654,
-  "json_pointers_checked":1335,
+  "target_paths_checked":655,
+  "json_pointers_checked":1341,
   "distinct_explicit_model_hashes_checked":308,
   "distinct_figure_hashes_checked":285,
   "all_relative_paths_resolve":true,
