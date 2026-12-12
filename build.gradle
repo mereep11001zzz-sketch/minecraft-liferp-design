@@ -1,0 +1,56 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+group = 'dev.liferp'
+version = mod_version
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+repositories {
+    maven { url = uri('https://maven-central.storage-download.googleapis.com/maven2/') }
+    mavenCentral()
+}
+
+neoForge {
+    version = neo_version
+    runs {
+        client {
+            client()
+            gameDirectory = file('run/client')
+        }
+        server {
+            server()
+            gameDirectory = file('run/server')
+            programArgument '--nogui'
+        }
+    }
+    mods {
+        liferp { sourceSet(sourceSets.main) }
+    }
+}
+
+def metadata = [mod_version: mod_version, minecraft_version: minecraft_version, neo_version: neo_version]
+tasks.named('processResources') {
+    inputs.properties(metadata)
+    filesMatching('META-INF/neoforge.mods.toml') { expand(metadata) }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.13.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    testImplementation 'org.tomlj:tomlj:1.1.1'
+}
+
+def modJar = tasks.named('jar', Jar).flatMap { it.archiveFile }
+tasks.named('test') {
+    useJUnitPlatform()
+    inputs.file(modJar)
+    systemProperty 'liferp.jar', modJar.get().asFile.absolutePath
+    systemProperty 'liferp.version', mod_version
+    systemProperty 'liferp.minecraft', minecraft_version
+    systemProperty 'liferp.neoforge', neo_version
+}

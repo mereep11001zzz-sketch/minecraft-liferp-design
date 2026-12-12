@@ -1,0 +1,19 @@
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "liferp"
+version = "${mod_version}"
+displayName = "LifeRP"
+description = "LifeRP 開発環境の起動確認用 MOD"
+
+[[dependencies.liferp]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version}]"
+side = "BOTH"
+
+[[dependencies.liferp]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version}]"
+side = "BOTH"
