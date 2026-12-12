@@ -1,0 +1,445 @@
+{
+  "reviewer": "independent-reference-appearance-review",
+  "date_jst": "2026-12-12",
+  "review_method": "保存済みPNG15枚をview_imageで全点目視。PNGの不透明領域を別途検査。画像への修正・輪郭描き足し・生成処理は行っていない。",
+  "render_scope": "首・胸郭・胴・腰・左右バストの無地比較。腕、全身、服、動作、実機は本図の確認範囲外。",
+  "user_review_priority": "v06の旧記録にある全案外観不合格のうち、上向きの見た目の評価は最新ユーザーレビューを優先する。上向き原本を変更しない。",
+  "classification": {
+    "D-before": {
+      "top_face_full_exposure_visual": "fail",
+      "overall": "retained_before_failure"
+    },
+    "D-after": {
+      "front_downward_oblique_tip": "pass",
+      "top_face_geometric_exposure": "separate_saved_model_audit",
+      "four_edge_readability_in_unannotated_render": "requires_exact_corner_outline_diagnostic",
+      "root_connection": "fail_as_reported_by_independent_saved_model_attachment_audit",
+      "overall_appearance_and_connection": "fail",
+      "user_formal_adoption": false,
+      "four_edge_readability_diagnostic": "pass_with_exact_projected_corner_labels"
+    },
+    "U-reference": {
+      "user_appearance_status": "positive_shape_reference_preserved",
+      "connection_all_sizes": "not_confirmed",
+      "formal_adoption": false
+    }
+  },
+  "attachment_findings_shared_by_primary": {
+    "source": "独立した保存モデル接続検査の結果を親エージェントから共有。値の再計算はこの外観レビューの担当範囲外。",
+    "chest_outer_front_gap_u": 1.221428,
+    "lower_anterior_gap_u": 0.409685,
+    "lower_lateral_gap_u": 0.394015,
+    "interpretation_ja": "面の全露出と付け根のすき間なしを同時に合格にできない。陰の濃さを空隙量として採点せず、接続の失敗は幾何検査の値で示す。"
+  },
+  "standard_gate": {
+    "passed": false,
+    "expand_to_sizes_or_intermediate_angles": false,
+    "reason_ja": "トップ面の全露出が成立しても付け根・脇・下側の接続条件を満たさないため、標準1体で停止する。"
+  },
+  "required_diagnostic_ja": "実施済み。保存座標に対応したトップ面四隅番号・四辺・胸郭による遮蔽を別の診断図で示した。無地の外観図は維持し、診断線を外観合格の代用にしていない。",
+  "framing": {
+    "reviewed_render_count": 15,
+    "clipped_count": 0,
+    "judgment_ja": "比較対象の首・胸郭・胴・腰・左右バストは全図で画面内。意図しない切れは見られない。"
+  },
+  "views": [
+    {
+      "id": "D-before",
+      "view": "front",
+      "evidence_path": "renders/D-before__front.png",
+      "sha256": "6d8b5650580df96e6487812e2d2d5df824a0ab4119ff6d02d0f4c60daf681156",
+      "observation_ja": "トップ面は上側の大きい面の下の細い帯として見える。先端面全体の露出条件を満たした外観ではない。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        111,
+        637,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-before",
+      "view": "side",
+      "evidence_path": "renders/D-before__side.png",
+      "sha256": "94a5983bc9abd4f5967f4990e73e8d268247dfc43430fd49d52b730cff9117f8",
+      "observation_ja": "胸郭への深い重なりがあり、先端面の全範囲を正面・真横だけから確認できない。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        240,
+        111,
+        556,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-before",
+      "view": "oblique_under",
+      "evidence_path": "renders/D-before__oblique_under.png",
+      "sha256": "edc9e134172447336ba0bca978208646d2bb86ebd28380effd755ba46a68bc55",
+      "observation_ja": "先端面の一部が胸郭に埋まり、胸郭の横帯が面の途中へかかって見える。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        138,
+        169,
+        661,
+        734
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-before",
+      "view": "tip_under",
+      "evidence_path": "renders/D-before__tip_under.png",
+      "sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "observation_ja": "先端面が短い露出領域として見え、四隅まで全露出した状態ではない。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        232,
+        637,
+        668
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-before",
+      "view": "back",
+      "evidence_path": "renders/D-before__back.png",
+      "sha256": "2f7f180e479dfc2f894d4d502ed9efabdcf0abe104442fa78e1f3a2d24f28142",
+      "observation_ja": "背面から見える外端の張り出しを、背面への貫通と同一視しない。正確な貫通判定は保存モデルの座標検査による。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        111,
+        637,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-after",
+      "view": "front",
+      "evidence_path": "renders/D-after__front.png",
+      "sha256": "805fb3a711f175dc3e92e6a5ee9a92fc295e5cab513de0a50a1536cde615d286",
+      "observation_ja": "下向きトップ面は上側面の下に斜めの帯として見える。トップ面の向きを正面向きに戻した表現ではない。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        111,
+        637,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-after",
+      "view": "side",
+      "evidence_path": "renders/D-after__side.png",
+      "sha256": "e4fc937007492d2370c3a4795455dc2613c96fd7025690c6b2a8690c6e539901",
+      "observation_ja": "前への張り出しが大きくなり、胸郭下端付近の付け根から先端までの側面が長く見える。シルエットの連続だけでは全幅の接続を保証できない。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        240,
+        111,
+        650,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-after",
+      "view": "oblique_under",
+      "evidence_path": "renders/D-after__oblique_under.png",
+      "sha256": "00eac83d599e6be757023c8f134dc8c85d0c9d015ccb802d0c8277d910f2b175",
+      "observation_ja": "先端面の広い面積を読める。ただし無地の同色表現では奥側・内側の境界が隣接面と融合し、四辺・四隅の厳密な追跡は補助図を要する。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        138,
+        130,
+        684,
+        734
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-after",
+      "view": "tip_under",
+      "evidence_path": "renders/D-after__tip_under.png",
+      "sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "observation_ja": "左右の大きい下向き面が見える。無地図だけでは下面・内側の一部の境界が弱いため、保存座標からの面外周と四隅番号の補助表示を別図で併用する。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        161,
+        637,
+        668
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "D-after",
+      "view": "back",
+      "evidence_path": "renders/D-after__back.png",
+      "sha256": "8948115e646b12cb1d36081ad43eb6fe6c7f7b23b88054dff5327686eff04d75",
+      "observation_ja": "胸郭の横・下から見える張り出しがある。これは正面側の形が外形から見える場合もあるため、背面貫通の有無は座標検査を正本とする。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        111,
+        637,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "U-reference",
+      "view": "front",
+      "evidence_path": "renders/U-reference__front.png",
+      "sha256": "e3ae1e481a84b02f2cca24512d3aeded42e44d3dd54f28e4094bed91d0f4bfcf",
+      "observation_ja": "上向き原本の左右の面と中央の奥行きを確認できる。今回の下向き変更の判定対象に含めない。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        111,
+        637,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "U-reference",
+      "view": "side",
+      "evidence_path": "renders/U-reference__side.png",
+      "sha256": "4e17db8e5af35c3462a70e455512441bed0c2bbe07b55af59b5066fb645c086e",
+      "observation_ja": "上向き先端の角度と胸郭・胴の奥行き差を確認できる。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        240,
+        111,
+        556,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "U-reference",
+      "view": "oblique_under",
+      "evidence_path": "renders/U-reference__oblique_under.png",
+      "sha256": "321ad6a73472355eae67b9d6bfa20f87f9e2b4da9391c92aea347de951834fc0",
+      "observation_ja": "下面と奥の胴の差を確認できる。上向きの見た目の基準として保持。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        138,
+        169,
+        661,
+        734
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "U-reference",
+      "view": "tip_under",
+      "evidence_path": "renders/U-reference__tip_under.png",
+      "sha256": "01896f78662e08aa43fec4fb8b729711793896e714399ba350cbcb4ea15217ee",
+      "observation_ja": "下向き面の検査視点を共通適用した対照。上向き面の全露出や接続合格を示す図とは扱わない。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        199,
+        637,
+        668
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    {
+      "id": "U-reference",
+      "view": "back",
+      "evidence_path": "renders/U-reference__back.png",
+      "sha256": "f67486943a43fccf626715ddf6a574d6cf64f377d4a87173fcbe560f6b5da3a4",
+      "observation_ja": "同じ背面視点の対照。全サイズ・体格の接続や正式採用は未確認。",
+      "canvas_pixels": [
+        800,
+        800
+      ],
+      "alpha_bounds": [
+        163,
+        111,
+        637,
+        771
+      ],
+      "canvas_edge_clipping": false,
+      "render_selected_names": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ]
+    }
+  ],
+  "diagnostic_closure": {
+    "status": "closed",
+    "evidence_path": "figures/diagnostics/D-after__tip-projection.png",
+    "sha256": "153a328e870661d166300be0db18dc45a9bc7861bed2223f7318b019ea244922",
+    "pdf_page": 6,
+    "pdf_sha256": "0cf345a1e2bbb65bd10e87978416b7eceac1128b792521ce1e521c8ec7f50353",
+    "observation_ja": "左右各面のA-D四隅と四辺を追跡できる。中央のR-AとL-Bは引出線で区別され、ラベル重なりなし。通常の無地図はPDF4頁に保持。"
+  }
+}

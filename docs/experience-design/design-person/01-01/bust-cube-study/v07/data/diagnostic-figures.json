@@ -1,0 +1,2221 @@
+{
+  "method": "Exact cuboid edge/plane intersection and audited full-face UV masks; no geometry edits",
+  "shared_comparison_planes_u": {
+    "side_X": 1.5546936409448708,
+    "horizontal_Y": 20.0
+  },
+  "source_script_sha256": "8550809f93921f03741d59b1ce782ecf6bbb44ab1c40a7d981559d5293414e88",
+  "figures": [
+    {
+      "figure": "figures/diagnostics/D-before__tip-face-uv.png",
+      "image_sha256": "1e4135db2a57263a5cd500f2fa931c35ed68be32ae20e952c2c1df258a7cb4fc",
+      "pixel_size": [
+        1000,
+        1060
+      ],
+      "kind": "whole-tip-face-uv",
+      "id": "D-before",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "source_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "face": "breast_R/north",
+      "corner_order": "A=(-u,-v), B=(+u,-v), C=(+u,+v), D=(-u,+v); local north face",
+      "exposure": {
+        "occluded_area_u2": 5.008570075275469,
+        "visible_area_u2": 2.8314299247245227,
+        "visible_fraction": 0.3611517761128222,
+        "all_area_visible": false,
+        "all_four_corners_clear": false,
+        "all_four_edges_clear": false,
+        "corners": [
+          {
+            "corner": "A",
+            "face_uv_u": [
+              -1.4,
+              -1.3999999999999986
+            ],
+            "world_xyz_u": [
+              0.07407514511439728,
+              18.059007063423422,
+              -0.14426713242460631
+            ],
+            "occluding_objects": [
+              "abdomen"
+            ],
+            "strictly_inside_objects": [
+              "abdomen"
+            ]
+          },
+          {
+            "corner": "B",
+            "face_uv_u": [
+              1.4,
+              -1.3999999999999986
+            ],
+            "world_xyz_u": [
+              2.846825737590794,
+              18.059007063423422,
+              0.24541755026357692
+            ],
+            "occluding_objects": [],
+            "strictly_inside_objects": []
+          },
+          {
+            "corner": "C",
+            "face_uv_u": [
+              1.4,
+              1.3999999999999986
+            ],
+            "world_xyz_u": [
+              3.2,
+              19.242338196297382,
+              -2.267547903208264
+            ],
+            "occluding_objects": [],
+            "strictly_inside_objects": []
+          },
+          {
+            "corner": "D",
+            "face_uv_u": [
+              -1.4,
+              1.3999999999999986
+            ],
+            "world_xyz_u": [
+              0.4272494075236035,
+              19.242338196297382,
+              -2.6572325858964474
+            ],
+            "occluding_objects": [],
+            "strictly_inside_objects": []
+          }
+        ],
+        "edges": [
+          {
+            "edge": "AB",
+            "length_u": 2.8,
+            "occluded_length_u": 2.399274428695778,
+            "visible_fraction": 0.14311627546579342,
+            "occluded_intervals": [
+              [
+                0.0,
+                0.8568837245342066
+              ]
+            ],
+            "occluders": [
+              {
+                "object": "abdomen",
+                "edge_parameter_interval": [
+                  0.0,
+                  0.8568837245342066
+                ]
+              }
+            ]
+          },
+          {
+            "edge": "BC",
+            "length_u": 2.799999999999997,
+            "occluded_length_u": 1.673572536541682,
+            "visible_fraction": 0.4022955226636844,
+            "occluded_intervals": [
+              [
+                0.1191491820502936,
+                0.7168536593866092
+              ]
+            ],
+            "occluders": [
+              {
+                "object": "chest",
+                "edge_parameter_interval": [
+                  0.1191491820502936,
+                  0.7168536593866092
+                ]
+              }
+            ]
+          },
+          {
+            "edge": "CD",
+            "length_u": 2.8,
+            "occluded_length_u": 0.0,
+            "visible_fraction": 1.0,
+            "occluded_intervals": [],
+            "occluders": []
+          },
+          {
+            "edge": "DA",
+            "length_u": 2.799999999999997,
+            "occluded_length_u": 1.6220087799375602,
+            "visible_fraction": 0.4207111500222993,
+            "occluded_intervals": [
+              [
+                0.4207111500222993,
+                1.0
+              ]
+            ],
+            "occluders": [
+              {
+                "object": "chest",
+                "edge_parameter_interval": [
+                  0.4207111500222993,
+                  0.8808508179497063
+                ]
+              },
+              {
+                "object": "abdomen",
+                "edge_parameter_interval": [
+                  0.8808508179497063,
+                  1.0
+                ]
+              }
+            ]
+          }
+        ],
+        "occluder_polygons_uv": {
+          "neck": [],
+          "chest": [
+            [
+              1.4,
+              -1.0663822902591769
+            ],
+            [
+              1.4,
+              0.6071902462825052
+            ],
+            [
+              1.3938779048547265,
+              0.6552544591882171
+            ],
+            [
+              -1.4,
+              0.22200877993756163
+            ],
+            [
+              -1.4,
+              -1.066382290259177
+            ]
+          ],
+          "abdomen": [
+            [
+              -1.4,
+              -1.3999999999999986
+            ],
+            [
+              0.9992744286957782,
+              -1.3999999999999986
+            ],
+            [
+              0.9567804557852426,
+              -1.0663822902591769
+            ],
+            [
+              -1.4,
+              -1.066382290259177
+            ]
+          ],
+          "pelvis": []
+        },
+        "occluder_area_before_union_u2": {
+          "neck": 0.0,
+          "chest": 4.215218006294366,
+          "abdomen": 0.793352068981103,
+          "pelvis": 0.0
+        },
+        "interpretation": "Includes torso contact as closed-solid intersection; strict inside is separate for corners."
+      },
+      "geometry_unchanged": true
+    },
+    {
+      "figure": "figures/diagnostics/D-after__tip-face-uv.png",
+      "image_sha256": "9f4ffd8b505a854245667f931e652b271bb1e525fa7dfaf783b10ff79a65f0a5",
+      "pixel_size": [
+        1000,
+        1060
+      ],
+      "kind": "whole-tip-face-uv",
+      "id": "D-after",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "source_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "face": "breast_R/north",
+      "corner_order": "A=(-u,-v), B=(+u,-v), C=(+u,+v), D=(-u,+v); local north face",
+      "exposure": {
+        "occluded_area_u2": 0.0,
+        "visible_area_u2": 7.839999999999992,
+        "visible_fraction": 1.0,
+        "all_area_visible": true,
+        "all_four_corners_clear": true,
+        "all_four_edges_clear": true,
+        "corners": [
+          {
+            "corner": "A",
+            "face_uv_u": [
+              -1.4,
+              -1.3999999999999986
+            ],
+            "world_xyz_u": [
+              0.07407514511439728,
+              17.893675710517247,
+              -1.4096846826881828
+            ],
+            "occluding_objects": [],
+            "strictly_inside_objects": []
+          },
+          {
+            "corner": "B",
+            "face_uv_u": [
+              1.4,
+              -1.3999999999999986
+            ],
+            "world_xyz_u": [
+              2.846825737590794,
+              17.893675710517247,
+              -1.0199999999999996
+            ],
+            "occluding_objects": [],
+            "strictly_inside_objects": []
+          },
+          {
+            "corner": "C",
+            "face_uv_u": [
+              1.4,
+              1.3999999999999986
+            ],
+            "world_xyz_u": [
+              3.2,
+              19.077006843391207,
+              -3.5329654534718404
+            ],
+            "occluding_objects": [],
+            "strictly_inside_objects": []
+          },
+          {
+            "corner": "D",
+            "face_uv_u": [
+              -1.4,
+              1.3999999999999986
+            ],
+            "world_xyz_u": [
+              0.4272494075236035,
+              19.077006843391207,
+              -3.9226501361600237
+            ],
+            "occluding_objects": [],
+            "strictly_inside_objects": []
+          }
+        ],
+        "edges": [
+          {
+            "edge": "AB",
+            "length_u": 2.8,
+            "occluded_length_u": 0.0,
+            "visible_fraction": 1.0,
+            "occluded_intervals": [],
+            "occluders": []
+          },
+          {
+            "edge": "BC",
+            "length_u": 2.799999999999997,
+            "occluded_length_u": 0.0,
+            "visible_fraction": 1.0,
+            "occluded_intervals": [],
+            "occluders": []
+          },
+          {
+            "edge": "CD",
+            "length_u": 2.8,
+            "occluded_length_u": 0.0,
+            "visible_fraction": 1.0,
+            "occluded_intervals": [],
+            "occluders": []
+          },
+          {
+            "edge": "DA",
+            "length_u": 2.799999999999997,
+            "occluded_length_u": 0.0,
+            "visible_fraction": 1.0,
+            "occluded_intervals": [],
+            "occluders": []
+          }
+        ],
+        "occluder_polygons_uv": {
+          "neck": [],
+          "chest": [],
+          "abdomen": [],
+          "pelvis": []
+        },
+        "occluder_area_before_union_u2": {
+          "neck": 0.0,
+          "chest": 0.0,
+          "abdomen": 0.0,
+          "pelvis": 0.0
+        },
+        "interpretation": "Includes torso contact as closed-solid intersection; strict inside is separate for corners."
+      },
+      "geometry_unchanged": true
+    },
+    {
+      "figure": "figures/diagnostics/D-before__side-section.png",
+      "image_sha256": "56feacd50fb0b6ef16232b4c0c56add0b991a0f41fab3cf779f37bca78f4d0f6",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "D-before",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "source_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "section_axis": "X",
+      "section_coordinate_u": 1.5546936409448708,
+      "polygons_axes": [
+        "Y",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [
+          [
+            15.2,
+            -1.0
+          ],
+          [
+            18.2,
+            -1.0
+          ],
+          [
+            18.2,
+            1.0
+          ],
+          [
+            15.2,
+            1.0
+          ]
+        ],
+        "chest": [
+          [
+            18.2,
+            -1.6
+          ],
+          [
+            21.8,
+            -1.6
+          ],
+          [
+            21.8,
+            1.6
+          ],
+          [
+            18.2,
+            1.6
+          ]
+        ],
+        "breast_L": [],
+        "breast_R": [
+          [
+            18.059007063423,
+            0.063820226855
+          ],
+          [
+            19.242338196297,
+            -2.498780632251
+          ],
+          [
+            21.78,
+            -1.303820226855
+          ],
+          [
+            20.596668867126,
+            1.258780632251
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [
+          [
+            18.059007063423,
+            0.063820226855
+          ],
+          [
+            19.242338196297,
+            -2.498780632251
+          ]
+        ],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        -2.0,
+        4.4,
+        15.0,
+        22.3
+      ],
+      "plot_orientation": "右が前 (-Z)／上が +Y",
+      "gap": null,
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": false
+    },
+    {
+      "figure": "figures/diagnostics/D-before__horizontal-section.png",
+      "image_sha256": "36c05e6b234b970d6f59a6f402eae100fb370b94c2f4e7f536086a14005c9b65",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "D-before",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "source_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "section_axis": "Y",
+      "section_coordinate_u": 20.0,
+      "polygons_axes": [
+        "X",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [],
+        "chest": [
+          [
+            -3.1,
+            -1.6
+          ],
+          [
+            3.1,
+            -1.6
+          ],
+          [
+            3.1,
+            1.6
+          ],
+          [
+            -3.1,
+            1.6
+          ]
+        ],
+        "breast_L": [
+          [
+            -3.150829656136,
+            -1.917682727239
+          ],
+          [
+            -0.37807906366,
+            -2.307367409927
+          ],
+          [
+            0.051890410576,
+            0.752024368602
+          ],
+          [
+            -2.7208601819,
+            1.14170905129
+          ]
+        ],
+        "breast_R": [
+          [
+            -0.051890410576,
+            0.752024368602
+          ],
+          [
+            0.37807906366,
+            -2.307367409927
+          ],
+          [
+            3.150829656136,
+            -1.917682727239
+          ],
+          [
+            2.7208601819,
+            1.14170905129
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        -3.65,
+        3.65,
+        -2.0,
+        4.4
+      ],
+      "plot_orientation": "上が前 (-Z)／横が X",
+      "gap": null,
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": false
+    },
+    {
+      "figure": "figures/diagnostics/D-after__side-section.png",
+      "image_sha256": "45ad09a77cd1e833b3a6927b954c307dd896cd385416627558cb0d74f246bb65",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "D-after",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "source_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "section_axis": "X",
+      "section_coordinate_u": 1.5546936409448708,
+      "polygons_axes": [
+        "Y",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [
+          [
+            15.2,
+            -1.0
+          ],
+          [
+            18.2,
+            -1.0
+          ],
+          [
+            18.2,
+            1.0
+          ],
+          [
+            15.2,
+            1.0
+          ]
+        ],
+        "chest": [
+          [
+            18.2,
+            -1.6
+          ],
+          [
+            21.8,
+            -1.6
+          ],
+          [
+            21.8,
+            1.6
+          ],
+          [
+            18.2,
+            1.6
+          ]
+        ],
+        "breast_L": [],
+        "breast_R": [
+          [
+            17.893675710517,
+            -1.201597323408
+          ],
+          [
+            19.077006843391,
+            -3.764198182515
+          ],
+          [
+            21.614668647094,
+            -2.569237777119
+          ],
+          [
+            20.43133751422,
+            -0.006636918013
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [
+          [
+            17.893675710517,
+            -1.201597323408
+          ],
+          [
+            19.077006843391,
+            -3.764198182515
+          ]
+        ],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        -2.0,
+        4.4,
+        15.0,
+        22.3
+      ],
+      "plot_orientation": "右が前 (-Z)／上が +Y",
+      "gap": null,
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": false
+    },
+    {
+      "figure": "figures/diagnostics/D-after__horizontal-section.png",
+      "image_sha256": "ae5653443f00965e042539be226fdcd75bf99cf3cba8219f06495facf2a64536",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "D-after",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "source_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "section_axis": "Y",
+      "section_coordinate_u": 20.0,
+      "polygons_axes": [
+        "X",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [],
+        "chest": [
+          [
+            -3.1,
+            -1.6
+          ],
+          [
+            3.1,
+            -1.6
+          ],
+          [
+            3.1,
+            1.6
+          ],
+          [
+            -3.1,
+            1.6
+          ]
+        ],
+        "breast_L": [
+          [
+            -3.140100067507,
+            -3.106755287435
+          ],
+          [
+            -0.36734947503,
+            -3.496439970124
+          ],
+          [
+            0.062619999206,
+            -0.437048191595
+          ],
+          [
+            -2.710130593271,
+            -0.047363508907
+          ]
+        ],
+        "breast_R": [
+          [
+            -0.062619999206,
+            -0.437048191595
+          ],
+          [
+            0.36734947503,
+            -3.496439970124
+          ],
+          [
+            3.140100067507,
+            -3.106755287435
+          ],
+          [
+            2.710130593271,
+            -0.047363508907
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        -3.65,
+        3.65,
+        -2.0,
+        4.4
+      ],
+      "plot_orientation": "上が前 (-Z)／横が X",
+      "gap": null,
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": false
+    },
+    {
+      "figure": "figures/diagnostics/U-reference__side-section.png",
+      "image_sha256": "0ded8c58275380859f8d2fb5c4e4eccd659302125ac2a3841d06d0077d8c773a",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "U-reference",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/U-standard-v06.bbmodel",
+      "source_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "section_axis": "X",
+      "section_coordinate_u": 1.5546936409448708,
+      "polygons_axes": [
+        "Y",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [
+          [
+            15.2,
+            -1.0
+          ],
+          [
+            18.2,
+            -1.0
+          ],
+          [
+            18.2,
+            1.0
+          ],
+          [
+            15.2,
+            1.0
+          ]
+        ],
+        "chest": [
+          [
+            18.2,
+            -1.6
+          ],
+          [
+            21.8,
+            -1.6
+          ],
+          [
+            21.8,
+            1.6
+          ],
+          [
+            18.2,
+            1.6
+          ]
+        ],
+        "breast_L": [],
+        "breast_R": [
+          [
+            19.242338196297,
+            1.258780632251
+          ],
+          [
+            18.059007063423,
+            -1.303820226855
+          ],
+          [
+            20.596668867126,
+            -2.498780632251
+          ],
+          [
+            21.78,
+            0.063820226855
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [
+          [
+            20.596668867126,
+            -2.498780632251
+          ],
+          [
+            21.78,
+            0.063820226855
+          ]
+        ],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        -2.0,
+        4.4,
+        15.0,
+        22.3
+      ],
+      "plot_orientation": "右が前 (-Z)／上が +Y",
+      "gap": null,
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": false
+    },
+    {
+      "figure": "figures/diagnostics/U-reference__horizontal-section.png",
+      "image_sha256": "f7bbe03f0ecc0974216b51bba3a3374506cb720b624376b0f8440bcfde0748e2",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "U-reference",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/U-standard-v06.bbmodel",
+      "source_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "section_axis": "Y",
+      "section_coordinate_u": 20.0,
+      "polygons_axes": [
+        "X",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [],
+        "chest": [
+          [
+            -3.1,
+            -1.6
+          ],
+          [
+            3.1,
+            -1.6
+          ],
+          [
+            3.1,
+            1.6
+          ],
+          [
+            -3.1,
+            1.6
+          ]
+        ],
+        "breast_L": [
+          [
+            -3.161277692466,
+            -1.992024368602
+          ],
+          [
+            -0.38852709999,
+            -2.38170905129
+          ],
+          [
+            0.041442374246,
+            0.677682727239
+          ],
+          [
+            -2.73130821823,
+            1.067367409927
+          ]
+        ],
+        "breast_R": [
+          [
+            -0.041442374246,
+            0.677682727239
+          ],
+          [
+            0.38852709999,
+            -2.38170905129
+          ],
+          [
+            3.161277692466,
+            -1.992024368602
+          ],
+          [
+            2.73130821823,
+            1.067367409927
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        -3.65,
+        3.65,
+        -2.0,
+        4.4
+      ],
+      "plot_orientation": "上が前 (-Z)／横が X",
+      "gap": null,
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": false
+    },
+    {
+      "figure": "figures/diagnostics/D-after__root-gap-boundary.png",
+      "image_sha256": "0760215e487c09f0db946e5a539ca6d683146ac0b92cec7c7d53379b58bf3280",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "D-after",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "source_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "section_axis": "X",
+      "section_coordinate_u": 3.1,
+      "polygons_axes": [
+        "Y",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [],
+        "chest": [
+          [
+            18.2,
+            -1.6
+          ],
+          [
+            21.8,
+            -1.6
+          ],
+          [
+            21.8,
+            1.6
+          ],
+          [
+            18.2,
+            1.6
+          ]
+        ],
+        "breast_L": [],
+        "breast_R": [
+          [
+            20.617898657769,
+            -2.821428481233
+          ],
+          [
+            18.741950963384,
+            -2.821428481233
+          ],
+          [
+            19.077006843391,
+            -3.547019536942
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [
+          [
+            18.741950963384,
+            -2.821428481233
+          ],
+          [
+            19.077006843391,
+            -3.547019536942
+          ]
+        ],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        -2.0,
+        4.4,
+        15.0,
+        22.3
+      ],
+      "plot_orientation": "右が前 (-Z)／上が +Y",
+      "gap": {
+        "direction_axis": "Z",
+        "ray_interval_u": [
+          -2.821428481233417,
+          -2.821428481233419
+        ],
+        "support_boundary_u": -1.6,
+        "air_gap_u": 1.2214284812334189,
+        "world_endpoints_u": [
+          [
+            3.1,
+            18.741950963384046,
+            -2.821428481233419
+          ],
+          [
+            3.1,
+            18.741950963384046,
+            -1.6
+          ]
+        ]
+      },
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": false
+    },
+    {
+      "figure": "figures/diagnostics/D-after__root-gap-interior.png",
+      "image_sha256": "068677ed3335b1cdc90668d7279179dfa62e567675c7e61d6f500819adaec642",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "D-after",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "source_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "section_axis": "X",
+      "section_coordinate_u": 3.05,
+      "polygons_axes": [
+        "Y",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [],
+        "chest": [
+          [
+            18.2,
+            -1.6
+          ],
+          [
+            21.8,
+            -1.6
+          ],
+          [
+            21.8,
+            1.6
+          ],
+          [
+            18.2,
+            1.6
+          ]
+        ],
+        "breast_L": [],
+        "breast_R": [
+          [
+            21.388344564958,
+            -2.465659995114
+          ],
+          [
+            18.57442302338,
+            -2.465659995114
+          ],
+          [
+            19.077006843391,
+            -3.554046578677
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [
+          [
+            18.57442302338,
+            -2.465659995114
+          ],
+          [
+            19.077006843391,
+            -3.554046578677
+          ]
+        ],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        -2.0,
+        4.4,
+        15.0,
+        22.3
+      ],
+      "plot_orientation": "右が前 (-Z)／上が +Y",
+      "gap": {
+        "direction_axis": "Z",
+        "ray_interval_u": [
+          -2.8284555229685377,
+          -2.465659995114205
+        ],
+        "support_boundary_u": -1.6,
+        "air_gap_u": 0.8656599951142048,
+        "world_endpoints_u": [
+          [
+            3.05,
+            18.741950963384046,
+            -2.465659995114205
+          ],
+          [
+            3.05,
+            18.741950963384046,
+            -1.6
+          ]
+        ]
+      },
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": false
+    },
+    {
+      "figure": "figures/diagnostics/D-after__lower-front-gap.png",
+      "image_sha256": "b14c85176f9ccca071a88fe012cb12853e2b48cacdb087df1151e2e4bb2ef080",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "D-after",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "source_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "section_axis": "X",
+      "section_coordinate_u": 0.07407514511439744,
+      "polygons_axes": [
+        "Y",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [
+          [
+            15.2,
+            -1.0
+          ],
+          [
+            18.2,
+            -1.0
+          ],
+          [
+            18.2,
+            1.0
+          ],
+          [
+            15.2,
+            1.0
+          ]
+        ],
+        "chest": [
+          [
+            18.2,
+            -1.6
+          ],
+          [
+            21.8,
+            -1.6
+          ],
+          [
+            21.8,
+            1.6
+          ],
+          [
+            18.2,
+            1.6
+          ]
+        ],
+        "breast_L": [
+          [
+            20.17651140563,
+            -0.355540593232
+          ],
+          [
+            20.486747624953,
+            -0.355540593232
+          ],
+          [
+            20.43133751422,
+            -0.235545442743
+          ]
+        ],
+        "breast_R": [
+          [
+            17.893675710517,
+            -1.409684682688
+          ],
+          [
+            20.983133883612,
+            -1.409684682688
+          ],
+          [
+            20.43133751422,
+            -0.214724277292
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [
+          [
+            17.893675710517,
+            -1.409684682688
+          ]
+        ],
+        "breast_L": []
+      },
+      "plot_world_bounds_xy": [
+        0.45,
+        1.8,
+        17.45,
+        18.75
+      ],
+      "plot_orientation": "右が前 (-Z)／上が +Y",
+      "gap": {
+        "direction_axis": "Z",
+        "ray_interval_u": [
+          -1.4096846826881826,
+          -1.409684682688181
+        ],
+        "support_boundary_u": -1.0,
+        "air_gap_u": 0.40968468268818103,
+        "world_endpoints_u": [
+          [
+            0.07407514511439744,
+            17.89367571051725,
+            -1.409684682688181
+          ],
+          [
+            0.07407514511439744,
+            17.89367571051725,
+            -1.0
+          ]
+        ]
+      },
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": true
+    },
+    {
+      "figure": "figures/diagnostics/D-after__lower-side-gap.png",
+      "image_sha256": "ba43b934ff7733d820e5b874cc5651f155bfe33a01c773127165fe81d10432d7",
+      "pixel_size": [
+        1000,
+        1050
+      ],
+      "kind": "saved-cube-section",
+      "id": "D-after",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "source_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "section_axis": "Y",
+      "section_coordinate_u": 17.936987354872997,
+      "polygons_axes": [
+        "X",
+        "Z"
+      ],
+      "section_polygons_u": {
+        "abdomen": [
+          [
+            -2.45,
+            -1.0
+          ],
+          [
+            2.45,
+            -1.0
+          ],
+          [
+            2.45,
+            1.0
+          ],
+          [
+            -2.45,
+            1.0
+          ]
+        ],
+        "chest": [],
+        "breast_L": [
+          [
+            -2.859752430402,
+            -1.111978198642
+          ],
+          [
+            -0.087001837926,
+            -1.50166288133
+          ],
+          [
+            -0.07126432842,
+            -1.389684682688
+          ],
+          [
+            -2.844014920897,
+            -1.0
+          ]
+        ],
+        "breast_R": [
+          [
+            0.07126432842,
+            -1.389684682688
+          ],
+          [
+            0.087001837926,
+            -1.50166288133
+          ],
+          [
+            2.859752430402,
+            -1.111978198642
+          ],
+          [
+            2.844014920897,
+            -1.0
+          ]
+        ]
+      },
+      "north_face_segments_u": {
+        "breast_R": [
+          [
+            0.087001837926,
+            -1.50166288133
+          ],
+          [
+            2.859752430402,
+            -1.111978198642
+          ]
+        ],
+        "breast_L": [
+          [
+            -2.859752430402,
+            -1.111978198642
+          ],
+          [
+            -0.087001837926,
+            -1.50166288133
+          ]
+        ]
+      },
+      "plot_world_bounds_xy": [
+        1.8,
+        3.35,
+        0.5,
+        1.7
+      ],
+      "plot_orientation": "上が前 (-Z)／横が X",
+      "gap": {
+        "direction_axis": "X",
+        "ray_interval_u": [
+          2.844014920896753,
+          2.844014920896747
+        ],
+        "support_boundary_u": 2.45,
+        "air_gap_u": 0.39401492089675294,
+        "world_endpoints_u": [
+          [
+            2.45,
+            17.936987354872997,
+            -1.0
+          ],
+          [
+            2.844014920896753,
+            17.936987354872997,
+            -1.0
+          ]
+        ]
+      },
+      "geometry_unchanged": true,
+      "explicit_viewport_crop": true
+    },
+    {
+      "figure": "figures/diagnostics/D-before__tip-projection.png",
+      "image_sha256": "7fba6d396181953aa4419985a8c3e92f0dd37c6087e610d9e3a8833676d1c658",
+      "pixel_size": [
+        1000,
+        1100
+      ],
+      "kind": "exact-projection-annotation",
+      "id": "D-before",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "source_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "gray_render": "renders/D-before__tip_under.png",
+      "gray_render_sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "camera": {
+        "name": "tip_under",
+        "direction": [
+          0.0,
+          -0.9063077870366499,
+          -0.42261826174069944
+        ],
+        "center": [
+          0.0,
+          18.7,
+          -0.55
+        ],
+        "span": 10.8,
+        "width": 800,
+        "height": 800,
+        "selected_names": [
+          "neck",
+          "chest",
+          "abdomen",
+          "pelvis",
+          "breast_R",
+          "breast_L"
+        ]
+      },
+      "projection": "right=normalize(cross(worldY,d)); up=cross(d,right); px=x0+W/2+dot(P-C,right)*H/span; py=y0+H/2-dot(P-C,up)*H/span",
+      "canvas_image_offset_px": [
+        100,
+        120
+      ],
+      "sides": {
+        "breast_R": {
+          "corner_pixels_canvas": [
+            [
+              494.51295221374835,
+              567.3047539247666
+            ],
+            [
+              289.12401943771897,
+              593.4658103995226
+            ],
+            [
+              262.96296296296293,
+              387.7163655495625
+            ],
+            [
+              468.3518957389923,
+              361.5553090748065
+            ]
+          ],
+          "view_audit": {
+            "occluded_area_u2": 5.008569848665718,
+            "visible_area_u2": 2.831430151334274,
+            "visible_fraction": 0.3611518050171272,
+            "all_area_visible": false,
+            "all_four_corners_clear": false,
+            "all_four_edges_clear": false,
+            "corners": [
+              {
+                "corner": "A",
+                "face_uv_u": [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  0.07407514511439728,
+                  18.059007063423422,
+                  -0.14426713242460631
+                ],
+                "occluding_objects": [
+                  "abdomen"
+                ],
+                "ray_blockers": [
+                  {
+                    "object": "abdomen",
+                    "enter_t_u": 1e-07,
+                    "exit_t_u": 2.0248364660125238,
+                    "positive_ray_length_u": 2.024836366012524
+                  }
+                ]
+              },
+              {
+                "corner": "B",
+                "face_uv_u": [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  2.846825737590794,
+                  18.059007063423422,
+                  0.24541755026357692
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "C",
+                "face_uv_u": [
+                  1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  3.2,
+                  19.242338196297382,
+                  -2.267547903208264
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "D",
+                "face_uv_u": [
+                  -1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  0.4272494075236035,
+                  19.242338196297382,
+                  -2.6572325858964474
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              }
+            ],
+            "edges": [
+              {
+                "edge": "AB",
+                "length_u": 2.8,
+                "occluded_length_u": 2.399274428695778,
+                "visible_fraction": 0.14311627546579342,
+                "occluded_intervals": [
+                  [
+                    0.0,
+                    0.8568837245342066
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "abdomen",
+                    "edge_parameter_interval": [
+                      0.0,
+                      0.8568837245342066
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": "BC",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 1.6735723220909897,
+                "visible_fraction": 0.40229559925321734,
+                "occluded_intervals": [
+                  [
+                    0.11914925863982646,
+                    0.7168536593866092
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "chest",
+                    "edge_parameter_interval": [
+                      0.11914925863982646,
+                      0.7168536593866092
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": "CD",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "DA",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 1.622008732848527,
+                "visible_fraction": 0.42071116683981113,
+                "occluded_intervals": [
+                  [
+                    0.42071116683981113,
+                    1.0
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "chest",
+                    "edge_parameter_interval": [
+                      0.42071116683981113,
+                      0.8808507413601735
+                    ]
+                  },
+                  {
+                    "object": "abdomen",
+                    "edge_parameter_interval": [
+                      0.6993309735287557,
+                      1.0
+                    ]
+                  }
+                ]
+              }
+            ],
+            "occluder_polygons_uv": {
+              "neck": [],
+              "chest": [
+                [
+                  1.4,
+                  -1.0663820758084848
+                ],
+                [
+                  1.4,
+                  0.6071902462825052
+                ],
+                [
+                  1.3938779107364359,
+                  0.6552544130112588
+                ],
+                [
+                  -1.4,
+                  0.2220087328485285
+                ],
+                [
+                  -1.4,
+                  -1.0663820758084848
+                ]
+              ],
+              "abdomen": [
+                [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                [
+                  0.9992744286957782,
+                  -1.3999999999999986
+                ],
+                [
+                  0.855513088163901,
+                  -0.27133807708470936
+                ],
+                [
+                  -1.4,
+                  -0.5581267258805152
+                ]
+              ],
+              "pelvis": [],
+              "breast_L": []
+            },
+            "occluder_area_before_union_u2": {
+              "neck": 0.0,
+              "chest": 4.215217274271418,
+              "abdomen": 2.3034129393225746,
+              "pelvis": 0.0,
+              "breast_L": 0.0
+            },
+            "direction_from_surface_to_camera": [
+              0.0,
+              -0.9063077870366499,
+              -0.42261826174069944
+            ],
+            "face_normal_dot_camera": 0.998261816786405,
+            "front_facing": true,
+            "projected_full_face_area_u2": 7.826372643605407,
+            "projected_visible_face_area_u2": 2.826508606974758,
+            "full_face_gate": false
+          },
+          "annotation": "Cyan alpha only on visible face area; solid cyan visible edges; red dashed hidden edges."
+        },
+        "breast_L": {
+          "corner_pixels_canvas": [
+            [
+              710.875980562281,
+              593.4658103995226
+            ],
+            [
+              505.48704778625165,
+              567.3047539247666
+            ],
+            [
+              531.6481042610077,
+              361.5553090748065
+            ],
+            [
+              737.0370370370371,
+              387.7163655495625
+            ]
+          ],
+          "view_audit": {
+            "occluded_area_u2": 5.0085698486657195,
+            "visible_area_u2": 2.8314301513342723,
+            "visible_fraction": 0.36115180501712696,
+            "all_area_visible": false,
+            "all_four_corners_clear": false,
+            "all_four_edges_clear": false,
+            "corners": [
+              {
+                "corner": "A",
+                "face_uv_u": [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -2.846825737590794,
+                  18.059007063423422,
+                  0.24541755026357692
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "B",
+                "face_uv_u": [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -0.07407514511439728,
+                  18.059007063423422,
+                  -0.14426713242460631
+                ],
+                "occluding_objects": [
+                  "abdomen"
+                ],
+                "ray_blockers": [
+                  {
+                    "object": "abdomen",
+                    "enter_t_u": 1e-07,
+                    "exit_t_u": 2.0248364660125238,
+                    "positive_ray_length_u": 2.024836366012524
+                  }
+                ]
+              },
+              {
+                "corner": "C",
+                "face_uv_u": [
+                  1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -0.4272494075236035,
+                  19.242338196297382,
+                  -2.6572325858964474
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "D",
+                "face_uv_u": [
+                  -1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -3.2,
+                  19.242338196297382,
+                  -2.267547903208264
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              }
+            ],
+            "edges": [
+              {
+                "edge": "AB",
+                "length_u": 2.8,
+                "occluded_length_u": 2.399274428695778,
+                "visible_fraction": 0.14311627546579342,
+                "occluded_intervals": [
+                  [
+                    0.14311627546579345,
+                    1.0
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "abdomen",
+                    "edge_parameter_interval": [
+                      0.14311627546579345,
+                      1.0
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": "BC",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 1.622008732848527,
+                "visible_fraction": 0.42071116683981113,
+                "occluded_intervals": [
+                  [
+                    0.0,
+                    0.5792888331601889
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "chest",
+                    "edge_parameter_interval": [
+                      0.11914925863982646,
+                      0.5792888331601889
+                    ]
+                  },
+                  {
+                    "object": "abdomen",
+                    "edge_parameter_interval": [
+                      0.0,
+                      0.30066902647124444
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": "CD",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "DA",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 1.6735723220909904,
+                "visible_fraction": 0.4022955992532171,
+                "occluded_intervals": [
+                  [
+                    0.28314634061339067,
+                    0.8808507413601735
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "chest",
+                    "edge_parameter_interval": [
+                      0.28314634061339067,
+                      0.8808507413601735
+                    ]
+                  }
+                ]
+              }
+            ],
+            "occluder_polygons_uv": {
+              "neck": [],
+              "chest": [
+                [
+                  1.4,
+                  -1.0663820758084848
+                ],
+                [
+                  1.4,
+                  0.22200873284852873
+                ],
+                [
+                  -1.3938779107364359,
+                  0.6552544130112588
+                ],
+                [
+                  -1.4,
+                  0.6071902462825054
+                ],
+                [
+                  -1.4,
+                  -1.066382075808485
+                ]
+              ],
+              "abdomen": [
+                [
+                  -0.9992744286957782,
+                  -1.3999999999999986
+                ],
+                [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                [
+                  1.4,
+                  -0.5581267258805152
+                ],
+                [
+                  -0.8555130881639009,
+                  -0.27133807708470936
+                ]
+              ],
+              "pelvis": [],
+              "breast_R": []
+            },
+            "occluder_area_before_union_u2": {
+              "neck": 0.0,
+              "chest": 4.215217274271419,
+              "abdomen": 2.3034129393225746,
+              "pelvis": 0.0,
+              "breast_R": 0.0
+            },
+            "direction_from_surface_to_camera": [
+              0.0,
+              -0.9063077870366499,
+              -0.42261826174069944
+            ],
+            "face_normal_dot_camera": 0.998261816786405,
+            "front_facing": true,
+            "projected_full_face_area_u2": 7.826372643605407,
+            "projected_visible_face_area_u2": 2.8265086069747563,
+            "full_face_gate": false
+          },
+          "annotation": "Cyan alpha only on visible face area; solid cyan visible edges; red dashed hidden edges."
+        }
+      },
+      "geometry_unchanged": true,
+      "original_gray_render_unchanged": true,
+      "role": "diagnostic only, not appearance acceptance"
+    },
+    {
+      "figure": "figures/diagnostics/D-after__tip-projection.png",
+      "image_sha256": "153a328e870661d166300be0db18dc45a9bc7861bed2223f7318b019ea244922",
+      "pixel_size": [
+        1000,
+        1100
+      ],
+      "kind": "exact-projection-annotation",
+      "id": "D-after",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "source_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "gray_render": "renders/D-after__tip_under.png",
+      "gray_render_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "camera": {
+        "name": "tip_under",
+        "direction": [
+          0.0,
+          -0.9063077870366499,
+          -0.42261826174069944
+        ],
+        "center": [
+          0.0,
+          18.7,
+          -0.55
+        ],
+        "span": 10.8,
+        "width": 800,
+        "height": 800,
+        "selected_names": [
+          "neck",
+          "chest",
+          "abdomen",
+          "pelvis",
+          "breast_R",
+          "breast_L"
+        ]
+      },
+      "projection": "right=normalize(cross(worldY,d)); up=cross(d,right); px=x0+W/2+dot(P-C,right)*H/span; py=y0+H/2-dot(P-C,up)*H/span",
+      "canvas_image_offset_px": [
+        100,
+        120
+      ],
+      "sides": {
+        "breast_R": {
+          "corner_pixels_canvas": [
+            [
+              494.51295221374835,
+              487.5280331336351
+            ],
+            [
+              289.12401943771897,
+              513.6890896083911
+            ],
+            [
+              262.96296296296293,
+              307.93964475843103
+            ],
+            [
+              468.3518957389923,
+              281.778588283675
+            ]
+          ],
+          "view_audit": {
+            "occluded_area_u2": 0.0,
+            "visible_area_u2": 7.839999999999992,
+            "visible_fraction": 1.0,
+            "all_area_visible": true,
+            "all_four_corners_clear": true,
+            "all_four_edges_clear": true,
+            "corners": [
+              {
+                "corner": "A",
+                "face_uv_u": [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  0.07407514511439728,
+                  17.893675710517247,
+                  -1.4096846826881828
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "B",
+                "face_uv_u": [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  2.846825737590794,
+                  17.893675710517247,
+                  -1.0199999999999996
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "C",
+                "face_uv_u": [
+                  1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  3.2,
+                  19.077006843391207,
+                  -3.5329654534718404
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "D",
+                "face_uv_u": [
+                  -1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  0.4272494075236035,
+                  19.077006843391207,
+                  -3.9226501361600237
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              }
+            ],
+            "edges": [
+              {
+                "edge": "AB",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "BC",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "CD",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "DA",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              }
+            ],
+            "occluder_polygons_uv": {
+              "neck": [],
+              "chest": [],
+              "abdomen": [],
+              "pelvis": [],
+              "breast_L": []
+            },
+            "occluder_area_before_union_u2": {
+              "neck": 0.0,
+              "chest": 0.0,
+              "abdomen": 0.0,
+              "pelvis": 0.0,
+              "breast_L": 0.0
+            },
+            "direction_from_surface_to_camera": [
+              0.0,
+              -0.9063077870366499,
+              -0.42261826174069944
+            ],
+            "face_normal_dot_camera": 0.998261816786405,
+            "front_facing": true,
+            "projected_full_face_area_u2": 7.826372643605407,
+            "projected_visible_face_area_u2": 7.826372643605407,
+            "full_face_gate": true
+          },
+          "annotation": "Cyan alpha only on visible face area; solid cyan visible edges; red dashed hidden edges."
+        },
+        "breast_L": {
+          "corner_pixels_canvas": [
+            [
+              710.875980562281,
+              513.6890896083911
+            ],
+            [
+              505.48704778625165,
+              487.5280331336351
+            ],
+            [
+              531.6481042610077,
+              281.778588283675
+            ],
+            [
+              737.0370370370371,
+              307.93964475843103
+            ]
+          ],
+          "view_audit": {
+            "occluded_area_u2": 0.0,
+            "visible_area_u2": 7.839999999999992,
+            "visible_fraction": 1.0,
+            "all_area_visible": true,
+            "all_four_corners_clear": true,
+            "all_four_edges_clear": true,
+            "corners": [
+              {
+                "corner": "A",
+                "face_uv_u": [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -2.846825737590794,
+                  17.893675710517247,
+                  -1.0199999999999996
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "B",
+                "face_uv_u": [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -0.07407514511439728,
+                  17.893675710517247,
+                  -1.4096846826881828
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "C",
+                "face_uv_u": [
+                  1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -0.4272494075236035,
+                  19.077006843391207,
+                  -3.9226501361600237
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              },
+              {
+                "corner": "D",
+                "face_uv_u": [
+                  -1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -3.2,
+                  19.077006843391207,
+                  -3.5329654534718404
+                ],
+                "occluding_objects": [],
+                "ray_blockers": []
+              }
+            ],
+            "edges": [
+              {
+                "edge": "AB",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "BC",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "CD",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "DA",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              }
+            ],
+            "occluder_polygons_uv": {
+              "neck": [],
+              "chest": [],
+              "abdomen": [],
+              "pelvis": [],
+              "breast_R": []
+            },
+            "occluder_area_before_union_u2": {
+              "neck": 0.0,
+              "chest": 0.0,
+              "abdomen": 0.0,
+              "pelvis": 0.0,
+              "breast_R": 0.0
+            },
+            "direction_from_surface_to_camera": [
+              0.0,
+              -0.9063077870366499,
+              -0.42261826174069944
+            ],
+            "face_normal_dot_camera": 0.998261816786405,
+            "front_facing": true,
+            "projected_full_face_area_u2": 7.826372643605407,
+            "projected_visible_face_area_u2": 7.826372643605407,
+            "full_face_gate": true
+          },
+          "annotation": "Cyan alpha only on visible face area; solid cyan visible edges; red dashed hidden edges."
+        }
+      },
+      "geometry_unchanged": true,
+      "original_gray_render_unchanged": true,
+      "role": "diagnostic only, not appearance acceptance"
+    }
+  ]
+}

@@ -1,0 +1,998 @@
+{
+  "reviewer": "independent-geometry-and-semantic-audit",
+  "status": "pass",
+  "method_ja": "README・設計・出所を全文読み、PDF全12頁の抽出テキストを面監査・接続監査・外観レビュー・図台帳と照合。数値・保存原本・図・スクリプトのハッシュを別検査。視覚的なレイアウト検版は担当外。",
+  "pdf": {
+    "path": "review.pdf",
+    "sha256": "0cf345a1e2bbb65bd10e87978416b7eceac1128b792521ce1e521c8ec7f50353",
+    "page_count": 12
+  },
+  "document_sha256": {
+    "README.md": "4eba7f533ee29b9e4d4bed5b5bf67953db31043db61b5ebb4cf670c34cbd6e21",
+    "design.md": "2392d521550bef68a167929abb209f39e2a782beaad1a7248c3b415c293c0946",
+    "sources.md": "8d20845c72675a44c97f805841412b8837b28916f2d063dd44367a9abbf29c09"
+  },
+  "audit_inputs_sha256": {
+    "connection-audit.json": "3585e432e2b03c355fafe66acd6fdd61322322c238ec40bd8cf1d907f35eacdd",
+    "tip-face-audit.json": "570120560ccabab6519344e0ad62c2faaba358ea3d04f6d0cedb742af6021054",
+    "source-preservation.json": "97cea253f914b4fd9c16117808ff71f7a590cecefd7bbb452f62900680f48c14",
+    "appearance-review.json": "59d46ba58cf49a494765904992114700784b805e57c0f274b1401a7ff9dea8af",
+    "render-manifest.json": "f77cace755b937600f229163f0ef86563ed8eabf845590d10c98117f3f4113a4",
+    "diagnostic-figures.json": "080f3c6be36a3013e50c397185a911f1be8d6155c32b6c1a2e3b399df7733e4e",
+    "pdf-layout-audit.json": "dd83447061c83c1099907ccba2b20ad90aa7bb916af4d7ee2c379cf2334ba473"
+  },
+  "current_script_sha256": {
+    "audit_tip_face.py": "0f27983397d3cb118c4b353f928cd82e456bd9b4af4742597f7e51a99c8a4945",
+    "build_standard.py": "c017153ecf696188d16ac93cf0212ecc084d0ce92f53d1b46065db2d5a99c2b7",
+    "compose_review.py": "22e15bc810aad6c533ede8cb117d5ecf4c79ecec7c4ed2e6d6829e47d802a325",
+    "draw_diagnostics.py": "8550809f93921f03741d59b1ce782ecf6bbb44ab1c40a7d981559d5293414e88",
+    "finalize_package.py": "a91f9cd6545168869e5c9361925cf881c0bb2d8f373ce1eeef889e0d849f9b9c",
+    "render_review.py": "1a70122a81c2d07a3e2a33fec8f1d0cab41f6e168bc134dfa0ed742e1f93b016",
+    "verify_connections.py": "412142074eb6da431944644249ec2e14626cdd2cd60835684b8a7b079fe803a2"
+  },
+  "checks": [
+    {
+      "check": "source_and_figure_and_recorded_script_hashes",
+      "pass": true,
+      "detail_ja": "100組の原本・比較複製・図・描画器・診断スクリプト・PDF配置画像のハッシュが一致。"
+    },
+    {
+      "check": "protected_directories_unchanged",
+      "pass": true,
+      "detail_ja": "指定固定コミットとの差分で、v06・B-F2 v17・BODY-R5に変更なし。"
+    },
+    {
+      "check": "source_count_and_upward_count",
+      "pass": true,
+      "detail_ja": "v06全12原本、うち上向き5原本という記載に一致。"
+    },
+    {
+      "check": "one_new_model_only",
+      "pass": true,
+      "detail_ja": "新規編集原本は標準Dの1点だけ。大小・中間角度・Lean・薄い胸郭は新規作成していない。"
+    },
+    {
+      "check": "pdf_12_pages",
+      "pass": true,
+      "detail_ja": "A3横12頁。今回読んだ抽出テキスト全12頁の内容を照合。"
+    },
+    {
+      "check": "pdf_scope_labels_every_page",
+      "pass": true,
+      "detail_ja": "全頁に比較用／下向き総合不合格・正式採用なしの状態表示。"
+    },
+    {
+      "check": "latest_upward_positive_review_preserved",
+      "pass": true,
+      "detail_ja": "最新の上向き肯定レビューを優先。上向き全サイズ接続と正式採用へ拡張していない。"
+    },
+    {
+      "check": "absent_side_support_domain_not_zero_gap_pass",
+      "pass": true,
+      "detail_ja": "胸郭側面の領域なしを0で合格にしていない。"
+    },
+    {
+      "check": "new_face_complete_in_two_lower_views",
+      "pass": true,
+      "detail_ja": "両側・両斜め下視点で全面／四辺／四隅が遮蔽なし。首・胸郭・胴・腰・反対側の箱を含む監査に一致。"
+    },
+    {
+      "check": "fixed_size_yaw_pitch_and_body",
+      "pass": true,
+      "detail_ja": "2.80u、8度、下65度と胸郭・胴・非バスト要素保持の記載が保存モデルの独立監査に一致。"
+    },
+    {
+      "check": "contact_not_equated_with_gap_free",
+      "pass": true,
+      "detail_ja": "正の重なり体積、内部支点、背面非突出を接続合格へ読み替えない。"
+    },
+    {
+      "check": "no_global_impossibility_claim",
+      "pass": true,
+      "detail_ja": "不成立は固定角度の標準1体・今回配置の範囲に限定。"
+    },
+    {
+      "check": "no_implementation_or_adoption_scope_creep",
+      "pass": true,
+      "detail_ja": "MOD・正式採用・01-02へ進まない停止範囲と一致。"
+    },
+    {
+      "check": "actual_render_scope_disclosed",
+      "pass": true,
+      "detail_ja": "比較図の部位、静止JSON監査、GUI・衣服・アニメーション・実機未検証を明示。"
+    },
+    {
+      "check": "correct_right_left_corner_names_after_correction",
+      "pass": true,
+      "detail_ja": "右A・左Bの埋没、左右でBC/DAが入れ替わる定義を確認。PDF5頁は右箱と明記。"
+    },
+    {
+      "check": "face_word_typo_corrected",
+      "pass": true,
+      "detail_ja": "配置式の説明で顔と面を取り違えないよう修正済み。"
+    },
+    {
+      "check": "pdf_exact_numeric_values",
+      "pass": true,
+      "detail_ja": "数値22項目を対応するPDF頁の表示値と照合。"
+    },
+    {
+      "check": "body_source_path_exists_in_frozen_tree",
+      "pass": true,
+      "detail_ja": "sources.mdのB-F2 v17の原本パスが再開点02c1a698の固定ツリーに存在。継承した7d661358の外部URLの再取得は本監査対象外。"
+    }
+  ],
+  "numeric_checks": [
+    {
+      "label": "下向き変更前箱下端Y",
+      "unrounded_value": 18.059007063423422,
+      "displayed": "18.059007",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更前胸郭重なり体積",
+      "unrounded_value": 19.05984443407306,
+      "displayed": "19.059844",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更前胸郭前面空隙",
+      "unrounded_value": 0.0,
+      "displayed": "0.000000",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更前胴前面離隔",
+      "unrounded_value": 0.0,
+      "displayed": "0.000000",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更前胴側面離隔",
+      "unrounded_value": 0.3968257375908002,
+      "displayed": "0.396826",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更前左右露出輪郭間",
+      "unrounded_value": 0.5573301148542976,
+      "displayed": "0.557330",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更後箱下端Y",
+      "unrounded_value": 17.893675710517247,
+      "displayed": "17.893676",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更後胸郭重なり体積",
+      "unrounded_value": 8.195061016242013,
+      "displayed": "8.195061",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更後胸郭前面空隙",
+      "unrounded_value": 1.2214284812334189,
+      "displayed": "1.221428",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更後胴前面離隔",
+      "unrounded_value": 0.40968468268818103,
+      "displayed": "0.409685",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更後胴側面離隔",
+      "unrounded_value": 0.3940149208967392,
+      "displayed": "0.394015",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "下向き変更後左右露出輪郭間",
+      "unrounded_value": 0.10839093962098863,
+      "displayed": "0.108391",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "上向き原本箱下端Y",
+      "unrounded_value": 18.059007063423422,
+      "displayed": "18.059007",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "上向き原本胸郭重なり体積",
+      "unrounded_value": 19.059844434073085,
+      "displayed": "19.059844",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "上向き原本胸郭前面空隙",
+      "unrounded_value": 0.0,
+      "displayed": "0.000000",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "上向き原本胴前面離隔",
+      "unrounded_value": 0.48541755026358446,
+      "displayed": "0.485418",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "上向き原本胴側面離隔",
+      "unrounded_value": 0.5718577596578855,
+      "displayed": "0.571858",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "上向き原本左右露出輪郭間",
+      "unrounded_value": 0.4409622396233505,
+      "displayed": "0.440962",
+      "pdf_page": 11,
+      "pass": true
+    },
+    {
+      "label": "v06面埋没面積",
+      "unrounded_value": 5.008570075275469,
+      "displayed": "5.008570",
+      "pdf_page": 5,
+      "pass": true
+    },
+    {
+      "label": "v06面露出率",
+      "unrounded_value": 0.3611517761128222,
+      "displayed": "36.115178",
+      "pdf_page": 5,
+      "pass": true
+    },
+    {
+      "label": "胸郭背面余裕",
+      "unrounded_value": 1.4481849643671303,
+      "displayed": "1.448185",
+      "pdf_page": 10,
+      "pass": true
+    },
+    {
+      "label": "0.05u内側の空隙",
+      "unrounded_value": 0.8656599951142048,
+      "displayed": "0.865660",
+      "pdf_page": 8,
+      "pass": true
+    }
+  ],
+  "hash_checks": [
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-large.bbmodel",
+      "expected_sha256": "796e8875c6b1c6fb86d86b4855e2107aac32c71a2bfab621fb9c32b6a2895019",
+      "actual_sha256": "796e8875c6b1c6fb86d86b4855e2107aac32c71a2bfab621fb9c32b6a2895019",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-opening-04.bbmodel",
+      "expected_sha256": "22bac1a8937b6340a28fe134ba3cd504650d66cab238ae1df79c9280ba8ffbdf",
+      "actual_sha256": "22bac1a8937b6340a28fe134ba3cd504650d66cab238ae1df79c9280ba8ffbdf",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-opening-12.bbmodel",
+      "expected_sha256": "39f77c665ad1bb4ed205e56766490000c2736720f4520af73538f3201f7fb4aa",
+      "actual_sha256": "39f77c665ad1bb4ed205e56766490000c2736720f4520af73538f3201f7fb4aa",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-small.bbmodel",
+      "expected_sha256": "3d7b529c92cf964bb2301049bf8b84b8bbfb56d059c27db5b8d864915bd9f8ef",
+      "actual_sha256": "3d7b529c92cf964bb2301049bf8b84b8bbfb56d059c27db5b8d864915bd9f8ef",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-standard.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-large.bbmodel",
+      "expected_sha256": "350f0f9b1bfdeb54f332d24691673e009dc0a846530488a476997007e94ff78d",
+      "actual_sha256": "350f0f9b1bfdeb54f332d24691673e009dc0a846530488a476997007e94ff78d",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-small.bbmodel",
+      "expected_sha256": "a329302dd5513117c8cf0a2ad06435f75b87f412fa4928eddde54530a0cd65cf",
+      "actual_sha256": "a329302dd5513117c8cf0a2ad06435f75b87f412fa4928eddde54530a0cd65cf",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-standard.bbmodel",
+      "expected_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "actual_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/lean-D-large.bbmodel",
+      "expected_sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b",
+      "actual_sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/lean-U-large.bbmodel",
+      "expected_sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a",
+      "actual_sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/thin-D-large.bbmodel",
+      "expected_sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18",
+      "actual_sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18",
+      "pass": true
+    },
+    {
+      "label": "protected-source",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/thin-U-large.bbmodel",
+      "expected_sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb",
+      "actual_sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb",
+      "pass": true
+    },
+    {
+      "label": "connection-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "connection-reference",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "connection-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "connection-reference",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "connection-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/U-standard-v06.bbmodel",
+      "expected_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "actual_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "pass": true
+    },
+    {
+      "label": "connection-reference",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/U-standard-v06.bbmodel",
+      "expected_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "actual_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "pass": true
+    },
+    {
+      "label": "connection-primitives",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/tools/verify_saved.py",
+      "expected_sha256": "411008fb9a791c89bce25dd7c2e0b2397196c9428c606a4edac3ca731eaac574",
+      "actual_sha256": "411008fb9a791c89bce25dd7c2e0b2397196c9428c606a4edac3ca731eaac574",
+      "pass": true
+    },
+    {
+      "label": "face-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "face-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "renderer",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v04/tools/render_analytic.py",
+      "expected_sha256": "8beb7c31bb0647a49294a3fc801b1367f419bd517f2631a1595d6a177a54c411",
+      "actual_sha256": "8beb7c31bb0647a49294a3fc801b1367f419bd517f2631a1595d6a177a54c411",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-script",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/tools/draw_diagnostics.py",
+      "expected_sha256": "8550809f93921f03741d59b1ce782ecf6bbb44ab1c40a7d981559d5293414e88",
+      "actual_sha256": "8550809f93921f03741d59b1ce782ecf6bbb44ab1c40a7d981559d5293414e88",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-before__tip-face-uv.png",
+      "expected_sha256": "1e4135db2a57263a5cd500f2fa931c35ed68be32ae20e952c2c1df258a7cb4fc",
+      "actual_sha256": "1e4135db2a57263a5cd500f2fa931c35ed68be32ae20e952c2c1df258a7cb4fc",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__tip-face-uv.png",
+      "expected_sha256": "9f4ffd8b505a854245667f931e652b271bb1e525fa7dfaf783b10ff79a65f0a5",
+      "actual_sha256": "9f4ffd8b505a854245667f931e652b271bb1e525fa7dfaf783b10ff79a65f0a5",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-before__side-section.png",
+      "expected_sha256": "56feacd50fb0b6ef16232b4c0c56add0b991a0f41fab3cf779f37bca78f4d0f6",
+      "actual_sha256": "56feacd50fb0b6ef16232b4c0c56add0b991a0f41fab3cf779f37bca78f4d0f6",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-before__horizontal-section.png",
+      "expected_sha256": "36c05e6b234b970d6f59a6f402eae100fb370b94c2f4e7f536086a14005c9b65",
+      "actual_sha256": "36c05e6b234b970d6f59a6f402eae100fb370b94c2f4e7f536086a14005c9b65",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__side-section.png",
+      "expected_sha256": "45ad09a77cd1e833b3a6927b954c307dd896cd385416627558cb0d74f246bb65",
+      "actual_sha256": "45ad09a77cd1e833b3a6927b954c307dd896cd385416627558cb0d74f246bb65",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__horizontal-section.png",
+      "expected_sha256": "ae5653443f00965e042539be226fdcd75bf99cf3cba8219f06495facf2a64536",
+      "actual_sha256": "ae5653443f00965e042539be226fdcd75bf99cf3cba8219f06495facf2a64536",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/U-reference__side-section.png",
+      "expected_sha256": "0ded8c58275380859f8d2fb5c4e4eccd659302125ac2a3841d06d0077d8c773a",
+      "actual_sha256": "0ded8c58275380859f8d2fb5c4e4eccd659302125ac2a3841d06d0077d8c773a",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/U-standard-v06.bbmodel",
+      "expected_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "actual_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/U-reference__horizontal-section.png",
+      "expected_sha256": "f7bbe03f0ecc0974216b51bba3a3374506cb720b624376b0f8440bcfde0748e2",
+      "actual_sha256": "f7bbe03f0ecc0974216b51bba3a3374506cb720b624376b0f8440bcfde0748e2",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/U-standard-v06.bbmodel",
+      "expected_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "actual_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__root-gap-boundary.png",
+      "expected_sha256": "0760215e487c09f0db946e5a539ca6d683146ac0b92cec7c7d53379b58bf3280",
+      "actual_sha256": "0760215e487c09f0db946e5a539ca6d683146ac0b92cec7c7d53379b58bf3280",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__root-gap-interior.png",
+      "expected_sha256": "068677ed3335b1cdc90668d7279179dfa62e567675c7e61d6f500819adaec642",
+      "actual_sha256": "068677ed3335b1cdc90668d7279179dfa62e567675c7e61d6f500819adaec642",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__lower-front-gap.png",
+      "expected_sha256": "b14c85176f9ccca071a88fe012cb12853e2b48cacdb087df1151e2e4bb2ef080",
+      "actual_sha256": "b14c85176f9ccca071a88fe012cb12853e2b48cacdb087df1151e2e4bb2ef080",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__lower-side-gap.png",
+      "expected_sha256": "ba43b934ff7733d820e5b874cc5651f155bfe33a01c773127165fe81d10432d7",
+      "actual_sha256": "ba43b934ff7733d820e5b874cc5651f155bfe33a01c773127165fe81d10432d7",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-before__tip-projection.png",
+      "expected_sha256": "7fba6d396181953aa4419985a8c3e92f0dd37c6087e610d9e3a8833676d1c658",
+      "actual_sha256": "7fba6d396181953aa4419985a8c3e92f0dd37c6087e610d9e3a8833676d1c658",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "actual_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-gray-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__tip_under.png",
+      "expected_sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "actual_sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__tip-projection.png",
+      "expected_sha256": "153a328e870661d166300be0db18dc45a9bc7861bed2223f7318b019ea244922",
+      "actual_sha256": "153a328e870661d166300be0db18dc45a9bc7861bed2223f7318b019ea244922",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-model",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "expected_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "actual_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "pass": true
+    },
+    {
+      "label": "diagnostic-gray-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__tip_under.png",
+      "expected_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "actual_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__front.png",
+      "expected_sha256": "6d8b5650580df96e6487812e2d2d5df824a0ab4119ff6d02d0f4c60daf681156",
+      "actual_sha256": "6d8b5650580df96e6487812e2d2d5df824a0ab4119ff6d02d0f4c60daf681156",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__side.png",
+      "expected_sha256": "94a5983bc9abd4f5967f4990e73e8d268247dfc43430fd49d52b730cff9117f8",
+      "actual_sha256": "94a5983bc9abd4f5967f4990e73e8d268247dfc43430fd49d52b730cff9117f8",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__oblique_under.png",
+      "expected_sha256": "edc9e134172447336ba0bca978208646d2bb86ebd28380effd755ba46a68bc55",
+      "actual_sha256": "edc9e134172447336ba0bca978208646d2bb86ebd28380effd755ba46a68bc55",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__tip_under.png",
+      "expected_sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "actual_sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__back.png",
+      "expected_sha256": "2f7f180e479dfc2f894d4d502ed9efabdcf0abe104442fa78e1f3a2d24f28142",
+      "actual_sha256": "2f7f180e479dfc2f894d4d502ed9efabdcf0abe104442fa78e1f3a2d24f28142",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__front.png",
+      "expected_sha256": "805fb3a711f175dc3e92e6a5ee9a92fc295e5cab513de0a50a1536cde615d286",
+      "actual_sha256": "805fb3a711f175dc3e92e6a5ee9a92fc295e5cab513de0a50a1536cde615d286",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__side.png",
+      "expected_sha256": "e4fc937007492d2370c3a4795455dc2613c96fd7025690c6b2a8690c6e539901",
+      "actual_sha256": "e4fc937007492d2370c3a4795455dc2613c96fd7025690c6b2a8690c6e539901",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__oblique_under.png",
+      "expected_sha256": "00eac83d599e6be757023c8f134dc8c85d0c9d015ccb802d0c8277d910f2b175",
+      "actual_sha256": "00eac83d599e6be757023c8f134dc8c85d0c9d015ccb802d0c8277d910f2b175",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__tip_under.png",
+      "expected_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "actual_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__back.png",
+      "expected_sha256": "8948115e646b12cb1d36081ad43eb6fe6c7f7b23b88054dff5327686eff04d75",
+      "actual_sha256": "8948115e646b12cb1d36081ad43eb6fe6c7f7b23b88054dff5327686eff04d75",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__front.png",
+      "expected_sha256": "e3ae1e481a84b02f2cca24512d3aeded42e44d3dd54f28e4094bed91d0f4bfcf",
+      "actual_sha256": "e3ae1e481a84b02f2cca24512d3aeded42e44d3dd54f28e4094bed91d0f4bfcf",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__side.png",
+      "expected_sha256": "4e17db8e5af35c3462a70e455512441bed0c2bbe07b55af59b5066fb645c086e",
+      "actual_sha256": "4e17db8e5af35c3462a70e455512441bed0c2bbe07b55af59b5066fb645c086e",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__oblique_under.png",
+      "expected_sha256": "321ad6a73472355eae67b9d6bfa20f87f9e2b4da9391c92aea347de951834fc0",
+      "actual_sha256": "321ad6a73472355eae67b9d6bfa20f87f9e2b4da9391c92aea347de951834fc0",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__tip_under.png",
+      "expected_sha256": "01896f78662e08aa43fec4fb8b729711793896e714399ba350cbcb4ea15217ee",
+      "actual_sha256": "01896f78662e08aa43fec4fb8b729711793896e714399ba350cbcb4ea15217ee",
+      "pass": true
+    },
+    {
+      "label": "appearance-render",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__back.png",
+      "expected_sha256": "f67486943a43fccf626715ddf6a574d6cf64f377d4a87173fcbe560f6b5da3a4",
+      "actual_sha256": "f67486943a43fccf626715ddf6a574d6cf64f377d4a87173fcbe560f6b5da3a4",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__front.png",
+      "expected_sha256": "805fb3a711f175dc3e92e6a5ee9a92fc295e5cab513de0a50a1536cde615d286",
+      "actual_sha256": "805fb3a711f175dc3e92e6a5ee9a92fc295e5cab513de0a50a1536cde615d286",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__tip_under.png",
+      "expected_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "actual_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__side.png",
+      "expected_sha256": "e4fc937007492d2370c3a4795455dc2613c96fd7025690c6b2a8690c6e539901",
+      "actual_sha256": "e4fc937007492d2370c3a4795455dc2613c96fd7025690c6b2a8690c6e539901",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__front.png",
+      "expected_sha256": "6d8b5650580df96e6487812e2d2d5df824a0ab4119ff6d02d0f4c60daf681156",
+      "actual_sha256": "6d8b5650580df96e6487812e2d2d5df824a0ab4119ff6d02d0f4c60daf681156",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__side.png",
+      "expected_sha256": "94a5983bc9abd4f5967f4990e73e8d268247dfc43430fd49d52b730cff9117f8",
+      "actual_sha256": "94a5983bc9abd4f5967f4990e73e8d268247dfc43430fd49d52b730cff9117f8",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__front.png",
+      "expected_sha256": "805fb3a711f175dc3e92e6a5ee9a92fc295e5cab513de0a50a1536cde615d286",
+      "actual_sha256": "805fb3a711f175dc3e92e6a5ee9a92fc295e5cab513de0a50a1536cde615d286",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__side.png",
+      "expected_sha256": "e4fc937007492d2370c3a4795455dc2613c96fd7025690c6b2a8690c6e539901",
+      "actual_sha256": "e4fc937007492d2370c3a4795455dc2613c96fd7025690c6b2a8690c6e539901",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__front.png",
+      "expected_sha256": "e3ae1e481a84b02f2cca24512d3aeded42e44d3dd54f28e4094bed91d0f4bfcf",
+      "actual_sha256": "e3ae1e481a84b02f2cca24512d3aeded42e44d3dd54f28e4094bed91d0f4bfcf",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__side.png",
+      "expected_sha256": "4e17db8e5af35c3462a70e455512441bed0c2bbe07b55af59b5066fb645c086e",
+      "actual_sha256": "4e17db8e5af35c3462a70e455512441bed0c2bbe07b55af59b5066fb645c086e",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__oblique_under.png",
+      "expected_sha256": "edc9e134172447336ba0bca978208646d2bb86ebd28380effd755ba46a68bc55",
+      "actual_sha256": "edc9e134172447336ba0bca978208646d2bb86ebd28380effd755ba46a68bc55",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__tip_under.png",
+      "expected_sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "actual_sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__oblique_under.png",
+      "expected_sha256": "00eac83d599e6be757023c8f134dc8c85d0c9d015ccb802d0c8277d910f2b175",
+      "actual_sha256": "00eac83d599e6be757023c8f134dc8c85d0c9d015ccb802d0c8277d910f2b175",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__tip_under.png",
+      "expected_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "actual_sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__oblique_under.png",
+      "expected_sha256": "321ad6a73472355eae67b9d6bfa20f87f9e2b4da9391c92aea347de951834fc0",
+      "actual_sha256": "321ad6a73472355eae67b9d6bfa20f87f9e2b4da9391c92aea347de951834fc0",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__tip_under.png",
+      "expected_sha256": "01896f78662e08aa43fec4fb8b729711793896e714399ba350cbcb4ea15217ee",
+      "actual_sha256": "01896f78662e08aa43fec4fb8b729711793896e714399ba350cbcb4ea15217ee",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-before__tip-face-uv.png",
+      "expected_sha256": "1e4135db2a57263a5cd500f2fa931c35ed68be32ae20e952c2c1df258a7cb4fc",
+      "actual_sha256": "1e4135db2a57263a5cd500f2fa931c35ed68be32ae20e952c2c1df258a7cb4fc",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__tip-face-uv.png",
+      "expected_sha256": "9f4ffd8b505a854245667f931e652b271bb1e525fa7dfaf783b10ff79a65f0a5",
+      "actual_sha256": "9f4ffd8b505a854245667f931e652b271bb1e525fa7dfaf783b10ff79a65f0a5",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-before__tip-projection.png",
+      "expected_sha256": "7fba6d396181953aa4419985a8c3e92f0dd37c6087e610d9e3a8833676d1c658",
+      "actual_sha256": "7fba6d396181953aa4419985a8c3e92f0dd37c6087e610d9e3a8833676d1c658",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__tip-projection.png",
+      "expected_sha256": "153a328e870661d166300be0db18dc45a9bc7861bed2223f7318b019ea244922",
+      "actual_sha256": "153a328e870661d166300be0db18dc45a9bc7861bed2223f7318b019ea244922",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-before__horizontal-section.png",
+      "expected_sha256": "36c05e6b234b970d6f59a6f402eae100fb370b94c2f4e7f536086a14005c9b65",
+      "actual_sha256": "36c05e6b234b970d6f59a6f402eae100fb370b94c2f4e7f536086a14005c9b65",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-before__side-section.png",
+      "expected_sha256": "56feacd50fb0b6ef16232b4c0c56add0b991a0f41fab3cf779f37bca78f4d0f6",
+      "actual_sha256": "56feacd50fb0b6ef16232b4c0c56add0b991a0f41fab3cf779f37bca78f4d0f6",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__horizontal-section.png",
+      "expected_sha256": "ae5653443f00965e042539be226fdcd75bf99cf3cba8219f06495facf2a64536",
+      "actual_sha256": "ae5653443f00965e042539be226fdcd75bf99cf3cba8219f06495facf2a64536",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__side-section.png",
+      "expected_sha256": "45ad09a77cd1e833b3a6927b954c307dd896cd385416627558cb0d74f246bb65",
+      "actual_sha256": "45ad09a77cd1e833b3a6927b954c307dd896cd385416627558cb0d74f246bb65",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/U-reference__horizontal-section.png",
+      "expected_sha256": "f7bbe03f0ecc0974216b51bba3a3374506cb720b624376b0f8440bcfde0748e2",
+      "actual_sha256": "f7bbe03f0ecc0974216b51bba3a3374506cb720b624376b0f8440bcfde0748e2",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/U-reference__side-section.png",
+      "expected_sha256": "0ded8c58275380859f8d2fb5c4e4eccd659302125ac2a3841d06d0077d8c773a",
+      "actual_sha256": "0ded8c58275380859f8d2fb5c4e4eccd659302125ac2a3841d06d0077d8c773a",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__root-gap-boundary.png",
+      "expected_sha256": "0760215e487c09f0db946e5a539ca6d683146ac0b92cec7c7d53379b58bf3280",
+      "actual_sha256": "0760215e487c09f0db946e5a539ca6d683146ac0b92cec7c7d53379b58bf3280",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__root-gap-interior.png",
+      "expected_sha256": "068677ed3335b1cdc90668d7279179dfa62e567675c7e61d6f500819adaec642",
+      "actual_sha256": "068677ed3335b1cdc90668d7279179dfa62e567675c7e61d6f500819adaec642",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__lower-front-gap.png",
+      "expected_sha256": "b14c85176f9ccca071a88fe012cb12853e2b48cacdb087df1151e2e4bb2ef080",
+      "actual_sha256": "b14c85176f9ccca071a88fe012cb12853e2b48cacdb087df1151e2e4bb2ef080",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/figures/diagnostics/D-after__lower-side-gap.png",
+      "expected_sha256": "ba43b934ff7733d820e5b874cc5651f155bfe33a01c773127165fe81d10432d7",
+      "actual_sha256": "ba43b934ff7733d820e5b874cc5651f155bfe33a01c773127165fe81d10432d7",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-before__back.png",
+      "expected_sha256": "2f7f180e479dfc2f894d4d502ed9efabdcf0abe104442fa78e1f3a2d24f28142",
+      "actual_sha256": "2f7f180e479dfc2f894d4d502ed9efabdcf0abe104442fa78e1f3a2d24f28142",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/D-after__back.png",
+      "expected_sha256": "8948115e646b12cb1d36081ad43eb6fe6c7f7b23b88054dff5327686eff04d75",
+      "actual_sha256": "8948115e646b12cb1d36081ad43eb6fe6c7f7b23b88054dff5327686eff04d75",
+      "pass": true
+    },
+    {
+      "label": "pdf-placed-figure",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/renders/U-reference__back.png",
+      "expected_sha256": "f67486943a43fccf626715ddf6a574d6cf64f377d4a87173fcbe560f6b5da3a4",
+      "actual_sha256": "f67486943a43fccf626715ddf6a574d6cf64f377d4a87173fcbe560f6b5da3a4",
+      "pass": true
+    }
+  ],
+  "protected_directory_changed_files": [],
+  "resolved_findings": [
+    {
+      "location": "design.md section2",
+      "issue": "角名・辺露出率を右側に限定する説明がなく、左の埋没角がBであることが曖昧だった。",
+      "resolution": "主担当が右(+X)の値と明示し、左BとBC/DAの対応を追記。PDF5頁は元から右箱と明記。"
+    },
+    {
+      "location": "design.md section3",
+      "issue": "顔全体という誤字。",
+      "resolution": "主担当が面全体へ修正。PDF変更不要。"
+    }
+  ],
+  "unresolved_findings": [],
+  "scope_note_ja": "全面露出は通過、付け根の接続と下向き総合条件は不合格。上向きは最新レビューの見た目基準として保持。大小・中間角度・Lean・薄い胸郭へ展開していない。"
+}

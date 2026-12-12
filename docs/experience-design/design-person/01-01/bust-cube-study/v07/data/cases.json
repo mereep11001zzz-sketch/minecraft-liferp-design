@@ -1,0 +1,124 @@
+{
+  "edition": "LifeRP BUST DOWNWARD v07",
+  "base_commit": "02c1a698b8fe58d67ee79fdfc08a5811d5a0f416",
+  "coordinate_system": "+Y up, -Z front; 1 block = 1 m = 16 u",
+  "new_edited_case_count": 1,
+  "references": [
+    {
+      "id": "D-standard-v06",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "original": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-standard.bbmodel",
+      "byte_identical": true
+    },
+    {
+      "id": "U-standard-v06",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/U-standard-v06.bbmodel",
+      "sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "original": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-standard.bbmodel",
+      "byte_identical": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "D-standard",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-standard.bbmodel",
+      "source_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "input": {
+        "edge_u": 2.8,
+        "opening_deg": 8.0,
+        "downward_deg": 65.0
+      },
+      "fixed_rotation": true,
+      "unchanged_body": true,
+      "clearance_design_value_u": 0.02,
+      "sides": {
+        "breast_R": {
+          "old_world_center_u": [
+            1.5546936409448708,
+            19.91950353171171,
+            -0.6200000000000006
+          ],
+          "world_center_u": [
+            1.5546936409448708,
+            19.754172178805536,
+            -1.8854175502635775
+          ],
+          "translation_u": [
+            0.0,
+            -0.1653313529061755,
+            -1.265417550263577
+          ],
+          "origin_u": [
+            1.5546936409448708,
+            19.754172178805536,
+            -0.9627537632982126
+          ],
+          "unrotated_center_u": [
+            1.4262836605693439,
+            20.582251543738916,
+            -1.348893512726776
+          ],
+          "centerline_chest_overlap_z_u": [
+            -1.6,
+            -0.3255075265964251
+          ],
+          "north_normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "chest_support_along_north_normal_u": -15.642860140849518,
+          "north_plane_clearance_u": 0.02000000000000135
+        },
+        "breast_L": {
+          "old_world_center_u": [
+            -1.5546936409448708,
+            19.91950353171171,
+            -0.6200000000000006
+          ],
+          "world_center_u": [
+            -1.5546936409448708,
+            19.754172178805536,
+            -1.8854175502635775
+          ],
+          "translation_u": [
+            0.0,
+            -0.1653313529061755,
+            -1.265417550263577
+          ],
+          "origin_u": [
+            -1.5546936409448708,
+            19.754172178805536,
+            -0.9627537632982126
+          ],
+          "unrotated_center_u": [
+            -1.4262836605693439,
+            20.582251543738916,
+            -1.348893512726776
+          ],
+          "centerline_chest_overlap_z_u": [
+            -1.6,
+            -0.3255075265964251
+          ],
+          "north_normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "chest_support_along_north_normal_u": -15.642860140849518,
+          "north_plane_clearance_u": 0.02000000000000135
+        }
+      }
+    }
+  ],
+  "placement_formula": [
+    "Cx = original world Cx",
+    "Cz = abdomen.front - 0.02 - max(north vertex relative Z)",
+    "Cy = (chest support along n + 0.02 - S/2 - nx*Cx - nz*Cz)/ny"
+  ],
+  "scope": "One standard placement trial only. No size/angle/Lean/thin propagation; attachment gate failed.",
+  "upward_status": "User-approved appearance reference; all-size attachment and formal adoption not approved."
+}

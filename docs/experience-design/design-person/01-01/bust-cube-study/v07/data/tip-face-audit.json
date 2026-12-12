@@ -1,0 +1,3761 @@
+{
+  "method": "Saved cube ZYX geometry; full-face halfspace clipping; positive-ray Fourier-Motzkin elimination; exact finite polygon-union inclusion-exclusion; edge interval unions; corner ray/slab cross-check",
+  "tolerance_u": 1e-08,
+  "area_tolerance_u2": 1e-08,
+  "positive_ray_start_u": 1e-07,
+  "camera_directions_input": {
+    "front": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "side": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "tip_under": [
+      0.0,
+      -0.9063077870366499,
+      -0.42261826174069944
+    ],
+    "oblique_under": [
+      0.25,
+      -1.7,
+      -1.0
+    ]
+  },
+  "sanity_checks": {
+    "occluder_in_front": true,
+    "occluder_behind": true,
+    "half_face_shadow": true,
+    "disjoint_union": true,
+    "overlap_union": true,
+    "middle_blocked_with_all_corners_clear": true,
+    "oblique_ray_shadow": true
+  },
+  "models": [
+    {
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/references/D-standard-v06.bbmodel",
+      "model_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "selected_solids": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ],
+      "sides": {
+        "breast_R": {
+          "face": "north",
+          "face_area_u2": 7.839999999999992,
+          "normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "face_center_world_u": [
+            1.6370375725571988,
+            18.650672629860402,
+            -1.2059075178164351
+          ],
+          "UV_basis_columns_world": [
+            [
+              0.9902680687415704,
+              0.12613366514614516
+            ],
+            [
+              0.0,
+              0.42261826174069944
+            ],
+            [
+              0.13917310096006544,
+              -0.8974876619542298
+            ]
+          ],
+          "corner_order": "A=(-u,-v), B=(+u,-v), C=(+u,+v), D=(-u,+v); local north face",
+          "physical_torso_intersection": {
+            "occluded_area_u2": 5.008570075275469,
+            "visible_area_u2": 2.8314299247245227,
+            "visible_fraction": 0.3611517761128222,
+            "all_area_visible": false,
+            "all_four_corners_clear": false,
+            "all_four_edges_clear": false,
+            "corners": [
+              {
+                "corner": "A",
+                "face_uv_u": [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  0.07407514511439728,
+                  18.059007063423422,
+                  -0.14426713242460631
+                ],
+                "occluding_objects": [
+                  "abdomen"
+                ],
+                "strictly_inside_objects": [
+                  "abdomen"
+                ]
+              },
+              {
+                "corner": "B",
+                "face_uv_u": [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  2.846825737590794,
+                  18.059007063423422,
+                  0.24541755026357692
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "C",
+                "face_uv_u": [
+                  1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  3.2,
+                  19.242338196297382,
+                  -2.267547903208264
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "D",
+                "face_uv_u": [
+                  -1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  0.4272494075236035,
+                  19.242338196297382,
+                  -2.6572325858964474
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              }
+            ],
+            "edges": [
+              {
+                "edge": "AB",
+                "length_u": 2.8,
+                "occluded_length_u": 2.399274428695778,
+                "visible_fraction": 0.14311627546579342,
+                "occluded_intervals": [
+                  [
+                    0.0,
+                    0.8568837245342066
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "abdomen",
+                    "edge_parameter_interval": [
+                      0.0,
+                      0.8568837245342066
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": "BC",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 1.673572536541682,
+                "visible_fraction": 0.4022955226636844,
+                "occluded_intervals": [
+                  [
+                    0.1191491820502936,
+                    0.7168536593866092
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "chest",
+                    "edge_parameter_interval": [
+                      0.1191491820502936,
+                      0.7168536593866092
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": "CD",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "DA",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 1.6220087799375602,
+                "visible_fraction": 0.4207111500222993,
+                "occluded_intervals": [
+                  [
+                    0.4207111500222993,
+                    1.0
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "chest",
+                    "edge_parameter_interval": [
+                      0.4207111500222993,
+                      0.8808508179497063
+                    ]
+                  },
+                  {
+                    "object": "abdomen",
+                    "edge_parameter_interval": [
+                      0.8808508179497063,
+                      1.0
+                    ]
+                  }
+                ]
+              }
+            ],
+            "occluder_polygons_uv": {
+              "neck": [],
+              "chest": [
+                [
+                  1.4,
+                  -1.0663822902591769
+                ],
+                [
+                  1.4,
+                  0.6071902462825052
+                ],
+                [
+                  1.3938779048547265,
+                  0.6552544591882171
+                ],
+                [
+                  -1.4,
+                  0.22200877993756163
+                ],
+                [
+                  -1.4,
+                  -1.066382290259177
+                ]
+              ],
+              "abdomen": [
+                [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                [
+                  0.9992744286957782,
+                  -1.3999999999999986
+                ],
+                [
+                  0.9567804557852426,
+                  -1.0663822902591769
+                ],
+                [
+                  -1.4,
+                  -1.066382290259177
+                ]
+              ],
+              "pelvis": []
+            },
+            "occluder_area_before_union_u2": {
+              "neck": 0.0,
+              "chest": 4.215218006294366,
+              "abdomen": 0.793352068981103,
+              "pelvis": 0.0
+            },
+            "interpretation": "Includes torso contact as closed-solid intersection; strict inside is separate for corners."
+          },
+          "views": {
+            "front": {
+              "occluded_area_u2": 5.0085697639756,
+              "visible_area_u2": 2.831430236024392,
+              "visible_fraction": 0.36115181581943817,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.07407514511439728,
+                    18.059007063423422,
+                    -0.14426713242460631
+                  ],
+                  "occluding_objects": [
+                    "abdomen"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 1e-07,
+                      "exit_t_u": 0.8557328675753937,
+                      "positive_ray_length_u": 0.8557327675753937
+                    }
+                  ]
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    2.846825737590794,
+                    18.059007063423422,
+                    0.24541755026357692
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    3.2,
+                    19.242338196297382,
+                    -2.267547903208264
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.4272494075236035,
+                    19.242338196297382,
+                    -2.6572325858964474
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.399274428695778,
+                  "visible_fraction": 0.14311627546579342,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      0.8568837245342066
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.8568837245342066
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.673572536541682,
+                  "visible_fraction": 0.4022955226636844,
+                  "occluded_intervals": [
+                    [
+                      0.1191491820502936,
+                      0.7168536593866092
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.1191491820502936,
+                        0.7168536593866092
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.6220086685154158,
+                  "visible_fraction": 0.42071118981592237,
+                  "occluded_intervals": [
+                    [
+                      0.42071118981592237,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.42071118981592237,
+                        0.8808508179497063
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.8808508179497063,
+                        1.0
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [
+                  [
+                    1.4,
+                    -1.0663822902591769
+                  ],
+                  [
+                    1.4,
+                    0.6071902462825052
+                  ],
+                  [
+                    1.3938779187720365,
+                    0.655254349924225
+                  ],
+                  [
+                    -1.4,
+                    0.22200866851541723
+                  ],
+                  [
+                    -1.4,
+                    -1.066382290259177
+                  ]
+                ],
+                "abdomen": [
+                  [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    0.9992744286957782,
+                    -1.3999999999999986
+                  ],
+                  [
+                    0.9567804557852426,
+                    -1.0663822902591769
+                  ],
+                  [
+                    -1.4,
+                    -1.066382290259177
+                  ]
+                ],
+                "pelvis": [],
+                "breast_L": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 4.215217694994497,
+                "abdomen": 0.793352068981103,
+                "pelvis": 0.0,
+                "breast_L": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "face_normal_dot_camera": 0.4185053698688819,
+              "front_facing": true,
+              "projected_full_face_area_u2": 3.2810820997720307,
+              "projected_visible_face_area_u2": 1.1849687581853239,
+              "full_face_gate": false
+            },
+            "side": {
+              "occluded_area_u2": 5.008570036732136,
+              "visible_area_u2": 2.8314299632678557,
+              "visible_fraction": 0.3611517810290636,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.07407514511439728,
+                    18.059007063423422,
+                    -0.14426713242460631
+                  ],
+                  "occluding_objects": [
+                    "abdomen"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 1e-07,
+                      "exit_t_u": 2.3759248548856027,
+                      "positive_ray_length_u": 2.375924754885603
+                    }
+                  ]
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    2.846825737590794,
+                    18.059007063423422,
+                    0.24541755026357692
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    3.2,
+                    19.242338196297382,
+                    -2.267547903208264
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.4272494075236035,
+                    19.242338196297382,
+                    -2.6572325858964474
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.399274327713021,
+                  "visible_fraction": 0.14311631153106386,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      0.8568836884689361
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.8568836884689361
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.6735717437319277,
+                  "visible_fraction": 0.4022958058100252,
+                  "occluded_intervals": [
+                    [
+                      0.1191491820502936,
+                      0.7168533762402683
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.1191491820502936,
+                        0.7168533762402683
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.6220087799375602,
+                  "visible_fraction": 0.4207111500222993,
+                  "occluded_intervals": [
+                    [
+                      0.4207111500222993,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.4207111500222993,
+                        0.8808508179497063
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.8808508179497063,
+                        1.0
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [
+                  [
+                    1.4,
+                    -1.0663822902591769
+                  ],
+                  [
+                    1.4,
+                    0.6071894534727518
+                  ],
+                  [
+                    1.3938778058279195,
+                    0.6552544438321642
+                  ],
+                  [
+                    -1.4,
+                    0.22200877993756163
+                  ],
+                  [
+                    -1.4,
+                    -1.066382290259177
+                  ]
+                ],
+                "abdomen": [
+                  [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    0.9992743277130209,
+                    -1.3999999999999986
+                  ],
+                  [
+                    0.9567803548024856,
+                    -1.0663822902591769
+                  ],
+                  [
+                    -1.4,
+                    -1.066382290259177
+                  ]
+                ],
+                "pelvis": [],
+                "breast_L": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 4.215218001440669,
+                "abdomen": 0.7933520352914668,
+                "pelvis": 0.0,
+                "breast_L": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "face_normal_dot_camera": 0.05881709400880573,
+              "front_facing": true,
+              "projected_full_face_area_u2": 0.46112601702903644,
+              "projected_visible_face_area_u2": 0.1665364823288748,
+              "full_face_gate": false
+            },
+            "tip_under": {
+              "occluded_area_u2": 5.008569848665718,
+              "visible_area_u2": 2.831430151334274,
+              "visible_fraction": 0.3611518050171272,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.07407514511439728,
+                    18.059007063423422,
+                    -0.14426713242460631
+                  ],
+                  "occluding_objects": [
+                    "abdomen"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 1e-07,
+                      "exit_t_u": 2.0248364660125238,
+                      "positive_ray_length_u": 2.024836366012524
+                    }
+                  ]
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    2.846825737590794,
+                    18.059007063423422,
+                    0.24541755026357692
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    3.2,
+                    19.242338196297382,
+                    -2.267547903208264
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.4272494075236035,
+                    19.242338196297382,
+                    -2.6572325858964474
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.399274428695778,
+                  "visible_fraction": 0.14311627546579342,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      0.8568837245342066
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.8568837245342066
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.6735723220909897,
+                  "visible_fraction": 0.40229559925321734,
+                  "occluded_intervals": [
+                    [
+                      0.11914925863982646,
+                      0.7168536593866092
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.11914925863982646,
+                        0.7168536593866092
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.622008732848527,
+                  "visible_fraction": 0.42071116683981113,
+                  "occluded_intervals": [
+                    [
+                      0.42071116683981113,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.42071116683981113,
+                        0.8808507413601735
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.6993309735287557,
+                        1.0
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [
+                  [
+                    1.4,
+                    -1.0663820758084848
+                  ],
+                  [
+                    1.4,
+                    0.6071902462825052
+                  ],
+                  [
+                    1.3938779107364359,
+                    0.6552544130112588
+                  ],
+                  [
+                    -1.4,
+                    0.2220087328485285
+                  ],
+                  [
+                    -1.4,
+                    -1.0663820758084848
+                  ]
+                ],
+                "abdomen": [
+                  [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    0.9992744286957782,
+                    -1.3999999999999986
+                  ],
+                  [
+                    0.855513088163901,
+                    -0.27133807708470936
+                  ],
+                  [
+                    -1.4,
+                    -0.5581267258805152
+                  ]
+                ],
+                "pelvis": [],
+                "breast_L": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 4.215217274271418,
+                "abdomen": 2.3034129393225746,
+                "pelvis": 0.0,
+                "breast_L": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.0,
+                -0.9063077870366499,
+                -0.42261826174069944
+              ],
+              "face_normal_dot_camera": 0.998261816786405,
+              "front_facing": true,
+              "projected_full_face_area_u2": 7.826372643605407,
+              "projected_visible_face_area_u2": 2.826508606974758,
+              "full_face_gate": false
+            },
+            "oblique_under": {
+              "occluded_area_u2": 5.008569824168742,
+              "visible_area_u2": 2.83143017583125,
+              "visible_fraction": 0.36115180814174147,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.07407514511439728,
+                    18.059007063423422,
+                    -0.14426713242460631
+                  ],
+                  "occluding_objects": [
+                    "abdomen"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 1e-07,
+                      "exit_t_u": 1.7012735589594068,
+                      "positive_ray_length_u": 1.7012734589594067
+                    }
+                  ]
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    2.846825737590794,
+                    18.059007063423422,
+                    0.24541755026357692
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    3.2,
+                    19.242338196297382,
+                    -2.267547903208264
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.4272494075236035,
+                    19.242338196297382,
+                    -2.6572325858964474
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.399274415997311,
+                  "visible_fraction": 0.14311628000096033,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      0.8568837199990397
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.8568837199990397
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.6735722345146868,
+                  "visible_fraction": 0.40229563053046835,
+                  "occluded_intervals": [
+                    [
+                      0.11914925431174679,
+                      0.7168536237812785
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.11914925431174679,
+                        0.7168536237812785
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.622008723892728,
+                  "visible_fraction": 0.4207111700383108,
+                  "occluded_intervals": [
+                    [
+                      0.4207111700383109,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.4207111700383109,
+                        0.8808507456882532
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.7074922308969752,
+                        1.0
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [
+                  [
+                    1.4,
+                    -1.0663820879271078
+                  ],
+                  [
+                    1.4,
+                    0.6071901465875791
+                  ],
+                  [
+                    1.3938778994025616,
+                    0.6552544022979196
+                  ],
+                  [
+                    -1.4,
+                    0.2220087238927293
+                  ],
+                  [
+                    -1.4,
+                    -1.0663820879271082
+                  ]
+                ],
+                "abdomen": [
+                  [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    0.9992744159973115,
+                    -1.3999999999999986
+                  ],
+                  [
+                    0.9567804173150818,
+                    -1.0663820879271069
+                  ],
+                  [
+                    0.8133848484368842,
+                    -0.31219958495837963
+                  ],
+                  [
+                    -1.4,
+                    -0.5809782465115301
+                  ]
+                ],
+                "pelvis": [],
+                "breast_L": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 4.215217282571811,
+                "abdomen": 2.2192665726172667,
+                "pelvis": 0.0,
+                "breast_L": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.12574886370696423,
+                -0.8550922732073567,
+                -0.5029954548278569
+              ],
+              "face_normal_dot_camera": 0.9928792674459497,
+              "front_facing": true,
+              "projected_full_face_area_u2": 7.784173456776237,
+              "projected_visible_face_area_u2": 2.811268318803688,
+              "full_face_gate": false
+            }
+          }
+        },
+        "breast_L": {
+          "face": "north",
+          "face_area_u2": 7.839999999999992,
+          "normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "face_center_world_u": [
+            -1.6370375725571988,
+            18.650672629860402,
+            -1.2059075178164351
+          ],
+          "UV_basis_columns_world": [
+            [
+              0.9902680687415704,
+              -0.12613366514614516
+            ],
+            [
+              0.0,
+              0.42261826174069944
+            ],
+            [
+              -0.13917310096006544,
+              -0.8974876619542298
+            ]
+          ],
+          "corner_order": "A=(-u,-v), B=(+u,-v), C=(+u,+v), D=(-u,+v); local north face",
+          "physical_torso_intersection": {
+            "occluded_area_u2": 5.008570075275469,
+            "visible_area_u2": 2.8314299247245227,
+            "visible_fraction": 0.3611517761128222,
+            "all_area_visible": false,
+            "all_four_corners_clear": false,
+            "all_four_edges_clear": false,
+            "corners": [
+              {
+                "corner": "A",
+                "face_uv_u": [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -2.846825737590794,
+                  18.059007063423422,
+                  0.24541755026357692
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "B",
+                "face_uv_u": [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -0.07407514511439728,
+                  18.059007063423422,
+                  -0.14426713242460631
+                ],
+                "occluding_objects": [
+                  "abdomen"
+                ],
+                "strictly_inside_objects": [
+                  "abdomen"
+                ]
+              },
+              {
+                "corner": "C",
+                "face_uv_u": [
+                  1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -0.4272494075236035,
+                  19.242338196297382,
+                  -2.6572325858964474
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "D",
+                "face_uv_u": [
+                  -1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -3.2,
+                  19.242338196297382,
+                  -2.267547903208264
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              }
+            ],
+            "edges": [
+              {
+                "edge": "AB",
+                "length_u": 2.8,
+                "occluded_length_u": 2.399274428695778,
+                "visible_fraction": 0.14311627546579342,
+                "occluded_intervals": [
+                  [
+                    0.14311627546579345,
+                    1.0
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "abdomen",
+                    "edge_parameter_interval": [
+                      0.14311627546579345,
+                      1.0
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": "BC",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 1.6220087799375602,
+                "visible_fraction": 0.4207111500222993,
+                "occluded_intervals": [
+                  [
+                    0.0,
+                    0.5792888499777007
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "chest",
+                    "edge_parameter_interval": [
+                      0.1191491820502936,
+                      0.5792888499777007
+                    ]
+                  },
+                  {
+                    "object": "abdomen",
+                    "edge_parameter_interval": [
+                      0.0,
+                      0.1191491820502936
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": "CD",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "DA",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 1.673572536541682,
+                "visible_fraction": 0.4022955226636844,
+                "occluded_intervals": [
+                  [
+                    0.28314634061339067,
+                    0.8808508179497063
+                  ]
+                ],
+                "occluders": [
+                  {
+                    "object": "chest",
+                    "edge_parameter_interval": [
+                      0.28314634061339067,
+                      0.8808508179497063
+                    ]
+                  }
+                ]
+              }
+            ],
+            "occluder_polygons_uv": {
+              "neck": [],
+              "chest": [
+                [
+                  1.4,
+                  -1.0663822902591769
+                ],
+                [
+                  1.4,
+                  0.22200877993756185
+                ],
+                [
+                  -1.3938779048547265,
+                  0.6552544591882172
+                ],
+                [
+                  -1.4,
+                  0.6071902462825054
+                ],
+                [
+                  -1.4,
+                  -1.066382290259177
+                ]
+              ],
+              "abdomen": [
+                [
+                  -0.9992744286957782,
+                  -1.3999999999999986
+                ],
+                [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                [
+                  1.4,
+                  -1.0663822902591769
+                ],
+                [
+                  -0.9567804557852426,
+                  -1.066382290259177
+                ]
+              ],
+              "pelvis": []
+            },
+            "occluder_area_before_union_u2": {
+              "neck": 0.0,
+              "chest": 4.215218006294366,
+              "abdomen": 0.7933520689811031,
+              "pelvis": 0.0
+            },
+            "interpretation": "Includes torso contact as closed-solid intersection; strict inside is separate for corners."
+          },
+          "views": {
+            "front": {
+              "occluded_area_u2": 5.0085697639756,
+              "visible_area_u2": 2.831430236024392,
+              "visible_fraction": 0.36115181581943817,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -2.846825737590794,
+                    18.059007063423422,
+                    0.24541755026357692
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.07407514511439728,
+                    18.059007063423422,
+                    -0.14426713242460631
+                  ],
+                  "occluding_objects": [
+                    "abdomen"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 1e-07,
+                      "exit_t_u": 0.8557328675753937,
+                      "positive_ray_length_u": 0.8557327675753937
+                    }
+                  ]
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.4272494075236035,
+                    19.242338196297382,
+                    -2.6572325858964474
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -3.2,
+                    19.242338196297382,
+                    -2.267547903208264
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.399274428695778,
+                  "visible_fraction": 0.14311627546579342,
+                  "occluded_intervals": [
+                    [
+                      0.14311627546579345,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.14311627546579345,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.6220086685154158,
+                  "visible_fraction": 0.42071118981592237,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      0.5792888101840776
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.1191491820502936,
+                        0.5792888101840776
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.1191491820502936
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.673572536541682,
+                  "visible_fraction": 0.4022955226636844,
+                  "occluded_intervals": [
+                    [
+                      0.28314634061339067,
+                      0.8808508179497063
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.28314634061339067,
+                        0.8808508179497063
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [
+                  [
+                    1.4,
+                    -1.0663822902591769
+                  ],
+                  [
+                    1.4,
+                    0.22200866851541723
+                  ],
+                  [
+                    -1.3938779187720365,
+                    0.655254349924225
+                  ],
+                  [
+                    -1.4,
+                    0.6071902462825054
+                  ],
+                  [
+                    -1.4,
+                    -1.066382290259177
+                  ]
+                ],
+                "abdomen": [
+                  [
+                    -0.9992744286957782,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -1.0663822902591769
+                  ],
+                  [
+                    -0.9567804557852426,
+                    -1.066382290259177
+                  ]
+                ],
+                "pelvis": [],
+                "breast_R": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 4.215217694994497,
+                "abdomen": 0.7933520689811031,
+                "pelvis": 0.0,
+                "breast_R": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "face_normal_dot_camera": 0.4185053698688819,
+              "front_facing": true,
+              "projected_full_face_area_u2": 3.2810820997720307,
+              "projected_visible_face_area_u2": 1.1849687581853239,
+              "full_face_gate": false
+            },
+            "side": {
+              "occluded_area_u2": 7.839999999999991,
+              "visible_area_u2": 8.881784197001252e-16,
+              "visible_fraction": 1.13288063737261e-16,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -2.846825737590794,
+                    18.059007063423422,
+                    0.24541755026357692
+                  ],
+                  "occluding_objects": [
+                    "abdomen",
+                    "breast_R"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 0.396825737590794,
+                      "exit_t_u": 5.296825737590794,
+                      "positive_ray_length_u": 4.9
+                    },
+                    {
+                      "object": "breast_R",
+                      "enter_t_u": 5.693651475181608,
+                      "exit_t_u": 5.693651475181579,
+                      "positive_ray_length_u": 0.0
+                    }
+                  ]
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.07407514511439728,
+                    18.059007063423422,
+                    -0.14426713242460631
+                  ],
+                  "occluding_objects": [
+                    "abdomen",
+                    "breast_R"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 1e-07,
+                      "exit_t_u": 2.5240751451143977,
+                      "positive_ray_length_u": 2.524075045114398
+                    },
+                    {
+                      "object": "breast_R",
+                      "enter_t_u": 0.14815029022881282,
+                      "exit_t_u": 0.14815029022883455,
+                      "positive_ray_length_u": 2.173261570703744e-14
+                    }
+                  ]
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.4272494075236035,
+                    19.242338196297382,
+                    -2.6572325858964474
+                  ],
+                  "occluding_objects": [
+                    "breast_R"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "breast_R",
+                      "enter_t_u": 0.8544988150472068,
+                      "exit_t_u": 0.8544988150472138,
+                      "positive_ray_length_u": 6.994405055138486e-15
+                    }
+                  ]
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -3.2,
+                    19.242338196297382,
+                    -2.267547903208264
+                  ],
+                  "occluding_objects": [
+                    "breast_R"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "breast_R",
+                      "enter_t_u": 3.57248279694787,
+                      "exit_t_u": 6.4,
+                      "positive_ray_length_u": 2.8275172030521305
+                    }
+                  ]
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.8,
+                  "visible_fraction": 0.0,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        1.0
+                      ]
+                    },
+                    {
+                      "object": "breast_R",
+                      "edge_parameter_interval": [
+                        4.3976736418719145e-15,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 2.799999999999997,
+                  "visible_fraction": 0.0,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.1191491820502936,
+                        0.5792888499777007
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.1191491820502936
+                      ]
+                    },
+                    {
+                      "object": "breast_R",
+                      "edge_parameter_interval": [
+                        0.0,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.8,
+                  "visible_fraction": 0.0,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "breast_R",
+                      "edge_parameter_interval": [
+                        0.0,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 2.799999999999997,
+                  "visible_fraction": 0.0,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.265641496299123,
+                        0.8808508179497063
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.8808508179497063,
+                        1.0
+                      ]
+                    },
+                    {
+                      "object": "breast_R",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.9999999999999996
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [
+                  [
+                    1.4,
+                    -1.0663822902591769
+                  ],
+                  [
+                    1.4,
+                    0.22200877993756185
+                  ],
+                  [
+                    -1.4,
+                    0.656203810362455
+                  ],
+                  [
+                    -1.4,
+                    -1.066382290259177
+                  ]
+                ],
+                "abdomen": [
+                  [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -1.0663822902591769
+                  ],
+                  [
+                    -1.4,
+                    -1.066382290259177
+                  ]
+                ],
+                "pelvis": [],
+                "breast_R": [
+                  [
+                    -1.3999999999999877,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  [
+                    -1.4,
+                    -1.3999999999999968
+                  ]
+                ]
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 4.215368039145719,
+                "abdomen": 0.9341295872743005,
+                "pelvis": 0.0,
+                "breast_R": 7.839999999999992
+              },
+              "direction_from_surface_to_camera": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "face_normal_dot_camera": -0.05881709400880573,
+              "front_facing": false,
+              "projected_full_face_area_u2": 0.46112601702903644,
+              "projected_visible_face_area_u2": 0.0,
+              "full_face_gate": false,
+              "note": "Face is back-facing/edge-on: body-shadow measurements are diagnostic; this view cannot pass."
+            },
+            "tip_under": {
+              "occluded_area_u2": 5.0085698486657195,
+              "visible_area_u2": 2.8314301513342723,
+              "visible_fraction": 0.36115180501712696,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -2.846825737590794,
+                    18.059007063423422,
+                    0.24541755026357692
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.07407514511439728,
+                    18.059007063423422,
+                    -0.14426713242460631
+                  ],
+                  "occluding_objects": [
+                    "abdomen"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 1e-07,
+                      "exit_t_u": 2.0248364660125238,
+                      "positive_ray_length_u": 2.024836366012524
+                    }
+                  ]
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.4272494075236035,
+                    19.242338196297382,
+                    -2.6572325858964474
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -3.2,
+                    19.242338196297382,
+                    -2.267547903208264
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.399274428695778,
+                  "visible_fraction": 0.14311627546579342,
+                  "occluded_intervals": [
+                    [
+                      0.14311627546579345,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.14311627546579345,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.622008732848527,
+                  "visible_fraction": 0.42071116683981113,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      0.5792888331601889
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.11914925863982646,
+                        0.5792888331601889
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.30066902647124444
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.6735723220909904,
+                  "visible_fraction": 0.4022955992532171,
+                  "occluded_intervals": [
+                    [
+                      0.28314634061339067,
+                      0.8808507413601735
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.28314634061339067,
+                        0.8808507413601735
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [
+                  [
+                    1.4,
+                    -1.0663820758084848
+                  ],
+                  [
+                    1.4,
+                    0.22200873284852873
+                  ],
+                  [
+                    -1.3938779107364359,
+                    0.6552544130112588
+                  ],
+                  [
+                    -1.4,
+                    0.6071902462825054
+                  ],
+                  [
+                    -1.4,
+                    -1.066382075808485
+                  ]
+                ],
+                "abdomen": [
+                  [
+                    -0.9992744286957782,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -0.5581267258805152
+                  ],
+                  [
+                    -0.8555130881639009,
+                    -0.27133807708470936
+                  ]
+                ],
+                "pelvis": [],
+                "breast_R": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 4.215217274271419,
+                "abdomen": 2.3034129393225746,
+                "pelvis": 0.0,
+                "breast_R": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.0,
+                -0.9063077870366499,
+                -0.42261826174069944
+              ],
+              "face_normal_dot_camera": 0.998261816786405,
+              "front_facing": true,
+              "projected_full_face_area_u2": 7.826372643605407,
+              "projected_visible_face_area_u2": 2.8265086069747563,
+              "full_face_gate": false
+            },
+            "oblique_under": {
+              "occluded_area_u2": 5.0991851475309815,
+              "visible_area_u2": 2.7408148524690104,
+              "visible_fraction": 0.3495937311822721,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -2.846825737590794,
+                    18.059007063423422,
+                    0.24541755026357692
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.07407514511439728,
+                    18.059007063423422,
+                    -0.14426713242460631
+                  ],
+                  "occluding_objects": [
+                    "abdomen"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "abdomen",
+                      "enter_t_u": 1e-07,
+                      "exit_t_u": 1.7012735589594068,
+                      "positive_ray_length_u": 1.7012734589594067
+                    }
+                  ]
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.4272494075236035,
+                    19.242338196297382,
+                    -2.6572325858964474
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -3.2,
+                    19.242338196297382,
+                    -2.267547903208264
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.7105456778072914,
+                  "visible_fraction": 0.03194797221168166,
+                  "occluded_intervals": [
+                    [
+                      0.03194797221168166,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.03194797221168166,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.622008723892728,
+                  "visible_fraction": 0.4207111700383108,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      0.5792888299616892
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.11914925431174679,
+                        0.5792888299616892
+                      ]
+                    },
+                    {
+                      "object": "abdomen",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.29250776910302473
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 1.7049477754725613,
+                  "visible_fraction": 0.3910900801883703,
+                  "occluded_intervals": [
+                    [
+                      0.27194082587662355,
+                      0.8808507456882532
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "chest",
+                      "edge_parameter_interval": [
+                        0.27194082587662355,
+                        0.8808507456882532
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [
+                  [
+                    1.4,
+                    -1.0663820879271078
+                  ],
+                  [
+                    1.4,
+                    0.22200872389272952
+                  ],
+                  [
+                    -1.3938779243075787,
+                    0.655254406159932
+                  ],
+                  [
+                    -1.4,
+                    0.6385656875454534
+                  ],
+                  [
+                    -1.4,
+                    -1.0663820879271078
+                  ]
+                ],
+                "abdomen": [
+                  [
+                    -1.3105456778072913,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -0.5809782465115302
+                  ],
+                  [
+                    -0.907313675725938,
+                    -0.3007934960001768
+                  ]
+                ],
+                "pelvis": [],
+                "breast_R": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 4.215313324900471,
+                "abdomen": 2.4345947654876805,
+                "pelvis": 0.0,
+                "breast_R": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.12574886370696423,
+                -0.8550922732073567,
+                -0.5029954548278569
+              ],
+              "face_normal_dot_camera": 0.9780869019696437,
+              "front_facing": true,
+              "projected_full_face_area_u2": 7.668201311441998,
+              "projected_visible_face_area_u2": 2.6807551079238,
+              "full_face_gate": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "model_path": "docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel",
+      "model_sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "selected_solids": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L"
+      ],
+      "sides": {
+        "breast_R": {
+          "face": "north",
+          "face_area_u2": 7.839999999999992,
+          "normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "face_center_world_u": [
+            1.6370375725571988,
+            18.485341276954227,
+            -2.4713250680800116
+          ],
+          "UV_basis_columns_world": [
+            [
+              0.9902680687415704,
+              0.12613366514614516
+            ],
+            [
+              0.0,
+              0.42261826174069944
+            ],
+            [
+              0.13917310096006544,
+              -0.8974876619542298
+            ]
+          ],
+          "corner_order": "A=(-u,-v), B=(+u,-v), C=(+u,+v), D=(-u,+v); local north face",
+          "physical_torso_intersection": {
+            "occluded_area_u2": 0.0,
+            "visible_area_u2": 7.839999999999992,
+            "visible_fraction": 1.0,
+            "all_area_visible": true,
+            "all_four_corners_clear": true,
+            "all_four_edges_clear": true,
+            "corners": [
+              {
+                "corner": "A",
+                "face_uv_u": [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  0.07407514511439728,
+                  17.893675710517247,
+                  -1.4096846826881828
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "B",
+                "face_uv_u": [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  2.846825737590794,
+                  17.893675710517247,
+                  -1.0199999999999996
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "C",
+                "face_uv_u": [
+                  1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  3.2,
+                  19.077006843391207,
+                  -3.5329654534718404
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "D",
+                "face_uv_u": [
+                  -1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  0.4272494075236035,
+                  19.077006843391207,
+                  -3.9226501361600237
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              }
+            ],
+            "edges": [
+              {
+                "edge": "AB",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "BC",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "CD",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "DA",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              }
+            ],
+            "occluder_polygons_uv": {
+              "neck": [],
+              "chest": [],
+              "abdomen": [],
+              "pelvis": []
+            },
+            "occluder_area_before_union_u2": {
+              "neck": 0.0,
+              "chest": 0.0,
+              "abdomen": 0.0,
+              "pelvis": 0.0
+            },
+            "interpretation": "Includes torso contact as closed-solid intersection; strict inside is separate for corners."
+          },
+          "views": {
+            "front": {
+              "occluded_area_u2": 0.0,
+              "visible_area_u2": 7.839999999999992,
+              "visible_fraction": 1.0,
+              "all_area_visible": true,
+              "all_four_corners_clear": true,
+              "all_four_edges_clear": true,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.07407514511439728,
+                    17.893675710517247,
+                    -1.4096846826881828
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    2.846825737590794,
+                    17.893675710517247,
+                    -1.0199999999999996
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    3.2,
+                    19.077006843391207,
+                    -3.5329654534718404
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.4272494075236035,
+                    19.077006843391207,
+                    -3.9226501361600237
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [],
+                "abdomen": [],
+                "pelvis": [],
+                "breast_L": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 0.0,
+                "abdomen": 0.0,
+                "pelvis": 0.0,
+                "breast_L": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "face_normal_dot_camera": 0.4185053698688819,
+              "front_facing": true,
+              "projected_full_face_area_u2": 3.2810820997720307,
+              "projected_visible_face_area_u2": 3.2810820997720307,
+              "full_face_gate": true
+            },
+            "side": {
+              "occluded_area_u2": 0.0,
+              "visible_area_u2": 7.839999999999992,
+              "visible_fraction": 1.0,
+              "all_area_visible": true,
+              "all_four_corners_clear": true,
+              "all_four_edges_clear": true,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.07407514511439728,
+                    17.893675710517247,
+                    -1.4096846826881828
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    2.846825737590794,
+                    17.893675710517247,
+                    -1.0199999999999996
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    3.2,
+                    19.077006843391207,
+                    -3.5329654534718404
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.4272494075236035,
+                    19.077006843391207,
+                    -3.9226501361600237
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [],
+                "abdomen": [],
+                "pelvis": [],
+                "breast_L": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 0.0,
+                "abdomen": 0.0,
+                "pelvis": 0.0,
+                "breast_L": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "face_normal_dot_camera": 0.05881709400880573,
+              "front_facing": true,
+              "projected_full_face_area_u2": 0.46112601702903644,
+              "projected_visible_face_area_u2": 0.46112601702903644,
+              "full_face_gate": true
+            },
+            "tip_under": {
+              "occluded_area_u2": 0.0,
+              "visible_area_u2": 7.839999999999992,
+              "visible_fraction": 1.0,
+              "all_area_visible": true,
+              "all_four_corners_clear": true,
+              "all_four_edges_clear": true,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.07407514511439728,
+                    17.893675710517247,
+                    -1.4096846826881828
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    2.846825737590794,
+                    17.893675710517247,
+                    -1.0199999999999996
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    3.2,
+                    19.077006843391207,
+                    -3.5329654534718404
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.4272494075236035,
+                    19.077006843391207,
+                    -3.9226501361600237
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [],
+                "abdomen": [],
+                "pelvis": [],
+                "breast_L": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 0.0,
+                "abdomen": 0.0,
+                "pelvis": 0.0,
+                "breast_L": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.0,
+                -0.9063077870366499,
+                -0.42261826174069944
+              ],
+              "face_normal_dot_camera": 0.998261816786405,
+              "front_facing": true,
+              "projected_full_face_area_u2": 7.826372643605407,
+              "projected_visible_face_area_u2": 7.826372643605407,
+              "full_face_gate": true
+            },
+            "oblique_under": {
+              "occluded_area_u2": 0.0,
+              "visible_area_u2": 7.839999999999992,
+              "visible_fraction": 1.0,
+              "all_area_visible": true,
+              "all_four_corners_clear": true,
+              "all_four_edges_clear": true,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.07407514511439728,
+                    17.893675710517247,
+                    -1.4096846826881828
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    2.846825737590794,
+                    17.893675710517247,
+                    -1.0199999999999996
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    3.2,
+                    19.077006843391207,
+                    -3.5329654534718404
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    0.4272494075236035,
+                    19.077006843391207,
+                    -3.9226501361600237
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [],
+                "abdomen": [],
+                "pelvis": [],
+                "breast_L": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 0.0,
+                "abdomen": 0.0,
+                "pelvis": 0.0,
+                "breast_L": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.12574886370696423,
+                -0.8550922732073567,
+                -0.5029954548278569
+              ],
+              "face_normal_dot_camera": 0.9928792674459497,
+              "front_facing": true,
+              "projected_full_face_area_u2": 7.784173456776237,
+              "projected_visible_face_area_u2": 7.784173456776237,
+              "full_face_gate": true
+            }
+          }
+        },
+        "breast_L": {
+          "face": "north",
+          "face_area_u2": 7.839999999999992,
+          "normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "face_center_world_u": [
+            -1.6370375725571988,
+            18.485341276954227,
+            -2.4713250680800116
+          ],
+          "UV_basis_columns_world": [
+            [
+              0.9902680687415704,
+              -0.12613366514614516
+            ],
+            [
+              0.0,
+              0.42261826174069944
+            ],
+            [
+              -0.13917310096006544,
+              -0.8974876619542298
+            ]
+          ],
+          "corner_order": "A=(-u,-v), B=(+u,-v), C=(+u,+v), D=(-u,+v); local north face",
+          "physical_torso_intersection": {
+            "occluded_area_u2": 0.0,
+            "visible_area_u2": 7.839999999999992,
+            "visible_fraction": 1.0,
+            "all_area_visible": true,
+            "all_four_corners_clear": true,
+            "all_four_edges_clear": true,
+            "corners": [
+              {
+                "corner": "A",
+                "face_uv_u": [
+                  -1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -2.846825737590794,
+                  17.893675710517247,
+                  -1.0199999999999996
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "B",
+                "face_uv_u": [
+                  1.4,
+                  -1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -0.07407514511439728,
+                  17.893675710517247,
+                  -1.4096846826881828
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "C",
+                "face_uv_u": [
+                  1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -0.4272494075236035,
+                  19.077006843391207,
+                  -3.9226501361600237
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              },
+              {
+                "corner": "D",
+                "face_uv_u": [
+                  -1.4,
+                  1.3999999999999986
+                ],
+                "world_xyz_u": [
+                  -3.2,
+                  19.077006843391207,
+                  -3.5329654534718404
+                ],
+                "occluding_objects": [],
+                "strictly_inside_objects": []
+              }
+            ],
+            "edges": [
+              {
+                "edge": "AB",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "BC",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "CD",
+                "length_u": 2.8,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              },
+              {
+                "edge": "DA",
+                "length_u": 2.799999999999997,
+                "occluded_length_u": 0.0,
+                "visible_fraction": 1.0,
+                "occluded_intervals": [],
+                "occluders": []
+              }
+            ],
+            "occluder_polygons_uv": {
+              "neck": [],
+              "chest": [],
+              "abdomen": [],
+              "pelvis": []
+            },
+            "occluder_area_before_union_u2": {
+              "neck": 0.0,
+              "chest": 0.0,
+              "abdomen": 0.0,
+              "pelvis": 0.0
+            },
+            "interpretation": "Includes torso contact as closed-solid intersection; strict inside is separate for corners."
+          },
+          "views": {
+            "front": {
+              "occluded_area_u2": 0.0,
+              "visible_area_u2": 7.839999999999992,
+              "visible_fraction": 1.0,
+              "all_area_visible": true,
+              "all_four_corners_clear": true,
+              "all_four_edges_clear": true,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -2.846825737590794,
+                    17.893675710517247,
+                    -1.0199999999999996
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.07407514511439728,
+                    17.893675710517247,
+                    -1.4096846826881828
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.4272494075236035,
+                    19.077006843391207,
+                    -3.9226501361600237
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -3.2,
+                    19.077006843391207,
+                    -3.5329654534718404
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [],
+                "abdomen": [],
+                "pelvis": [],
+                "breast_R": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 0.0,
+                "abdomen": 0.0,
+                "pelvis": 0.0,
+                "breast_R": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "face_normal_dot_camera": 0.4185053698688819,
+              "front_facing": true,
+              "projected_full_face_area_u2": 3.2810820997720307,
+              "projected_visible_face_area_u2": 3.2810820997720307,
+              "full_face_gate": true
+            },
+            "side": {
+              "occluded_area_u2": 7.839999999999992,
+              "visible_area_u2": 0.0,
+              "visible_fraction": 0.0,
+              "all_area_visible": false,
+              "all_four_corners_clear": false,
+              "all_four_edges_clear": false,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -2.846825737590794,
+                    17.893675710517247,
+                    -1.0199999999999996
+                  ],
+                  "occluding_objects": [
+                    "breast_R"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "breast_R",
+                      "enter_t_u": 5.6936514751815865,
+                      "exit_t_u": 5.693651475181579,
+                      "positive_ray_length_u": 0.0
+                    }
+                  ]
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.07407514511439728,
+                    17.893675710517247,
+                    -1.4096846826881828
+                  ],
+                  "occluding_objects": [
+                    "breast_R"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "breast_R",
+                      "enter_t_u": 0.14815029022880577,
+                      "exit_t_u": 0.14815029022880435,
+                      "positive_ray_length_u": 0.0
+                    }
+                  ]
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.4272494075236035,
+                    19.077006843391207,
+                    -3.9226501361600237
+                  ],
+                  "occluding_objects": [
+                    "breast_R"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "breast_R",
+                      "enter_t_u": 0.8544988150472071,
+                      "exit_t_u": 0.8544988150471997,
+                      "positive_ray_length_u": 0.0
+                    }
+                  ]
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -3.2,
+                    19.077006843391207,
+                    -3.5329654534718404
+                  ],
+                  "occluding_objects": [
+                    "breast_R"
+                  ],
+                  "ray_blockers": [
+                    {
+                      "object": "breast_R",
+                      "enter_t_u": 3.5724827969478703,
+                      "exit_t_u": 6.399999999999994,
+                      "positive_ray_length_u": 2.827517203052124
+                    }
+                  ]
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.8,
+                  "visible_fraction": 0.0,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "breast_R",
+                      "edge_parameter_interval": [
+                        0.0,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 2.7999999999999967,
+                  "visible_fraction": 1.1102230246251565e-16,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      0.9999999999999999
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "breast_R",
+                      "edge_parameter_interval": [
+                        0.0,
+                        0.9999999999999999
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 2.7999999999999927,
+                  "visible_fraction": 2.55351295663786e-15,
+                  "occluded_intervals": [
+                    [
+                      2.5129563667839513e-15,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "breast_R",
+                      "edge_parameter_interval": [
+                        2.5129563667839513e-15,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 2.799999999999997,
+                  "visible_fraction": 0.0,
+                  "occluded_intervals": [
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "occluders": [
+                    {
+                      "object": "breast_R",
+                      "edge_parameter_interval": [
+                        0.0,
+                        1.0
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [],
+                "abdomen": [],
+                "pelvis": [],
+                "breast_R": [
+                  [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  [
+                    1.4,
+                    1.3999999999999977
+                  ],
+                  [
+                    1.3999999999999928,
+                    1.3999999999999986
+                  ],
+                  [
+                    -1.4,
+                    1.3999999999999986
+                  ]
+                ]
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 0.0,
+                "abdomen": 0.0,
+                "pelvis": 0.0,
+                "breast_R": 7.839999999999993
+              },
+              "direction_from_surface_to_camera": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "face_normal_dot_camera": -0.05881709400880573,
+              "front_facing": false,
+              "projected_full_face_area_u2": 0.46112601702903644,
+              "projected_visible_face_area_u2": 0.0,
+              "full_face_gate": false,
+              "note": "Face is back-facing/edge-on: body-shadow measurements are diagnostic; this view cannot pass."
+            },
+            "tip_under": {
+              "occluded_area_u2": 0.0,
+              "visible_area_u2": 7.839999999999992,
+              "visible_fraction": 1.0,
+              "all_area_visible": true,
+              "all_four_corners_clear": true,
+              "all_four_edges_clear": true,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -2.846825737590794,
+                    17.893675710517247,
+                    -1.0199999999999996
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.07407514511439728,
+                    17.893675710517247,
+                    -1.4096846826881828
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.4272494075236035,
+                    19.077006843391207,
+                    -3.9226501361600237
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -3.2,
+                    19.077006843391207,
+                    -3.5329654534718404
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [],
+                "abdomen": [],
+                "pelvis": [],
+                "breast_R": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 0.0,
+                "abdomen": 0.0,
+                "pelvis": 0.0,
+                "breast_R": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.0,
+                -0.9063077870366499,
+                -0.42261826174069944
+              ],
+              "face_normal_dot_camera": 0.998261816786405,
+              "front_facing": true,
+              "projected_full_face_area_u2": 7.826372643605407,
+              "projected_visible_face_area_u2": 7.826372643605407,
+              "full_face_gate": true
+            },
+            "oblique_under": {
+              "occluded_area_u2": 0.0,
+              "visible_area_u2": 7.839999999999992,
+              "visible_fraction": 1.0,
+              "all_area_visible": true,
+              "all_four_corners_clear": true,
+              "all_four_edges_clear": true,
+              "corners": [
+                {
+                  "corner": "A",
+                  "face_uv_u": [
+                    -1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -2.846825737590794,
+                    17.893675710517247,
+                    -1.0199999999999996
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "B",
+                  "face_uv_u": [
+                    1.4,
+                    -1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.07407514511439728,
+                    17.893675710517247,
+                    -1.4096846826881828
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "C",
+                  "face_uv_u": [
+                    1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -0.4272494075236035,
+                    19.077006843391207,
+                    -3.9226501361600237
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                },
+                {
+                  "corner": "D",
+                  "face_uv_u": [
+                    -1.4,
+                    1.3999999999999986
+                  ],
+                  "world_xyz_u": [
+                    -3.2,
+                    19.077006843391207,
+                    -3.5329654534718404
+                  ],
+                  "occluding_objects": [],
+                  "ray_blockers": []
+                }
+              ],
+              "edges": [
+                {
+                  "edge": "AB",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "BC",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "CD",
+                  "length_u": 2.8,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                },
+                {
+                  "edge": "DA",
+                  "length_u": 2.799999999999997,
+                  "occluded_length_u": 0.0,
+                  "visible_fraction": 1.0,
+                  "occluded_intervals": [],
+                  "occluders": []
+                }
+              ],
+              "occluder_polygons_uv": {
+                "neck": [],
+                "chest": [],
+                "abdomen": [],
+                "pelvis": [],
+                "breast_R": []
+              },
+              "occluder_area_before_union_u2": {
+                "neck": 0.0,
+                "chest": 0.0,
+                "abdomen": 0.0,
+                "pelvis": 0.0,
+                "breast_R": 0.0
+              },
+              "direction_from_surface_to_camera": [
+                0.12574886370696423,
+                -0.8550922732073567,
+                -0.5029954548278569
+              ],
+              "face_normal_dot_camera": 0.9780869019696437,
+              "front_facing": true,
+              "projected_full_face_area_u2": 7.668201311441998,
+              "projected_visible_face_area_u2": 7.668201311441998,
+              "full_face_gate": true
+            }
+          }
+        }
+      }
+    }
+  ]
+}
