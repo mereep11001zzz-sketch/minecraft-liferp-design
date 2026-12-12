@@ -1,0 +1,2841 @@
+{
+  "edition": "P01-01-BUST-LOWER-EDGE-v09",
+  "cases": [
+    {
+      "id": "D-standard-v08",
+      "label_ja": "修正前｜v08の基準D（v06原本と同一）",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v09/references/D-standard-v08.bbmodel",
+      "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "diagnostic_failure_declared": false,
+      "stage": null,
+      "structure_checks": {
+        "model_sha256_matches_case_record": true,
+        "same_29_elements_and_names": true,
+        "all_27_non_bust_elements_preserved": true,
+        "chest_preserved": true,
+        "abdomen_preserved": true,
+        "outliner_preserved": true,
+        "groups_preserved": true,
+        "textures_preserved": true,
+        "parent_rotations_zero": true,
+        "support_rotations_zero": true,
+        "source_copy_exact_if_declared": true
+      },
+      "pair_checks": {
+        "left_right_mirrored": true,
+        "positive_visible_central_gap": true,
+        "positive_chest_front_central_gap": true,
+        "center_ray_sees_chest_front": true
+      },
+      "sides": {
+        "breast_R": {
+          "structure_checks": {
+            "true_cube_equal_input_edges": true,
+            "six_original_faces_no_mesh": true,
+            "face_records_preserved": true,
+            "no_inflate_rescale_stretch": true,
+            "input_angles_match_saved_rotation": true,
+            "anchor_and_declared_delta_exact": true,
+            "authoring_metadata_anchor_matches": true,
+            "authoring_metadata_outer_edge_matches": true,
+            "origin_is_anchor_if_declared": true
+          },
+          "geometry_checks": {
+            "whole_up_south_edge_inside_chest": true,
+            "whole_south_root_face_inside_chest": true,
+            "positive_chest_volume_overlap": true,
+            "chest_front_root_projection_present": true,
+            "chest_front_closure": true,
+            "chest_side_closure_or_no_side_protrusion": true,
+            "back_inside_each_present_body_band": true,
+            "north_normal_forward": true,
+            "north_has_visible_area_from_front": true,
+            "positive_forward_protrusion": true
+          },
+          "edge_lengths_u": [
+            2.8,
+            2.799999999999997,
+            2.8
+          ],
+          "yaw_deg": 8.0,
+          "pitch_deg": 65.0,
+          "world_center_u": [
+            1.5546936409448708,
+            19.91950353171171,
+            -0.6200000000000006
+          ],
+          "origin_u": [
+            1.5546936409448706,
+            19.91950353171171,
+            -0.33004498816642397
+          ],
+          "anchor_u": [
+            0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "anchor_delta_u": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "up_south_edge_u": [
+            [
+              0.2625615442989473,
+              21.78,
+              -1.4854175502635782
+            ],
+            [
+              3.035312136775344,
+              21.78,
+              -1.0957328675753948
+            ]
+          ],
+          "up_south_edge_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 3.3625615442989476,
+              "x_max": 0.06468786322465592,
+              "bottom": 3.580000000000002,
+              "top": 0.019999999999999574,
+              "front": 0.11458244973642184,
+              "back": 2.695732867575395
+            },
+            "minimum_margin_u": 0.019999999999999574,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "south_root_face_u": [
+            [
+              -0.09061271811025895,
+              20.59666886712604,
+              1.027547903208263
+            ],
+            [
+              0.2625615442989473,
+              21.78,
+              -1.4854175502635782
+            ],
+            [
+              3.035312136775344,
+              21.78,
+              -1.0957328675753948
+            ],
+            [
+              2.682137874366138,
+              20.59666886712604,
+              1.417232585896446
+            ]
+          ],
+          "south_root_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 3.009387281889741,
+              "x_max": 0.06468786322465592,
+              "bottom": 2.396668867126042,
+              "top": 0.019999999999999574,
+              "front": 0.11458244973642184,
+              "back": 0.18276741410355402
+            },
+            "minimum_margin_u": 0.019999999999999574,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "local_root_columns": {
+            "continuous_attachment_certified": true,
+            "reason_ja": "south面全体が凸な胸郭内にあるため、各ローカルXYでsouthからnorthへ進む線分は、付け根から胸郭退出点まで連続して胸郭内にある。側面から見た空隙は別に測定する。"
+          },
+          "bounds_u": [
+            [
+              -0.09061271811025895,
+              18.059007063423422,
+              -2.6572325858964474
+            ],
+            [
+              3.2,
+              21.78,
+              1.417232585896446
+            ]
+          ],
+          "north_normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "north_face_u": [
+            [
+              0.07407514511439706,
+              18.059007063423422,
+              -0.14426713242460623
+            ],
+            [
+              0.4272494075236033,
+              19.242338196297382,
+              -2.6572325858964474
+            ],
+            [
+              3.2,
+              19.242338196297382,
+              -2.267547903208264
+            ],
+            [
+              2.846825737590794,
+              18.059007063423422,
+              0.24541755026357687
+            ]
+          ],
+          "north_center_u": [
+            1.6370375725571988,
+            18.650672629860402,
+            -1.2059075178164353
+          ],
+          "north_face_exposure": {
+            "torso_unoccluded_surface_area_u2": 2.8314299247245254,
+            "torso_unoccluded_front_projected_area_u2": 1.1849686279046736,
+            "whole_surface_area_u2": 7.839999999999996,
+            "whole_front_projected_area_u2": 3.2810820997720427
+          },
+          "forward_protrusion_u": 1.0572325858964473,
+          "chest_back_clearance_u": 0.18276741410355402,
+          "chest_overlap_volume_u3": 19.05984443407306,
+          "anterior_root": {
+            "maximum_air_gap_u": 0.0,
+            "domain_present": true,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "support_face_u": -1.6,
+            "domain_polygon_u": [
+              [
+                0.2786650574271488,
+                18.744497594528784
+              ],
+              [
+                3.1,
+                18.927595130400366
+              ],
+              [
+                3.1,
+                20.689813208114973
+              ],
+              [
+                0.2786650574271488,
+                21.531862284380274
+              ]
+            ],
+            "evaluations": [
+              {
+                "projection_coordinates_u": [
+                  0.2786650574271488,
+                  18.744497594528784
+                ],
+                "ray_interval_u": [
+                  -1.599999999999993,
+                  0.20727696735766
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  3.1,
+                  18.927595130400366
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000014,
+                  -1.5560109309698436
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  3.1,
+                  20.689813208114973
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999992,
+                  -1.5560109309698436
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  0.2786650574271488,
+                  21.531862284380274
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999992,
+                  -0.945791724578402
+                ],
+                "air_gap_u": 0.0
+              }
+            ],
+            "status": "zero_in_present_domain",
+            "zero_gap_in_present_domain": true,
+            "reported_gap_u": 0.0,
+            "maximum_locations": [
+              {
+                "projection_coordinates_u": [
+                  0.2786650574271488,
+                  18.744497594528784
+                ],
+                "ray_interval_u": [
+                  -1.599999999999993,
+                  0.20727696735766
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  3.1,
+                  18.927595130400366
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000014,
+                  -1.5560109309698436
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  3.1,
+                  20.689813208114973
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999992,
+                  -1.5560109309698436
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  0.2786650574271488,
+                  21.531862284380274
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999992,
+                  -0.945791724578402
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root": {
+            "maximum_air_gap_u": 0.0,
+            "domain_present": true,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "support_face_u": 3.1,
+            "domain_polygon_u": [
+              [
+                18.90728231629022,
+                -1.556010930969842
+              ],
+              [
+                18.92759513040037,
+                -1.6
+              ],
+              [
+                20.68981320811497,
+                -1.6
+              ],
+              [
+                20.783230010675297,
+                -1.556010930969842
+              ]
+            ],
+            "evaluations": [
+              {
+                "projection_coordinates_u": [
+                  18.90728231629022,
+                  -1.556010930969842
+                ],
+                "ray_interval_u": [
+                  0.2724827969478692,
+                  3.1
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  18.92759513040037,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.2786650574271488,
+                  3.100000000000068
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.68981320811497,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.2786650574271488,
+                  3.100000000000021
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.783230010675297,
+                  -1.556010930969842
+                ],
+                "ray_interval_u": [
+                  0.2724827969478692,
+                  3.1
+                ],
+                "air_gap_u": 0.0
+              }
+            ],
+            "status": "zero_in_present_domain",
+            "zero_gap_in_present_domain": true,
+            "reported_gap_u": 0.0,
+            "maximum_locations": [
+              {
+                "projection_coordinates_u": [
+                  18.90728231629022,
+                  -1.556010930969842
+                ],
+                "ray_interval_u": [
+                  0.2724827969478692,
+                  3.1
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  18.92759513040037,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.2786650574271488,
+                  3.100000000000068
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.68981320811497,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.2786650574271488,
+                  3.100000000000021
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.783230010675297,
+                  -1.556010930969842
+                ],
+                "ray_interval_u": [
+                  0.2724827969478692,
+                  3.1
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "back_by_body_band": {
+            "chest": {
+              "body_y_band_u": [
+                18.2,
+                21.8
+              ],
+              "domain_present": true,
+              "back_clearance_u": 0.18276741410355646,
+              "no_back_protrusion_in_present_band": true
+            },
+            "abdomen": {
+              "body_y_band_u": [
+                15.2,
+                18.2
+              ],
+              "domain_present": true,
+              "back_clearance_u": 0.6894762000551633,
+              "no_back_protrusion_in_present_band": true
+            }
+          },
+          "lower_tip_diagnostic": {
+            "below_chest_depth_u": 0.14099293657657697,
+            "below_chest_domain_present": true,
+            "earliest_root_to_north_fraction_below_chest": 0.9444398239470456,
+            "root_face_below_chest": false,
+            "abdomen_front_directional_separation": {
+              "maximum_air_gap_u": 0.0,
+              "domain_present": false,
+              "projection_axes": [
+                "X",
+                "Y"
+              ],
+              "support_face_u": -1.0,
+              "domain_polygon_u": [],
+              "evaluations": [],
+              "status": "not_applicable_no_support_projection",
+              "zero_gap_in_present_domain": null,
+              "reported_gap_u": null,
+              "maximum_locations": []
+            },
+            "abdomen_side_directional_separation": {
+              "maximum_air_gap_u": 0.3968257375908002,
+              "domain_present": true,
+              "projection_axes": [
+                "Y",
+                "Z"
+              ],
+              "support_face_u": 2.45,
+              "domain_polygon_u": [
+                [
+                  18.05900706342342,
+                  0.24541755026357412
+                ],
+                [
+                  18.059007063423426,
+                  0.1896473298711725
+                ],
+                [
+                  18.2,
+                  -0.1156844664127023
+                ],
+                [
+                  18.2,
+                  0.3105237999448376
+                ]
+              ],
+              "evaluations": [
+                {
+                  "projection_coordinates_u": [
+                    18.05900706342342,
+                    0.24541755026357412
+                  ],
+                  "ray_interval_u": [
+                    2.8468257375908004,
+                    2.8468257375907595
+                  ],
+                  "air_gap_u": 0.3968257375908002
+                },
+                {
+                  "projection_coordinates_u": [
+                    18.059007063423426,
+                    0.1896473298711725
+                  ],
+                  "ray_interval_u": [
+                    2.4499999999999877,
+                    2.4500000000000126
+                  ],
+                  "air_gap_u": 0.0
+                },
+                {
+                  "projection_coordinates_u": [
+                    18.2,
+                    -0.1156844664127023
+                  ],
+                  "ray_interval_u": [
+                    0.07005811337506443,
+                    2.4500000000000126
+                  ],
+                  "air_gap_u": 0.0
+                },
+                {
+                  "projection_coordinates_u": [
+                    18.2,
+                    0.3105237999448376
+                  ],
+                  "ray_interval_u": [
+                    2.837675650916256,
+                    2.8376756509162475
+                  ],
+                  "air_gap_u": 0.3876756509162558
+                }
+              ],
+              "status": "positive_directional_air_gap",
+              "zero_gap_in_present_domain": false,
+              "reported_gap_u": 0.3968257375908002,
+              "maximum_locations": [
+                {
+                  "projection_coordinates_u": [
+                    18.05900706342342,
+                    0.24541755026357412
+                  ],
+                  "ray_interval_u": [
+                    2.8468257375908004,
+                    2.8468257375907595
+                  ],
+                  "air_gap_u": 0.3968257375908002
+                }
+              ]
+            },
+            "appearance_review_required": true,
+            "interpretation_ja": "胴方向に正の離隔があればその値を残す。下側の張り出しと付け根の離脱を区別し、数値だけで外観合格にしない。"
+          },
+          "torso_unoccluded_front_bounds_u": [
+            [
+              0.2786650574271488,
+              18.05900706342342,
+              -2.6572325858964505
+            ],
+            [
+              3.2000000000000006,
+              21.531862284380274,
+              0.31052379994483675
+            ]
+          ],
+          "chest_front_exposed_bounds_u": [
+            [
+              0.2786650574271488,
+              18.744497594528784,
+              -2.6572325858964505
+            ],
+            [
+              3.2000000000000006,
+              21.531862284380274,
+              -1.6
+            ]
+          ],
+          "down_north_edge_u": [
+            [
+              0.07407514511439706,
+              18.059007063423422,
+              -0.14426713242460623
+            ],
+            [
+              2.846825737590794,
+              18.059007063423422,
+              0.24541755026357687
+            ]
+          ],
+          "down_north_edge_labels": [
+            "Q_inner",
+            "Q_outer"
+          ],
+          "down_north_edge_containment": {
+            "all_points_inside": false,
+            "margins_u": {
+              "x_min": 3.174075145114397,
+              "x_max": 0.25317426240920593,
+              "bottom": -0.14099293657657697,
+              "top": 3.7409929365765784,
+              "front": 1.4557328675753938,
+              "back": 1.3545824497364232
+            },
+            "minimum_margin_u": -0.14099293657657697,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "down_face_u": [
+            [
+              0.07407514511439706,
+              18.059007063423422,
+              -0.14426713242460623
+            ],
+            [
+              2.846825737590794,
+              18.059007063423422,
+              0.24541755026357687
+            ],
+            [
+              2.682137874366138,
+              20.59666886712604,
+              1.417232585896446
+            ],
+            [
+              -0.09061271811025895,
+              20.59666886712604,
+              1.027547903208263
+            ]
+          ],
+          "down_face_containment": {
+            "all_points_inside": false,
+            "margins_u": {
+              "x_min": 3.009387281889741,
+              "x_max": 0.25317426240920593,
+              "bottom": -0.14099293657657697,
+              "top": 1.2033311328739593,
+              "front": 1.4557328675753938,
+              "back": 0.18276741410355402
+            },
+            "minimum_margin_u": -0.14099293657657697,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "lower_global_y_clearance_u": -0.14099293657657697,
+          "lower_edge_side_cut_points": [
+            {
+              "section_x_u": 1.5546936409448706,
+              "edge_intersection_u": [
+                1.5546936409448706,
+                18.059007063423422,
+                0.06382022685520775
+              ],
+              "point_inside_chest": false,
+              "point_inside_abdomen": true,
+              "point_inside_body_union": true
+            },
+            {
+              "section_x_u": 2.75,
+              "edge_intersection_u": [
+                2.75,
+                18.059007063423422,
+                0.23180958028189194
+              ],
+              "point_inside_chest": false,
+              "point_inside_abdomen": false,
+              "point_inside_body_union": false
+            }
+          ],
+          "new_contract_checks": {
+            "old_up_south_edge_entirely_inside_chest": true,
+            "new_down_north_edge_entirely_inside_chest": false,
+            "entire_local_down_face_inside_chest": false,
+            "global_bottom_above_chest_bottom_with_positive_clearance": false,
+            "no_bottom_alignment": true,
+            "entire_south_root_face_inside_chest": true,
+            "chest_front_support_domain_present": true,
+            "chest_front_directional_air_gap_zero": true,
+            "chest_side_support_domain_present": true,
+            "chest_side_directional_air_gap_zero": true,
+            "no_rear_protrusion_in_present_support_bands": true,
+            "positive_forward_bulge": true,
+            "north_face_forward_and_partly_exposed": true,
+            "recorded_lower_points_match_saved_geometry": true,
+            "unchanged_y_anchor": true
+          },
+          "new_contract_pass": false,
+          "lower_contract_certificate_ja": "胸郭は凸な直方体。下側共有辺の両端とdown面の4隅が胸郭内なら、辺全体と面全体も胸郭内。8頂点の最小Yに正の底余裕があれば箱全体が胸郭底より上にあり、下側露出は存在しない。"
+        },
+        "breast_L": {
+          "structure_checks": {
+            "true_cube_equal_input_edges": true,
+            "six_original_faces_no_mesh": true,
+            "face_records_preserved": true,
+            "no_inflate_rescale_stretch": true,
+            "input_angles_match_saved_rotation": true,
+            "anchor_and_declared_delta_exact": true,
+            "authoring_metadata_anchor_matches": true,
+            "authoring_metadata_outer_edge_matches": true,
+            "origin_is_anchor_if_declared": true
+          },
+          "geometry_checks": {
+            "whole_up_south_edge_inside_chest": true,
+            "whole_south_root_face_inside_chest": true,
+            "positive_chest_volume_overlap": true,
+            "chest_front_root_projection_present": true,
+            "chest_front_closure": true,
+            "chest_side_closure_or_no_side_protrusion": true,
+            "back_inside_each_present_body_band": true,
+            "north_normal_forward": true,
+            "north_has_visible_area_from_front": true,
+            "positive_forward_protrusion": true
+          },
+          "edge_lengths_u": [
+            2.8,
+            2.799999999999997,
+            2.8
+          ],
+          "yaw_deg": 8.0,
+          "pitch_deg": 65.0,
+          "world_center_u": [
+            -1.5546936409448708,
+            19.91950353171171,
+            -0.6200000000000006
+          ],
+          "origin_u": [
+            -1.5546936409448706,
+            19.91950353171171,
+            -0.33004498816642397
+          ],
+          "anchor_u": [
+            -0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "anchor_delta_u": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "up_south_edge_u": [
+            [
+              -0.2625615442989473,
+              21.78,
+              -1.4854175502635782
+            ],
+            [
+              -3.035312136775344,
+              21.78,
+              -1.0957328675753948
+            ]
+          ],
+          "up_south_edge_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 0.06468786322465592,
+              "x_max": 3.3625615442989476,
+              "bottom": 3.580000000000002,
+              "top": 0.019999999999999574,
+              "front": 0.11458244973642184,
+              "back": 2.695732867575395
+            },
+            "minimum_margin_u": 0.019999999999999574,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "south_root_face_u": [
+            [
+              -2.682137874366138,
+              20.59666886712604,
+              1.417232585896446
+            ],
+            [
+              -3.035312136775344,
+              21.78,
+              -1.0957328675753948
+            ],
+            [
+              -0.2625615442989473,
+              21.78,
+              -1.4854175502635782
+            ],
+            [
+              0.09061271811025895,
+              20.59666886712604,
+              1.027547903208263
+            ]
+          ],
+          "south_root_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 0.06468786322465592,
+              "x_max": 3.009387281889741,
+              "bottom": 2.396668867126042,
+              "top": 0.019999999999999574,
+              "front": 0.11458244973642184,
+              "back": 0.18276741410355402
+            },
+            "minimum_margin_u": 0.019999999999999574,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "local_root_columns": {
+            "continuous_attachment_certified": true,
+            "reason_ja": "south面全体が凸な胸郭内にあるため、各ローカルXYでsouthからnorthへ進む線分は、付け根から胸郭退出点まで連続して胸郭内にある。側面から見た空隙は別に測定する。"
+          },
+          "bounds_u": [
+            [
+              -3.2,
+              18.059007063423422,
+              -2.6572325858964474
+            ],
+            [
+              0.09061271811025895,
+              21.78,
+              1.417232585896446
+            ]
+          ],
+          "north_normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "north_face_u": [
+            [
+              -2.846825737590794,
+              18.059007063423422,
+              0.24541755026357687
+            ],
+            [
+              -3.2,
+              19.242338196297382,
+              -2.267547903208264
+            ],
+            [
+              -0.4272494075236033,
+              19.242338196297382,
+              -2.6572325858964474
+            ],
+            [
+              -0.07407514511439706,
+              18.059007063423422,
+              -0.14426713242460623
+            ]
+          ],
+          "north_center_u": [
+            -1.6370375725571984,
+            18.650672629860402,
+            -1.2059075178164353
+          ],
+          "north_face_exposure": {
+            "torso_unoccluded_surface_area_u2": 2.8314299247245245,
+            "torso_unoccluded_front_projected_area_u2": 1.1849686279046523,
+            "whole_surface_area_u2": 7.839999999999995,
+            "whole_front_projected_area_u2": 3.2810820997720356
+          },
+          "forward_protrusion_u": 1.0572325858964473,
+          "chest_back_clearance_u": 0.18276741410355402,
+          "chest_overlap_volume_u3": 19.05984443407306,
+          "anterior_root": {
+            "maximum_air_gap_u": 0.0,
+            "domain_present": true,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "support_face_u": -1.6,
+            "domain_polygon_u": [
+              [
+                -3.1,
+                18.927595130400366
+              ],
+              [
+                -0.2786650574271488,
+                18.744497594528784
+              ],
+              [
+                -0.2786650574271488,
+                21.531862284380274
+              ],
+              [
+                -3.1,
+                20.689813208114973
+              ]
+            ],
+            "evaluations": [
+              {
+                "projection_coordinates_u": [
+                  -3.1,
+                  18.927595130400366
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000014,
+                  -1.5560109309698436
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -0.2786650574271488,
+                  18.744497594528784
+                ],
+                "ray_interval_u": [
+                  -1.599999999999993,
+                  0.20727696735766
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -0.2786650574271488,
+                  21.531862284380274
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999992,
+                  -0.945791724578402
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -3.1,
+                  20.689813208114973
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999992,
+                  -1.5560109309698436
+                ],
+                "air_gap_u": 0.0
+              }
+            ],
+            "status": "zero_in_present_domain",
+            "zero_gap_in_present_domain": true,
+            "reported_gap_u": 0.0,
+            "maximum_locations": [
+              {
+                "projection_coordinates_u": [
+                  -3.1,
+                  18.927595130400366
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000014,
+                  -1.5560109309698436
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -0.2786650574271488,
+                  18.744497594528784
+                ],
+                "ray_interval_u": [
+                  -1.599999999999993,
+                  0.20727696735766
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -0.2786650574271488,
+                  21.531862284380274
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999992,
+                  -0.945791724578402
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -3.1,
+                  20.689813208114973
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999992,
+                  -1.5560109309698436
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root": {
+            "maximum_air_gap_u": 0.0,
+            "domain_present": true,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "support_face_u": -3.1,
+            "domain_polygon_u": [
+              [
+                18.90728231629022,
+                -1.556010930969842
+              ],
+              [
+                18.92759513040037,
+                -1.6
+              ],
+              [
+                20.68981320811497,
+                -1.6
+              ],
+              [
+                20.783230010675297,
+                -1.556010930969842
+              ]
+            ],
+            "evaluations": [
+              {
+                "projection_coordinates_u": [
+                  18.90728231629022,
+                  -1.556010930969842
+                ],
+                "ray_interval_u": [
+                  -3.1,
+                  -0.2724827969478692
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  18.92759513040037,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.100000000000068,
+                  -0.2786650574271488
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.68981320811497,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.100000000000021,
+                  -0.2786650574271488
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.783230010675297,
+                  -1.556010930969842
+                ],
+                "ray_interval_u": [
+                  -3.1,
+                  -0.2724827969478692
+                ],
+                "air_gap_u": 0.0
+              }
+            ],
+            "status": "zero_in_present_domain",
+            "zero_gap_in_present_domain": true,
+            "reported_gap_u": 0.0,
+            "maximum_locations": [
+              {
+                "projection_coordinates_u": [
+                  18.90728231629022,
+                  -1.556010930969842
+                ],
+                "ray_interval_u": [
+                  -3.1,
+                  -0.2724827969478692
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  18.92759513040037,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.100000000000068,
+                  -0.2786650574271488
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.68981320811497,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.100000000000021,
+                  -0.2786650574271488
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.783230010675297,
+                  -1.556010930969842
+                ],
+                "ray_interval_u": [
+                  -3.1,
+                  -0.2724827969478692
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "back_by_body_band": {
+            "chest": {
+              "body_y_band_u": [
+                18.2,
+                21.8
+              ],
+              "domain_present": true,
+              "back_clearance_u": 0.18276741410355646,
+              "no_back_protrusion_in_present_band": true
+            },
+            "abdomen": {
+              "body_y_band_u": [
+                15.2,
+                18.2
+              ],
+              "domain_present": true,
+              "back_clearance_u": 0.6894762000551633,
+              "no_back_protrusion_in_present_band": true
+            }
+          },
+          "lower_tip_diagnostic": {
+            "below_chest_depth_u": 0.14099293657657697,
+            "below_chest_domain_present": true,
+            "earliest_root_to_north_fraction_below_chest": 0.9444398239470456,
+            "root_face_below_chest": false,
+            "abdomen_front_directional_separation": {
+              "maximum_air_gap_u": 0.0,
+              "domain_present": false,
+              "projection_axes": [
+                "X",
+                "Y"
+              ],
+              "support_face_u": -1.0,
+              "domain_polygon_u": [],
+              "evaluations": [],
+              "status": "not_applicable_no_support_projection",
+              "zero_gap_in_present_domain": null,
+              "reported_gap_u": null,
+              "maximum_locations": []
+            },
+            "abdomen_side_directional_separation": {
+              "maximum_air_gap_u": 0.3968257375908002,
+              "domain_present": true,
+              "projection_axes": [
+                "Y",
+                "Z"
+              ],
+              "support_face_u": -2.45,
+              "domain_polygon_u": [
+                [
+                  18.05900706342342,
+                  0.24541755026357412
+                ],
+                [
+                  18.059007063423426,
+                  0.1896473298711725
+                ],
+                [
+                  18.2,
+                  -0.1156844664127023
+                ],
+                [
+                  18.2,
+                  0.3105237999448376
+                ]
+              ],
+              "evaluations": [
+                {
+                  "projection_coordinates_u": [
+                    18.05900706342342,
+                    0.24541755026357412
+                  ],
+                  "ray_interval_u": [
+                    -2.8468257375907595,
+                    -2.8468257375908004
+                  ],
+                  "air_gap_u": 0.3968257375908002
+                },
+                {
+                  "projection_coordinates_u": [
+                    18.059007063423426,
+                    0.1896473298711725
+                  ],
+                  "ray_interval_u": [
+                    -2.4500000000000126,
+                    -2.4499999999999877
+                  ],
+                  "air_gap_u": 0.0
+                },
+                {
+                  "projection_coordinates_u": [
+                    18.2,
+                    -0.1156844664127023
+                  ],
+                  "ray_interval_u": [
+                    -2.4500000000000126,
+                    -0.07005811337506443
+                  ],
+                  "air_gap_u": 0.0
+                },
+                {
+                  "projection_coordinates_u": [
+                    18.2,
+                    0.3105237999448376
+                  ],
+                  "ray_interval_u": [
+                    -2.8376756509162475,
+                    -2.837675650916256
+                  ],
+                  "air_gap_u": 0.3876756509162558
+                }
+              ],
+              "status": "positive_directional_air_gap",
+              "zero_gap_in_present_domain": false,
+              "reported_gap_u": 0.3968257375908002,
+              "maximum_locations": [
+                {
+                  "projection_coordinates_u": [
+                    18.05900706342342,
+                    0.24541755026357412
+                  ],
+                  "ray_interval_u": [
+                    -2.8468257375907595,
+                    -2.8468257375908004
+                  ],
+                  "air_gap_u": 0.3968257375908002
+                }
+              ]
+            },
+            "appearance_review_required": true,
+            "interpretation_ja": "胴方向に正の離隔があればその値を残す。下側の張り出しと付け根の離脱を区別し、数値だけで外観合格にしない。"
+          },
+          "torso_unoccluded_front_bounds_u": [
+            [
+              -3.2000000000000006,
+              18.05900706342342,
+              -2.6572325858964505
+            ],
+            [
+              -0.2786650574271488,
+              21.531862284380274,
+              0.31052379994483675
+            ]
+          ],
+          "chest_front_exposed_bounds_u": [
+            [
+              -3.2000000000000006,
+              18.744497594528784,
+              -2.6572325858964505
+            ],
+            [
+              -0.2786650574271488,
+              21.531862284380274,
+              -1.6
+            ]
+          ],
+          "down_north_edge_u": [
+            [
+              -0.07407514511439706,
+              18.059007063423422,
+              -0.14426713242460623
+            ],
+            [
+              -2.846825737590794,
+              18.059007063423422,
+              0.24541755026357687
+            ]
+          ],
+          "down_north_edge_labels": [
+            "Q_inner",
+            "Q_outer"
+          ],
+          "down_north_edge_containment": {
+            "all_points_inside": false,
+            "margins_u": {
+              "x_min": 0.25317426240920593,
+              "x_max": 3.174075145114397,
+              "bottom": -0.14099293657657697,
+              "top": 3.7409929365765784,
+              "front": 1.4557328675753938,
+              "back": 1.3545824497364232
+            },
+            "minimum_margin_u": -0.14099293657657697,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "down_face_u": [
+            [
+              -0.07407514511439706,
+              18.059007063423422,
+              -0.14426713242460623
+            ],
+            [
+              -2.846825737590794,
+              18.059007063423422,
+              0.24541755026357687
+            ],
+            [
+              -2.682137874366138,
+              20.59666886712604,
+              1.417232585896446
+            ],
+            [
+              0.09061271811025895,
+              20.59666886712604,
+              1.027547903208263
+            ]
+          ],
+          "down_face_containment": {
+            "all_points_inside": false,
+            "margins_u": {
+              "x_min": 0.25317426240920593,
+              "x_max": 3.009387281889741,
+              "bottom": -0.14099293657657697,
+              "top": 1.2033311328739593,
+              "front": 1.4557328675753938,
+              "back": 0.18276741410355402
+            },
+            "minimum_margin_u": -0.14099293657657697,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "lower_global_y_clearance_u": -0.14099293657657697,
+          "lower_edge_side_cut_points": [
+            {
+              "section_x_u": -1.5546936409448706,
+              "edge_intersection_u": [
+                -1.5546936409448706,
+                18.059007063423422,
+                0.06382022685520775
+              ],
+              "point_inside_chest": false,
+              "point_inside_abdomen": true,
+              "point_inside_body_union": true
+            },
+            {
+              "section_x_u": -2.75,
+              "edge_intersection_u": [
+                -2.75,
+                18.059007063423422,
+                0.23180958028189194
+              ],
+              "point_inside_chest": false,
+              "point_inside_abdomen": false,
+              "point_inside_body_union": false
+            }
+          ],
+          "new_contract_checks": {
+            "old_up_south_edge_entirely_inside_chest": true,
+            "new_down_north_edge_entirely_inside_chest": false,
+            "entire_local_down_face_inside_chest": false,
+            "global_bottom_above_chest_bottom_with_positive_clearance": false,
+            "no_bottom_alignment": true,
+            "entire_south_root_face_inside_chest": true,
+            "chest_front_support_domain_present": true,
+            "chest_front_directional_air_gap_zero": true,
+            "chest_side_support_domain_present": true,
+            "chest_side_directional_air_gap_zero": true,
+            "no_rear_protrusion_in_present_support_bands": true,
+            "positive_forward_bulge": true,
+            "north_face_forward_and_partly_exposed": true,
+            "recorded_lower_points_match_saved_geometry": true,
+            "unchanged_y_anchor": true
+          },
+          "new_contract_pass": false,
+          "lower_contract_certificate_ja": "胸郭は凸な直方体。下側共有辺の両端とdown面の4隅が胸郭内なら、辺全体と面全体も胸郭内。8頂点の最小Yに正の底余裕があれば箱全体が胸郭底より上にあり、下側露出は存在しない。"
+        }
+      },
+      "measurements": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 65.0,
+        "anchor_dx_u": 0.0,
+        "anchor_dy_u": 0.0,
+        "anchor_dz_u": 0.0,
+        "projection_u": 1.0572325858964473,
+        "tip_center_y_u": 18.650672629860402,
+        "front_tip_edge_y_u": 19.242338196297382,
+        "front_tip_delta_from_standard_u": 0.0,
+        "tip_center_z_u": -1.2059075178164353,
+        "top_y_u": 21.78,
+        "bottom_y_u": 18.059007063423422,
+        "visible_center_gap_u": 0.5573301148542976,
+        "chest_front_center_gap_u": 0.5573301148542976,
+        "minimum_edge_clearance_u": 0.019999999999999574,
+        "edge_front_clearance_u": 0.11458244973642184,
+        "edge_top_clearance_u": 0.019999999999999574,
+        "edge_side_clearance_u": 0.06468786322465592,
+        "back_clearance_u": 0.18276741410355402,
+        "front_root_gap_u": 0.0,
+        "side_root_gap_u": 0.0,
+        "lower_tip_depth_u": 0.14099293657657697,
+        "lower_side_separation_u": 0.3968257375908002,
+        "north_front_visible_area_u2": 2.8314299247245254,
+        "lower_edge_bottom_clearance_u": -0.14099293657657697,
+        "lower_global_y_clearance_u": -0.14099293657657697,
+        "down_face_minimum_clearance_u": -0.14099293657657697,
+        "lower_edge_front_clearance_u": 1.4557328675753938,
+        "lower_edge_back_clearance_u": 1.3545824497364232,
+        "lower_edge_side_clearance_u": 0.25317426240920593,
+        "chest_to_abdomen_front_retreat_u": 0.6000000000000001,
+        "bulge_to_abdomen_front_retreat_u": 1.6572325858964474
+      },
+      "central_ray": {
+        "xy_u": [
+          0.0,
+          20.0
+        ],
+        "chest_z_interval_u": [
+          -1.6,
+          1.6
+        ],
+        "cube_z_intervals_u": {
+          "breast_R": [
+            0.3828049123035913,
+            0.7593170902171229
+          ],
+          "breast_L": [
+            0.3828049123035913,
+            0.7593170902171229
+          ]
+        }
+      },
+      "static_geometry_pass": true,
+      "failures": [],
+      "appearance_pass": null,
+      "formal_adoption": false,
+      "new_contract_checks": {
+        "both_sides_new_contract_pass": false,
+        "preserved_source_and_structure": true,
+        "left_right_and_central_chest_visible": true,
+        "old_v08_geometry_conditions_pass": true
+      },
+      "new_contract_pass": false,
+      "new_contract_failures": [
+        "breast_R:new_down_north_edge_entirely_inside_chest",
+        "breast_R:entire_local_down_face_inside_chest",
+        "breast_R:global_bottom_above_chest_bottom_with_positive_clearance",
+        "breast_L:new_down_north_edge_entirely_inside_chest",
+        "breast_L:entire_local_down_face_inside_chest",
+        "breast_L:global_bottom_above_chest_bottom_with_positive_clearance"
+      ],
+      "static_geometry_contract_ja": "static_geometry_passは旧v08条件だけの再照合。下側露出禁止を加えた今回の合否はnew_contract_pass。",
+      "role": "reference"
+    },
+    {
+      "id": "D-standard-lower-edge-fix",
+      "label_ja": "修正後｜基準Dの下側露出を除く1体",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v09/models/D-standard-lower-edge-fix.bbmodel",
+      "sha256": "4848c82c29ede87110cbdda449df0585cd3f5797c82cbb92c8274a8644cd8bcb",
+      "diagnostic_failure_declared": false,
+      "stage": null,
+      "structure_checks": {
+        "model_sha256_matches_case_record": true,
+        "same_29_elements_and_names": true,
+        "all_27_non_bust_elements_preserved": true,
+        "chest_preserved": true,
+        "abdomen_preserved": true,
+        "outliner_preserved": true,
+        "groups_preserved": true,
+        "textures_preserved": true,
+        "parent_rotations_zero": true,
+        "support_rotations_zero": true,
+        "source_copy_exact_if_declared": true
+      },
+      "pair_checks": {
+        "left_right_mirrored": true,
+        "positive_visible_central_gap": true,
+        "positive_chest_front_central_gap": true,
+        "center_ray_sees_chest_front": true
+      },
+      "sides": {
+        "breast_R": {
+          "structure_checks": {
+            "true_cube_equal_input_edges": true,
+            "six_original_faces_no_mesh": true,
+            "face_records_preserved": true,
+            "no_inflate_rescale_stretch": true,
+            "input_angles_match_saved_rotation": true,
+            "anchor_and_declared_delta_exact": true,
+            "authoring_metadata_anchor_matches": true,
+            "authoring_metadata_outer_edge_matches": true,
+            "origin_is_anchor_if_declared": true
+          },
+          "geometry_checks": {
+            "whole_up_south_edge_inside_chest": true,
+            "whole_south_root_face_inside_chest": true,
+            "positive_chest_volume_overlap": true,
+            "chest_front_root_projection_present": true,
+            "chest_front_closure": true,
+            "chest_side_closure_or_no_side_protrusion": true,
+            "back_inside_each_present_body_band": true,
+            "north_normal_forward": true,
+            "north_has_visible_area_from_front": true,
+            "positive_forward_protrusion": true
+          },
+          "edge_lengths_u": [
+            2.8,
+            2.8000000000000007,
+            2.7999999999999994
+          ],
+          "yaw_deg": 7.999999999999998,
+          "pitch_deg": 71.0,
+          "world_center_u": [
+            1.548144248964552,
+            20.000478577920937,
+            -0.51109126015553
+          ],
+          "origin_u": [
+            0.2825615442989473,
+            21.78,
+            -1.5654175502635783
+          ],
+          "anchor_u": [
+            0.2825615442989473,
+            21.78,
+            -1.5654175502635783
+          ],
+          "anchor_delta_u": [
+            0.020000000000000018,
+            0.0,
+            -0.08000000000000007
+          ],
+          "up_south_edge_u": [
+            [
+              0.2825615442989473,
+              21.78,
+              -1.5654175502635783
+            ],
+            [
+              3.0553121367753437,
+              21.78,
+              -1.175732867575395
+            ]
+          ],
+          "up_south_edge_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 3.382561544298947,
+              "x_max": 0.04468786322465634,
+              "bottom": 3.580000000000002,
+              "top": 0.019999999999999574,
+              "front": 0.03458244973642177,
+              "back": 2.775732867575395
+            },
+            "minimum_margin_u": 0.019999999999999574,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "south_root_face_u": [
+            [
+              -0.08589256180925553,
+              20.86840916751996,
+              1.056269640426867
+            ],
+            [
+              0.2825615442989473,
+              21.78,
+              -1.5654175502635783
+            ],
+            [
+              3.0553121367753437,
+              21.78,
+              -1.175732867575395
+            ],
+            [
+              2.6868580306671417,
+              20.86840916751996,
+              1.4459543231150502
+            ]
+          ],
+          "south_root_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 3.0141074381907447,
+              "x_max": 0.04468786322465634,
+              "bottom": 2.668409167519961,
+              "top": 0.019999999999999574,
+              "front": 0.03458244973642177,
+              "back": 0.15404567688494986
+            },
+            "minimum_margin_u": 0.019999999999999574,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "local_root_columns": {
+            "continuous_attachment_certified": true,
+            "reason_ja": "south面全体が凸な胸郭内にあるため、各ローカルXYでsouthからnorthへ進む線分は、付け根から胸郭退出点まで連続して胸郭内にある。側面から見た空隙は別に測定する。"
+          },
+          "bounds_u": [
+            [
+              -0.08589256180925553,
+              18.220957155841877,
+              -2.4681368434261066
+            ],
+            [
+              3.182181059738358,
+              21.78,
+              1.4459543231150502
+            ]
+          ],
+          "north_normal": [
+            0.04531032962964805,
+            -0.9455185755993167,
+            -0.3223997475580459
+          ],
+          "north_face_u": [
+            [
+              0.040976361153758994,
+              18.220957155841877,
+              0.1535503472643387
+            ],
+            [
+              0.40943046726196186,
+              19.132547988321914,
+              -2.4681368434261066
+            ],
+            [
+              3.182181059738358,
+              19.132547988321914,
+              -2.0784521607379234
+            ],
+            [
+              2.813726953630156,
+              18.220957155841877,
+              0.5432350299525219
+            ]
+          ],
+          "north_center_u": [
+            1.6115787104460588,
+            18.676752572081895,
+            -0.9624509067367922
+          ],
+          "north_face_exposure": {
+            "torso_unoccluded_surface_area_u2": 2.0142869929862517,
+            "torso_unoccluded_front_projected_area_u2": 0.6494056180482133,
+            "whole_surface_area_u2": 7.84,
+            "whole_front_projected_area_u2": 2.5276140208550757
+          },
+          "forward_protrusion_u": 0.8681368434261065,
+          "chest_back_clearance_u": 0.15404567688494986,
+          "chest_overlap_volume_u3": 19.789545231765626,
+          "anterior_root": {
+            "maximum_air_gap_u": 0.0,
+            "domain_present": true,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "support_face_u": -1.6,
+            "domain_polygon_u": [
+              [
+                0.2874217906509575,
+                18.830686808767165
+              ],
+              [
+                3.0999999999999996,
+                18.965468767645124
+              ],
+              [
+                3.1,
+                20.54176778770799
+              ],
+              [
+                0.2874217906509575,
+                21.678578243738766
+              ]
+            ],
+            "evaluations": [
+              {
+                "projection_coordinates_u": [
+                  0.2874217906509575,
+                  18.830686808767165
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.40019601674921534
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  3.0999999999999996,
+                  18.965468767645124
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000028,
+                  -1.4937035365221576
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  3.1,
+                  20.54176778770799
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999985,
+                  -1.4937035365221607
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  0.2874217906509575,
+                  21.678578243738766
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999994,
+                  -1.2672896062834287
+                ],
+                "air_gap_u": 0.0
+              }
+            ],
+            "status": "zero_in_present_domain",
+            "zero_gap_in_present_domain": true,
+            "reported_gap_u": 0.0,
+            "maximum_locations": [
+              {
+                "projection_coordinates_u": [
+                  0.2874217906509575,
+                  18.830686808767165
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.40019601674921534
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  3.0999999999999996,
+                  18.965468767645124
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000028,
+                  -1.4937035365221576
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  3.1,
+                  20.54176778770799
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999985,
+                  -1.4937035365221607
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  0.2874217906509575,
+                  21.678578243738766
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999994,
+                  -1.2672896062834287
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root": {
+            "maximum_air_gap_u": 0.0,
+            "domain_present": true,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "support_face_u": 3.1,
+            "domain_polygon_u": [
+              [
+                18.929224156617945,
+                -1.4937035365221594
+              ],
+              [
+                18.965468767645124,
+                -1.6
+              ],
+              [
+                20.54176778770799,
+                -1.6
+              ],
+              [
+                20.847470814533516,
+                -1.4937035365221594
+              ]
+            ],
+            "evaluations": [
+              {
+                "projection_coordinates_u": [
+                  18.929224156617945,
+                  -1.4937035365221594
+                ],
+                "ray_interval_u": [
+                  0.2724827969478696,
+                  3.1
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  18.965468767645124,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.2874217906509575,
+                  3.1000000000000214
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.54176778770799,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.2874217906509575,
+                  3.0999999999999956
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.847470814533516,
+                  -1.4937035365221594
+                ],
+                "ray_interval_u": [
+                  0.2724827969478696,
+                  3.0999999999999823
+                ],
+                "air_gap_u": 0.0
+              }
+            ],
+            "status": "zero_in_present_domain",
+            "zero_gap_in_present_domain": true,
+            "reported_gap_u": 0.0,
+            "maximum_locations": [
+              {
+                "projection_coordinates_u": [
+                  18.929224156617945,
+                  -1.4937035365221594
+                ],
+                "ray_interval_u": [
+                  0.2724827969478696,
+                  3.1
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  18.965468767645124,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.2874217906509575,
+                  3.1000000000000214
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.54176778770799,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  0.2874217906509575,
+                  3.0999999999999956
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.847470814533516,
+                  -1.4937035365221594
+                ],
+                "ray_interval_u": [
+                  0.2724827969478696,
+                  3.0999999999999823
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "back_by_body_band": {
+            "chest": {
+              "body_y_band_u": [
+                18.2,
+                21.8
+              ],
+              "domain_present": true,
+              "back_clearance_u": 0.1540456768849494,
+              "no_back_protrusion_in_present_band": true
+            },
+            "abdomen": {
+              "body_y_band_u": [
+                15.2,
+                18.2
+              ],
+              "domain_present": false,
+              "back_clearance_u": null,
+              "no_back_protrusion_in_present_band": null
+            }
+          },
+          "lower_tip_diagnostic": {
+            "below_chest_depth_u": 0.0,
+            "below_chest_domain_present": false,
+            "earliest_root_to_north_fraction_below_chest": null,
+            "root_face_below_chest": false,
+            "abdomen_front_directional_separation": {
+              "maximum_air_gap_u": 0.0,
+              "domain_present": false,
+              "projection_axes": [
+                "X",
+                "Y"
+              ],
+              "support_face_u": -1.0,
+              "domain_polygon_u": [],
+              "evaluations": [],
+              "status": "not_applicable_no_support_projection",
+              "zero_gap_in_present_domain": null,
+              "reported_gap_u": null,
+              "maximum_locations": []
+            },
+            "abdomen_side_directional_separation": {
+              "maximum_air_gap_u": 0.0,
+              "domain_present": false,
+              "projection_axes": [
+                "Y",
+                "Z"
+              ],
+              "support_face_u": 2.45,
+              "domain_polygon_u": [],
+              "evaluations": [],
+              "status": "not_applicable_no_support_projection",
+              "zero_gap_in_present_domain": null,
+              "reported_gap_u": null,
+              "maximum_locations": []
+            },
+            "appearance_review_required": false,
+            "interpretation_ja": "胴方向に正の離隔があればその値を残す。下側の張り出しと付け根の離脱を区別し、数値だけで外観合格にしない。"
+          },
+          "torso_unoccluded_front_bounds_u": [
+            [
+              0.2874217906509575,
+              18.830686808767165,
+              -2.468136843426107
+            ],
+            [
+              3.1821810597383586,
+              21.678578243738766,
+              -1.4937035365221594
+            ]
+          ],
+          "chest_front_exposed_bounds_u": [
+            [
+              0.2874217906509575,
+              18.830686808767165,
+              -2.468136843426107
+            ],
+            [
+              3.1821810597383586,
+              21.678578243738766,
+              -1.6
+            ]
+          ],
+          "down_north_edge_u": [
+            [
+              0.040976361153758994,
+              18.220957155841877,
+              0.1535503472643387
+            ],
+            [
+              2.813726953630156,
+              18.220957155841877,
+              0.5432350299525219
+            ]
+          ],
+          "down_north_edge_labels": [
+            "Q_inner",
+            "Q_outer"
+          ],
+          "down_north_edge_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 3.140976361153759,
+              "x_max": 0.28627304636984396,
+              "bottom": 0.020957155841877295,
+              "top": 3.579042844158124,
+              "front": 1.7535503472643388,
+              "back": 1.0567649700474782
+            },
+            "minimum_margin_u": 0.020957155841877295,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "down_face_u": [
+            [
+              0.040976361153758994,
+              18.220957155841877,
+              0.1535503472643387
+            ],
+            [
+              2.813726953630156,
+              18.220957155841877,
+              0.5432350299525219
+            ],
+            [
+              2.6868580306671417,
+              20.86840916751996,
+              1.4459543231150502
+            ],
+            [
+              -0.08589256180925553,
+              20.86840916751996,
+              1.056269640426867
+            ]
+          ],
+          "down_face_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 3.0141074381907447,
+              "x_max": 0.28627304636984396,
+              "bottom": 0.020957155841877295,
+              "top": 0.9315908324800404,
+              "front": 1.7535503472643388,
+              "back": 0.15404567688494986
+            },
+            "minimum_margin_u": 0.020957155841877295,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "lower_global_y_clearance_u": 0.020957155841877295,
+          "lower_edge_side_cut_points": [
+            {
+              "section_x_u": 1.5546936409448706,
+              "edge_intersection_u": [
+                1.5546936409448706,
+                18.220957155841877,
+                0.36628943726961494
+              ],
+              "point_inside_chest": true,
+              "point_inside_abdomen": false,
+              "point_inside_body_union": true
+            },
+            {
+              "section_x_u": 2.75,
+              "edge_intersection_u": [
+                2.75,
+                18.220957155841877,
+                0.5342787906962991
+              ],
+              "point_inside_chest": true,
+              "point_inside_abdomen": false,
+              "point_inside_body_union": true
+            }
+          ],
+          "new_contract_checks": {
+            "old_up_south_edge_entirely_inside_chest": true,
+            "new_down_north_edge_entirely_inside_chest": true,
+            "entire_local_down_face_inside_chest": true,
+            "global_bottom_above_chest_bottom_with_positive_clearance": true,
+            "no_bottom_alignment": true,
+            "entire_south_root_face_inside_chest": true,
+            "chest_front_support_domain_present": true,
+            "chest_front_directional_air_gap_zero": true,
+            "chest_side_support_domain_present": true,
+            "chest_side_directional_air_gap_zero": true,
+            "no_rear_protrusion_in_present_support_bands": true,
+            "positive_forward_bulge": true,
+            "north_face_forward_and_partly_exposed": true,
+            "recorded_lower_points_match_saved_geometry": true,
+            "unchanged_y_anchor": true
+          },
+          "new_contract_pass": true,
+          "lower_contract_certificate_ja": "胸郭は凸な直方体。下側共有辺の両端とdown面の4隅が胸郭内なら、辺全体と面全体も胸郭内。8頂点の最小Yに正の底余裕があれば箱全体が胸郭底より上にあり、下側露出は存在しない。"
+        },
+        "breast_L": {
+          "structure_checks": {
+            "true_cube_equal_input_edges": true,
+            "six_original_faces_no_mesh": true,
+            "face_records_preserved": true,
+            "no_inflate_rescale_stretch": true,
+            "input_angles_match_saved_rotation": true,
+            "anchor_and_declared_delta_exact": true,
+            "authoring_metadata_anchor_matches": true,
+            "authoring_metadata_outer_edge_matches": true,
+            "origin_is_anchor_if_declared": true
+          },
+          "geometry_checks": {
+            "whole_up_south_edge_inside_chest": true,
+            "whole_south_root_face_inside_chest": true,
+            "positive_chest_volume_overlap": true,
+            "chest_front_root_projection_present": true,
+            "chest_front_closure": true,
+            "chest_side_closure_or_no_side_protrusion": true,
+            "back_inside_each_present_body_band": true,
+            "north_normal_forward": true,
+            "north_has_visible_area_from_front": true,
+            "positive_forward_protrusion": true
+          },
+          "edge_lengths_u": [
+            2.8,
+            2.8000000000000007,
+            2.7999999999999994
+          ],
+          "yaw_deg": 7.999999999999998,
+          "pitch_deg": 71.0,
+          "world_center_u": [
+            -1.548144248964552,
+            20.000478577920937,
+            -0.51109126015553
+          ],
+          "origin_u": [
+            -0.2825615442989473,
+            21.78,
+            -1.5654175502635783
+          ],
+          "anchor_u": [
+            -0.2825615442989473,
+            21.78,
+            -1.5654175502635783
+          ],
+          "anchor_delta_u": [
+            0.020000000000000018,
+            0.0,
+            -0.08000000000000007
+          ],
+          "up_south_edge_u": [
+            [
+              -0.2825615442989473,
+              21.78,
+              -1.5654175502635783
+            ],
+            [
+              -3.0553121367753437,
+              21.78,
+              -1.175732867575395
+            ]
+          ],
+          "up_south_edge_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 0.04468786322465634,
+              "x_max": 3.382561544298947,
+              "bottom": 3.580000000000002,
+              "top": 0.019999999999999574,
+              "front": 0.03458244973642177,
+              "back": 2.775732867575395
+            },
+            "minimum_margin_u": 0.019999999999999574,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "south_root_face_u": [
+            [
+              -2.6868580306671417,
+              20.86840916751996,
+              1.4459543231150502
+            ],
+            [
+              -3.0553121367753437,
+              21.78,
+              -1.175732867575395
+            ],
+            [
+              -0.2825615442989473,
+              21.78,
+              -1.5654175502635783
+            ],
+            [
+              0.08589256180925553,
+              20.86840916751996,
+              1.056269640426867
+            ]
+          ],
+          "south_root_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 0.04468786322465634,
+              "x_max": 3.0141074381907447,
+              "bottom": 2.668409167519961,
+              "top": 0.019999999999999574,
+              "front": 0.03458244973642177,
+              "back": 0.15404567688494986
+            },
+            "minimum_margin_u": 0.019999999999999574,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "local_root_columns": {
+            "continuous_attachment_certified": true,
+            "reason_ja": "south面全体が凸な胸郭内にあるため、各ローカルXYでsouthからnorthへ進む線分は、付け根から胸郭退出点まで連続して胸郭内にある。側面から見た空隙は別に測定する。"
+          },
+          "bounds_u": [
+            [
+              -3.182181059738358,
+              18.220957155841877,
+              -2.4681368434261066
+            ],
+            [
+              0.08589256180925553,
+              21.78,
+              1.4459543231150502
+            ]
+          ],
+          "north_normal": [
+            -0.04531032962964805,
+            -0.9455185755993167,
+            -0.3223997475580459
+          ],
+          "north_face_u": [
+            [
+              -2.813726953630156,
+              18.220957155841877,
+              0.5432350299525219
+            ],
+            [
+              -3.182181059738358,
+              19.132547988321914,
+              -2.0784521607379234
+            ],
+            [
+              -0.40943046726196186,
+              19.132547988321914,
+              -2.4681368434261066
+            ],
+            [
+              -0.040976361153758994,
+              18.220957155841877,
+              0.1535503472643387
+            ]
+          ],
+          "north_center_u": [
+            -1.6115787104460588,
+            18.676752572081895,
+            -0.9624509067367925
+          ],
+          "north_face_exposure": {
+            "torso_unoccluded_surface_area_u2": 2.0142869929862517,
+            "torso_unoccluded_front_projected_area_u2": 0.6494056180482275,
+            "whole_surface_area_u2": 7.84,
+            "whole_front_projected_area_u2": 2.5276140208550757
+          },
+          "forward_protrusion_u": 0.8681368434261065,
+          "chest_back_clearance_u": 0.15404567688494986,
+          "chest_overlap_volume_u3": 19.78954523176563,
+          "anterior_root": {
+            "maximum_air_gap_u": 0.0,
+            "domain_present": true,
+            "projection_axes": [
+              "X",
+              "Y"
+            ],
+            "support_face_u": -1.6,
+            "domain_polygon_u": [
+              [
+                -3.1,
+                18.965468767645124
+              ],
+              [
+                -0.2874217906509575,
+                18.830686808767165
+              ],
+              [
+                -0.2874217906509575,
+                21.678578243738766
+              ],
+              [
+                -3.0999999999999996,
+                20.54176778770799
+              ]
+            ],
+            "evaluations": [
+              {
+                "projection_coordinates_u": [
+                  -3.1,
+                  18.965468767645124
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000028,
+                  -1.4937035365221607
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -0.2874217906509575,
+                  18.830686808767165
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.40019601674921534
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -0.2874217906509575,
+                  21.678578243738766
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999994,
+                  -1.2672896062834287
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -3.0999999999999996,
+                  20.54176778770799
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999985,
+                  -1.4937035365221576
+                ],
+                "air_gap_u": 0.0
+              }
+            ],
+            "status": "zero_in_present_domain",
+            "zero_gap_in_present_domain": true,
+            "reported_gap_u": 0.0,
+            "maximum_locations": [
+              {
+                "projection_coordinates_u": [
+                  -3.1,
+                  18.965468767645124
+                ],
+                "ray_interval_u": [
+                  -1.6000000000000028,
+                  -1.4937035365221607
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -0.2874217906509575,
+                  18.830686808767165
+                ],
+                "ray_interval_u": [
+                  -1.6,
+                  0.40019601674921534
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -0.2874217906509575,
+                  21.678578243738766
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999994,
+                  -1.2672896062834287
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  -3.0999999999999996,
+                  20.54176778770799
+                ],
+                "ray_interval_u": [
+                  -1.5999999999999985,
+                  -1.4937035365221576
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "lateral_root": {
+            "maximum_air_gap_u": 0.0,
+            "domain_present": true,
+            "projection_axes": [
+              "Y",
+              "Z"
+            ],
+            "support_face_u": -3.1,
+            "domain_polygon_u": [
+              [
+                18.929224156617945,
+                -1.4937035365221594
+              ],
+              [
+                18.965468767645124,
+                -1.6
+              ],
+              [
+                20.54176778770799,
+                -1.6
+              ],
+              [
+                20.847470814533516,
+                -1.4937035365221594
+              ]
+            ],
+            "evaluations": [
+              {
+                "projection_coordinates_u": [
+                  18.929224156617945,
+                  -1.4937035365221594
+                ],
+                "ray_interval_u": [
+                  -3.1,
+                  -0.2724827969478696
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  18.965468767645124,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.1000000000000214,
+                  -0.2874217906509575
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.54176778770799,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.0999999999999956,
+                  -0.2874217906509575
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.847470814533516,
+                  -1.4937035365221594
+                ],
+                "ray_interval_u": [
+                  -3.0999999999999823,
+                  -0.2724827969478696
+                ],
+                "air_gap_u": 0.0
+              }
+            ],
+            "status": "zero_in_present_domain",
+            "zero_gap_in_present_domain": true,
+            "reported_gap_u": 0.0,
+            "maximum_locations": [
+              {
+                "projection_coordinates_u": [
+                  18.929224156617945,
+                  -1.4937035365221594
+                ],
+                "ray_interval_u": [
+                  -3.1,
+                  -0.2724827969478696
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  18.965468767645124,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.1000000000000214,
+                  -0.2874217906509575
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.54176778770799,
+                  -1.6
+                ],
+                "ray_interval_u": [
+                  -3.0999999999999956,
+                  -0.2874217906509575
+                ],
+                "air_gap_u": 0.0
+              },
+              {
+                "projection_coordinates_u": [
+                  20.847470814533516,
+                  -1.4937035365221594
+                ],
+                "ray_interval_u": [
+                  -3.0999999999999823,
+                  -0.2724827969478696
+                ],
+                "air_gap_u": 0.0
+              }
+            ]
+          },
+          "back_by_body_band": {
+            "chest": {
+              "body_y_band_u": [
+                18.2,
+                21.8
+              ],
+              "domain_present": true,
+              "back_clearance_u": 0.1540456768849494,
+              "no_back_protrusion_in_present_band": true
+            },
+            "abdomen": {
+              "body_y_band_u": [
+                15.2,
+                18.2
+              ],
+              "domain_present": false,
+              "back_clearance_u": null,
+              "no_back_protrusion_in_present_band": null
+            }
+          },
+          "lower_tip_diagnostic": {
+            "below_chest_depth_u": 0.0,
+            "below_chest_domain_present": false,
+            "earliest_root_to_north_fraction_below_chest": null,
+            "root_face_below_chest": false,
+            "abdomen_front_directional_separation": {
+              "maximum_air_gap_u": 0.0,
+              "domain_present": false,
+              "projection_axes": [
+                "X",
+                "Y"
+              ],
+              "support_face_u": -1.0,
+              "domain_polygon_u": [],
+              "evaluations": [],
+              "status": "not_applicable_no_support_projection",
+              "zero_gap_in_present_domain": null,
+              "reported_gap_u": null,
+              "maximum_locations": []
+            },
+            "abdomen_side_directional_separation": {
+              "maximum_air_gap_u": 0.0,
+              "domain_present": false,
+              "projection_axes": [
+                "Y",
+                "Z"
+              ],
+              "support_face_u": -2.45,
+              "domain_polygon_u": [],
+              "evaluations": [],
+              "status": "not_applicable_no_support_projection",
+              "zero_gap_in_present_domain": null,
+              "reported_gap_u": null,
+              "maximum_locations": []
+            },
+            "appearance_review_required": false,
+            "interpretation_ja": "胴方向に正の離隔があればその値を残す。下側の張り出しと付け根の離脱を区別し、数値だけで外観合格にしない。"
+          },
+          "torso_unoccluded_front_bounds_u": [
+            [
+              -3.1821810597383586,
+              18.830686808767165,
+              -2.468136843426107
+            ],
+            [
+              -0.2874217906509575,
+              21.678578243738766,
+              -1.4937035365221594
+            ]
+          ],
+          "chest_front_exposed_bounds_u": [
+            [
+              -3.1821810597383586,
+              18.830686808767165,
+              -2.468136843426107
+            ],
+            [
+              -0.2874217906509575,
+              21.678578243738766,
+              -1.6
+            ]
+          ],
+          "down_north_edge_u": [
+            [
+              -0.040976361153758994,
+              18.220957155841877,
+              0.1535503472643387
+            ],
+            [
+              -2.813726953630156,
+              18.220957155841877,
+              0.5432350299525219
+            ]
+          ],
+          "down_north_edge_labels": [
+            "Q_inner",
+            "Q_outer"
+          ],
+          "down_north_edge_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 0.28627304636984396,
+              "x_max": 3.140976361153759,
+              "bottom": 0.020957155841877295,
+              "top": 3.579042844158124,
+              "front": 1.7535503472643388,
+              "back": 1.0567649700474782
+            },
+            "minimum_margin_u": 0.020957155841877295,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "down_face_u": [
+            [
+              -0.040976361153758994,
+              18.220957155841877,
+              0.1535503472643387
+            ],
+            [
+              -2.813726953630156,
+              18.220957155841877,
+              0.5432350299525219
+            ],
+            [
+              -2.6868580306671417,
+              20.86840916751996,
+              1.4459543231150502
+            ],
+            [
+              0.08589256180925553,
+              20.86840916751996,
+              1.056269640426867
+            ]
+          ],
+          "down_face_containment": {
+            "all_points_inside": true,
+            "margins_u": {
+              "x_min": 0.28627304636984396,
+              "x_max": 3.0141074381907447,
+              "bottom": 0.020957155841877295,
+              "top": 0.9315908324800404,
+              "front": 1.7535503472643388,
+              "back": 0.15404567688494986
+            },
+            "minimum_margin_u": 0.020957155841877295,
+            "convexity_certificate": "AABB convexity: all segment/face vertices inside implies the full segment/face is inside."
+          },
+          "lower_global_y_clearance_u": 0.020957155841877295,
+          "lower_edge_side_cut_points": [
+            {
+              "section_x_u": -1.5546936409448706,
+              "edge_intersection_u": [
+                -1.5546936409448706,
+                18.220957155841877,
+                0.36628943726961494
+              ],
+              "point_inside_chest": true,
+              "point_inside_abdomen": false,
+              "point_inside_body_union": true
+            },
+            {
+              "section_x_u": -2.75,
+              "edge_intersection_u": [
+                -2.75,
+                18.220957155841877,
+                0.5342787906962991
+              ],
+              "point_inside_chest": true,
+              "point_inside_abdomen": false,
+              "point_inside_body_union": true
+            }
+          ],
+          "new_contract_checks": {
+            "old_up_south_edge_entirely_inside_chest": true,
+            "new_down_north_edge_entirely_inside_chest": true,
+            "entire_local_down_face_inside_chest": true,
+            "global_bottom_above_chest_bottom_with_positive_clearance": true,
+            "no_bottom_alignment": true,
+            "entire_south_root_face_inside_chest": true,
+            "chest_front_support_domain_present": true,
+            "chest_front_directional_air_gap_zero": true,
+            "chest_side_support_domain_present": true,
+            "chest_side_directional_air_gap_zero": true,
+            "no_rear_protrusion_in_present_support_bands": true,
+            "positive_forward_bulge": true,
+            "north_face_forward_and_partly_exposed": true,
+            "recorded_lower_points_match_saved_geometry": true,
+            "unchanged_y_anchor": true
+          },
+          "new_contract_pass": true,
+          "lower_contract_certificate_ja": "胸郭は凸な直方体。下側共有辺の両端とdown面の4隅が胸郭内なら、辺全体と面全体も胸郭内。8頂点の最小Yに正の底余裕があれば箱全体が胸郭底より上にあり、下側露出は存在しない。"
+        }
+      },
+      "measurements": {
+        "edge_u": 2.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 71.0,
+        "anchor_dx_u": 0.02,
+        "anchor_dy_u": 0.0,
+        "anchor_dz_u": -0.08,
+        "projection_u": 0.8681368434261065,
+        "tip_center_y_u": 18.676752572081895,
+        "front_tip_edge_y_u": 19.132547988321914,
+        "front_tip_delta_from_standard_u": -0.10979020797546823,
+        "tip_center_z_u": -0.9624509067367922,
+        "top_y_u": 21.78,
+        "bottom_y_u": 18.220957155841877,
+        "visible_center_gap_u": 0.574843581301915,
+        "chest_front_center_gap_u": 0.574843581301915,
+        "minimum_edge_clearance_u": 0.019999999999999574,
+        "edge_front_clearance_u": 0.03458244973642177,
+        "edge_top_clearance_u": 0.019999999999999574,
+        "edge_side_clearance_u": 0.04468786322465634,
+        "back_clearance_u": 0.15404567688494986,
+        "front_root_gap_u": 0.0,
+        "side_root_gap_u": 0.0,
+        "lower_tip_depth_u": 0.0,
+        "lower_side_separation_u": null,
+        "north_front_visible_area_u2": 2.0142869929862517,
+        "lower_edge_bottom_clearance_u": 0.020957155841877295,
+        "lower_global_y_clearance_u": 0.020957155841877295,
+        "down_face_minimum_clearance_u": 0.020957155841877295,
+        "lower_edge_front_clearance_u": 1.7535503472643388,
+        "lower_edge_back_clearance_u": 1.0567649700474782,
+        "lower_edge_side_clearance_u": 0.28627304636984396,
+        "chest_to_abdomen_front_retreat_u": 0.6000000000000001,
+        "bulge_to_abdomen_front_retreat_u": 1.4681368434261066
+      },
+      "central_ray": {
+        "xy_u": [
+          0.0,
+          20.0
+        ],
+        "chest_z_interval_u": [
+          -1.6,
+          1.6
+        ],
+        "cube_z_intervals_u": {
+          "breast_R": [
+            0.44511230675127594,
+            0.7663851829794857
+          ],
+          "breast_L": [
+            0.44511230675127594,
+            0.7663851829794857
+          ]
+        }
+      },
+      "static_geometry_pass": true,
+      "failures": [],
+      "appearance_pass": null,
+      "formal_adoption": false,
+      "new_contract_checks": {
+        "both_sides_new_contract_pass": true,
+        "preserved_source_and_structure": true,
+        "left_right_and_central_chest_visible": true,
+        "old_v08_geometry_conditions_pass": true
+      },
+      "new_contract_pass": true,
+      "new_contract_failures": [],
+      "static_geometry_contract_ja": "static_geometry_passは旧v08条件だけの再照合。下側露出禁止を加えた今回の合否はnew_contract_pass。",
+      "role": "candidate"
+    }
+  ],
+  "source_preservation_pass": true,
+  "protected_sources": [
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-standard.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "observed_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_open_plain_v17.bbmodel",
+      "expected_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+      "observed_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/body-r5/models/F-bust-small__measurement.bbmodel",
+      "expected_sha256": "d4b1d098386311edc0f8689dfacd1f462a9783f8c011873eff0e0481128f6f7f",
+      "observed_sha256": "d4b1d098386311edc0f8689dfacd1f462a9783f8c011873eff0e0481128f6f7f",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-standard-v06.bbmodel",
+      "expected_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "observed_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "unchanged": true
+    }
+  ],
+  "method": "Saved BBModel reconstruction using hash-frozen v08/v06 geometry primitives; no authoring-script import.",
+  "frozen_checker_sha256": "0ebbdfc0acc5aeb470b6743930a14266da1d35c407551667c326123200fdbc9c",
+  "frozen_primitive_sha256": "411008fb9a791c89bce25dd7c2e0b2397196c9428c606a4edac3ca731eaac574",
+  "tolerance_u": 1e-08,
+  "new_models": 1,
+  "reference_copies": 1,
+  "baseline_vs_candidate": {
+    "before_id": "D-standard-v08",
+    "after_id": "D-standard-lower-edge-fix",
+    "edge_length_unchanged_u": 2.8,
+    "opening_unchanged_deg": 8.0,
+    "pitch_before_after_deg": [
+      65.0,
+      71.0
+    ],
+    "right_anchor_delta_u": [
+      0.02,
+      0.0,
+      -0.08
+    ],
+    "left_anchor_delta_u": [
+      -0.02,
+      0.0,
+      -0.08
+    ],
+    "forward_projection_delta_u": -0.18909574247034078,
+    "forward_projection_reduction_percent": 17.885916967835698,
+    "central_visible_gap_delta_u": 0.01751346644761742,
+    "lower_global_y_change_u": 0.16195009241845426,
+    "no_uniform_bottom_alignment": true,
+    "no_y_translation": true,
+    "forward_bulge_preserved_but_not_same_amount": true,
+    "body_retreat_unchanged_u": 0.6000000000000001,
+    "size_expansion_performed": false,
+    "appearance_review_required": true
+  },
+  "new_contract_summary": {
+    "before_pass": false,
+    "candidate_pass": true,
+    "before_old_v08_conditions_pass": true,
+    "candidate_old_v08_conditions_pass": true
+  },
+  "formal_adoption": false,
+  "appearance_pass": null,
+  "size_expansion_performed": false,
+  "scope_ja": "新規は基準Dの複製1体。胸郭・胴・残る27要素を保持。新条件の数値照合は見た目の完成・正式採用を意味しない。"
+}

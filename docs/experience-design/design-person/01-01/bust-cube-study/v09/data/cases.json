@@ -1,0 +1,167 @@
+{
+  "edition": "P01-01-BUST-LOWER-EDGE-v09",
+  "continuation_commit": "122a2436ec67d28d0c319654ed5c22a63f243fc9",
+  "source_path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-standard-v06.bbmodel",
+  "source_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+  "source_right_anchor_u": [
+    0.2625615442989473,
+    21.78,
+    -1.4854175502635782
+  ],
+  "coordinate_system": "+Y up, -Z front; 1 block = 1 m = 16 u",
+  "no_implicit_correction": true,
+  "new_models": 1,
+  "reference_copies": 1,
+  "size_expansion_performed": false,
+  "formal_adoption": false,
+  "cases": [
+    {
+      "id": "D-standard-v08",
+      "label_ja": "修正前｜v08の基準D（v06原本と同一）",
+      "role": "reference",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0,
+        0,
+        0
+      ],
+      "byte_identical_source": true,
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v09/references/D-standard-v08.bbmodel",
+      "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "upper_outer_u": [
+            3.035312136775344,
+            21.78,
+            -1.095732867575395
+          ],
+          "lower_inner_u": [
+            0.07407514511439692,
+            18.059007063423422,
+            -0.14426713242460454
+          ],
+          "lower_outer_u": [
+            2.8468257375907937,
+            18.059007063423422,
+            0.2454175502635787
+          ],
+          "north_normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": false
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "upper_outer_u": [
+            -3.035312136775344,
+            21.78,
+            -1.095732867575395
+          ],
+          "lower_inner_u": [
+            -0.07407514511439692,
+            18.059007063423422,
+            -0.14426713242460454
+          ],
+          "lower_outer_u": [
+            -2.8468257375907937,
+            18.059007063423422,
+            0.2454175502635787
+          ],
+          "north_normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": false
+        }
+      }
+    },
+    {
+      "id": "D-standard-lower-edge-fix",
+      "label_ja": "修正後｜基準Dの下側露出を除く1体",
+      "role": "candidate",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 71,
+      "anchor_delta_u": [
+        0.02,
+        0,
+        -0.08
+      ],
+      "correction_ja": "面角65→71度。右基準角は外0.02u・前0.08u、左は鏡対称。Yの移動は0。胸郭底へ合わせる処理はしない。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v09/models/D-standard-lower-edge-fix.bbmodel",
+      "sha256": "4848c82c29ede87110cbdda449df0585cd3f5797c82cbb92c8274a8644cd8bcb",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.2825615442989473,
+            21.78,
+            -1.5654175502635783
+          ],
+          "upper_outer_u": [
+            3.0553121367753437,
+            21.78,
+            -1.175732867575395
+          ],
+          "lower_inner_u": [
+            0.04097636115375913,
+            18.220957155841877,
+            0.15355034726433758
+          ],
+          "lower_outer_u": [
+            2.813726953630156,
+            18.220957155841877,
+            0.543235029952521
+          ],
+          "north_normal": [
+            0.04531032962964805,
+            -0.9455185755993167,
+            -0.3223997475580459
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.2825615442989473,
+            21.78,
+            -1.5654175502635783
+          ],
+          "upper_outer_u": [
+            -3.0553121367753437,
+            21.78,
+            -1.175732867575395
+          ],
+          "lower_inner_u": [
+            -0.04097636115375913,
+            18.220957155841877,
+            0.15355034726433758
+          ],
+          "lower_outer_u": [
+            -2.813726953630156,
+            18.220957155841877,
+            0.543235029952521
+          ],
+          "north_normal": [
+            -0.04531032962964805,
+            -0.9455185755993167,
+            -0.3223997475580459
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    }
+  ]
+}

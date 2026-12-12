@@ -1,0 +1,30 @@
+{
+  "edition": "P01-01-BUST-LOWER-EDGE-v09",
+  "scope_ja": "基準Dの複製1体だけを修正。大小への展開はこの刊行では行わない。",
+  "source_commit": "122a2436ec67d28d0c319654ed5c22a63f243fc9",
+  "source_path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-standard-v06.bbmodel",
+  "upper_edge": "local up/south, inboard A to outboard B",
+  "lower_edge": "local down/north, inboard Q_i to outboard Q_o",
+  "cases": [
+    {
+      "id": "D-standard-v08",
+      "label_ja": "修正前｜v08の基準D（v06原本と同一）",
+      "role": "reference",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [0, 0, 0],
+      "byte_identical_source": true
+    },
+    {
+      "id": "D-standard-lower-edge-fix",
+      "label_ja": "修正後｜基準Dの下側露出を除く1体",
+      "role": "candidate",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 71,
+      "anchor_delta_u": [0.02, 0, -0.08],
+      "correction_ja": "面角65→71度。右基準角は外0.02u・前0.08u、左は鏡対称。Yの移動は0。胸郭底へ合わせる処理はしない。"
+    }
+  ]
+}

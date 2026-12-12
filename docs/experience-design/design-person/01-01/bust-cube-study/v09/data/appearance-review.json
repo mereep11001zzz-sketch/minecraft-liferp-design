@@ -1,0 +1,84 @@
+{
+  "edition": "P01-01-BUST-LOWER-EDGE-v09",
+  "method_ja": "保存原本の共通照明・正投影5視点を修正前後で同縮尺表示し、真横・斜め下2種・正面の比較と背面を実際に目視。断面・辺/面の包含は独立幾何の別判定。",
+  "formal_adoption": false,
+  "comparative_only": true,
+  "cases": [
+    {
+      "id": "D-standard-v08",
+      "label_ja": "修正前｜v08の基準D（v06原本と同一）",
+      "model_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "static_geometry_pass": true,
+      "new_contract_pass": false,
+      "appearance_status": "new_lower_condition_fail",
+      "appearance_pass": false,
+      "appearance_label_ja": "新しい下側露出条件は不合格",
+      "appearance_reason_ja": "v08/v06基準原本そのもの。白丸の下側の小さな角が胸郭下に見えるため、今回追加された下側露出禁止条件では不合格。旧版の判定は上書きしない。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-standard-v08__front.png",
+          "sha256": "6d8b5650580df96e6487812e2d2d5df824a0ab4119ff6d02d0f4c60daf681156"
+        },
+        "side": {
+          "path": "renders/D-standard-v08__side.png",
+          "sha256": "94a5983bc9abd4f5967f4990e73e8d268247dfc43430fd49d52b730cff9117f8"
+        },
+        "under": {
+          "path": "renders/D-standard-v08__under.png",
+          "sha256": "10d066035557d26d0557b39d3e679350a84ee16961be05839616d7ad87385c7b"
+        },
+        "low_under": {
+          "path": "renders/D-standard-v08__low_under.png",
+          "sha256": "edc9e134172447336ba0bca978208646d2bb86ebd28380effd755ba46a68bc55"
+        },
+        "back": {
+          "path": "renders/D-standard-v08__back.png",
+          "sha256": "2f7f180e479dfc2f894d4d502ed9efabdcf0abe104442fa78e1f3a2d24f28142"
+        }
+      },
+      "reviewer": "root",
+      "formal_adoption": false
+    },
+    {
+      "id": "D-standard-lower-edge-fix",
+      "label_ja": "修正後｜基準Dの下側露出を除く1体",
+      "model_sha256": "4848c82c29ede87110cbdda449df0585cd3f5797c82cbb92c8274a8644cd8bcb",
+      "static_geometry_pass": true,
+      "new_contract_pass": true,
+      "appearance_status": "comparison_pass",
+      "appearance_pass": true,
+      "appearance_label_ja": "今回の基準1体の比較条件を通過",
+      "appearance_reason_ja": "真横と斜め下で胸郭下の角・箱片の露出が消えた。前へのふくらみと胴が奥へ引く輪郭、左右の面と中央奥の胸郭が読める。出幅は17.885917%減る。背面に抜けない。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-standard-lower-edge-fix__front.png",
+          "sha256": "5ad072ee663403dc05b54e20014923768ec54f313480bf6900a24d16683a1be8"
+        },
+        "side": {
+          "path": "renders/D-standard-lower-edge-fix__side.png",
+          "sha256": "b195f2f6b013c310b0af660c1964a59702a15d7bb9d39368ae7a3eaadfe29b3e"
+        },
+        "under": {
+          "path": "renders/D-standard-lower-edge-fix__under.png",
+          "sha256": "7a168486afbb31f5786c8f186ccc150a777a28ea14add176247765446e6d2719"
+        },
+        "low_under": {
+          "path": "renders/D-standard-lower-edge-fix__low_under.png",
+          "sha256": "4e3685b724d48b8669227dfc0e0df5e4bc674a755a9606e18300769b22aac803"
+        },
+        "back": {
+          "path": "renders/D-standard-lower-edge-fix__back.png",
+          "sha256": "16f4c46f6e30bcdb43528d45cf6fa9f54e7de904ee52bacb374365297cd6fc53"
+        }
+      },
+      "reviewer": "root",
+      "formal_adoption": false
+    }
+  ],
+  "size_expansion_performed": false,
+  "limits_ja": [
+    "対象は標準一辺2.80uの修正1体だけ。大小・姿勢・衣服・アニメーションの成立は確認していない。",
+    "保存JSONと静止形状を検査。Blockbench GUIで開き直して再保存する往復確認は未実施。",
+    "前の出幅を同量維持したとはしない。1.057233uから0.868137uへ減ることを併記する。"
+  ]
+}
