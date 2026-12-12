@@ -227,6 +227,15 @@ def main():
             if digest(original_proof.read_bytes()) != page_checks[number]['mupdf_png_sha256']:
                 raise AssertionError(f'Reviewed proof is stale relative to PDF layout audit: page {number}')
             destination = proof / filename
+            # Match compose_review.py's image-containing preflight before rendering.
+            # In MuPDF 1.26.11, get_text('dict') populates an image cache which
+            # changes subsequent rendered image pixels. Fresh-process checks isolate this
+            # effect; clearing the cache restores the plain-render result. Keep
+            # exact pixel equality and the reviewed PDF bytes, not a tolerance.
+            # See data/renderer-retrieval-check.json for the measured evidence.
+            page.get_text()
+            page.get_text('dict')
+            page.get_image_info()
             page.get_pixmap(matrix=fitz.Matrix(PROOF_SCALE, PROOF_SCALE), alpha=False).save(destination)
             with Image.open(destination) as actual, Image.open(original_proof) as expected:
                 aa, bb = actual.convert('RGB'), expected.convert('RGB')
@@ -246,6 +255,8 @@ def main():
         'protected_sources': protected, 'models_parsed': model_records,
         'pdf': {'path': pdf_rel, 'pages': expected_pages, 'bytes': len(pdf_bytes), 'sha256': digest(pdf_bytes),
                 'matrix': [PROOF_SCALE, PROOF_SCALE], 'alpha': False,
+                'preflight': ["get_text()", "get_text('dict')", "get_image_info()"],
+                'pixel_comparison_tolerance': 0,
                 'all_pages_reopened_and_rendered': True, 'all_pixels_equal_to_reviewed_pages': True,
                 'page_checks': pages},
         'formal_adoption': False, 'MOD_implementation': False, 'advanced_to_01_02': False,

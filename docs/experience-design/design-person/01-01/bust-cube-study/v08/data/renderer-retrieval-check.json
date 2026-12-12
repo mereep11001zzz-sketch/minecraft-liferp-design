@@ -1,0 +1,452 @@
+{
+  "edition": "P01-01-BUST-ANCHOR-v08",
+  "report": "MuPDF image-cache diagnosis for retrieved-PDF pixel comparison",
+  "client_date": "2026-12-12 JST",
+  "reviewer": "/root/repo_audit",
+  "pdf": {
+    "path": "review.pdf",
+    "sha256": "58be8a66e43f1128a482d380c8ddffd045126dbd64dc8cb0d38d6bf4784e6b09",
+    "bytes": 3610595,
+    "same_hash_before_and_after_diagnostics": true
+  },
+  "publication_context": {
+    "initial_publication_commit": "074ac96f4fe83eab7e7594b771e827a8cbb10f4d",
+    "retrieved_pdf_byte_identity_verified_by": "root publication verifier",
+    "independent_diagnostic_input": "local reviewed PDF with the same SHA-256; no network retrieval by this diagnostic"
+  },
+  "versions": {
+    "PyMuPDF": "1.26.6",
+    "MuPDF": "1.26.11"
+  },
+  "render_parameters": {
+    "matrix": [
+      1.2,
+      1.2
+    ],
+    "alpha": false,
+    "color_channels": "RGB",
+    "pixel_size": [
+      1429,
+      1011
+    ],
+    "comparison": "exact equality of all RGB samples; no tolerance"
+  },
+  "first_page_conditions": [
+    {
+      "condition": "plain",
+      "operations_before_render": [],
+      "fresh_python_process": true,
+      "rgb_samples_sha256": "bf01d74332155979735289388d2faa84e7b036f1c0a8c80d5ce39e06173f98bd",
+      "pixels_equal_to_reviewed_proof": false,
+      "changed_pixel_count": 16887,
+      "maximum_absolute_channel_difference": 20,
+      "mean_absolute_channel_difference": 0.022462961078705733,
+      "changed_pixel_bbox_inclusive": [
+        148,
+        334,
+        1265,
+        613
+      ]
+    },
+    {
+      "condition": "text",
+      "operations_before_render": [
+        "page.get_text()"
+      ],
+      "fresh_python_process": true,
+      "rgb_samples_sha256": "bf01d74332155979735289388d2faa84e7b036f1c0a8c80d5ce39e06173f98bd",
+      "pixels_equal_to_reviewed_proof": false,
+      "changed_pixel_count": 16887,
+      "maximum_absolute_channel_difference": 20,
+      "mean_absolute_channel_difference": 0.022462961078705733,
+      "changed_pixel_bbox_inclusive": [
+        148,
+        334,
+        1265,
+        613
+      ]
+    },
+    {
+      "condition": "dict_no_images",
+      "operations_before_render": [
+        "page.get_text('dict', flags=fitz.TEXTFLAGS_DICT & ~fitz.TEXT_PRESERVE_IMAGES)"
+      ],
+      "fresh_python_process": true,
+      "rgb_samples_sha256": "bf01d74332155979735289388d2faa84e7b036f1c0a8c80d5ce39e06173f98bd",
+      "pixels_equal_to_reviewed_proof": false,
+      "changed_pixel_count": 16887,
+      "maximum_absolute_channel_difference": 20,
+      "mean_absolute_channel_difference": 0.022462961078705733,
+      "changed_pixel_bbox_inclusive": [
+        148,
+        334,
+        1265,
+        613
+      ]
+    },
+    {
+      "condition": "dict",
+      "operations_before_render": [
+        "page.get_text('dict')"
+      ],
+      "fresh_python_process": true,
+      "rgb_samples_sha256": "1a873cce028a41d3a16d8c246d8fe2818222ee45e1514a232d3cb1dbe5a4e1d5",
+      "pixels_equal_to_reviewed_proof": true,
+      "changed_pixel_count": 0,
+      "maximum_absolute_channel_difference": 0,
+      "mean_absolute_channel_difference": 0.0,
+      "changed_pixel_bbox_inclusive": null
+    },
+    {
+      "condition": "imageinfo",
+      "operations_before_render": [
+        "page.get_image_info()"
+      ],
+      "fresh_python_process": true,
+      "rgb_samples_sha256": "bf01d74332155979735289388d2faa84e7b036f1c0a8c80d5ce39e06173f98bd",
+      "pixels_equal_to_reviewed_proof": false,
+      "changed_pixel_count": 16887,
+      "maximum_absolute_channel_difference": 20,
+      "mean_absolute_channel_difference": 0.022462961078705733,
+      "changed_pixel_bbox_inclusive": [
+        148,
+        334,
+        1265,
+        613
+      ]
+    },
+    {
+      "condition": "composer",
+      "operations_before_render": [
+        "page.get_text()",
+        "page.get_text('dict')",
+        "page.get_image_info()"
+      ],
+      "fresh_python_process": true,
+      "rgb_samples_sha256": "1a873cce028a41d3a16d8c246d8fe2818222ee45e1514a232d3cb1dbe5a4e1d5",
+      "pixels_equal_to_reviewed_proof": true,
+      "changed_pixel_count": 0,
+      "maximum_absolute_channel_difference": 0,
+      "mean_absolute_channel_difference": 0.0,
+      "changed_pixel_bbox_inclusive": null
+    },
+    {
+      "condition": "dict_clear_store",
+      "operations_before_render": [
+        "page.get_text('dict')",
+        "fitz.TOOLS.store_shrink(100)"
+      ],
+      "fresh_python_process": true,
+      "rgb_samples_sha256": "bf01d74332155979735289388d2faa84e7b036f1c0a8c80d5ce39e06173f98bd",
+      "pixels_equal_to_reviewed_proof": false,
+      "changed_pixel_count": 16887,
+      "maximum_absolute_channel_difference": 20,
+      "mean_absolute_channel_difference": 0.022462961078705733,
+      "changed_pixel_bbox_inclusive": [
+        148,
+        334,
+        1265,
+        613
+      ]
+    }
+  ],
+  "cache_evidence": {
+    "only_image_preserving_dict_extraction_changes_result": true,
+    "dict_without_images_matches_plain_render": true,
+    "get_image_info_alone_matches_plain_render": true,
+    "store_shrink_100_after_dict_restores_plain_rgb_hash": true,
+    "observed_cause_ja": "画像を含むget_text(dict)の抽出によってMuPDFのキャッシュ状態が変わり、同一PDFの画像部の描画画素が変わる。画像を除外したdict抽出では変わらず、抽出後にstore_shrink(100)を行うとplain描画へ戻る。",
+    "unestablished_detail_ja": "MuPDF内部で使い分けられる具体的な縮小・補間・デコード処理までは、この診断では特定していない。",
+    "root_initial_observation_ja": "rootは差分が画像配置領域内に限られ、画像外の文字領域は完全一致することを確認した。"
+  },
+  "successful_exact_method": {
+    "fresh_python_process": true,
+    "one_document_open": true,
+    "pages_processed_sequentially": true,
+    "per_page_operations": [
+      "page.get_text()",
+      "page.get_text('dict')",
+      "page.get_image_info()",
+      "page.get_pixmap(matrix=fitz.Matrix(1.2,1.2), alpha=False)"
+    ],
+    "cache_not_cleared_between_operations": true,
+    "matches_compose_review_preflight_order": true,
+    "all_24_pages_exactly_equal": true,
+    "pages": [
+      {
+        "page": 1,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "edf8197b2e4d6419cc0e33273a25ffe4ee5175ab95878f0a0b32d682b7c1405c"
+      },
+      {
+        "page": 2,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "d6242545ccd08766236ed7b4ef4533317ba61a790b374cda0c06b6cb625ab5c5"
+      },
+      {
+        "page": 3,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "e302edb98daa3ee9e2c84a10e01afe36e366fcc3b748740f27dda8621e606909"
+      },
+      {
+        "page": 4,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "f04bed71b8b78d2bc954cd2b4dd5e70296a3ab61591393c8e236dfabbc63a53d"
+      },
+      {
+        "page": 5,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "08946e16d441cd405ee1ed48107f62580d24005bd3a134f56df1a091f3994fbb"
+      },
+      {
+        "page": 6,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "1067218aa3a528c920c94521f872cf93b715ac6e3cb6373cab17ae2d78dbaa52"
+      },
+      {
+        "page": 7,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "dd9ad6d081b734e18b2ba5cecfa65fb1b7629188e6bb78c5723351732a5d9a74"
+      },
+      {
+        "page": 8,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "27182f30375f7cac6498aaf99c18d21b997be219fcc67689b90e44de04a4d946"
+      },
+      {
+        "page": 9,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "e445818ca49e07be9333367153edf64bdae0255f38ba65e1d7cd786aec048d1e"
+      },
+      {
+        "page": 10,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "2f3cbfedd820ab18b2affa6e858311067b1a7030a7ba25d0939f422648244df8"
+      },
+      {
+        "page": 11,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "fd3ebdcba4f2a940c4b0b02f125c829d2685ce45398f7fc8fe96379e5b884088"
+      },
+      {
+        "page": 12,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "fa1443931148a08c44062c50b45da06f0c04a41c4d028e90111a23780aa85c1c"
+      },
+      {
+        "page": 13,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "99b5b9307be053f8431b39ba69c6c348973d025831c6ba771bc94a5f2b0a6a9b"
+      },
+      {
+        "page": 14,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "a936c74207c08b9d345ae5c65a73aa986de8c9c12482b6331ceff7fc8e156dc8"
+      },
+      {
+        "page": 15,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "c6a15e6f6ef36fa2af952f49d442e5fdb3d8423383c5024b202e3fe843efea5d"
+      },
+      {
+        "page": 16,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "ac09572288c3f8c4f3000c962eeecbbd5d879f05bedb8a5098b23bb2e3ee4ebd"
+      },
+      {
+        "page": 17,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "8cdf9cf9efc2b51359e158b5e20d48f79ea1228e53222ca55e778469a2854fdc"
+      },
+      {
+        "page": 18,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "588e3b1a48a120ff73269f13630f5ff8c6fb3f6f8898d30356cc44ece1706800"
+      },
+      {
+        "page": 19,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "7d0bc7a614fb59452e1a8363062a19e5b6a6a433d9bbecaceba424bc81277349"
+      },
+      {
+        "page": 20,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "eef0a836123a4673e8f96b1b9cfd707f037ee4feaf84030d5b7cae5535a0b0d0"
+      },
+      {
+        "page": 21,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "685e1280f5fc42b19a9055d25916fac915e71fedc69c1092f0bd951a918ae014"
+      },
+      {
+        "page": 22,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "da2077df56a582e86552dc9f4d92976ffec7abf662e5e574ec59f5ea343a034a"
+      },
+      {
+        "page": 23,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "4aee4a6c1d8c227f94cccb94e00e09fc7d7819a3f2a29374fde6d265a6734cda"
+      },
+      {
+        "page": 24,
+        "pixels_equal_to_reviewed_proof": true,
+        "changed_pixel_count": 0,
+        "maximum_absolute_channel_difference": 0,
+        "pixel_size": [
+          1429,
+          1011
+        ],
+        "reviewed_proof_sha256": "cd081ce81020333ec87f85eac9b5ce01162483e81662670d8f5085842c73839b"
+      }
+    ]
+  },
+  "resolution_ja": "取得検証側もcompose_review.pyと同じ画像抽出を含むpreflight順序で描画する。RGB全画素の厳密一致条件を維持し、許容誤差の導入で通さない。",
+  "scope": {
+    "pdf_modified": false,
+    "layout_modified": false,
+    "reviewed_proofs_modified": false,
+    "publication_files_modified_during_diagnosis": false,
+    "comparison_tolerance_relaxed": false,
+    "only_new_report_written": "data/renderer-retrieval-check.json",
+    "validation_ja": "最初の比較失敗はPDFのバイト差や文字欠けではなく、比較用レンダーの事前処理差による。公開取得物の全ファイル一致は別の取得検証で確認する。"
+  }
+}

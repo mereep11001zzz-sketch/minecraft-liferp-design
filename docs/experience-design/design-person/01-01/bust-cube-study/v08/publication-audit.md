@@ -39,7 +39,7 @@
 | 頁数・判型 | 24頁・A3横 |
 | bytes | 3,610,595 |
 | SHA-256 | `58be8a66e43f1128a482d380c8ddffd045126dbd64dc8cb0d38d6bf4784e6b09` |
-| 台帳対象 | 150点 |
+| 台帳対象 | 151点 |
 
 [原本ZIP照合](data/zip-audit.json)、[成果台帳](data/artifact-manifest.json)。可変の本記録、保存後照合記録、台帳自身は自己参照を避けて成果台帳から除く。
 
