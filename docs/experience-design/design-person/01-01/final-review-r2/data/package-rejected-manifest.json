@@ -1,0 +1,381 @@
+{
+  "edition": "P01-01-FINAL-REVIEW-R2",
+  "package": "rejected-diagnostics.zip",
+  "category": "rejected",
+  "original_count": 9,
+  "models": [
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/age/AGE-F-25-low-default-size-REJECTED.bbmodel",
+      "sha256": "40eb880dc718b0866efa04bbc8b0ea8d4e2f0fbed3a1622e17008907ab764b61",
+      "roles": [
+        "rejected:AGE-F-25-low-default-size-REJECTED"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "40eb880dc718b0866efa04bbc8b0ea8d4e2f0fbed3a1622e17008907ab764b61"
+      ],
+      "explicit_inputs": [
+        {
+          "age": 25,
+          "height": -1,
+          "edge_u": 2.8,
+          "yaw_deg": 8.0,
+          "pitch_deg": 71.0,
+          "anchor_x_u": 0.2825615442989473,
+          "top_clearance_u": 0.02,
+          "front_inset_u": 0.03458244973642177
+        }
+      ],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/bust-cases.json",
+          "reason": [
+            "R:lower_design_edge_inside",
+            "R:entire_down_face_inside",
+            "R:all_vertices_above_chest_bottom",
+            "L:lower_design_edge_inside",
+            "L:entire_down_face_inside",
+            "L:all_vertices_above_chest_bottom"
+          ]
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0073",
+      "bytes": 49171,
+      "git_blob_sha1": "0fed5006a518b4f80176d20f795fd27a0b0f729a",
+      "all_declared_hashes_match": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/lean-standard-size.bbmodel",
+      "sha256": "7384626c8e6e17295f210674756709250eced2d4f1b6132b5838b4b0370c99c1",
+      "roles": [
+        "rejected:lean-standard-size"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "7384626c8e6e17295f210674756709250eced2d4f1b6132b5838b4b0370c99c1"
+      ],
+      "explicit_inputs": [
+        {
+          "edge_u": 2.8,
+          "yaw_deg": 8.0,
+          "pitch_deg": 71.0,
+          "anchor_x_u": 0.2825615442989473,
+          "top_clearance_u": 0.02,
+          "front_inset_u": 0.03458244973642177
+        }
+      ],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/bust-cases.json",
+          "reason": [
+            "R:upper_design_edge_inside",
+            "R:entire_root_inside",
+            "R:entire_down_face_inside",
+            "R:no_rear_protrusion",
+            "L:upper_design_edge_inside",
+            "L:entire_root_inside",
+            "L:entire_down_face_inside",
+            "L:no_rear_protrusion"
+          ]
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0074",
+      "bytes": 49153,
+      "git_blob_sha1": "709e3794bb33154dca48f8cf48c30174f2b8a332",
+      "all_declared_hashes_match": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/oversize-standard.bbmodel",
+      "sha256": "d74e9345e585595fcdbcb5c0c2e5799cdba59816f9cf3cfa6be506c4c714fe17",
+      "roles": [
+        "rejected:oversize-standard"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "d74e9345e585595fcdbcb5c0c2e5799cdba59816f9cf3cfa6be506c4c714fe17"
+      ],
+      "explicit_inputs": [
+        {
+          "edge_u": 3.1,
+          "yaw_deg": 8.0,
+          "pitch_deg": 71.0,
+          "anchor_x_u": 0.2825615442989473,
+          "top_clearance_u": 0.02,
+          "front_inset_u": 0.03458244973642177
+        }
+      ],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/bust-cases.json",
+          "reason": [
+            "R:upper_design_edge_inside",
+            "R:lower_design_edge_inside",
+            "R:entire_root_inside",
+            "R:entire_down_face_inside",
+            "R:all_vertices_above_chest_bottom",
+            "R:no_rear_protrusion",
+            "L:upper_design_edge_inside",
+            "L:lower_design_edge_inside",
+            "L:entire_root_inside",
+            "L:entire_down_face_inside",
+            "L:all_vertices_above_chest_bottom",
+            "L:no_rear_protrusion"
+          ]
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0075",
+      "bytes": 48804,
+      "git_blob_sha1": "b4b68c7f0411c92f33353d770d9cba4993e41f01",
+      "all_declared_hashes_match": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/postures/posture-F-standard-braced.bbmodel",
+      "sha256": "9d0a913848ec6e9bceb3c515c95c6a12dc68cf95f0b1092730767e0fdfce38b0",
+      "roles": [
+        "rejected:R1-standard-braced-before-extra2deg"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "9d0a913848ec6e9bceb3c515c95c6a12dc68cf95f0b1092730767e0fdfce38b0"
+      ],
+      "explicit_inputs": [],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/posture-r1-arm-comparison.json",
+          "reason": [
+            "new bust intersects a nonchest part outside chest"
+          ]
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0076",
+      "bytes": 52730,
+      "git_blob_sha1": "271265cb3ff675186776017736bcb2735d44ac09",
+      "all_declared_hashes_match": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/thin-standard-size.bbmodel",
+      "sha256": "ef265f5d1f9ca904f0e0dc4ef3d80f6ea02939f4b6e76e20bf0b142ae5f63d82",
+      "roles": [
+        "rejected:thin-standard-size"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "ef265f5d1f9ca904f0e0dc4ef3d80f6ea02939f4b6e76e20bf0b142ae5f63d82"
+      ],
+      "explicit_inputs": [
+        {
+          "edge_u": 2.8,
+          "yaw_deg": 8.0,
+          "pitch_deg": 71.0,
+          "anchor_x_u": 0.2825615442989473,
+          "top_clearance_u": 0.02,
+          "front_inset_u": 0.03458244973642177
+        }
+      ],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/bust-cases.json",
+          "reason": [
+            "R:entire_root_inside",
+            "R:entire_down_face_inside",
+            "R:no_rear_protrusion",
+            "L:entire_root_inside",
+            "L:entire_down_face_inside",
+            "L:no_rear_protrusion"
+          ]
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0077",
+      "bytes": 49056,
+      "git_blob_sha1": "8c3308e0a6530846508d24d518d5434dc404d735",
+      "all_declared_hashes_match": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/age-F-16-low-lean-default-anchor-REJECTED.bbmodel",
+      "sha256": "34a8abc39e76f0e1f5895416076a948825cf6255fe5e15cd1ca04ed1d40aa8e0",
+      "roles": [
+        "rejected:age-F-16-low-lean-default-anchor-REJECTED"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "34a8abc39e76f0e1f5895416076a948825cf6255fe5e15cd1ca04ed1d40aa8e0"
+      ],
+      "explicit_inputs": [
+        {
+          "parameters": {
+            "height": -1,
+            "shoulder": 0.0,
+            "thorax": 0.0,
+            "hip": 0.0,
+            "leg_ratio": 0.0,
+            "muscle": -1,
+            "flesh": -1
+          },
+          "bust_inputs": {
+            "edge_u": 2.2,
+            "yaw_deg": 8.0,
+            "pitch_deg": 71.0,
+            "anchor_x_u": 0.27408469796997886,
+            "top_clearance_u": 0.0194,
+            "front_inset_u": 0.16121527627731533
+          }
+        }
+      ],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/age-rejected-inputs.json",
+          "reason": [
+            "R:entire_root_inside",
+            "R:entire_down_face_inside",
+            "R:no_rear_protrusion",
+            "L:entire_root_inside",
+            "L:entire_down_face_inside",
+            "L:no_rear_protrusion"
+          ]
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0274",
+      "bytes": 50215,
+      "git_blob_sha1": "fce1fe6a8b807951ee2f32328b7c004b4100f481",
+      "all_declared_hashes_match": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/bust-thin-initial-placement__measurement.bbmodel",
+      "sha256": "0f56fb16e939ec13aadb45da791f1f39502a85c9b4583c4c7c3332c49787cae0",
+      "roles": [
+        "rejected:bust-thin-initial-placement"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "0f56fb16e939ec13aadb45da791f1f39502a85c9b4583c4c7c3332c49787cae0"
+      ],
+      "explicit_inputs": [
+        {
+          "edge_u": 2.8,
+          "yaw_deg": 0.5,
+          "pitch_deg": 71.0,
+          "anchor_x_u": 0.2825615442989473,
+          "top_clearance_u": 0.02,
+          "front_inset_u": 0.02
+        }
+      ],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/bust-thin-initial-placement.json",
+          "reason": "胸単体は成立・前かがみと身構えで未成立"
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0275",
+      "bytes": 48945,
+      "git_blob_sha1": "deffe2ffa9efb5462da02dea978c496689b6d0e8",
+      "all_declared_hashes_match": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/posture-bust-thin-s280-explicit-opening0p5-braced.bbmodel",
+      "sha256": "7423e82845e0f017f9767a3ba87a02723446ef7cae1e6c49af77d85a24a8537f",
+      "roles": [
+        "rejected:posture-bust-thin-initial-placement-braced"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "7423e82845e0f017f9767a3ba87a02723446ef7cae1e6c49af77d85a24a8537f"
+      ],
+      "explicit_inputs": [
+        {
+          "edge_u": 2.8,
+          "yaw_deg": 0.5,
+          "pitch_deg": 71.0,
+          "anchor_x_u": 0.2825615442989473,
+          "top_clearance_u": 0.02,
+          "front_inset_u": 0.02
+        }
+      ],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/posture-cases.json",
+          "reason": [
+            "new bust intersects a nonchest part outside chest"
+          ]
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0276",
+      "bytes": 50258,
+      "git_blob_sha1": "f29aa31cca506dba7afbb27233434b358c42b446",
+      "all_declared_hashes_match": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/posture-bust-thin-s280-explicit-opening0p5-forward.bbmodel",
+      "sha256": "da22e3822bb60dee5d13287130c82da565f343227a941571419cd7b4ee52dc97",
+      "roles": [
+        "rejected:posture-bust-thin-initial-placement-forward"
+      ],
+      "category": "rejected_diagnostic",
+      "diagnostic": false,
+      "expected_hashes": [
+        "da22e3822bb60dee5d13287130c82da565f343227a941571419cd7b4ee52dc97"
+      ],
+      "explicit_inputs": [
+        {
+          "edge_u": 2.8,
+          "yaw_deg": 0.5,
+          "pitch_deg": 71.0,
+          "anchor_x_u": 0.2825615442989473,
+          "top_clearance_u": 0.02,
+          "front_inset_u": 0.02
+        }
+      ],
+      "source_records": [
+        {
+          "catalog": "docs/experience-design/design-person/01-01/final-review-r2/data/posture-cases.json",
+          "reason": [
+            "new bust intersects a nonchest part outside chest"
+          ]
+        }
+      ],
+      "formal_adoption": false,
+      "application_gate": "PENDING_REQUIRED",
+      "appearance_gate": "未成立・候補外",
+      "model_id": "R2-M0277",
+      "bytes": 50295,
+      "git_blob_sha1": "2c0d0e75524cbbee3c14d049b9f6bb183903fa78",
+      "all_declared_hashes_match": true
+    }
+  ],
+  "candidate_models_and_rejected_models_separated": true,
+  "missing_required_documents": [],
+  "documentation_complete": true,
+  "application_gate": "PENDING_REQUIRED",
+  "formal_adoption": false
+}

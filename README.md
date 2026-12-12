@@ -4,17 +4,21 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-### 01-01 最終設計レビュー｜FINAL-REVIEW-R1
+### 01-01 設計レビュー継承保存版｜FINAL-REVIEW-R2・実アプリ確認待ち
 
-**01-01は最終レビュー待ち。男性B-M2 v16・女性B-F2 v17を保ち、女性標準胸へ確認済みv09の左右2立方体を統合した。** BODY-R5の保存体格・年齢・姿勢を基に、影響する差分と未確認の端を設計・検証し、92ケース（体格41＋年齢51）、38静止姿勢、診断8点を含む270原本のUVを結んだ。列挙した有限の対象に残る数値上の未解決必須条件は0。全入力域・動作中の接触・物理重心の合格は主張しない。
+**現在の確認対象はR2。112測定ケース・64静止姿勢・候補とUV診断342原本・不成立診断9原本を、入力・寸法・比較図・日本語100頁PDFへ結んだ。必須のBlockbench実アプリ確認96件は全件未実施で、01-01最終レビューの完成ゲートは未通過。** 数値確認済み、外観要判断、入力不成立、必須未実施を分けて保存する。
 
-[最終レビューPDF・57頁](docs/experience-design/design-person/01-01/final-review-r1/review.pdf) ／ [索引・原本・入力表](docs/experience-design/design-person/01-01/final-review-r1/README.md) ／ [設計本文](docs/experience-design/design-person/01-01/final-review-r1/design.md) ／ [採否・残件](docs/experience-design/design-person/01-01/final-review-r1/decision-register.md)。最初は **2頁→5〜6頁→17〜25頁→29〜32頁→33〜44頁→45〜51頁**。標準統合、体格と胸、姿勢、年齢・身長、測定・UVの順で確認する。
+男性B-M2 v16・女性B-F2 v17の非胸要素と確認済みv09の左右2立方体を保持し、[R1の92ケース・38姿勢・270原本](docs/experience-design/design-person/01-01/final-review-r1/README.md)を再利用した。追加は年齢×身長×体格14ケース、胸6ケース、影響する26姿勢と不成立例に限る。**新規は76原本（候補72・不成立4）のみ**で、旧案や全モデルを一括再生成していない。現在の342原本にはUV診断8点を含み、不成立9原本は別台帳・別ZIPで扱う。
 
-標準女性の身構えは腕を追加2°外へ開く候補を明記した。低身長と既定胸サイズの不成立は補正せず制限として残し、女性16・25・70歳の同年齢低め・基準・高めは全3体ともS2.20uで比較する。バスト標準形の確認と01-01全体の採用は別。PDF検版と固定コミットからの再取得の実施状態は[刊行・保存記録](docs/experience-design/design-person/01-01/final-review-r1/publication-audit.md)を参照する。正式採用、mainへのマージ、01-02、MOD実装へは進めない。
+[レビューPDF・100頁](docs/experience-design/design-person/01-01/final-review-r2/review.pdf) ／ [画像付き索引](docs/experience-design/design-person/01-01/final-review-r2/README.md) ／ [原本・入力・再現入口](docs/experience-design/design-person/01-01/final-review-r2/models/README.md) ／ [設計本文](docs/experience-design/design-person/01-01/final-review-r2/design.md) ／ [採否・必須残件](docs/experience-design/design-person/01-01/final-review-r2/decision-register.md)。最初は **2頁→28〜39頁→52〜53頁→64〜82頁→86頁→92頁→99頁**。胸の独立入力と不成立、姿勢差分、年齢と身長、測定、UVと編集再現、採否の順で確認する。
+
+[実アプリ対象96件](docs/experience-design/design-person/01-01/final-review-r2/data/application-checklist.json)は、開く→別名保存→再読込の全フラグが未実施。JSONと保存参照の合格を実アプリの証拠に読み替えない。静的座高は106ケースで測定済み、乳児6ケースはN/A。標準は男性16.7u・女性16.0uで、定義と原本は[測定契約](docs/experience-design/design-person/01-01/final-review-r2/measurement-contract.md)からたどる。実着座・把持・動作接触の確認は01-02の範囲。
+
+PDF全頁検版と固定コミット再取得の実施状態は[刊行・保存記録](docs/experience-design/design-person/01-01/final-review-r2/publication-audit.md)を参照する。外観の採否と実アプリ再現は別の必須判断として残す。正式採用、mainへのマージ、01-02、MOD実装へは進めない。
 
 ## 比較履歴｜基準D1体の下側露出修正 v09（当時の記録）
 
-以下は各保存時点の比較履歴。v09標準胸の確認後に01-01全体へ統合した現在の対象は、上記FINAL-REVIEW-R1を参照する。
+以下は各保存時点の比較履歴。v09標準胸の確認後に01-01全体へ統合した現在の対象は、上記FINAL-REVIEW-R2を参照する。
 
 **v08の基準D（v06 D-standardを保持）の複製1体だけを、角度と配置で修正したv09。正式採用なし・大小未展開。** 左右各1個の立方体とハの字、胸郭・胴を保ち、上下の白丸位置を胸郭内に収めた。下端余裕は **+0.020957u**。前へのふくらみと胴が奥へ引く輪郭は残るが、出幅は **17.89%減**（1.057233→0.868137u）。
 
@@ -34,7 +38,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ### 前の追加比較｜v06（当時の記録）
 
-以下はv06・v07当時の記録。後続のv09の結果と、現在のFINAL-REVIEW-R1の設計・判定は冒頭からたどる。
+以下はv06・v07当時の記録。後続のv09の結果と、現在のFINAL-REVIEW-R2の設計・判定は冒頭からたどる。
 
 **追加比較 BUST-SIZE-SHAPE v06：立方体一辺・ハの字の開き・トップ面の上下角を独立入力にした12例。全12例外観不合格・正式採用なし。** 胸郭接続などの数値の形状条件は4例通過・8例不通過。サイズは一辺で変更し、出幅は結果として測定する。サイズから角度への自動連動や選択式の型にはしない。寸法・角度は検証値で、採用値・許容範囲は未設定。
 
@@ -70,11 +74,11 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 影響する新6姿勢は43・44頁。自然立ち・直立・胸張り・片足支持は静止確認済み。**前かがみ・身構えは同側上腕と交差するため、この新しい胸形状との組合せを不許容**とする。保存R4の不許容3件も解除していない。原本ハッシュ・全頁目視・固定コミット再取得は[刊行記録](docs/experience-design/design-person/01-01/body-r5/publication-audit.md)、受け渡し先は[影響確認](docs/experience-design/design-person/01-01/body-r5/phase-impact.md)。
 
-前版の[BODY-R4・119頁と照合済み原本](docs/experience-design/design-person/01-01/body-r4/README.md)、[BODY-R3](docs/experience-design/design-person/01-01/body-r3/README.md)、[BODY-R2](docs/experience-design/design-person/01-01/body-r2/README.md)、[BODY-R1](docs/experience-design/design-person/01-01/body-r1/README.md)を保持。R5保存時点のモデルはBODY-R5のケース台帳が選び、R4の追加比較・保存姿勢は履歴参照を維持する。現在のレビュー対象と原本は冒頭のFINAL-REVIEW-R1を参照。正式採用・01-02・MOD実装・Codex起動には進めない。
+前版の[BODY-R4・119頁と照合済み原本](docs/experience-design/design-person/01-01/body-r4/README.md)、[BODY-R3](docs/experience-design/design-person/01-01/body-r3/README.md)、[BODY-R2](docs/experience-design/design-person/01-01/body-r2/README.md)、[BODY-R1](docs/experience-design/design-person/01-01/body-r1/README.md)を保持。R5保存時点のモデルはBODY-R5のケース台帳が選び、R4の追加比較・保存姿勢は履歴参照を維持する。現在のレビュー対象と原本は冒頭のFINAL-REVIEW-R2を参照。正式採用・01-02・MOD実装・Codex起動には進めない。
 
 ### 作業履歴｜P01-01-COMP-R1の棚卸し
 
-以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。BODY-R5とv09を引き継いだ現在のレビュー対象は、冒頭のFINAL-REVIEW-R1を参照する。
+以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。BODY-R5とv09を引き継いだ現在のレビュー対象は、冒頭のFINAL-REVIEW-R2を参照する。
 
 **P01-01-COMP-R1：完成条件7項目と成人15案の棚卸しを整理。01-01全体は未完成。** 最新の標準候補は男性B-M2 v16・女性B-F2 v17で、採用未判定。旧成人15案は別系列の比較履歴として、11案を差分規則の再検証候補、4案を参考に分類した。最新2体の56箱×2姿勢＝112行の寸法と、336面の整数UVを読み取り照合した。
 
@@ -136,7 +140,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ### v12の比較履歴
 
-以下はv12当時の記録。現在の年齢・体格・UV契約は冒頭のBODY-R5、当時の形状差分はv17を参照する。
+以下はv12当時の記録。現在の年齢・体格・UV契約は冒頭のFINAL-REVIEW-R2、当時の形状差分はv17を参照する。
 
 **01-01：直前のレビュー版v11を引き継ぐ、採用前の最終レビュー反映版v12。** 男女とも胴を下から1.0u短くし、腰を1.0u上げ、太ももを付け根側へ1.0u伸ばす。膝・すね・足裏・全高は保持。胴と腰の幅・奥行きに段差を付け、女性胸は胸郭幅6.4uの半分に当たる各3.2u立方体へ。腕は肩・手首を保持した関節間50：50とし、男女別の太さと太化済みの手を引き継ぐ。
 
@@ -150,7 +154,7 @@ v12は編集原本4点・図版12枚・比較PDF15頁。4原本の静止形状�
 
 ### v11の比較履歴
 
-以下はv11当時の記録。現在の寸法・比率・採用状態は冒頭のBODY-R5を参照する。
+以下はv11当時の記録。現在の寸法・比率・採用状態は冒頭のFINAL-REVIEW-R2を参照する。
 
 **01-01：直前のレビュー版v10を引き継ぐ、採用前の統合修正版v11。** 男女とも太ももを保持して腰だけを小さくし、女性胸の前への出幅を減らす。肩位置、腕脚の長さ配分、上腕の細化、男性の前腕と指の太化、女性のくびれ弱化は反映済みのため維持する。
 

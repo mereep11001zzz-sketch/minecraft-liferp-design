@@ -1,20 +1,28 @@
 # 新01-01｜素体と体格差
 
-## 現在地｜最終設計レビュー FINAL-REVIEW-R1
+## 現在地｜FINAL-REVIEW-R2・実アプリ確認待ち
 
-**01-01は最終レビュー待ち。男性B-M2 v16・女性B-F2 v17を起点に、確認済みv09の左右2立方体を女性標準胸へ統合した。** 年齢・身長、骨格・筋肉・脂肪・下腹・胸、静止姿勢、測定、UVと編集原本を一つのレビュー版へ結ぶ。既存原本は保持し、旧案の再比較や全72体格の一括再生成は行っていない。
+**112測定ケース・64静止姿勢・候補とUV診断342原本・不成立診断9原本を結ぶ継承保存版。日本語PDFは100頁。必須のBlockbench実アプリ確認96件は全件未実施で、01-01最終レビューの完成ゲートは未通過。** 数値確認済み、外観要判断、入力不成立、必須未実施を別の状態として扱う。
 
-[最終レビューPDF・57頁](final-review-r1/review.pdf) ／ [版の索引・入力と編集原本](final-review-r1/README.md) ／ [設計本文](final-review-r1/design.md) ／ [変形設計](final-review-r1/deformation-design.md) ／ [採否・残件](final-review-r1/decision-register.md) ／ [刊行・保存記録](final-review-r1/publication-audit.md)。最初は **2頁→5〜6頁→17〜25頁→29〜32頁→33〜44頁→45〜51頁**。
+男性B-M2 v16、女性B-F2 v17の非胸要素と確認済みv09の左右2立方体を保持する。[画像付きR1](final-review-r1/README.md)の92ケース（体格41＋年齢51）、38姿勢、270原本を再利用し、不足する年齢×身長×体格14ケース、胸6ケース、影響26姿勢と不成立例だけを追加した。**新規は76原本（候補72・不成立4）のみ**。342原本にはUV診断8点を含む。不成立9原本を候補と別に保存し、旧案や全モデルを一括で作り直していない。
 
-対象は**92ケース（体格41＋年齢51）・38静止姿勢・UV270原本（診断8点を含む）**。保存例に対する数値上の未解決必須条件は0。胸の補間402点も有限標本として検査し、任意入力全域や動作中の接触・物理重心は保証しない。[ケース台帳](final-review-r1/data/cases.json)／[寸法表](final-review-r1/data/measurements.csv)／[姿勢](final-review-r1/data/postures.json)／[UV](final-review-r1/data/uv-audit.json)
+[レビューPDF・100頁](final-review-r2/review.pdf) ／ [画像付き索引](final-review-r2/README.md) ／ [原本・入力・再現入口](final-review-r2/models/README.md) ／ [設計本文](final-review-r2/design.md) ／ [胸の変形規則](final-review-r2/bust-design.md) ／ [年齢の変形規則](final-review-r2/age-design.md) ／ [採否・必須残件](final-review-r2/decision-register.md)。最初は **2頁→28〜39頁→52〜53頁→64〜82頁→86頁→92頁→99頁**。
 
-レビューでは、標準女性の身構えで腕を追加2°外へ開く候補、細身・薄い胸郭・低身長と胸サイズの明示制限、年齢・体格差の見え方を判断する。女性16・25・70歳の身長比較は低め・基準・高めすべてS2.20uを固定し、既定Sが成立しない低身長を黙って補正しない。v09標準胸の確認と01-01全体の採用は別。PDF検版と固定コミット再取得の完了は刊行記録で確認し、正式採用・mainへのマージ・01-02・MOD実装へは進めない。
+[112ケース台帳](final-review-r2/data/cases-combined.json) ／ [64静止姿勢](final-review-r2/data/postures-combined.json) ／ [寸法CSV](final-review-r2/data/measurements-combined.csv) ／ [完全精度・原本SHA](final-review-r2/data/measurements-combined.json) ／ [候補・不成立を分けた原本台帳](final-review-r2/data/model-manifest.json)。標準女性の身構え追加2°、低身長・薄胸の標準胸入力が通らない条件と別入力の成立候補、R1大きめの一辺・出幅・体積の違い、年齢×身長×体格の見え方を判断する。入力を裏で縮めず、標準原本は変更しない。
 
-開始時に `main` の `7d661358c497f54c7fb5433826ce6929d6701178` と `work/bust-deformation-v05` の `471e2530b00ecc2ec90799af2d656a1cf8751254` を照合。v09形状の保存点は `0701b479e9e41881b4ba7f3ccac0145f36b6d7db`。後続は再取得記録で、形状を変更した版ではない。[固定入力の説明](final-review-r1/design.md#2-最初に照合した保存点)
+静的座高は106ケースで測定済み、乳児6ケースはN/A。標準男性16.7u・女性16.0uを[測定契約](final-review-r2/measurement-contract.md)と原本に結ぶ。服・家具・道具へ渡す静的値と、01-02で確認する動作・実接触を区別する。
+
+[実アプリ対象96件](final-review-r2/data/application-checklist.json)は開く→別名保存→再読込の全フラグが未実施。JSON検査は実アプリ合格の代替としない。PDF全頁検版と固定コミット再取得の実施状態は[刊行・保存記録](final-review-r2/publication-audit.md)へ結ぶ。正式採用、mainへのマージ、01-02、MOD実装へは進めない。
+
+### 継承元の保存履歴｜FINAL-REVIEW-R1
+
+今回の照合起点はR1固定保存 `8e5c1b186dcb0016f8de5a17e5c9f615a20c761d`。[R1の索引・57頁PDF・原本](final-review-r1/README.md)と当時の採否は保持する。
+
+**R1照合開始時の履歴：** 開始時に `main` の `7d661358c497f54c7fb5433826ce6929d6701178` と `work/bust-deformation-v05` の `471e2530b00ecc2ec90799af2d656a1cf8751254` を照合。v09形状の保存点は `0701b479e9e41881b4ba7f3ccac0145f36b6d7db`。後続は再取得記録で、形状を変更した版ではない。[固定入力の説明](final-review-r1/design.md#2-最初に照合した保存点)
 
 ## 比較履歴｜基準D1体の下側露出修正 v09（当時の記録）
 
-以下は各保存時点の比較履歴。現在のレビュー対象は上記FINAL-REVIEW-R1で、履歴中の未展開・不許容・次の作業はその版に対する記録である。
+以下は各保存時点の比較履歴。現在のレビュー対象は上記FINAL-REVIEW-R2で、履歴中の未展開・不許容・次の作業はその版に対する記録である。
 
 **v08の基準D（v06 D-standardを保持）の複製1体だけを、角度と配置で修正したv09。正式採用なし・大小未展開。** 左右各1個の立方体とハの字、胸郭・胴を保ち、上下の白丸位置を胸郭内に収めた。下端余裕は **+0.020957u**。前へのふくらみと胴が奥へ引く輪郭は残るが、出幅は **17.89%減**（1.057233→0.868137u）。
 
@@ -34,7 +42,7 @@
 
 ## 前の追加比較｜v06（当時の記録）
 
-以下はv06・v07当時の記録。後続のv09の結果と、現在のFINAL-REVIEW-R1の設計・判定は冒頭からたどる。
+以下はv06・v07当時の記録。後続のv09の結果と、現在のFINAL-REVIEW-R2の設計・判定は冒頭からたどる。
 
 **追加比較 BUST-SIZE-SHAPE v06：立方体一辺・ハの字の開き・トップ面の上下角を独立入力にした12例。全12例外観不合格・正式採用なし。** 胸郭接続などの数値の形状条件は4例通過・8例不通過。サイズは一辺で変更し、出幅は結果として測定する。サイズから角度への自動連動や選択式の型にはしない。寸法・角度は検証値で、採用値・許容範囲は未設定。
 
@@ -72,11 +80,11 @@
 
 影響する新6姿勢は43・44頁。自然立ち・直立・胸張り・片足支持は静止確認済み。**前かがみ・身構えは同側上腕と交差するため、この新しい胸形状との組合せを不許容**とする。保存R4の不許容3件も解除していない。原本ハッシュ・全頁目視・固定コミット再取得は[刊行記録](body-r5/publication-audit.md)、受け渡し先は[影響確認](body-r5/phase-impact.md)。
 
-前版の[BODY-R4・119頁と照合済み原本](body-r4/README.md)、[BODY-R3](body-r3/README.md)、[BODY-R2](body-r2/README.md)、[BODY-R1](body-r1/README.md)を保持。R5保存時点のモデルはBODY-R5のケース台帳が選び、R4の追加比較・保存姿勢は履歴参照を維持する。現在のレビュー対象と原本は冒頭のFINAL-REVIEW-R1を参照。正式採用・01-02・MOD実装・Codex起動には進めない。
+前版の[BODY-R4・119頁と照合済み原本](body-r4/README.md)、[BODY-R3](body-r3/README.md)、[BODY-R2](body-r2/README.md)、[BODY-R1](body-r1/README.md)を保持。R5保存時点のモデルはBODY-R5のケース台帳が選び、R4の追加比較・保存姿勢は履歴参照を維持する。現在のレビュー対象と原本は冒頭のFINAL-REVIEW-R2を参照。正式採用・01-02・MOD実装・Codex起動には進めない。
 
 ## 作業履歴｜P01-01-COMP-R1の棚卸し
 
-以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。BODY-R5とv09を引き継いだ現在のレビュー対象は、冒頭のFINAL-REVIEW-R1を参照する。
+以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。BODY-R5とv09を引き継いだ現在のレビュー対象は、冒頭のFINAL-REVIEW-R2を参照する。
 
 **P01-01-COMP-R1：完成条件7項目と成人15案の棚卸しを整理。01-01全体は未完成。** 最新の標準候補は男性B-M2 v16・女性B-F2 v17で、採用未判定。旧成人15案は別系列の比較履歴として、11案を差分規則の再検証候補、4案を参考に分類した。最新2体の56箱×2姿勢＝112行の寸法と、336面の整数UVを読み取り照合した。
 
@@ -329,7 +337,7 @@ HTMLをローカルで開く場合は `figures/` を含むこのディレクト�
 
 ## 既存30頁版の保存履歴とレビュー
 
-保存したPDFの全30頁を開き直し、画像178配置の画素一致、寸法450表示値、横並び、文字の収まりを検版した。GitHub固定コミット `801b8eff162439015776843d5a23d41cf5c1c14b` を別の取得先へ取り直し、PDF30頁・編集モデル30点・全330ファイルの同一性を確認した。[再取得記録](proof/publication-verification.json)。この30頁版を再検討する場合は、上記の頁から案・部位・角度・条件ごとに採否を記録する。現在のレビュー対象は冒頭のFINAL-REVIEW-R1で、BODY-R5と確認済みv09を引き継ぐ。
+保存したPDFの全30頁を開き直し、画像178配置の画素一致、寸法450表示値、横並び、文字の収まりを検版した。GitHub固定コミット `801b8eff162439015776843d5a23d41cf5c1c14b` を別の取得先へ取り直し、PDF30頁・編集モデル30点・全330ファイルの同一性を確認した。[再取得記録](proof/publication-verification.json)。この30頁版を再検討する場合は、上記の頁から案・部位・角度・条件ごとに採否を記録する。現在のレビュー対象は冒頭のFINAL-REVIEW-R2で、BODY-R5と確認済みv09を引き継ぐ。
 
 推奨はN0を比較基準にし、E1/N0/E2/E3の輪郭とV群の量感を独立に選ぶ構成。代表的な筋肉の量感はV2で確認できる。これは本編標準寸法の採用確定ではない。
 
@@ -337,8 +345,8 @@ Blockbenchでの実開き・編集・再保存、MOD実機、関節可動域、�
 
 ## 次のチャットで再開するとき
 
-1. 同じ作業ブランチ `work/bust-deformation-v05` の先頭と[最終レビュー索引](final-review-r1/README.md)、[刊行・固定保存記録](final-review-r1/publication-audit.md)を確認する。後続の保存があれば優先し、完了済みの図版・PDF・原本は作り直さない。引継ぎ元の[BODY-R5](body-r5/README.md)と[v09](bust-cube-study/v09/README.md)は保存履歴として参照する。
-2. 標準入力は男性B-M2 v16・女性B-F2 v17。現在の[92ケース台帳](final-review-r1/data/cases.json)、[38姿勢](final-review-r1/data/postures.json)、[寸法](final-review-r1/data/measurements.csv)、[変形規則](final-review-r1/deformation-design.md)、[採否・残件](final-review-r1/decision-register.md)を照合する。引継ぎ元の[72ケース台帳](body-r5/data/cases.json)は元原本の追跡用で、旧胸メッシュや不合格試作値を新規則の有効入力へ混ぜない。
-3. 原本・図版・PDFのハッシュと固定コミット再取得の記録を確認する。数値PASS、目視検版、保存後の再取得、Blockbench GUI実開き、ユーザー採用を同一視しない。不足または指示された差分だけ進める。
-4. 最終レビューPDFは2頁→5〜6頁→17〜25頁→29〜32頁→33〜44頁→45〜51頁。標準統合、体格・胸、姿勢、年齢・身長、測定・UVを見る。標準女性の身構え追加2°と、低身長・薄胸のS制限は明示候補として判断する。全頁対応と原本リンクは[索引](final-review-r1/README.md)を使う。
-5. 過去の版を扱うときだけ、その版の原本・頁索引・刊行記録を参照する。正式採用、mainへのマージ、01-02、肌・服、MOD実装、Codex起動へ自動で進まない。
+1. 同じ作業ブランチ `work/bust-deformation-v05` の先頭と[R2画像付き索引](final-review-r2/README.md)、[刊行・固定保存記録](final-review-r2/publication-audit.md)を確認する。後続の保存があれば優先し、図版・PDF・原本を全件作り直さない。引継ぎ元の[R1](final-review-r1/README.md)、[BODY-R5](body-r5/README.md)、[v09](bust-cube-study/v09/README.md)は保存履歴として参照する。
+2. 標準入力は男性B-M2 v16、女性B-F2 v17の非胸要素＋v09の胸2箱。[112ケース台帳](final-review-r2/data/cases-combined.json)、[64姿勢](final-review-r2/data/postures-combined.json)、[完全精度寸法](final-review-r2/data/measurements-combined.json)、[胸規則](final-review-r2/bust-design.md)、[年齢規則](final-review-r2/age-design.md)、[採否・必須残件](final-review-r2/decision-register.md)を照合する。継承した[R1基礎変形規則](final-review-r1/deformation-design.md)と元原本を追跡し、不成立9原本を候補342原本へ混ぜない。
+3. 必須の[実アプリ対象96件](final-review-r2/data/application-checklist.json)は全件未実施。開く→別名保存→再読込を実際に行い、形・回転・UV・内蔵画像と保存先SHAを記録する。数値PASS、PDF目視検版、固定保存後の再取得、Blockbench実アプリ再現、ユーザー採用を同一視しない。必須証拠が欠けたまま完成扱いにしない。
+4. 100頁PDFは **2頁→28〜39頁→52〜53頁→64〜82頁→86頁→92頁→99頁** から見る。胸の独立入力・基準角と不成立、姿勢差分、年齢・身長・体格、静的寸法、UVと編集再現、採否を確認する。全頁の対応図・原本は[R2索引](final-review-r2/README.md)から選び、変更の影響が及ぶ派生だけを再検証する。
+5. 過去の版を扱うときだけ、その版の原本・頁索引・刊行記録を参照する。履歴にある未設定・不採用・不許容を、現在の測定済み状態や別原本の合否へ読み替えない。正式採用、mainへのマージ、01-02、肌・服、MOD実装、Codex起動へ自動で進まない。
