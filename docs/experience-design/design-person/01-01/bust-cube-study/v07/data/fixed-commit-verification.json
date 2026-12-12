@@ -1,0 +1,633 @@
+{
+  "publication_commit": "5c0951c2f72eb48047f4881a2ca6cf8946937f4c",
+  "work_branch": "work/bust-deformation-v05",
+  "retrieval": "separately fetched Git object store; immutable commit git show",
+  "verified_artifacts": [
+    {
+      "path": ".gitignore",
+      "bytes": 19,
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 4454,
+      "sha256": "4eba7f533ee29b9e4d4bed5b5bf67953db31043db61b5ebb4cf670c34cbd6e21",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/appearance-review.json",
+      "bytes": 13688,
+      "sha256": "59d46ba58cf49a494765904992114700784b805e57c0f274b1401a7ff9dea8af",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/cases.json",
+      "bytes": 4242,
+      "sha256": "d116b7d21485e9dec011471815a76973fe1d7ace72d0f8eda2da7fdafc54e5d8",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/connection-audit.json",
+      "bytes": 105389,
+      "sha256": "3585e432e2b03c355fafe66acd6fdd61322322c238ec40bd8cf1d907f35eacdd",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/diagnostic-figures.json",
+      "bytes": 58196,
+      "sha256": "080f3c6be36a3013e50c397185a911f1be8d6155c32b6c1a2e3b399df7733e4e",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/page-map.json",
+      "bytes": 2305,
+      "sha256": "c9e176fd2db42926844046aab59bbc841d30b26c9d33224e52c7c592f00b9fd5",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/pdf-independent-review.json",
+      "bytes": 9391,
+      "sha256": "fd73ddd3b94cd0df97a1b2e65dab08c77918cc94eaf5ac466b4d0a06748342d2",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/pdf-layout-audit.json",
+      "bytes": 80800,
+      "sha256": "dd83447061c83c1099907ccba2b20ad90aa7bb916af4d7ee2c379cf2334ba473",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/pdf-primary-review.json",
+      "bytes": 2228,
+      "sha256": "88e9e9bb5bb7ca706d6d3c5f3ffbd614bae1c7a486a8d09d5ddf7c25110ff450",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/reference-provenance.json",
+      "bytes": 1088,
+      "sha256": "74c4a6518e7a0545e6c1d7ea8d2de0556e9069bd8732664ea9fa0f234d1ebb7e",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/render-manifest.json",
+      "bytes": 31459,
+      "sha256": "f77cace755b937600f229163f0ef86563ed8eabf845590d10c98117f3f4113a4",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/semantic-audit.json",
+      "bytes": 47304,
+      "sha256": "ebee290dbf66a2563abfff60262235c2f042dcd30d321ed23a538f6913d01446",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/source-preservation.json",
+      "bytes": 3736,
+      "sha256": "97cea253f914b4fd9c16117808ff71f7a590cecefd7bbb452f62900680f48c14",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/stage-gate.json",
+      "bytes": 533,
+      "sha256": "d5f70ff62b17cf7e8b65074bee55a54852d08db75f7d93bd9f3f8d9c9cbbf219",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/tip-face-audit.json",
+      "bytes": 120278,
+      "sha256": "570120560ccabab6519344e0ad62c2faaba358ea3d04f6d0cedb742af6021054",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "data/zip-audit.json",
+      "bytes": 966,
+      "sha256": "85e7a772c063431553377cae6a1f835e5f6538bd14a2560d67d13313e3fedee5",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "design.md",
+      "bytes": 9612,
+      "sha256": "2392d521550bef68a167929abb209f39e2a782beaad1a7248c3b415c293c0946",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "editable-models.zip",
+      "bytes": 17489,
+      "sha256": "3b7e6013e433fa68cb993c0a38b879674e1e010ea8a95b653398da1730e67715",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/README.md",
+      "bytes": 1199,
+      "sha256": "171aea5f63c1b5b3ac099080eabd66e5b8d9a3dc2c6200aaff4c5472e74464b1",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-after__horizontal-section.png",
+      "bytes": 67850,
+      "sha256": "ae5653443f00965e042539be226fdcd75bf99cf3cba8219f06495facf2a64536",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-after__lower-front-gap.png",
+      "bytes": 90095,
+      "sha256": "b14c85176f9ccca071a88fe012cb12853e2b48cacdb087df1151e2e4bb2ef080",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-after__lower-side-gap.png",
+      "bytes": 91903,
+      "sha256": "ba43b934ff7733d820e5b874cc5651f155bfe33a01c773127165fe81d10432d7",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-after__root-gap-boundary.png",
+      "bytes": 90385,
+      "sha256": "0760215e487c09f0db946e5a539ca6d683146ac0b92cec7c7d53379b58bf3280",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-after__root-gap-interior.png",
+      "bytes": 97224,
+      "sha256": "068677ed3335b1cdc90668d7279179dfa62e567675c7e61d6f500819adaec642",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-after__side-section.png",
+      "bytes": 69246,
+      "sha256": "45ad09a77cd1e833b3a6927b954c307dd896cd385416627558cb0d74f246bb65",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-after__tip-face-uv.png",
+      "bytes": 84734,
+      "sha256": "9f4ffd8b505a854245667f931e652b271bb1e525fa7dfaf783b10ff79a65f0a5",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-after__tip-projection.png",
+      "bytes": 87783,
+      "sha256": "153a328e870661d166300be0db18dc45a9bc7861bed2223f7318b019ea244922",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-before__horizontal-section.png",
+      "bytes": 67773,
+      "sha256": "36c05e6b234b970d6f59a6f402eae100fb370b94c2f4e7f536086a14005c9b65",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-before__side-section.png",
+      "bytes": 69113,
+      "sha256": "56feacd50fb0b6ef16232b4c0c56add0b991a0f41fab3cf779f37bca78f4d0f6",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-before__tip-face-uv.png",
+      "bytes": 95638,
+      "sha256": "1e4135db2a57263a5cd500f2fa931c35ed68be32ae20e952c2c1df258a7cb4fc",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/D-before__tip-projection.png",
+      "bytes": 93328,
+      "sha256": "7fba6d396181953aa4419985a8c3e92f0dd37c6087e610d9e3a8833676d1c658",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/U-reference__horizontal-section.png",
+      "bytes": 73227,
+      "sha256": "f7bbe03f0ecc0974216b51bba3a3374506cb720b624376b0f8440bcfde0748e2",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "figures/diagnostics/U-reference__side-section.png",
+      "bytes": 74591,
+      "sha256": "0ded8c58275380859f8d2fb5c4e4eccd659302125ac2a3841d06d0077d8c773a",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "models/D-standard.bbmodel",
+      "bytes": 48317,
+      "sha256": "0df45f148d5f4efcb2d0d0641e9d4433bf7627443e52251e1b32b2e0dc1f4f26",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "models/README.md",
+      "bytes": 1277,
+      "sha256": "8987d7fda596db4356eefcf8ec4e644420375824fe8f2f6a0e787832f71cc763",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "references/D-standard-v06.bbmodel",
+      "bytes": 48281,
+      "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "references/U-standard-v06.bbmodel",
+      "bytes": 48281,
+      "sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__back.json",
+      "bytes": 1443,
+      "sha256": "a9271d83c47801035d4d08515a71f34ab1153cc77e68b22ab1b105c839f65422",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__back.png",
+      "bytes": 4788,
+      "sha256": "8948115e646b12cb1d36081ad43eb6fe6c7f7b23b88054dff5327686eff04d75",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__front.json",
+      "bytes": 1450,
+      "sha256": "86a5f31a8dc3b94067185aac0ba2c9de4dea3a18a338382de3d23b1e254bfdf6",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__front.png",
+      "bytes": 17373,
+      "sha256": "805fb3a711f175dc3e92e6a5ee9a92fc295e5cab513de0a50a1536cde615d286",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__oblique_under.json",
+      "bytes": 1518,
+      "sha256": "0720479b8c5492789f2ef675c8b3d7d4b4207e1c7af0b52ba8e4a62da79567c6",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__oblique_under.png",
+      "bytes": 22542,
+      "sha256": "00eac83d599e6be757023c8f134dc8c85d0c9d015ccb802d0c8277d910f2b175",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__side.json",
+      "bytes": 1444,
+      "sha256": "bebb8a762df1f2cda42d7f3e8d5ea1774f8947f49a23ac48c5d32841a0e9bea2",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__side.png",
+      "bytes": 7919,
+      "sha256": "e4fc937007492d2370c3a4795455dc2613c96fd7025690c6b2a8690c6e539901",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__tip_under.json",
+      "bytes": 1550,
+      "sha256": "dbe4d9abfb863ec39afd6809eda2bb1769043c7a9d92b892e5384f786c10c03f",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-after__tip_under.png",
+      "bytes": 12070,
+      "sha256": "667f3d12db47853847e5314c0271136059a1d0451fd2697e8d82b47058cdbc64",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__back.json",
+      "bytes": 1453,
+      "sha256": "d1147d6be4f5536455f502773032aca024899be77bb3d9bb5504ab366802cda2",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__back.png",
+      "bytes": 4472,
+      "sha256": "2f7f180e479dfc2f894d4d502ed9efabdcf0abe104442fa78e1f3a2d24f28142",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__front.json",
+      "bytes": 1460,
+      "sha256": "256b9babf6fd4e951214571d0870bac89ae6f54ddf597dc8013bd54ea6e252af",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__front.png",
+      "bytes": 17549,
+      "sha256": "6d8b5650580df96e6487812e2d2d5df824a0ab4119ff6d02d0f4c60daf681156",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__oblique_under.json",
+      "bytes": 1528,
+      "sha256": "328dc18b9aa67fc8e11279d847c6bc7f2e9669835baf5ca9f4e6f3c339d2948e",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__oblique_under.png",
+      "bytes": 27000,
+      "sha256": "edc9e134172447336ba0bca978208646d2bb86ebd28380effd755ba46a68bc55",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__side.json",
+      "bytes": 1454,
+      "sha256": "9a532bda6aa5ed1dab6ad5a03f8d1eb6b255f7163741658bfe57c1e3e210f200",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__side.png",
+      "bytes": 6828,
+      "sha256": "94a5983bc9abd4f5967f4990e73e8d268247dfc43430fd49d52b730cff9117f8",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__tip_under.json",
+      "bytes": 1560,
+      "sha256": "416d4dcfb45acd03b9e23371817ebd464b9915db17f71c54f9240b5409026af1",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/D-before__tip_under.png",
+      "bytes": 10992,
+      "sha256": "b678aec7b2ae21eff15f82c9602fa3c55971cca3ca0c9a0835e2de7d59ff1405",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__back.json",
+      "bytes": 1459,
+      "sha256": "32f2dba41e7b4600ccc1ea012e58d15c411bd060efa64aecd9c0607abebe1fde",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__back.png",
+      "bytes": 4538,
+      "sha256": "f67486943a43fccf626715ddf6a574d6cf64f377d4a87173fcbe560f6b5da3a4",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__front.json",
+      "bytes": 1465,
+      "sha256": "f2cc2f58c6ae5e79546d55122f3dd1373114609f9148f3b71daab78144bc5ce8",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__front.png",
+      "bytes": 14943,
+      "sha256": "e3ae1e481a84b02f2cca24512d3aeded42e44d3dd54f28e4094bed91d0f4bfcf",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__oblique_under.json",
+      "bytes": 1533,
+      "sha256": "c3f5577f61871d926f9b9f2945c0650ba072c5e2839da8003d897f4c777b5c13",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__oblique_under.png",
+      "bytes": 23447,
+      "sha256": "321ad6a73472355eae67b9d6bfa20f87f9e2b4da9391c92aea347de951834fc0",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__side.json",
+      "bytes": 1460,
+      "sha256": "e5a1424f47711fd4f8b65e4b4b498b55e6403be35e510d0adcd9b6c491bac7db",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__side.png",
+      "bytes": 7456,
+      "sha256": "4e17db8e5af35c3462a70e455512441bed0c2bbe07b55af59b5066fb645c086e",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__tip_under.json",
+      "bytes": 1566,
+      "sha256": "eb1bdc16bb90efacb37a9b6aad8b767e86fd75a5fb0464600517533fa00b1f1b",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "renders/U-reference__tip_under.png",
+      "bytes": 11226,
+      "sha256": "01896f78662e08aa43fec4fb8b729711793896e714399ba350cbcb4ea15217ee",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "request.md",
+      "bytes": 1924,
+      "sha256": "57a134893363681eed24d35eeff86d68d17a67a408286ec61803aaea8f69d3cc",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "review.pdf",
+      "bytes": 2150734,
+      "sha256": "0cf345a1e2bbb65bd10e87978416b7eceac1128b792521ce1e521c8ec7f50353",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "sources.md",
+      "bytes": 4790,
+      "sha256": "8d20845c72675a44c97f805841412b8837b28916f2d063dd44367a9abbf29c09",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "tools/audit_tip_face.py",
+      "bytes": 14798,
+      "sha256": "0f27983397d3cb118c4b353f928cd82e456bd9b4af4742597f7e51a99c8a4945",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "tools/build_standard.py",
+      "bytes": 4971,
+      "sha256": "c017153ecf696188d16ac93cf0212ecc084d0ce92f53d1b46065db2d5a99c2b7",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "tools/compose_review.py",
+      "bytes": 19642,
+      "sha256": "22e15bc810aad6c533ede8cb117d5ecf4c79ecec7c4ed2e6d6829e47d802a325",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "tools/draw_diagnostics.py",
+      "bytes": 21746,
+      "sha256": "8550809f93921f03741d59b1ce782ecf6bbb44ab1c40a7d981559d5293414e88",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "tools/finalize_package.py",
+      "bytes": 3315,
+      "sha256": "a91f9cd6545168869e5c9361925cf881c0bb2d8f373ce1eeef889e0d849f9b9c",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "tools/render_review.py",
+      "bytes": 2946,
+      "sha256": "1a70122a81c2d07a3e2a33fec8f1d0cab41f6e168bc134dfa0ed742e1f93b016",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "tools/verify_connections.py",
+      "bytes": 17148,
+      "sha256": "412142074eb6da431944644249ec2e14626cdd2cd60835684b8a7b079fe803a2",
+      "matches_reviewed_local": true
+    },
+    {
+      "path": "tools/verify_publication.py",
+      "bytes": 3663,
+      "sha256": "1fe559bbd829ee92cdb1c721de2af1d7ae6254006ed5482a45b13f79c9584798",
+      "matches_reviewed_local": true
+    }
+  ],
+  "verified_artifact_count": 79,
+  "protected_v06_models": [
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-large.bbmodel",
+      "sha256": "796e8875c6b1c6fb86d86b4855e2107aac32c71a2bfab621fb9c32b6a2895019",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-opening-04.bbmodel",
+      "sha256": "22bac1a8937b6340a28fe134ba3cd504650d66cab238ae1df79c9280ba8ffbdf",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-opening-12.bbmodel",
+      "sha256": "39f77c665ad1bb4ed205e56766490000c2736720f4520af73538f3201f7fb4aa",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-small.bbmodel",
+      "sha256": "3d7b529c92cf964bb2301049bf8b84b8bbfb56d059c27db5b8d864915bd9f8ef",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-standard.bbmodel",
+      "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-large.bbmodel",
+      "sha256": "350f0f9b1bfdeb54f332d24691673e009dc0a846530488a476997007e94ff78d",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-small.bbmodel",
+      "sha256": "a329302dd5513117c8cf0a2ad06435f75b87f412fa4928eddde54530a0cd65cf",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-standard.bbmodel",
+      "sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/lean-D-large.bbmodel",
+      "sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/lean-U-large.bbmodel",
+      "sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/thin-D-large.bbmodel",
+      "sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18",
+      "unchanged": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/thin-U-large.bbmodel",
+      "sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb",
+      "unchanged": true
+    }
+  ],
+  "pdf": {
+    "path": "review.pdf",
+    "pages": 12,
+    "bytes": 2150734,
+    "sha256": "0cf345a1e2bbb65bd10e87978416b7eceac1128b792521ce1e521c8ec7f50353",
+    "all_pages_reopened_and_rendered": true,
+    "all_pixels_equal_to_reviewed_pages": true,
+    "page_checks": [
+      {
+        "page": 1,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "acac3feb4bef2ddfad7a296ed4cb3ce9e6599d9fafaf3f64895d629a326e80ae"
+      },
+      {
+        "page": 2,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "6b7f3011786716d3b58ecaa00246154b38ec10817cfb7905af99c17a2f4eb11c"
+      },
+      {
+        "page": 3,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "20c37320a618de1f7fb903ccc1fc1db005d050aab0bdfcf4d559d9b36b3447d0"
+      },
+      {
+        "page": 4,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "cdb18bf026f7b59c666f0651ce0dcae93e2d15a518f9351b42a427a565b5f878"
+      },
+      {
+        "page": 5,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "e572c6e284b90d6a78bec4c7a7db0029e550537331c3b5b4af8252129611eb54"
+      },
+      {
+        "page": 6,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "8348b25df284847c2b74ace372b5ec9683c8691b68092b95f204058bdf0c9428"
+      },
+      {
+        "page": 7,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "e3333df7494d57dca2c9014c89d7f083bd3c0e8eaf7bf5b17957ddbed949b64a"
+      },
+      {
+        "page": 8,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "f046577a95acecb3c6e9bcc52dee06fc4a7ef5254f8f55e5fe9697ea8229ee3e"
+      },
+      {
+        "page": 9,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "aa5068475bbd30b776e28f67b8f573ffb743ed431d12c3f7adfe13d0a3e0898f"
+      },
+      {
+        "page": 10,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "c7fa256ee0f1bd454d3c82d9603d25b22ebfd575dc8e4db3d9a4b5835a796c21"
+      },
+      {
+        "page": 11,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "d15e08c7601bfe001dc5e60a3c99dfe9a1c657adf40fa4aeca661b1ddec59a8e"
+      },
+      {
+        "page": 12,
+        "pixels_equal_to_reviewed_page": true,
+        "render_sha256": "ea9ed67efaea09a57d8d2ad0962307cd4cc654ad7d8c28b221382e4dbb9467f3"
+      }
+    ]
+  },
+  "models_parsed": [
+    {
+      "path": "models/D-standard.bbmodel",
+      "elements": 29,
+      "json_parsed": true
+    },
+    {
+      "path": "references/D-standard-v06.bbmodel",
+      "elements": 29,
+      "json_parsed": true
+    },
+    {
+      "path": "references/U-standard-v06.bbmodel",
+      "elements": 29,
+      "json_parsed": true
+    }
+  ],
+  "formal_adoption": false,
+  "overall": "PASS"
+}

@@ -49,7 +49,25 @@ v06の12モデルは固定コミットからのSHA-256と一致。上向きはU-
 
 ## 6. GitHub保存後の照合
 
-保存コミットからの独立再取得は保存後にこの節と `data/fixed-commit-verification.json` へ追記する。検版済みPDFと編集原本の内容は、この記録の追記時に変更しない。
+2026-12-12 JSTに、同じ作業ブランチ `work/bust-deformation-v05` へ刊行コミット `5c0951c2f72eb48047f4881a2ca6cf8946937f4c` を保存。その固定コミットを別のGitオブジェクト保管先へ取得し直し、次を照合した。結果は **PASS**。ここでのPASSは保存・再取得の一致を示し、形状の総合合格や正式採用を示さない。
+
+| 照合対象 | 結果 |
+|---|---|
+| 成果台帳の79点 | 全件のバイト数・SHA-256が検版済み手元原本と一致 |
+| PDF | 12頁・2,150,734 bytes・第5節のSHA-256と一致 |
+| 全頁の再描画 | 固定コミットのPDFを全12頁描画。検版済み全12頁と画素単位で一致 |
+| 今回の編集原本と比較用原本 | 3点を再取得してJSONとして開き直し。内容とハッシュが一致 |
+| 保護対象のv06原本 | 12点すべてが起点と同じSHA-256。上向き5点を含む |
+| 原本ZIP | 台帳のSHA-256と一致。内包原本は保存前のZIP監査どおり |
+
+全件の結果は [fixed-commit-verification.json](data/fixed-commit-verification.json)。照合スクリプトは [verify_publication.py](tools/verify_publication.py)。この節の追記では、PDF・モデル・図版・設計値を変更していない。
+
+固定リンク：
+
+- [12頁レビューPDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/5c0951c2f72eb48047f4881a2ca6cf8946937f4c/docs/experience-design/design-person/01-01/bust-cube-study/v07/review.pdf)
+- [D-standard編集原本](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/5c0951c2f72eb48047f4881a2ca6cf8946937f4c/docs/experience-design/design-person/01-01/bust-cube-study/v07/models/D-standard.bbmodel)
+- [編集・比較原本ZIP](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/5c0951c2f72eb48047f4881a2ca6cf8946937f4c/docs/experience-design/design-person/01-01/bust-cube-study/v07/editable-models.zip)
+- [v07索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/5c0951c2f72eb48047f4881a2ca6cf8946937f4c/docs/experience-design/design-person/01-01/bust-cube-study/v07/README.md)
 
 ## 7. 次のレビュー
 
