@@ -1,0 +1,257 @@
+{
+  "fixed_inputs_except_anchor_x": {
+    "edge_u": 2.8,
+    "yaw_deg": 0.5,
+    "pitch_deg": 71.0,
+    "anchor_x_u": 0.2825615442989473,
+    "top_clearance_u": 0.02,
+    "front_inset_u": 0.02
+  },
+  "trials": [
+    {
+      "posture_key": "forward",
+      "anchor_x_u": 0.2825615442989473,
+      "status": "FAIL",
+      "external_intersections": [
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6864981157958945,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 2.3655034456299027,
+          "outside_chest_u": 0.008212555263940713,
+          "maximum_signed_chest_plane_distance_u": 0.008212555263940713,
+          "inside_chest": false
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6864981157958945,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 2.365503445629902,
+          "outside_chest_u": 0.008212555263940713,
+          "maximum_signed_chest_plane_distance_u": 0.008212555263940713,
+          "inside_chest": false
+        }
+      ],
+      "nonbreast_geometry_preserved": true
+    },
+    {
+      "posture_key": "forward",
+      "anchor_x_u": 0.15,
+      "status": "FAIL",
+      "external_intersections": [
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.5539416190343633,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.61731117079325,
+          "outside_chest_u": 0.008159186242084449,
+          "maximum_signed_chest_plane_distance_u": 0.008159186242084449,
+          "inside_chest": false
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.5539416190343625,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.617311170793241,
+          "outside_chest_u": 0.008159186242084449,
+          "maximum_signed_chest_plane_distance_u": 0.008159186242084449,
+          "inside_chest": false
+        }
+      ],
+      "nonbreast_geometry_preserved": true
+    },
+    {
+      "posture_key": "forward",
+      "anchor_x_u": 0.1,
+      "status": "FAIL",
+      "external_intersections": [
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.503943522881154,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.3381396578046516,
+          "outside_chest_u": 0.008139056338597905,
+          "maximum_signed_chest_plane_distance_u": 0.008139056338597905,
+          "inside_chest": false
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.5039435228811535,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.3381396578046432,
+          "outside_chest_u": 0.008139056338597905,
+          "maximum_signed_chest_plane_distance_u": 0.008139056338597905,
+          "inside_chest": false
+        }
+      ],
+      "nonbreast_geometry_preserved": true
+    },
+    {
+      "posture_key": "forward",
+      "anchor_x_u": 0.05,
+      "status": "PASS",
+      "external_intersections": [],
+      "nonbreast_geometry_preserved": true
+    },
+    {
+      "posture_key": "braced",
+      "anchor_x_u": 0.2825615442989473,
+      "status": "FAIL",
+      "external_intersections": [
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.7108098155871208,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.781781434263225,
+          "outside_chest_u": 0.1713837041977142,
+          "maximum_signed_chest_plane_distance_u": 0.1713837041977142,
+          "inside_chest": false
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.7108098155871208,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.7817814342632114,
+          "outside_chest_u": 0.17138370419771398,
+          "maximum_signed_chest_plane_distance_u": 0.17138370419771398,
+          "inside_chest": false
+        }
+      ],
+      "nonbreast_geometry_preserved": true
+    },
+    {
+      "posture_key": "braced",
+      "anchor_x_u": 0.15,
+      "status": "FAIL",
+      "external_intersections": [
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.5782533188255892,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.157712692297232,
+          "outside_chest_u": 0.06686824585319417,
+          "maximum_signed_chest_plane_distance_u": 0.06686824585319417,
+          "inside_chest": false
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.5782533188255887,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.1577126922972283,
+          "outside_chest_u": 0.06686824585319373,
+          "maximum_signed_chest_plane_distance_u": 0.06686824585319373,
+          "inside_chest": false
+        }
+      ],
+      "nonbreast_geometry_preserved": true
+    },
+    {
+      "posture_key": "braced",
+      "anchor_x_u": 0.1,
+      "status": "FAIL",
+      "external_intersections": [
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.5282552226723802,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 0.9569024724129539,
+          "outside_chest_u": 0.026745224681911095,
+          "maximum_signed_chest_plane_distance_u": 0.026745224681911095,
+          "inside_chest": false
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.5282552226723798,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 0.9569024724129501,
+          "outside_chest_u": 0.026745224681909763,
+          "maximum_signed_chest_plane_distance_u": 0.026745224681909763,
+          "inside_chest": false
+        }
+      ],
+      "nonbreast_geometry_preserved": true
+    },
+    {
+      "posture_key": "braced",
+      "anchor_x_u": 0.05,
+      "status": "PASS",
+      "external_intersections": [],
+      "nonbreast_geometry_preserved": true
+    }
+  ],
+  "declared_candidate_anchor_x_u": 0.05,
+  "automatic_fitting": false,
+  "selection_reason_ja": "0.28256/0.15/0.10uは前かがみ又は身構えの交差が残る。0.05uは両姿勢で交差を解消し、中央の隙間は約0.10035u。狭い中央と開き0.5°の外観は要判断。"
+}

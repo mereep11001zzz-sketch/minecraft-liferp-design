@@ -1,0 +1,553 @@
+{
+  "domains": [
+    {
+      "input_shape": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        3.6000000000000014,
+        3.2
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.32724940752360343
+        ],
+        "top_clearance_u": [
+          0.0,
+          0.04095715584187687
+        ],
+        "front_inset_u": [
+          -0.0,
+          0.18862812662137296
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [],
+      "containment_domain_nonempty": true,
+      "translation_cannot_repair_empty_domain": false,
+      "vertical_span_u": 3.5590428441581254,
+      "required_chest_depth_u": 3.011371873378627,
+      "required_right_root_extent_from_anchor_u": 2.7727505924763967,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false,
+      "id": "domain-standard-v09-unchanged",
+      "source": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+      "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+      "requested_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      }
+    },
+    {
+      "input_shape": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.35
+        ],
+        [
+          3.1,
+          21.8,
+          1.35
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        3.6000000000000014,
+        2.7
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.32724940752360343
+        ],
+        "top_clearance_u": [
+          0.0,
+          0.04095715584187687
+        ],
+        "front_inset_u": [
+          -0.0,
+          -0.31137187337862704
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [
+        "front_inset_u"
+      ],
+      "containment_domain_nonempty": false,
+      "translation_cannot_repair_empty_domain": true,
+      "vertical_span_u": 3.5590428441581254,
+      "required_chest_depth_u": 3.011371873378627,
+      "required_right_root_extent_from_anchor_u": 2.7727505924763967,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false,
+      "id": "domain-thin-v09-unchanged",
+      "source": "docs/experience-design/design-person/01-01/final-review-r1/models/F-thorax-low-cube-middle__measurement.bbmodel",
+      "source_sha256": "f8a0287cd1da58118d10dca825e7f32c4379358473cfd16848bd8a36bf155932",
+      "requested_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      }
+    },
+    {
+      "input_shape": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.03,
+          18.2,
+          -1.31
+        ],
+        [
+          3.03,
+          21.8,
+          1.31
+        ]
+      ],
+      "chest_size_u": [
+        6.06,
+        3.6000000000000014,
+        2.62
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.25724940752360315
+        ],
+        "top_clearance_u": [
+          0.0,
+          0.04095715584187687
+        ],
+        "front_inset_u": [
+          -0.0,
+          -0.3913718733786271
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [
+        "front_inset_u"
+      ],
+      "containment_domain_nonempty": false,
+      "translation_cannot_repair_empty_domain": true,
+      "vertical_span_u": 3.5590428441581254,
+      "required_chest_depth_u": 3.011371873378627,
+      "required_right_root_extent_from_anchor_u": 2.7727505924763967,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false,
+      "id": "domain-lean-v09-unchanged",
+      "source": "docs/experience-design/design-person/01-01/final-review-r1/models/F-lean__measurement.bbmodel",
+      "source_sha256": "62f714ea6f1a0daf9dd11e79ca587b7f33e8bc2cf71e5879ee8a817a28694e22",
+      "requested_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      }
+    },
+    {
+      "input_shape": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          15.64,
+          -1.6
+        ],
+        [
+          3.1,
+          18.6,
+          1.6
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        2.960000000000001,
+        3.2
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.32724940752360343
+        ],
+        "top_clearance_u": [
+          0.0,
+          -0.5990428441581237
+        ],
+        "front_inset_u": [
+          -0.0,
+          0.18862812662137296
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [
+        "top_clearance_u"
+      ],
+      "containment_domain_nonempty": false,
+      "translation_cannot_repair_empty_domain": true,
+      "vertical_span_u": 3.5590428441581254,
+      "required_chest_depth_u": 3.011371873378627,
+      "required_right_root_extent_from_anchor_u": 2.7727505924763967,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false,
+      "id": "domain-low-v09-unchanged",
+      "source": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-25-low__measurement.bbmodel",
+      "source_sha256": "a518ffcfae0f37647129506a305b4fc60f0c0bea6f3014f8f866c1a3d11cebc1",
+      "requested_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      }
+    }
+  ],
+  "placement_only_scope": "Fixed S, yaw, pitch; solve anchor a,q,d. Empty domain is a geometric impossibility under the specified cube/faces rules.",
+  "candidate_domains": [
+    {
+      "id": "bust-s220-face60",
+      "input_shape": {
+        "edge_u": 2.2,
+        "yaw_deg": 8.0,
+        "pitch_deg": 60.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        3.6000000000000014,
+        3.2
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.9214102487685456
+        ],
+        "top_clearance_u": [
+          0.0,
+          0.5947441116742347
+        ],
+        "front_inset_u": [
+          -0.0,
+          1.007105108896996
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [],
+      "containment_domain_nonempty": true,
+      "translation_cannot_repair_empty_domain": false,
+      "vertical_span_u": 3.005255888325765,
+      "required_chest_depth_u": 2.192894891103004,
+      "required_right_root_extent_from_anchor_u": 2.1785897512314545,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false
+    },
+    {
+      "id": "bust-s180-fixed-direction",
+      "input_shape": {
+        "edge_u": 1.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        3.6000000000000014,
+        3.2
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          1.3175174762651736
+        ],
+        "top_clearance_u": [
+          0.0,
+          1.3120438858983476
+        ],
+        "front_inset_u": [
+          -0.0,
+          1.264118081399454
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [],
+      "containment_domain_nonempty": true,
+      "translation_cannot_repair_empty_domain": false,
+      "vertical_span_u": 2.2879561141016524,
+      "required_chest_depth_u": 1.9358819186005463,
+      "required_right_root_extent_from_anchor_u": 1.7824825237348265,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false
+    },
+    {
+      "id": "bust-s250-fixed-direction",
+      "input_shape": {
+        "edge_u": 2.5,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        3.6000000000000014,
+        3.2
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.6243298281460743
+        ],
+        "top_clearance_u": [
+          0.0,
+          0.42228317485881917
+        ],
+        "front_inset_u": [
+          -0.0,
+          0.511275113054797
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [],
+      "containment_domain_nonempty": true,
+      "translation_cannot_repair_empty_domain": false,
+      "vertical_span_u": 3.1777168251411836,
+      "required_chest_depth_u": 2.688724886945203,
+      "required_right_root_extent_from_anchor_u": 2.475670171853926,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false
+    },
+    {
+      "id": "bust-low-s280-explicit-face87",
+      "input_shape": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 87.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          15.64,
+          -1.6
+        ],
+        [
+          3.1,
+          18.6,
+          1.6
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        2.960000000000001,
+        3.2
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.3272494075236039
+        ],
+        "top_clearance_u": [
+          0.0,
+          0.017296625206952854
+        ],
+        "front_inset_u": [
+          -0.0,
+          0.041364683156644766
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [],
+      "containment_domain_nonempty": true,
+      "translation_cannot_repair_empty_domain": false,
+      "vertical_span_u": 2.9427033747930493,
+      "required_chest_depth_u": 3.1586353168433554,
+      "required_right_root_extent_from_anchor_u": 2.772750592476396,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false
+    },
+    {
+      "id": "bust-thin-s280-explicit-opening0p5",
+      "input_shape": {
+        "edge_u": 2.8,
+        "yaw_deg": 0.5,
+        "pitch_deg": 71.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.35
+        ],
+        [
+          3.1,
+          21.8,
+          1.35
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        3.6000000000000014,
+        2.7
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.30010661542032047
+        ],
+        "top_clearance_u": [
+          0.0,
+          0.04095715584187687
+        ],
+        "front_inset_u": [
+          -0.0,
+          0.028214495786824667
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [],
+      "containment_domain_nonempty": true,
+      "translation_cannot_repair_empty_domain": false,
+      "vertical_span_u": 3.559042844158126,
+      "required_chest_depth_u": 2.6717855042131755,
+      "required_right_root_extent_from_anchor_u": 2.7998933845796796,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false
+    },
+    {
+      "id": "bust-s290-volume-comparison",
+      "input_shape": {
+        "edge_u": 2.9,
+        "yaw_deg": 4.0,
+        "pitch_deg": 74.0
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "chest_size_u": [
+        6.2,
+        3.6000000000000014,
+        3.2
+      ],
+      "intervals_u": {
+        "anchor_x_u": [
+          0.0,
+          0.20706425424650998
+        ],
+        "top_clearance_u": [
+          0.0,
+          0.01299274990957855
+        ],
+        "front_inset_u": [
+          -0.0,
+          0.21683790493845168
+        ]
+      },
+      "a_lower_open": true,
+      "q_upper_open": true,
+      "minimum_bottom_margin_u": 1e-08,
+      "empty_axes": [],
+      "containment_domain_nonempty": true,
+      "translation_cannot_repair_empty_domain": false,
+      "vertical_span_u": 3.587007250090422,
+      "required_chest_depth_u": 2.9831620950615485,
+      "required_right_root_extent_from_anchor_u": 2.89293574575349,
+      "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+      "automatic_input_adjustment": false
+    }
+  ]
+}

@@ -1,0 +1,832 @@
+{
+  "after": {
+    "id": "posture-F-standard-braced",
+    "sex": "F",
+    "body_case": "standard",
+    "posture_key": "braced",
+    "label_ja": "身構える",
+    "parameters": {
+      "label": "身構える",
+      "pelvis": [
+        0,
+        -0.3,
+        0.35
+      ],
+      "pelvis_roll": 0,
+      "abdomen_pitch": 0,
+      "chest_pitch": 0,
+      "torso_roll": 0,
+      "stance": 0.65,
+      "step": [
+        -0.45,
+        1.35
+      ],
+      "toe": 3,
+      "arm_spread": 5,
+      "arm_forward": 12,
+      "elbow": 22,
+      "shoulder_drop": 0.02,
+      "shoulder_back": 0,
+      "support": "左足を引き、前後の両足で支える"
+    },
+    "support_label_ja": "左足を引き、前後の両足で支える",
+    "source_body_case": "F-standard",
+    "source_body_model": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+    "source_body_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+    "source_pose": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-standard-braced.bbmodel",
+    "source_pose_sha256": "3545afa92c93de15d4638d03c5a5ce039c958918117c6e8b2f2039c7d289ca4e",
+    "model_path": "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-braced.bbmodel",
+    "model_sha256": "2291905e68e16563a72fe1ddc263a6a826223a382449c707b4e0ca70b72658a2",
+    "mode": "new bust and declared static arm edit",
+    "declared_pose_adjustment": {
+      "arm_outward_degrees": 2.0,
+      "axis": "world Z; right +2 degrees, left -2 degrees",
+      "pivot": "unchanged saved shoulder pivot",
+      "scope": "each complete arm, forearm, palm and all fingers move as one rigid set",
+      "reason_ja": "v09標準胸を保存した身構えへ適用すると上腕との実交差領域が胸郭側面から0.002663139u露出した。胸の形を維持し、静止姿勢の両腕を肩支点から追加で2度外へ開く。",
+      "source_failure": "data/posture-first-failure.json",
+      "pilot_trials": "data/posture-arm-trial.json",
+      "formal_adoption": false,
+      "review_required": true
+    },
+    "audit": {
+      "status": "PASS",
+      "errors": [],
+      "nonbreast_elements_unchanged": 11,
+      "nonbreast_changed": [
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ],
+      "nonbreast_comparison_scope": "all element fields except faces; current face mapping follows current texture",
+      "nonbreast_uv_face_changes": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "all_faces_match_current_body": true,
+      "uv_mapping_contract": "current measured female body faces and images",
+      "declared_pose_edit_audit": {
+        "declared_arm_outward_degrees": 2.0,
+        "exact_declared_transform": true,
+        "changed_elements": [
+          "arm_R_upper",
+          "arm_R_lower",
+          "hand_R_palm",
+          "hand_R_index",
+          "hand_R_middle",
+          "hand_R_ring",
+          "hand_R_little",
+          "hand_R_thumb",
+          "arm_L_upper",
+          "arm_L_lower",
+          "hand_L_palm",
+          "hand_L_index",
+          "hand_L_middle",
+          "hand_L_ring",
+          "hand_L_little",
+          "hand_L_thumb"
+        ],
+        "unchanged_shoulder_pivots": true,
+        "shoulder_contacts": {
+          "R": {
+            "separation_u": 0.0,
+            "minimum_separating_translation_u": 0.7390299740564821,
+            "interior_overlap": true,
+            "contact_or_overlap": true
+          },
+          "L": {
+            "separation_u": 0.0,
+            "minimum_separating_translation_u": 0.7390299740564816,
+            "interior_overlap": true,
+            "contact_or_overlap": true
+          }
+        },
+        "internal_arm_connections_rigidly_preserved": true,
+        "new_or_deeper_nonjoint_arm_contacts": []
+      },
+      "maximum_local_dimension_error_u": 3.552713678800501e-15,
+      "gaze_forward": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sole_contacts": {
+        "R": {
+          "corners_u": [
+            [
+              1.24295164015046,
+              2.220446049250313e-16,
+              -3.209102891328882
+            ],
+            [
+              1.0231406239300957,
+              2.220446049250313e-16,
+              0.9851411546403281
+            ],
+            [
+              3.639662523561437,
+              2.220446049250313e-16,
+              -3.0834965963458165
+            ],
+            [
+              3.4198515073410727,
+              2.220446049250313e-16,
+              1.1107474496233933
+            ]
+          ],
+          "min_y_u": 2.220446049250313e-16,
+          "max_y_u": 2.220446049250313e-16,
+          "flat_on_floor": true
+        },
+        "L": {
+          "corners_u": [
+            [
+              -3.639662523561437,
+              2.220446049250313e-16,
+              -1.2834965963458167
+            ],
+            [
+              -3.4198515073410727,
+              2.220446049250313e-16,
+              2.9107474496233934
+            ],
+            [
+              -1.24295164015046,
+              2.220446049250313e-16,
+              -1.4091028913288821
+            ],
+            [
+              -1.0231406239300957,
+              2.220446049250313e-16,
+              2.7851411546403284
+            ]
+          ],
+          "min_y_u": 2.220446049250313e-16,
+          "max_y_u": 2.220446049250313e-16,
+          "flat_on_floor": true
+        }
+      },
+      "bust_chest_frame_error_u": 3.552713678800501e-15,
+      "bust_intersections": [
+        {
+          "parts": [
+            "breast_L",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.17011332260423506,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 0.035774209592141996,
+          "vertices_u": [
+            [
+              -0.11601818739625494,
+              19.331833706929952,
+              1.4062696404268658
+            ],
+            [
+              -0.030125625587000583,
+              19.331833706929952,
+              1.4183410527582652
+            ],
+            [
+              -0.030125625586999518,
+              17.539460679404616,
+              0.7951123067512759
+            ],
+            [
+              0.05576693622225625,
+              19.331833706929956,
+              1.4062696404268666
+            ],
+            [
+              -0.03012562558696046,
+              19.331833706929956,
+              1.4183410527582607
+            ],
+            [
+              -0.03012562558699947,
+              19.54434015108544,
+              0.795112306751275
+            ]
+          ],
+          "outside_chest_u": 0.0,
+          "maximum_signed_chest_plane_distance_u": -0.531658947241735,
+          "inside_chest": true
+        },
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6565620661190028,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.0090978565515418,
+          "vertices_u": [
+            [
+              3.0669661467728973,
+              17.566391118892057,
+              -1.123010421625968
+            ],
+            [
+              2.3308444003565176,
+              19.94166455409836,
+              -0.6028251734421972
+            ],
+            [
+              2.9903612684854886,
+              20.140605427250346,
+              -0.5779383900728132
+            ],
+            [
+              2.7561228059865894,
+              18.320196510648508,
+              1.0887548738096862
+            ],
+            [
+              2.9628689326578805,
+              20.08924486723654,
+              -0.3823202561274308
+            ],
+            [
+              2.7212665907345452,
+              19.4914974779366,
+              1.336769732450988
+            ],
+            [
+              2.369566885229794,
+              19.626295222738392,
+              0.8920131768639177
+            ],
+            [
+              2.398421866825448,
+              19.474404415351838,
+              1.3415265827273266
+            ]
+          ],
+          "outside_chest_u": 0.0,
+          "maximum_signed_chest_plane_distance_u": -0.0029082276401029006,
+          "inside_chest": true
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6565620661190024,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.009097856551542,
+          "vertices_u": [
+            [
+              -3.1272173979468976,
+              17.566391118892053,
+              -1.123010421625968
+            ],
+            [
+              -3.0506125196594884,
+              20.140605427250343,
+              -0.5779383900728131
+            ],
+            [
+              -2.3910956515305193,
+              19.941664554098356,
+              -0.6028251734421971
+            ],
+            [
+              -2.8163740571605884,
+              18.320196510648508,
+              1.0887548738096866
+            ],
+            [
+              -2.4298181364037967,
+              19.626295222738374,
+              0.8920131768639745
+            ],
+            [
+              -2.4586731179994463,
+              19.47440441535184,
+              1.341526582727328
+            ],
+            [
+              -3.0231201838318675,
+              20.089244867236513,
+              -0.38232025612734144
+            ],
+            [
+              -2.781517841908544,
+              19.491497477936605,
+              1.3367697324509893
+            ]
+          ],
+          "outside_chest_u": 0.0,
+          "maximum_signed_chest_plane_distance_u": -0.0029082276401024565,
+          "inside_chest": true
+        }
+      ],
+      "external_bust_intersections": [],
+      "saved_joint_contact_evidence": {
+        "source_pose": "posture-F-standard-braced",
+        "inherited_from_identical_nonbreast_elements": false,
+        "source_audit_status": "PASS"
+      },
+      "scope": "finite static geometry and visual support; no physical COM, mass, joint range or motion contact result"
+    },
+    "allowed": true
+  },
+  "before": {
+    "id": "posture-F-standard-braced",
+    "path": "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/postures/posture-F-standard-braced.bbmodel",
+    "sha256": "9d0a913848ec6e9bceb3c515c95c6a12dc68cf95f0b1092730767e0fdfce38b0",
+    "audit": {
+      "status": "FAIL",
+      "errors": [
+        "new bust intersects a nonchest part outside chest"
+      ],
+      "nonbreast_elements_unchanged": 27,
+      "nonbreast_changed": [],
+      "nonbreast_comparison_scope": "all element fields except faces; current face mapping follows current texture",
+      "nonbreast_uv_face_changes": [
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "all_faces_match_current_body": true,
+      "uv_mapping_contract": "current measured female body faces and images",
+      "declared_pose_edit_audit": null,
+      "maximum_local_dimension_error_u": 3.552713678800501e-15,
+      "gaze_forward": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sole_contacts": {
+        "R": {
+          "corners_u": [
+            [
+              1.24295164015046,
+              2.220446049250313e-16,
+              -3.209102891328882
+            ],
+            [
+              1.0231406239300957,
+              2.220446049250313e-16,
+              0.9851411546403281
+            ],
+            [
+              3.639662523561437,
+              2.220446049250313e-16,
+              -3.0834965963458165
+            ],
+            [
+              3.4198515073410727,
+              2.220446049250313e-16,
+              1.1107474496233933
+            ]
+          ],
+          "min_y_u": 2.220446049250313e-16,
+          "max_y_u": 2.220446049250313e-16,
+          "flat_on_floor": true
+        },
+        "L": {
+          "corners_u": [
+            [
+              -3.639662523561437,
+              2.220446049250313e-16,
+              -1.2834965963458167
+            ],
+            [
+              -3.4198515073410727,
+              2.220446049250313e-16,
+              2.9107474496233934
+            ],
+            [
+              -1.24295164015046,
+              2.220446049250313e-16,
+              -1.4091028913288821
+            ],
+            [
+              -1.0231406239300957,
+              2.220446049250313e-16,
+              2.7851411546403284
+            ]
+          ],
+          "min_y_u": 2.220446049250313e-16,
+          "max_y_u": 2.220446049250313e-16,
+          "flat_on_floor": true
+        }
+      },
+      "bust_chest_frame_error_u": 3.552713678800501e-15,
+      "bust_intersections": [
+        {
+          "parts": [
+            "breast_L",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.17011332260423506,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 0.035774209592141996,
+          "vertices_u": [
+            [
+              -0.11601818739625494,
+              19.331833706929952,
+              1.4062696404268658
+            ],
+            [
+              -0.030125625587000583,
+              19.331833706929952,
+              1.4183410527582652
+            ],
+            [
+              -0.030125625586999518,
+              17.539460679404616,
+              0.7951123067512759
+            ],
+            [
+              0.05576693622225625,
+              19.331833706929956,
+              1.4062696404268666
+            ],
+            [
+              -0.03012562558696046,
+              19.331833706929956,
+              1.4183410527582607
+            ],
+            [
+              -0.03012562558699947,
+              19.54434015108544,
+              0.795112306751275
+            ]
+          ],
+          "outside_chest_u": 0.0,
+          "maximum_signed_chest_plane_distance_u": -0.531658947241735,
+          "inside_chest": true
+        },
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6490660330130624,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.1280427059612848,
+          "vertices_u": [
+            [
+              2.3384141012714084,
+              19.978852399692133,
+              -0.6028251734421978
+            ],
+            [
+              2.9904349805598516,
+              20.150950233143423,
+              -0.5784628787349123
+            ],
+            [
+              2.7623376576652423,
+              18.139547098552946,
+              1.0445339063462868
+            ],
+            [
+              3.0492319319557404,
+              17.34157731158119,
+              -0.9968249264657132
+            ],
+            [
+              3.0406255857653077,
+              17.397623274371366,
+              -1.1624033913764005
+            ],
+            [
+              3.072537513500879,
+              17.39923755780986,
+              -1.1626527557545465
+            ],
+            [
+              2.9805859836300597,
+              20.13307855229277,
+              -0.5083836241848171
+            ],
+            [
+              2.72194927520689,
+              19.493186504863296,
+              1.3319121800265195
+            ],
+            [
+              2.3608822550091357,
+              19.722040227323433,
+              0.609996256867299
+            ],
+            [
+              2.398536959877728,
+              19.47682650465373,
+              1.334439370222142
+            ]
+          ],
+          "outside_chest_u": 0.00266313908787863,
+          "maximum_signed_chest_plane_distance_u": 0.00266313908787863,
+          "inside_chest": false
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6490660330130624,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.1280427059612785,
+          "vertices_u": [
+            [
+              -3.0506862317338515,
+              20.150950233143423,
+              -0.5784628787349115
+            ],
+            [
+              -2.398665352445409,
+              19.978852399692133,
+              -0.6028251734421969
+            ],
+            [
+              -2.8225889088392413,
+              18.139547098552953,
+              1.044533906346288
+            ],
+            [
+              -3.109483183129741,
+              17.341577311581194,
+              -0.9968249264657179
+            ],
+            [
+              -3.1327887646748787,
+              17.39923755780986,
+              -1.1626527557545454
+            ],
+            [
+              -3.100876836939309,
+              17.397623274371366,
+              -1.1624033913763996
+            ],
+            [
+              -2.4211335061831365,
+              19.722040227323426,
+              0.6099962568673276
+            ],
+            [
+              -2.458788211051728,
+              19.476826504653733,
+              1.3344393702221424
+            ],
+            [
+              -3.0408372348040538,
+              20.13307855229276,
+              -0.508383624184774
+            ],
+            [
+              -2.782200526380889,
+              19.4931865048633,
+              1.3319121800265197
+            ]
+          ],
+          "outside_chest_u": 0.00266313908787863,
+          "maximum_signed_chest_plane_distance_u": 0.00266313908787863,
+          "inside_chest": false
+        }
+      ],
+      "external_bust_intersections": [
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6490660330130624,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.1280427059612848,
+          "vertices_u": [
+            [
+              2.3384141012714084,
+              19.978852399692133,
+              -0.6028251734421978
+            ],
+            [
+              2.9904349805598516,
+              20.150950233143423,
+              -0.5784628787349123
+            ],
+            [
+              2.7623376576652423,
+              18.139547098552946,
+              1.0445339063462868
+            ],
+            [
+              3.0492319319557404,
+              17.34157731158119,
+              -0.9968249264657132
+            ],
+            [
+              3.0406255857653077,
+              17.397623274371366,
+              -1.1624033913764005
+            ],
+            [
+              3.072537513500879,
+              17.39923755780986,
+              -1.1626527557545465
+            ],
+            [
+              2.9805859836300597,
+              20.13307855229277,
+              -0.5083836241848171
+            ],
+            [
+              2.72194927520689,
+              19.493186504863296,
+              1.3319121800265195
+            ],
+            [
+              2.3608822550091357,
+              19.722040227323433,
+              0.609996256867299
+            ],
+            [
+              2.398536959877728,
+              19.47682650465373,
+              1.334439370222142
+            ]
+          ],
+          "outside_chest_u": 0.00266313908787863,
+          "maximum_signed_chest_plane_distance_u": 0.00266313908787863,
+          "inside_chest": false
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6490660330130624,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.1280427059612785,
+          "vertices_u": [
+            [
+              -3.0506862317338515,
+              20.150950233143423,
+              -0.5784628787349115
+            ],
+            [
+              -2.398665352445409,
+              19.978852399692133,
+              -0.6028251734421969
+            ],
+            [
+              -2.8225889088392413,
+              18.139547098552953,
+              1.044533906346288
+            ],
+            [
+              -3.109483183129741,
+              17.341577311581194,
+              -0.9968249264657179
+            ],
+            [
+              -3.1327887646748787,
+              17.39923755780986,
+              -1.1626527557545454
+            ],
+            [
+              -3.100876836939309,
+              17.397623274371366,
+              -1.1624033913763996
+            ],
+            [
+              -2.4211335061831365,
+              19.722040227323426,
+              0.6099962568673276
+            ],
+            [
+              -2.458788211051728,
+              19.476826504653733,
+              1.3344393702221424
+            ],
+            [
+              -3.0408372348040538,
+              20.13307855229276,
+              -0.508383624184774
+            ],
+            [
+              -2.782200526380889,
+              19.4931865048633,
+              1.3319121800265197
+            ]
+          ],
+          "outside_chest_u": 0.00266313908787863,
+          "maximum_signed_chest_plane_distance_u": 0.00266313908787863,
+          "inside_chest": false
+        }
+      ],
+      "saved_joint_contact_evidence": {
+        "source_pose": "posture-F-standard-braced",
+        "inherited_from_identical_nonbreast_elements": true,
+        "source_audit_status": "PASS"
+      },
+      "scope": "finite static geometry and visual support; no physical COM, mass, joint range or motion contact result"
+    },
+    "decision": "Retain the pre-arm-edit failure; corrected face mappings match the current body atlas, geometry is unchanged."
+  },
+  "declared_change": {
+    "version": "P01-01-FINAL-REVIEW-R1",
+    "automatic_correction": false,
+    "adjustments": {
+      "posture-F-standard-braced": {
+        "arm_outward_degrees": 2.0,
+        "axis": "world Z; right +2 degrees, left -2 degrees",
+        "pivot": "unchanged saved shoulder pivot",
+        "scope": "each complete arm, forearm, palm and all fingers move as one rigid set",
+        "reason_ja": "v09標準胸を保存した身構えへ適用すると上腕との実交差領域が胸郭側面から0.002663139u露出した。胸の形を維持し、静止姿勢の両腕を肩支点から追加で2度外へ開く。",
+        "source_failure": "data/posture-first-failure.json",
+        "pilot_trials": "data/posture-arm-trial.json",
+        "formal_adoption": false,
+        "review_required": true
+      }
+    }
+  },
+  "policy": "R1 originals retained unchanged; +2 degree candidate is not generalized to every body."
+}

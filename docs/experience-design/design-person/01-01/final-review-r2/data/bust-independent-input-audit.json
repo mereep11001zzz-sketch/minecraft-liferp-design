@@ -1,0 +1,133 @@
+{
+  "comparisons": [
+    {
+      "id": "same-size-opening",
+      "fixed": {
+        "edge_u": 2.2,
+        "pitch_deg": 71.0,
+        "anchor": "R1 standard a,q,d"
+      },
+      "varied": [
+        "yaw_deg"
+      ],
+      "cases": [
+        {
+          "id": "F-cube-opening-6",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [],
+          "only_declared_input_changed": true,
+          "pass": true
+        },
+        {
+          "id": "F-control-standard",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [
+            "yaw_deg"
+          ],
+          "only_declared_input_changed": true,
+          "pass": true
+        },
+        {
+          "id": "F-cube-opening-10",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [
+            "yaw_deg"
+          ],
+          "only_declared_input_changed": true,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "same-size-face-direction",
+      "fixed": {
+        "edge_u": 2.2,
+        "yaw_deg": 8.0,
+        "anchor": "R1 standard a,q,d"
+      },
+      "varied": [
+        "pitch_deg"
+      ],
+      "cases": [
+        {
+          "id": "bust-s220-face60",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [],
+          "only_declared_input_changed": true,
+          "pass": true
+        },
+        {
+          "id": "F-control-standard",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [
+            "pitch_deg"
+          ],
+          "only_declared_input_changed": true,
+          "pass": true
+        },
+        {
+          "id": "F-cube-small",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [
+            "pitch_deg"
+          ],
+          "only_declared_input_changed": true,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "same-opening-and-face-size",
+      "fixed": {
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor": "R1 standard a,q,d"
+      },
+      "varied": [
+        "edge_u"
+      ],
+      "cases": [
+        {
+          "id": "bust-s180-fixed-direction",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [],
+          "only_declared_input_changed": true,
+          "pass": true
+        },
+        {
+          "id": "F-control-standard",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [
+            "edge_u"
+          ],
+          "only_declared_input_changed": true,
+          "pass": true
+        },
+        {
+          "id": "bust-s250-fixed-direction",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [
+            "edge_u"
+          ],
+          "only_declared_input_changed": true,
+          "pass": true
+        },
+        {
+          "id": "F-standard",
+          "non_bust_geometry_differences": [],
+          "changed_input_keys": [
+            "edge_u"
+          ],
+          "only_declared_input_changed": true,
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "non_bust_geometry_tolerance_u": 1e-08,
+  "appearance_evaluation_not_implied": true
+}

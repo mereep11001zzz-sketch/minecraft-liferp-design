@@ -1,0 +1,210 @@
+{
+  "id": "bust-thin-initial-placement",
+  "inputs": {
+    "edge_u": 2.8,
+    "yaw_deg": 0.5,
+    "pitch_deg": 71.0,
+    "anchor_x_u": 0.2825615442989473,
+    "top_clearance_u": 0.02,
+    "front_inset_u": 0.02
+  },
+  "model": "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/bust-thin-initial-placement__measurement.bbmodel",
+  "sha256": "0f56fb16e939ec13aadb45da791f1f39502a85c9b4583c4c7c3332c49787cae0",
+  "source_model": "docs/experience-design/design-person/01-01/final-review-r1/models/F-thorax-low-cube-middle__measurement.bbmodel",
+  "source_sha256": "f8a0287cd1da58118d10dca825e7f32c4379358473cfd16848bd8a36bf155932",
+  "chest_containment": {
+    "pass": true,
+    "failures": [],
+    "sides": {
+      "R": {
+        "checks": {
+          "is_true_cube": true,
+          "upper_design_edge_inside": true,
+          "lower_design_edge_inside": true,
+          "entire_root_inside": true,
+          "entire_down_face_inside": true,
+          "all_vertices_above_chest_bottom": true,
+          "all_vertices_below_chest_top": true,
+          "no_rear_protrusion": true,
+          "central_corridor_visible": true,
+          "forward_face_points_forward": true,
+          "no_inflate_or_stretch": true
+        },
+        "pass": true,
+        "edge_u": 2.8,
+        "projection_u": 0.8915561218944084,
+        "bottom_clearance_u": 0.020957155841873742,
+        "rear_clearance_u": 0.008214495786824205,
+        "root_min_margin_u": 0.008214495786824205,
+        "upper_edge_min_margin_u": 0.01754507112137338,
+        "lower_edge_min_margin_u": 0.020957155841873742,
+        "down_face_min_margin_u": 0.008214495786824205,
+        "exterior_half_gap_u": 0.2827360816547625,
+        "forward_face_normal": [
+          0.002841082057010435,
+          -0.9455185755993168,
+          -0.32555575781943163
+        ],
+        "bounds_chest_frame_u": [
+          [
+            0.25945846033879727,
+            18.220957155841873,
+            -2.2415561218944084
+          ],
+          [
+            3.090409958638256,
+            21.78,
+            1.3417855042131759
+          ]
+        ],
+        "upper_edge_u": [
+          [
+            0.2825615442989473,
+            21.78,
+            -1.33
+          ],
+          [
+            3.0824549288786267,
+            21.78,
+            -1.3055657006045533
+          ]
+        ],
+        "lower_edge_u": [
+          [
+            0.26741349009842647,
+            18.220957155841873,
+            0.4057950829233208
+          ],
+          [
+            3.0673068746781063,
+            18.220957155841873,
+            0.4302293823187673
+          ]
+        ],
+        "down_face_u": [
+          [
+            0.26741349009842647,
+            18.220957155841873,
+            0.4057950829233208
+          ],
+          [
+            0.25945846033879727,
+            20.86840916751996,
+            1.3173512048177294
+          ],
+          [
+            3.0673068746781063,
+            18.220957155841873,
+            0.4302293823187673
+          ],
+          [
+            3.059351844918477,
+            20.86840916751996,
+            1.3417855042131759
+          ]
+        ],
+        "visible_prominence": true
+      },
+      "L": {
+        "checks": {
+          "is_true_cube": true,
+          "upper_design_edge_inside": true,
+          "lower_design_edge_inside": true,
+          "entire_root_inside": true,
+          "entire_down_face_inside": true,
+          "all_vertices_above_chest_bottom": true,
+          "all_vertices_below_chest_top": true,
+          "no_rear_protrusion": true,
+          "central_corridor_visible": true,
+          "forward_face_points_forward": true,
+          "no_inflate_or_stretch": true
+        },
+        "pass": true,
+        "edge_u": 2.8,
+        "projection_u": 0.8915561218944084,
+        "bottom_clearance_u": 0.020957155841873742,
+        "rear_clearance_u": 0.008214495786823317,
+        "root_min_margin_u": 0.008214495786823317,
+        "upper_edge_min_margin_u": 0.01754507112137338,
+        "lower_edge_min_margin_u": 0.020957155841873742,
+        "down_face_min_margin_u": 0.008214495786823317,
+        "exterior_half_gap_u": 0.2827360816547625,
+        "forward_face_normal": [
+          -0.0028410820570105065,
+          -0.9455185755993168,
+          -0.32555575781943163
+        ],
+        "bounds_chest_frame_u": [
+          [
+            -3.090409958638256,
+            18.220957155841873,
+            -2.2415561218944084
+          ],
+          [
+            -0.25945846033879666,
+            21.78,
+            1.3417855042131768
+          ]
+        ],
+        "upper_edge_u": [
+          [
+            -3.0824549288786267,
+            21.78,
+            -1.3055657006045527
+          ],
+          [
+            -0.2825615442989473,
+            21.78,
+            -1.33
+          ]
+        ],
+        "lower_edge_u": [
+          [
+            -3.0673068746781054,
+            18.220957155841873,
+            0.43022938231876817
+          ],
+          [
+            -0.2674134900984261,
+            18.220957155841873,
+            0.4057950829233208
+          ]
+        ],
+        "down_face_u": [
+          [
+            -3.0673068746781054,
+            18.220957155841873,
+            0.43022938231876817
+          ],
+          [
+            -3.059351844918476,
+            20.86840916751996,
+            1.3417855042131768
+          ],
+          [
+            -0.2674134900984261,
+            18.220957155841873,
+            0.4057950829233208
+          ],
+          [
+            -0.25945846033879666,
+            20.86840916751996,
+            1.3173512048177294
+          ]
+        ],
+        "visible_prominence": true
+      }
+    },
+    "tolerance_u": 1e-08,
+    "proof": "Root and down face corners inside the convex chest certify the complete faces and edges; exposed cube halves are separated by x=0. Pose collision checked separately."
+  },
+  "status": "胸単体は成立・前かがみと身構えで未成立",
+  "final_candidate_id": "bust-thin-s280-explicit-opening0p5",
+  "declared_position_change": {
+    "anchor_x_u": {
+      "before": 0.2825615442989473,
+      "after": 0.05
+    }
+  },
+  "automatic_adjustment": false
+}

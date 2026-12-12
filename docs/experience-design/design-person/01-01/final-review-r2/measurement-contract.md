@@ -1,6 +1,6 @@
 # R2｜測定と後工程への引き渡し
 
-**1ブロック＝1m＝16u。既存の測定定義を保持し、原本から再読込する。** R1の92ケースは、[再計測照合](data/inherited-measurement-audit.json)で元の完全精度値と照らす。新規原本の値はR2の追加台帳で同じ定義を用いる。既存の座高を「未設定」と扱わず、静的寸法と実物との接触を分ける。
+**1ブロック＝1m＝16u。既存の測定定義を保持し、原本から再読込する。** R1の92ケースは、[再計測照合](data/inherited-measurement-audit.json)で元の完全精度値と照らす。R2の胸6ケース・年齢と体格の組合せ14ケースを加え、[112ケースの統合測定](data/measurements-combined.json)を保存した。静的座高は106ケース、乳児6ケースはN/A。既存の座高を「未設定」と扱わず、静的寸法と実物との接触を分ける。
 
 ## 1. 床・原点・測定姿勢
 
@@ -61,6 +61,13 @@ R1では92ケース中86ケースの静的座高を原本から測定済みで�
 
 ## 6. 原本・検査への入口
 
+- [R2統合測定CSV](data/measurements-combined.csv)／[完全精度JSON](data/measurements-combined.json)：112ケース。各値に測定原本・座位原本のハッシュと、独立した入力を保持。
+- [R2全原本台帳](data/model-manifest.json)：候補・静止334原本とUV診断8原本。不成立診断9原本は別配列。
+- [R2統合部位寸法CSV.gz](data/part-dimensions-combined.csv.gz)：候補・静止・UV表示の全9,720部位行。原本パス・ハッシュ・保存寸法・回転後外接を記録。gzip正本を展開すると元CSVのバイト列と完全一致し、候補ZIP内には同一の平文CSVも添える。
+- [R2 UV面CSV.gz](data/uv-faces-combined.csv.gz)：面の寸法・UV・画素密度と原本ハッシュ。category列で候補・UV表示・不成立診断を区別。
+- [CSV圧縮の照合](data/csv-compression-audit.json)：mtime=0、元CSVと展開後CSVのSHA-256一致を記録。112ケースの測定CSVは平文を維持。
+- [不成立診断の部位寸法CSV](data/part-dimensions-rejected.csv)：候補用の寸法表へ混ぜない261部位行。
+- [R2入力と原本の対応](data/input-parameters-combined.csv)：年齢・身長・体格・胸の入力を保存。
 - [R1のケース・入力・原本・実画像の対応](data/coverage-inherited.json)
 - [270原本のファイル・内蔵画像・UV再照合](data/inherited-model-audit.json)
 - [標準の保持・手指接続・腕比率・寸法](data/standard-geometry-audit.json)
@@ -68,4 +75,4 @@ R1では92ケース中86ケースの静的座高を原本から測定済みで�
 - [継承したR1測定CSV](../final-review-r1/data/measurements.csv)
 - [継承したR1全要素寸法CSV](../final-review-r1/data/part-dimensions.csv)
 
-この表の静的・数値的な確認と、Blockbench実アプリで開いて別名保存し再読込した確認は別記録である。JSONの読込成功を実アプリの合格へ読み替えない。
+この表の静的・数値的な確認と、Blockbench実アプリで開いて別名保存し再読込した確認は別記録である。[統合監査](data/combined-audit.json)では実アプリの必須ゲートを `PENDING_REQUIRED` にしている。JSONの読込成功を実アプリの合格へ読み替えず、このゲートが未確認のまま01-01最終レビュー完成とは扱わない。

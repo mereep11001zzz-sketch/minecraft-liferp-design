@@ -1,0 +1,64 @@
+{
+  "edition": "P01-01-FINAL-REVIEW-R2",
+  "inherited_case_count": 92,
+  "new_case_count": 20,
+  "measurement_case_count": 112,
+  "inherited_pose_count": 38,
+  "new_pose_count": 26,
+  "static_pose_count": 64,
+  "candidate_and_uv_model_count": 342,
+  "candidate_or_static_model_count": 334,
+  "uv_diagnostic_model_count": 8,
+  "rejected_diagnostic_model_count": 9,
+  "all_registered_files": 351,
+  "candidate_uv_faces": 58320,
+  "rejected_uv_faces": 1566,
+  "static_seat_measurements": 106,
+  "infant_seat_NA": 6,
+  "body_and_uv_part_rows": 9720,
+  "rejected_part_rows": 261,
+  "numeric_errors": [],
+  "numeric_pass": true,
+  "gates": {
+    "json_numeric": "PASS",
+    "blockbench_application_roundtrip": "PENDING_REQUIRED",
+    "appearance_decisions": "REVIEW_REQUIRED",
+    "all_pdf_pages_visually_proofed": "PENDING_SEPARATE_RECORD",
+    "fixed_commit_retrieval": "PENDING_SEPARATE_RECORD",
+    "complete_final_review_gate": false,
+    "reason_ja": "実アプリの開く→別名保存→再読込は未実施。JSON数値成功を代替証拠にしない。PDF・固定保存は別記録を確認する。"
+  },
+  "formal_adoption": false,
+  "all_continuous_inputs_verified": false,
+  "models_modified_by_auditor": false,
+  "source_catalogs": [
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/data/cases.json",
+      "sha256": "f11e7fd86918a83bbfc36fa7c7688f945196321dccd9d17881b33c7276e85dee"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/data/bust-cases.json",
+      "sha256": "1202ae269681cb8075c9eb69a51d50a8dc3f365ae613d5f15ba487e3e29111c2"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/data/age-cases.json",
+      "sha256": "3ec3be6e79979e93c63ee95236eca219227f7ff359ac3d900886daddc71ae701"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/data/posture-cases.json",
+      "sha256": "fc3f81b35ad7f0b3467c06d669b9f17ffa1ec1de963539838d9acde875995929"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/data/age-rejected-inputs.json",
+      "sha256": "625de646defcac0af510474fd0f8786f08d73513dc0d02222f66405c032f0c16"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/data/bust-thin-initial-placement.json",
+      "sha256": "88d1f9d33423e9171677853ac5c6e8f7f8550b3f107eb0e85aa68597725e1042"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/data/posture-r1-arm-comparison.json",
+      "sha256": "3673c68eeb1d13736688a84e11618fe1aea9bbc6976671c17f4adf3a996c492c"
+    }
+  ]
+}

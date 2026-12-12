@@ -1,0 +1,964 @@
+{
+  "cases": [
+    {
+      "id": "age-F-16-low-lean-default-anchor-REJECTED",
+      "sex": "F",
+      "age": 16,
+      "parameters": {
+        "height": -1,
+        "shoulder": 0.0,
+        "thorax": 0.0,
+        "hip": 0.0,
+        "leg_ratio": 0.0,
+        "muscle": -1,
+        "flesh": -1
+      },
+      "bust_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.27408469796997886,
+        "top_clearance_u": 0.0194,
+        "front_inset_u": 0.16121527627731533
+      },
+      "model_path": "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/age-F-16-low-lean-default-anchor-REJECTED.bbmodel",
+      "sha256": "34a8abc39e76f0e1f5895416076a948825cf6255fe5e15cd1ca04ed1d40aa8e0",
+      "status": "未成立・候補へ含めない",
+      "source": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-16-low__measurement.bbmodel",
+      "source_sha256": "df4e61d746510a2e1cdedcf5dbee6f4564fedddefafc7e3f2a10cf6779396097",
+      "audit": {
+        "pass": false,
+        "failures": [
+          "R:entire_root_inside",
+          "R:entire_down_face_inside",
+          "R:no_rear_protrusion",
+          "L:entire_root_inside",
+          "L:entire_down_face_inside",
+          "L:no_rear_protrusion"
+        ],
+        "floor_y_u": {
+          "R": 0.0,
+          "L": 0.0
+        },
+        "head_forward": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "joint_checks": [
+          {
+            "parts": [
+              "head",
+              "neck"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "neck",
+              "chest"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "abdomen"
+            ],
+            "sat_overlap_u": 8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "abdomen",
+              "pelvis"
+            ],
+            "sat_overlap_u": -8.881784197001252e-16,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.5754473093950736,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_upper",
+              "arm_R_lower"
+            ],
+            "sat_overlap_u": -3.170219642356642e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_R_lower",
+              "hand_R_palm"
+            ],
+            "sat_overlap_u": 2.851052727237402e-13,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_R_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_thigh",
+              "leg_R_shin"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_R_shin",
+              "leg_R_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_index"
+            ],
+            "sat_overlap_u": 0.21660109543046424,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_middle"
+            ],
+            "sat_overlap_u": 0.2326100281411707,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_ring"
+            ],
+            "sat_overlap_u": 0.24573563924418163,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_little"
+            ],
+            "sat_overlap_u": 0.2649240709927614,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_R_palm",
+              "hand_R_thumb"
+            ],
+            "sat_overlap_u": 0.36909780187805163,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_R"
+            ],
+            "sat_overlap_u": 2.5272931767890916,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.5754473093950736,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_upper",
+              "arm_L_lower"
+            ],
+            "sat_overlap_u": -3.170219642356642e-11,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "arm_L_lower",
+              "hand_L_palm"
+            ],
+            "sat_overlap_u": 2.851052727237402e-13,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "pelvis",
+              "leg_L_thigh"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_thigh",
+              "leg_L_shin"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "leg_L_shin",
+              "leg_L_foot"
+            ],
+            "sat_overlap_u": 0.0,
+            "contact_dimension": 2,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_index"
+            ],
+            "sat_overlap_u": 0.21660109543046424,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_middle"
+            ],
+            "sat_overlap_u": 0.2326100281411707,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_ring"
+            ],
+            "sat_overlap_u": 0.24573563924418163,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_little"
+            ],
+            "sat_overlap_u": 0.2649240709927614,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "hand_L_palm",
+              "hand_L_thumb"
+            ],
+            "sat_overlap_u": 0.36909780187805163,
+            "contact_dimension": 3,
+            "connected": true
+          },
+          {
+            "parts": [
+              "chest",
+              "breast_L"
+            ],
+            "sat_overlap_u": 2.5272931767890916,
+            "contact_dimension": 3,
+            "connected": true
+          }
+        ],
+        "nonjoint_intersections": [
+          {
+            "parts": [
+              "breast_R",
+              "breast_L"
+            ],
+            "sat_overlap_u": 0.030529879058216913,
+            "entire_intersection_inside_chest": true,
+            "intersection_detail": {
+              "positive_volume": true,
+              "volume_u3": 0.00020679037329314145,
+              "vertices_u": [
+                [
+                  -8.039287696563234e-18,
+                  17.602488143325186,
+                  0.8601292375817244
+                ],
+                [
+                  -0.015414956829323187,
+                  17.564350060194258,
+                  0.9698123546769504
+                ],
+                [
+                  -3.383249639156571e-15,
+                  17.564350060194258,
+                  0.9719787855766444
+                ],
+                [
+                  -5.836946694280745e-18,
+                  17.242676654961524,
+                  0.8601292375817248
+                ],
+                [
+                  0.01541495682932322,
+                  17.56435006019426,
+                  0.9698123546769507
+                ],
+                [
+                  3.9744766469150206e-14,
+                  17.60248814332509,
+                  0.8601292375820073
+                ],
+                [
+                  3.981800145602891e-14,
+                  17.56435006019426,
+                  0.9719787855766395
+                ]
+              ],
+              "outside_chest_u": 0.0,
+              "maximum_signed_chest_plane_distance_u": -0.27932121442335567,
+              "inside_chest": true
+            }
+          },
+          {
+            "parts": [
+              "breast_R",
+              "arm_R_upper"
+            ],
+            "sat_overlap_u": 0.10179091523270056,
+            "entire_intersection_inside_chest": true,
+            "intersection_detail": {
+              "positive_volume": true,
+              "volume_u3": 0.007531704344779257,
+              "vertices_u": [
+                [
+                  2.353952690604927,
+                  17.91670749056875,
+                  -0.08146208955243772
+                ],
+                [
+                  2.4567439634388126,
+                  17.333749213730574,
+                  -0.81286
+                ],
+                [
+                  2.3539526906049275,
+                  17.91670749056875,
+                  -0.81286
+                ],
+                [
+                  2.4567439634388126,
+                  17.93483236535073,
+                  -0.81286
+                ]
+              ],
+              "outside_chest_u": 0.0,
+              "maximum_signed_chest_plane_distance_u": -0.36516763464927493,
+              "inside_chest": true
+            }
+          },
+          {
+            "parts": [
+              "breast_L",
+              "arm_L_upper"
+            ],
+            "sat_overlap_u": 0.10179091523270056,
+            "entire_intersection_inside_chest": true,
+            "intersection_detail": {
+              "positive_volume": true,
+              "volume_u3": 0.00753170434477947,
+              "vertices_u": [
+                [
+                  -2.353952690604926,
+                  17.91670749056875,
+                  -0.08146208955243128
+                ],
+                [
+                  -2.4567439634388126,
+                  17.333749213730567,
+                  -0.81286
+                ],
+                [
+                  -2.4567439634388126,
+                  17.93483236535073,
+                  -0.81286
+                ],
+                [
+                  -2.353952690604926,
+                  17.91670749056875,
+                  -0.81286
+                ]
+              ],
+              "outside_chest_u": 0.0,
+              "maximum_signed_chest_plane_distance_u": -0.36516763464927493,
+              "inside_chest": true
+            }
+          }
+        ],
+        "mirror_checks": [
+          {
+            "part": "breast_R",
+            "error_u": 0.0
+          },
+          {
+            "part": "arm_R_upper",
+            "error_u": 0.0
+          },
+          {
+            "part": "arm_R_lower",
+            "error_u": 0.0
+          },
+          {
+            "part": "hand_R_palm",
+            "error_u": 0.0
+          },
+          {
+            "part": "hand_R_index",
+            "error_u": 0.0
+          },
+          {
+            "part": "hand_R_middle",
+            "error_u": 0.0
+          },
+          {
+            "part": "hand_R_ring",
+            "error_u": 0.0
+          },
+          {
+            "part": "hand_R_little",
+            "error_u": 0.0
+          },
+          {
+            "part": "hand_R_thumb",
+            "error_u": 0.0
+          },
+          {
+            "part": "leg_R_thigh",
+            "error_u": 0.0
+          },
+          {
+            "part": "leg_R_shin",
+            "error_u": 0.0
+          },
+          {
+            "part": "leg_R_foot",
+            "error_u": 0.0
+          }
+        ],
+        "dimensional_failures": [],
+        "bust": {
+          "pass": false,
+          "failures": [
+            "R:entire_root_inside",
+            "R:entire_down_face_inside",
+            "R:no_rear_protrusion",
+            "L:entire_root_inside",
+            "L:entire_down_face_inside",
+            "L:no_rear_protrusion"
+          ],
+          "sides": {
+            "R": {
+              "checks": {
+                "is_true_cube": true,
+                "upper_design_edge_inside": true,
+                "lower_design_edge_inside": true,
+                "entire_root_inside": false,
+                "entire_down_face_inside": false,
+                "all_vertices_above_chest_bottom": true,
+                "all_vertices_below_chest_top": true,
+                "no_rear_protrusion": false,
+                "central_corridor_visible": true,
+                "forward_face_points_forward": true,
+                "no_inflate_or_stretch": true
+              },
+              "pass": false,
+              "edge_u": 2.2,
+              "projection_u": 0.5480641683503862,
+              "bottom_clearance_u": 0.12420919387576213,
+              "rear_clearance_u": -0.024693176789092997,
+              "root_min_margin_u": -0.024693176789092997,
+              "upper_edge_min_margin_u": 0.019400000000000972,
+              "lower_edge_min_margin_u": 0.12420919387576213,
+              "down_face_min_margin_u": -0.024693176789092997,
+              "exterior_half_gap_u": 0.29674202746476946,
+              "forward_face_normal": [
+                0.045310329629648184,
+                -0.9455185755993167,
+                -0.3223997475580461
+              ],
+              "bounds_chest_frame_u": [
+                [
+                  -0.01541495682932309,
+                  15.484209193875762,
+                  -1.7993641683503863
+                ],
+                [
+                  2.55235717438666,
+                  18.280600000000003,
+                  1.275993176789093
+                ]
+              ],
+              "upper_edge_u": [
+                [
+                  0.27408469796997886,
+                  18.280600000000003,
+                  -1.0900847237226847
+                ],
+                [
+                  2.452674449201434,
+                  18.280600000000003,
+                  -0.7839039016105407
+                ]
+              ],
+              "lower_edge_u": [
+                [
+                  0.08426776835590291,
+                  15.484209193875762,
+                  0.26053291004924795
+                ],
+                [
+                  2.2628575195873575,
+                  15.484209193875762,
+                  0.5667137321613915
+                ]
+              ],
+              "down_face_u": [
+                [
+                  0.08426776835590291,
+                  15.484209193875762,
+                  0.26053291004924795
+                ],
+                [
+                  -0.01541495682932309,
+                  17.564350060194258,
+                  0.9698123546769495
+                ],
+                [
+                  2.2628575195873575,
+                  15.484209193875762,
+                  0.5667137321613915
+                ],
+                [
+                  2.163174794402132,
+                  17.564350060194258,
+                  1.275993176789093
+                ]
+              ],
+              "visible_prominence": true
+            },
+            "L": {
+              "checks": {
+                "is_true_cube": true,
+                "upper_design_edge_inside": true,
+                "lower_design_edge_inside": true,
+                "entire_root_inside": false,
+                "entire_down_face_inside": false,
+                "all_vertices_above_chest_bottom": true,
+                "all_vertices_below_chest_top": true,
+                "no_rear_protrusion": false,
+                "central_corridor_visible": true,
+                "forward_face_points_forward": true,
+                "no_inflate_or_stretch": true
+              },
+              "pass": false,
+              "edge_u": 2.2,
+              "projection_u": 0.5480641683503862,
+              "bottom_clearance_u": 0.12420919387576213,
+              "rear_clearance_u": -0.024693176789092997,
+              "root_min_margin_u": -0.024693176789092997,
+              "upper_edge_min_margin_u": 0.019400000000000972,
+              "lower_edge_min_margin_u": 0.12420919387576213,
+              "down_face_min_margin_u": -0.024693176789092997,
+              "exterior_half_gap_u": 0.29674202746476946,
+              "forward_face_normal": [
+                -0.045310329629648184,
+                -0.9455185755993167,
+                -0.3223997475580461
+              ],
+              "bounds_chest_frame_u": [
+                [
+                  -2.55235717438666,
+                  15.484209193875762,
+                  -1.7993641683503863
+                ],
+                [
+                  0.01541495682932309,
+                  18.280600000000003,
+                  1.275993176789093
+                ]
+              ],
+              "upper_edge_u": [
+                [
+                  -2.452674449201434,
+                  18.280600000000003,
+                  -0.7839039016105407
+                ],
+                [
+                  -0.27408469796997886,
+                  18.280600000000003,
+                  -1.0900847237226847
+                ]
+              ],
+              "lower_edge_u": [
+                [
+                  -2.2628575195873575,
+                  15.484209193875762,
+                  0.5667137321613915
+                ],
+                [
+                  -0.08426776835590291,
+                  15.484209193875762,
+                  0.26053291004924795
+                ]
+              ],
+              "down_face_u": [
+                [
+                  -2.2628575195873575,
+                  15.484209193875762,
+                  0.5667137321613915
+                ],
+                [
+                  -2.163174794402132,
+                  17.564350060194258,
+                  1.275993176789093
+                ],
+                [
+                  -0.08426776835590291,
+                  15.484209193875762,
+                  0.26053291004924795
+                ],
+                [
+                  0.01541495682932309,
+                  17.564350060194258,
+                  0.9698123546769495
+                ]
+              ],
+              "visible_prominence": true
+            }
+          },
+          "tolerance_u": 1e-08,
+          "proof": "Root and down face corners inside the convex chest certify the complete faces and edges; exposed cube halves are separated by x=0. Pose collision checked separately."
+        },
+        "world_bounds_u": [
+          [
+            -5.195626219666805,
+            0.0,
+            -2.85
+          ],
+          [
+            5.195626219666805,
+            24.800000000000004,
+            2.85
+          ]
+        ],
+        "scope": "finite saved static originals only; no continuous-domain or dynamic-contact approval"
+      },
+      "bust_record": {
+        "inputs": {
+          "edge_u": 2.2,
+          "yaw_deg": 8.0,
+          "pitch_deg": 71.0,
+          "anchor_x_u": 0.27408469796997886,
+          "top_clearance_u": 0.0194,
+          "front_inset_u": 0.16121527627731533
+        },
+        "right_anchor_in_chest_frame_u": [
+          0.27408469796997886,
+          18.280600000000003,
+          -1.0900847237226847
+        ],
+        "implicit_correction": false,
+        "geometry_changed_elements": [
+          "breast_R",
+          "breast_L"
+        ],
+        "audit": {
+          "pass": false,
+          "failures": [
+            "R:entire_root_inside",
+            "R:entire_down_face_inside",
+            "R:no_rear_protrusion",
+            "L:entire_root_inside",
+            "L:entire_down_face_inside",
+            "L:no_rear_protrusion"
+          ],
+          "sides": {
+            "R": {
+              "checks": {
+                "is_true_cube": true,
+                "upper_design_edge_inside": true,
+                "lower_design_edge_inside": true,
+                "entire_root_inside": false,
+                "entire_down_face_inside": false,
+                "all_vertices_above_chest_bottom": true,
+                "all_vertices_below_chest_top": true,
+                "no_rear_protrusion": false,
+                "central_corridor_visible": true,
+                "forward_face_points_forward": true,
+                "no_inflate_or_stretch": true
+              },
+              "pass": false,
+              "edge_u": 2.2,
+              "projection_u": 0.5480641683503862,
+              "bottom_clearance_u": 0.12420919387576213,
+              "rear_clearance_u": -0.024693176789092997,
+              "root_min_margin_u": -0.024693176789092997,
+              "upper_edge_min_margin_u": 0.019400000000000972,
+              "lower_edge_min_margin_u": 0.12420919387576213,
+              "down_face_min_margin_u": -0.024693176789092997,
+              "exterior_half_gap_u": 0.29674202746476946,
+              "forward_face_normal": [
+                0.045310329629648184,
+                -0.9455185755993167,
+                -0.3223997475580461
+              ],
+              "bounds_chest_frame_u": [
+                [
+                  -0.01541495682932309,
+                  15.484209193875762,
+                  -1.7993641683503863
+                ],
+                [
+                  2.55235717438666,
+                  18.280600000000003,
+                  1.275993176789093
+                ]
+              ],
+              "upper_edge_u": [
+                [
+                  0.27408469796997886,
+                  18.280600000000003,
+                  -1.0900847237226847
+                ],
+                [
+                  2.452674449201434,
+                  18.280600000000003,
+                  -0.7839039016105407
+                ]
+              ],
+              "lower_edge_u": [
+                [
+                  0.08426776835590291,
+                  15.484209193875762,
+                  0.26053291004924795
+                ],
+                [
+                  2.2628575195873575,
+                  15.484209193875762,
+                  0.5667137321613915
+                ]
+              ],
+              "down_face_u": [
+                [
+                  0.08426776835590291,
+                  15.484209193875762,
+                  0.26053291004924795
+                ],
+                [
+                  -0.01541495682932309,
+                  17.564350060194258,
+                  0.9698123546769495
+                ],
+                [
+                  2.2628575195873575,
+                  15.484209193875762,
+                  0.5667137321613915
+                ],
+                [
+                  2.163174794402132,
+                  17.564350060194258,
+                  1.275993176789093
+                ]
+              ],
+              "visible_prominence": true
+            },
+            "L": {
+              "checks": {
+                "is_true_cube": true,
+                "upper_design_edge_inside": true,
+                "lower_design_edge_inside": true,
+                "entire_root_inside": false,
+                "entire_down_face_inside": false,
+                "all_vertices_above_chest_bottom": true,
+                "all_vertices_below_chest_top": true,
+                "no_rear_protrusion": false,
+                "central_corridor_visible": true,
+                "forward_face_points_forward": true,
+                "no_inflate_or_stretch": true
+              },
+              "pass": false,
+              "edge_u": 2.2,
+              "projection_u": 0.5480641683503862,
+              "bottom_clearance_u": 0.12420919387576213,
+              "rear_clearance_u": -0.024693176789092997,
+              "root_min_margin_u": -0.024693176789092997,
+              "upper_edge_min_margin_u": 0.019400000000000972,
+              "lower_edge_min_margin_u": 0.12420919387576213,
+              "down_face_min_margin_u": -0.024693176789092997,
+              "exterior_half_gap_u": 0.29674202746476946,
+              "forward_face_normal": [
+                -0.045310329629648184,
+                -0.9455185755993167,
+                -0.3223997475580461
+              ],
+              "bounds_chest_frame_u": [
+                [
+                  -2.55235717438666,
+                  15.484209193875762,
+                  -1.7993641683503863
+                ],
+                [
+                  0.01541495682932309,
+                  18.280600000000003,
+                  1.275993176789093
+                ]
+              ],
+              "upper_edge_u": [
+                [
+                  -2.452674449201434,
+                  18.280600000000003,
+                  -0.7839039016105407
+                ],
+                [
+                  -0.27408469796997886,
+                  18.280600000000003,
+                  -1.0900847237226847
+                ]
+              ],
+              "lower_edge_u": [
+                [
+                  -2.2628575195873575,
+                  15.484209193875762,
+                  0.5667137321613915
+                ],
+                [
+                  -0.08426776835590291,
+                  15.484209193875762,
+                  0.26053291004924795
+                ]
+              ],
+              "down_face_u": [
+                [
+                  -2.2628575195873575,
+                  15.484209193875762,
+                  0.5667137321613915
+                ],
+                [
+                  -2.163174794402132,
+                  17.564350060194258,
+                  1.275993176789093
+                ],
+                [
+                  -0.08426776835590291,
+                  15.484209193875762,
+                  0.26053291004924795
+                ],
+                [
+                  0.01541495682932309,
+                  17.564350060194258,
+                  0.9698123546769495
+                ]
+              ],
+              "visible_prominence": true
+            }
+          },
+          "tolerance_u": 1e-08,
+          "proof": "Root and down face corners inside the convex chest certify the complete faces and edges; exposed cube halves are separated by x=0. Pose collision checked separately."
+        },
+        "age_stage": {
+          "frame_scale": 0.97,
+          "shape_stage_t": 0.82,
+          "default_edge_u": 2.324896,
+          "explicit_edge_override_u": 2.2,
+          "shape_stage_not_developmental_assessment": true
+        },
+        "anchor_domain": {
+          "input_shape": {
+            "edge_u": 2.2,
+            "yaw_deg": 8.0,
+            "pitch_deg": 71.0
+          },
+          "chest_bounds_u": [
+            [
+              -2.9294,
+              15.36,
+              -1.2513
+            ],
+            [
+              2.9294,
+              18.300000000000004,
+              1.2513
+            ]
+          ],
+          "chest_size_u": [
+            5.8588,
+            2.940000000000005,
+            2.5026
+          ],
+          "intervals_u": {
+            "anchor_x_u": [
+              0.0,
+              0.7508102487685449
+            ],
+            "top_clearance_u": [
+              0.0,
+              0.14360919387576132
+            ],
+            "front_inset_u": [
+              -0.0,
+              0.13652209948822147
+            ]
+          },
+          "a_lower_open": true,
+          "q_upper_open": true,
+          "minimum_bottom_margin_u": 1e-08,
+          "empty_axes": [],
+          "containment_domain_nonempty": true,
+          "translation_cannot_repair_empty_domain": false,
+          "vertical_span_u": 2.7963908061242417,
+          "required_chest_depth_u": 2.3660779005117787,
+          "required_right_root_extent_from_anchor_u": 2.178589751231455,
+          "method": "Intersect per-vertex linear half-spaces for root/down faces, all Y and all rear Z. x sign mirrors for left; a>0 and central gap are checked on saved model.",
+          "automatic_input_adjustment": false
+        },
+        "explicit_front_inset_override_u": null
+      },
+      "reason_ja": "一辺・方向は成立域に入るが年齢既定の基準角Zが深すぎる。背面へ0.024693176789u出る。サイズは縮めずこの入力を不成立として残す。"
+    }
+  ],
+  "new_diagnostic_original_count": 1,
+  "not_in_candidate_catalog": true,
+  "input_values_not_clamped": true
+}
