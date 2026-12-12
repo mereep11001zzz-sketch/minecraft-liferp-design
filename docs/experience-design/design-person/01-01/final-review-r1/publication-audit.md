@@ -57,7 +57,7 @@ Blockbench実アプリでの開閉・再保存、Minecraft実機の検証をし�
 
 ## 5. 保存状態
 
-上記の検版済みPDF・原本・入力・寸法表・採否・索引・Phase 01進捗を、同じ `work/bust-deformation-v05` へ保存する。固定コミットからのPDF・原本再取得結果は次節へ記録する。正式採用、mainへのマージ、01-02、MOD実装は行わない。
+上記の検版済みPDF・原本・入力・寸法表・採否・索引・Phase 01進捗を、同じ `work/bust-deformation-v05` へ保存した。固定コミットからのPDF・原本再取得結果は第6節へ記録した。正式採用、mainへのマージ、01-02、MOD実装は行わない。
 
 ## 5.1. 会話上限からの回収と差分
 
@@ -73,4 +73,44 @@ PDF内リンクは作業ブランチを参照する。版を固定して開く�
 
 ## 6. 固定コミットからの再取得
 
-この刊行コミットの保存後に実施するゲート。別の取得先でPDFと原本ZIPを読み、PDFのSHA・全頁描画、270原本のJSON・SHA、固定Gitツリーの原本blob SHAを照合する。完了時に保存点・結果・固定リンクを追記する。
+**2026-12-13 JST、保存後確認PASS。** 資料の固定保存点は [`b030224d8ed9250e57d543c6f279c5bf56222d00`](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/b030224d8ed9250e57d543c6f279c5bf56222d00)。同じ作業ブランチ `work/bust-deformation-v05` に保存した。保存ツリーは照合済みローカルツリー `83dd45173d945268eeb26c98ed04476c5247c287` と完全一致した。
+
+制作元とは別の取得先にGitHubから新しい浅い取得を作り、上記コミットを指定してPDF・ZIP・台帳をダウンロードした。制作元から成果物をコピーする方法は使用していない。詳細は[固定版再取得結果](data/fixed-save-verification.json)。
+
+| 確認 | 実施結果 |
+|---|---|
+| PDF | 6,185,899 bytes・57頁。第4節のSHA-256と一致。全57頁を再描画し、個別目視検版済みPNGのハッシュに全件一致 |
+| 編集原本 | 270件を再取得ZIPから取り出し、JSONを開き直した。全件のSHA-256と固定Gitツリーのblob SHAが一致 |
+| ZIP内の資料 | 案内文を除く294収録ファイルが固定Gitツリーと一致。訂正済みUV本文と根拠JSONも含む |
+| 入力・寸法・UVのCSV | 5表を固定コミットから開き直した。入力92行・寸法92行・部位6,393行・年齢51行・UV45,984行。ZIPにも入る表はバイト一致 |
+| 比較図・診断画像 | 315 PNGを固定コミットから取得して全件デコード。寸法とSHA-256、固定Gitツリーのblob SHAが一致 |
+| 刊行ファイル全体 | マニフェストの911ファイルを固定Gitツリーのblob SHAと照合し、欠落・不一致0 |
+| 追加のリンク確認 | 固定コミットのレビュー入口、男女の標準 .bbmodel、採否・残件をGitHub連携から直接開き直し、取得を確認 |
+
+PDFのSHA-256は `889615bcfd31db6ed7a4d0ea5de4b60bd2a33f615db19b0ddbf4f758c31fe3cd`。訂正後ZIPは `3882b9242e289f79ec81c79a4e68d8185294b91534a4ab977c309dd1d35fd613`、2,589,813 bytes。前回の検版済みPDF・図・原本は再生成していない。
+
+### 同じ版の固定リンク
+
+| 入口 | 固定リンク |
+|---|---|
+| レビュー入口・7項目 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/README.md) |
+| 日本語57頁PDF | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/review.pdf) |
+| 編集原本270点のZIP | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/editable-models.zip) |
+| 各 .bbmodel の索引 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/models/README.md) |
+| 女性標準・測定直立 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel) |
+| 男性標準・測定直立 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel) |
+| 92ケースの入力 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/data/input-parameters.csv) |
+| 92ケースの寸法 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/data/measurements.csv) |
+| 全部位・姿勢の寸法 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/data/part-dimensions.csv) |
+| 図と原本の対応 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/data/page-map.json) |
+| 採否・残件 | [開く](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/decision-register.md) |
+
+[主比較レンダー](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/tree/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/renders) ／ [断面・測定・UV比較図](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/tree/b030224d8ed9250e57d543c6f279c5bf56222d00/docs/experience-design/design-person/01-01/final-review-r1/figures)。PDF内リンクは作業ブランチを参照するため、版を固定した原本参照には上表を使用する。
+
+### 最初に見る頁と判定
+
+2頁の7項目表、5–6頁の女性統合前後、17–25頁の胸の大小・中間・細身・薄胸と断面、29–32頁の女性姿勢を先に見る。33–44頁は年齢・身長、45–51頁は測定とUV、52–57頁は寸法一覧と引き渡し。
+
+7項目の資料・有限代表の数値・静止幾何・保存確認は揃った。標準女性の身構えに追加した腕の外開き2°、標準胸の低身長・細身・薄胸との組合せ制限、年齢比率や大小の見え方は外観レビュー待ち。すべての独立入力・全72体格・動作中の無条件合格には広げない。
+
+**状態は「最終レビュー提出・正式採用待ち」。** mainは `7d661358c497f54c7fb5433826ce6929d6701178` のまま。mainへのマージ、01-02、MOD実装は行っていない。Blockbench実アプリの開閉・再保存とMinecraft実機の検証は未実施であり、JSON再読込の結果とは分ける。
