@@ -2,6 +2,16 @@
 
 設計の採否、PDFの刊行、実機検証は別管理。2026-12-12 JST更新。01-01は今回の刊行状態、その他の行は移行時点の状態を保持し、旧資料の完成率を流用しない。[フェーズ順と範囲](phase-sequence.md) ／ [更新ルール](phase-publication.md)
 
+## 現在の追加比較｜BUST-SIZE-SHAPE v06
+
+**追加比較 BUST-SIZE-SHAPE v06：立方体一辺・ハの字の開き・トップ面の上下角を独立入力にした12例。全12例外観不合格・正式採用なし。** 胸郭接続などの数値の形状条件は4例通過・8例不通過。サイズは一辺で変更し、出幅は結果として測定する。サイズから角度への自動連動や選択式の型にはしない。寸法・角度は検証値で、採用値・許容範囲は未設定。
+
+[レビューPDF・A3横17頁](design-person/01-01/bust-cube-study/v06/review.pdf) ／ [索引・結果](design-person/01-01/bust-cube-study/v06/README.md) ／ [編集原本12点](design-person/01-01/bust-cube-study/v06/models/) ／ [配置式と失敗記録](design-person/01-01/bust-cube-study/v06/design.md) ／ [独立幾何検査](design-person/01-01/bust-cube-study/v06/data/independent-geometry.json)。最初は **3頁 → 5・6頁 → 7〜10頁 → 15頁**。初回上下2例の外観不合格を受け、表示・非表示で胸郭の段と箱の露出を切り分け、指定の対照と薄い胸郭・Leanの背面診断に限定した。数値通過のU-standardにも胴前面方向の離隔0.485418uがあり、全面密着とは扱わない。B-F2 v17・BODY-R5の胸郭と胴を保持し、正式採用・MOD実装・01-02へ進めない。
+
+[v05の25点比較と16頁PDF](design-person/01-01/bust-cube-study/v05/README.md)、[v04の不採用記録](design-person/01-01/bust-cube-study/v04/README.md)は履歴として保持する。
+
+### 前の追加比較｜BUST-CONNECTION v03
+
 **追加比較 BUST-CONNECTION v03：現行と候補の2体で、胸郭・バスト・胴の接続を比較。** B-F2 v17の胸郭・胴、出幅0.64u、測定直立と照明を固定した。候補は接続の幾何条件を満たすが、左右一続きの広い前面が残り、外観は未採用。下端を胸郭底辺へ揃える指定は撤回し、底面・段差と奥の隙間を分けて確認する。
 
 [比較PDF・A3横8頁](design-person/01-01/bust-cube-study/v03/review.pdf) ／ [索引・結果と限界](design-person/01-01/bust-cube-study/v03/README.md) ／ [編集原本2体](design-person/01-01/bust-cube-study/v03/models/README.md) ／ [刊行記録](design-person/01-01/bust-cube-study/v03/publication-audit.md)。最初は **1頁 → 3頁 → 4・5頁**。現行の下端には微小な隙間を追加検出し、候補の断面と並べた。PDF検版結果は刊行記録参照。標準原本・BODY-R5・v02を保持し、サイズ差・離れ型・下がり型は外観レビュー前に展開しない。
@@ -25,7 +35,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | [BUST-CONNECTION v03](design-person/01-01/bust-cube-study/v03/README.md)。同じ胸郭・胴・出幅で2体比較。候補の接続の幾何条件は成立。広い一続きの前面が残り、外観未採用。標準・R5・v02保持、形態・サイズ展開なし | [接続比較・8頁](design-person/01-01/bust-cube-study/v03/review.pdf)（1→3→4・5頁）。PDF検版結果は[刊行記録](design-person/01-01/bust-cube-study/v03/publication-audit.md)参照 |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | [BUST-SIZE-SHAPE v06](design-person/01-01/bust-cube-study/v06/README.md)。一辺・ハの字・上下角の12例。数値の形状条件4例通過・8例不通過、全12例外観不合格・正式採用なし。表示切替で原因確認、標準とR5の胸郭・胴を保持、量産なし | [形とサイズ・17頁](design-person/01-01/bust-cube-study/v06/review.pdf)（3→5・6→7〜10→15頁）。条件と限界は[設計書](design-person/01-01/bust-cube-study/v06/design.md)参照 |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
@@ -52,7 +62,7 @@
 | 25 | 季節・経年・継承 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 26 | 操作・共有・更新の全体確認 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 
-**次：** BUST-CONNECTION v03の斜め下・断面で接続を確認し、左右一続きの広い前面が許容できるかレビューする。外観が通るまでサイズ差・離れ型・下がり型を展開しない。設計比較、PDF検版、ユーザー採用、実機合格を別に扱い、01全体や他フェーズの完成は宣言しない。
+**次：** BUST-SIZE-SHAPE v06の3頁→5・6頁→7〜10頁→15頁で、上下の見え方、胸郭の段と箱面の寄与、大サイズの不成立をレビューする。全12例外観不合格・正式採用なしのまま停止し、採用範囲の展開、MOD実装、01-02へ進めない。設計比較、PDF検版、ユーザー採用、実機合格を別に扱い、01全体や他フェーズの完成は宣言しない。
 
 ## 比較・保存履歴
 

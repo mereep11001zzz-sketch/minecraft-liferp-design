@@ -1,0 +1,405 @@
+{
+  "edition": "P01-01-BUST-SIZE-SHAPE-v06",
+  "reviewer": "independent-visual-review / format_audit",
+  "review_date_jst": "2026-12-12",
+  "method": "保存済みレンダーをまとめた5枚のコンタクトシートを目視し、各例の正面・真横・斜め下、薄い胸郭とLeanでは背面も確認。幾何検査の数値を外観合否の代用にはしていない。",
+  "summary": {
+    "reviewed_case_count": 12,
+    "appearance_pass_count": 0,
+    "appearance_fail_count": 12,
+    "formal_adoption": false
+  },
+  "cases": [
+    {
+      "id": "D-standard",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under"
+      ],
+      "observations": [
+        "上側から前下へ続く面と短い先端面は読める。",
+        "正面と斜め下では左右の広い台形パネルが支配し、胸郭底の連続する横棚も残る。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/D-standard__front.png",
+          "sha256": "a4140737904f1789fa4f311f8ff2f5bd871f6a4715ef206a6394b0156557e44e"
+        },
+        {
+          "path": "renders/D-standard__side.png",
+          "sha256": "4376e6638644f39c40a6c5c3944bc6832a09cdbeb30056f487c96b2c017df11e"
+        },
+        {
+          "path": "renders/D-standard__under.png",
+          "sha256": "1e5d9973725a449f6ff7104ad231333a3ae6bebd35da49ccb3fd4195410810c5"
+        }
+      ],
+      "source_model_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d"
+    },
+    {
+      "id": "U-standard",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under"
+      ],
+      "observations": [
+        "上下の面役割は下向き例から変わり、真横では上側が前へ出る。",
+        "正面と斜め下で広い四角い左右板が目立ち、下面から胴へ引く奥行きより共通の横棚が強く読める。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/U-standard__front.png",
+          "sha256": "8200241ce250713ca38c3e38e6784fa051ba5ed5b5420d836bb20972147abf8f"
+        },
+        {
+          "path": "renders/U-standard__side.png",
+          "sha256": "8f70c84d694c704792d701861d1d6c8aa6d4b3faed601e5313d59713e795ce7e"
+        },
+        {
+          "path": "renders/U-standard__under.png",
+          "sha256": "fc382c30f5b1a257a7fa1178dc86f16aabf5e24f4157eb0d9e15ff49f9834839"
+        }
+      ],
+      "source_model_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589"
+    },
+    {
+      "id": "D-small",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under"
+      ],
+      "observations": [
+        "左右分離と斜め下の先端側の面は読める。",
+        "小さい二枚の台形板が胸郭の上に載った印象が残り、その下の広い胸郭面と横棚が目立つ。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/D-small__front.png",
+          "sha256": "720035361a86a149414a6a66a16361196c14ec20b8eca792d2800161cf6d6d86"
+        },
+        {
+          "path": "renders/D-small__side.png",
+          "sha256": "ae42e4ffd33fde26d374a11867f46f38656c93c12e73c62b9153c8c2a5bb37b0"
+        },
+        {
+          "path": "renders/D-small__under.png",
+          "sha256": "d499f0f72275211b9b69eeaeaab11579c3cd0c1b65860af4068acb49d880b876"
+        }
+      ],
+      "source_model_sha256": "3d7b529c92cf964bb2301049bf8b84b8bbfb56d059c27db5b8d864915bd9f8ef"
+    },
+    {
+      "id": "D-large",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under"
+      ],
+      "observations": [
+        "真横では前下へ続く広い面が読める。",
+        "正面の中央の溝が非常に細く、左右が連続した横長の帯として読める。斜め下では大きな共通の張り出しに見える。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/D-large__front.png",
+          "sha256": "f6777684e2b78588b0d51ef1675ced551448eb2e80d3d10385e377eaf3833c7a"
+        },
+        {
+          "path": "renders/D-large__side.png",
+          "sha256": "daf44d57fc4ee657f61ae63f3e816989a504bcf462252da5e178239008191ae2"
+        },
+        {
+          "path": "renders/D-large__under.png",
+          "sha256": "6e59eb19f597e01e23718e3fe7bb8aed73d8918a145350084f9edccd5ec9fc54"
+        }
+      ],
+      "source_model_sha256": "796e8875c6b1c6fb86d86b4855e2107aac32c71a2bfab621fb9c32b6a2895019"
+    },
+    {
+      "id": "U-small",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under"
+      ],
+      "observations": [
+        "正面中央で左右は明確に分かれている。",
+        "左右の四角い板を貼った印象が強く、斜め下でも広いパネル面と胸郭底の横棚が残る。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/U-small__front.png",
+          "sha256": "adfe7126d8ed3afd15c0bd3d89574c78b67015e0b700984b8e678bc3202b0ede"
+        },
+        {
+          "path": "renders/U-small__side.png",
+          "sha256": "3f9357a5adf472da5b0d36462621fd75bb8c34a65498f9877979e83f7fd6ec3c"
+        },
+        {
+          "path": "renders/U-small__under.png",
+          "sha256": "1b55c62c2b19e657308815c186e9114b2b286955c202a6ac49dd81462c92ad2c"
+        }
+      ],
+      "source_model_sha256": "a329302dd5513117c8cf0a2ad06435f75b87f412fa4928eddde54530a0cd65cf"
+    },
+    {
+      "id": "U-large",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under"
+      ],
+      "observations": [
+        "真横では上向きの張り出しと下方へ引く面が読める。",
+        "正面と斜め下では中央の区切りが細く、左右が大きな一枚の胸板に近い帯として読める。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/U-large__front.png",
+          "sha256": "1a458bdf4cd6f509494e94a954678346360d05c195762b433d92d494db1d52cc"
+        },
+        {
+          "path": "renders/U-large__side.png",
+          "sha256": "572803b5bd686b8fcd1dc4b8ac923c59ef4c032f1a88c74921234283446c80d7"
+        },
+        {
+          "path": "renders/U-large__under.png",
+          "sha256": "0773e6e4f33761eee8a1209a2c6dd023fa0f62c5f10cf471df75a4562ae4a40e"
+        }
+      ],
+      "source_model_sha256": "350f0f9b1bfdeb54f332d24691673e009dc0a846530488a476997007e94ff78d"
+    },
+    {
+      "id": "D-opening-04",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under"
+      ],
+      "observations": [
+        "開きを小さくすると正面上辺が水平に近づき、中央の分離は残る。",
+        "左右の広い台形面と下側の横棚が支配し、胸筋・装甲状の読みは解消しない。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/D-opening-04__front.png",
+          "sha256": "34503754e91cf22ee0ba2131d90e24099ca7ca626024b8480d6e5ac0a3192d34"
+        },
+        {
+          "path": "renders/D-opening-04__side.png",
+          "sha256": "84cc89c4599ea6d04fc3e13bcf7104b9791e7a6560193ad3a65e7b47328983b0"
+        },
+        {
+          "path": "renders/D-opening-04__under.png",
+          "sha256": "d848e2ceb4ddbf8ebf5efadf741d04265e8a6fd2b4ae493df0514e39b4ebf72f"
+        }
+      ],
+      "source_model_sha256": "22bac1a8937b6340a28fe134ba3cd504650d66cab238ae1df79c9280ba8ffbdf"
+    },
+    {
+      "id": "D-opening-12",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under"
+      ],
+      "observations": [
+        "開きを大きくすると正面上辺の傾きと中央の折れが強くなる。",
+        "左右のパネル状の面積と共通の横棚は残り、開きを増やしても外観不合格は解消しない。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/D-opening-12__front.png",
+          "sha256": "4374ea7f8d6a5c3dea1d95d92cce9b3b9fd453dc020bcdc43493a16dae68b83f"
+        },
+        {
+          "path": "renders/D-opening-12__side.png",
+          "sha256": "697844d1432d2d8c13588373ff00c554918553afa0f6bfa9722d93f5e66a0600"
+        },
+        {
+          "path": "renders/D-opening-12__under.png",
+          "sha256": "b0afccd294fefb87a3970540337573df9fb92c130cf30dd3bd2d37c6f12b38ca"
+        }
+      ],
+      "source_model_sha256": "39f77c665ad1bb4ed205e56766490000c2736720f4520af73538f3201f7fb4aa"
+    },
+    {
+      "id": "thin-D-large",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under",
+        "back"
+      ],
+      "observations": [
+        "背面中央の胸郭面に箱の面が現れる様子は、この背面図では見えない。",
+        "正面は中央の区切りが非常に細い大きな帯となり、真横と斜め下では大きい角張った突出部に見える。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/thin-D-large__front.png",
+          "sha256": "38926457a114f49ffac75ccee7ce39d9b63f581c92d103ac6538befac2b7665e"
+        },
+        {
+          "path": "renders/thin-D-large__side.png",
+          "sha256": "b51cf75060ca4f8dc7e55f26c34384128e28b7bd0c83d849d0b242472a0f47a1"
+        },
+        {
+          "path": "renders/thin-D-large__under.png",
+          "sha256": "a60c922c33c148fd824f0903a1bc61ed726e1e2c6a824b3dc65241a669e5a53e"
+        },
+        {
+          "path": "renders/thin-D-large__back.png",
+          "sha256": "5e743725b23608f945e71e1bcd43359ea7e0e1aa3994f602a49a4ffaafec657f"
+        }
+      ],
+      "source_model_sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18"
+    },
+    {
+      "id": "thin-U-large",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under",
+        "back"
+      ],
+      "observations": [
+        "背面中央の胸郭面に箱の面が現れる様子は、この背面図では見えない。",
+        "正面と斜め下の広い四角い面が左右一体の胸板のように読め、真横でも板状の張り出しが強い。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/thin-U-large__front.png",
+          "sha256": "a65067fbac7369a03923fe79c79d9f142dbd09ad96dee5910423be77b914ecc8"
+        },
+        {
+          "path": "renders/thin-U-large__side.png",
+          "sha256": "a6aa5c12c3f542f2518596f8e8a5b704e68d01e17e9f4688fb25227e9443f7e2"
+        },
+        {
+          "path": "renders/thin-U-large__under.png",
+          "sha256": "d9a5097d8826663d645b23ba21ac0d4c591e2f232784ea834a0d4ab7989ba06b"
+        },
+        {
+          "path": "renders/thin-U-large__back.png",
+          "sha256": "81d07fab380ff71f7ac89d56807a84e7f46621c569b67cf1094009d263daae00"
+        }
+      ],
+      "source_model_sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb"
+    },
+    {
+      "id": "lean-D-large",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under",
+        "back"
+      ],
+      "observations": [
+        "背面中央の胸郭面に箱の面が現れる様子は、この背面図では見えない。",
+        "細い胴に対し、左右連続に見える大きな胸部の帯が強調される。斜め下の大きな下面も装甲状に見える。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/lean-D-large__front.png",
+          "sha256": "fab0c8ef935c7bc73131258b90e3954a9d73deaa5f2a6f8a6d48236873ab6d43"
+        },
+        {
+          "path": "renders/lean-D-large__side.png",
+          "sha256": "b36d3ead0ae1b8ae0d1bd0506d39232fd0f81c81698e14bdaf6cb9388a270d96"
+        },
+        {
+          "path": "renders/lean-D-large__under.png",
+          "sha256": "ae6b82f62886172480eac0ef9da91ddc72c178e1096992743f6f20f1de2d832a"
+        },
+        {
+          "path": "renders/lean-D-large__back.png",
+          "sha256": "8aff9667eb2275dc6e424d912c1ba5e24e60621db3c248100acd4ec40c99e84c"
+        }
+      ],
+      "source_model_sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b"
+    },
+    {
+      "id": "lean-U-large",
+      "result": "不合格",
+      "views_reviewed": [
+        "front",
+        "side",
+        "under",
+        "back"
+      ],
+      "observations": [
+        "背面中央の胸郭面に箱の面が現れる様子は、この背面図では見えない。",
+        "細い胴の上に大きな四角い帯を載せた印象が強く、斜め下でも左右の広面が一体の板として読める。"
+      ],
+      "render_evidence": [
+        {
+          "path": "renders/lean-U-large__front.png",
+          "sha256": "32390fb8c51afdcc4aba3379a127b43acb87d5b0bcc1a1f7432816d525ac6c03"
+        },
+        {
+          "path": "renders/lean-U-large__side.png",
+          "sha256": "3f85547478774ca0125041c99ab3ad48f009c49b8d8e198fadef3f7779db2864"
+        },
+        {
+          "path": "renders/lean-U-large__under.png",
+          "sha256": "8bfed6221fbea32a93aa471744585ee94860119428dafd268c48950467ac0e6c"
+        },
+        {
+          "path": "renders/lean-U-large__back.png",
+          "sha256": "9c997d12bcaa098c2a1c8a5532147cdff11b2bc75117f18515c59735200a6308"
+        }
+      ],
+      "source_model_sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a"
+    }
+  ],
+  "visibility_diagnostic": {
+    "id": "D-standard-visibility",
+    "views_reviewed": [
+      "front",
+      "under"
+    ],
+    "conditions": "同じ保存原本・カメラ・縮尺・照明で、表示部位だけを変更。初回診断図を目視。",
+    "observations": [
+      "バスト非表示でも、胸郭下端から胴へ引く左右連続の棚とその影が同じ位置に残る。",
+      "胸郭のみ非表示では長い共通の棚が消える一方、左右の広い平面と箱の下面が残る。"
+    ],
+    "interpretation": [
+      "左右をつなぐ棚の発生源は、胸郭と胴の段差である。",
+      "パネル状・装甲状の読みには、立方体の露出面も寄与する。",
+      "外観不合格は胸郭下段と露出箱の複合であり、総合的な主因を一つには断定しない。"
+    ],
+    "scope_note": "非表示比較は原因確認用。胸郭削除を改善案や採用形状とは扱わない。"
+  },
+  "limits": [
+    "背面画像の観察だけで幾何的な突出ゼロを証明しない。背面余裕・空隙等の数値判定は独立幾何検査を参照。",
+    "今回の12例は少数検証であり、未試験入力や2個の立方体で表せる全形状を否定する結論ではない。",
+    "コンタクトシートは今回の静止した同一姿勢の無地図であり、Blockbench GUIやMinecraft実機での確認を示すものではない。"
+  ],
+  "framing_recheck": {
+    "camera_center_u": [
+      0,
+      18.2,
+      -0.4
+    ],
+    "span_u": 10.8,
+    "resolution_px": 720,
+    "supersample": 2,
+    "reviewed": "最終構図の5枚のコンタクトシートを再目視。斜め下の腰最下端まで収まり、外観判定と例別理由に変更なし。",
+    "model_geometry_changed": false
+  }
+}

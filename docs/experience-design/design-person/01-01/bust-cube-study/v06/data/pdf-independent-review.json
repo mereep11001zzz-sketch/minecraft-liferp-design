@@ -1,0 +1,974 @@
+{
+  "edition": "P01-01-BUST-SIZE-SHAPE-v06",
+  "reviewer": "independent-pdf-review / format_audit",
+  "review_date_jst": "2026-12-12",
+  "final_pdf": {
+    "path": "review.pdf",
+    "sha256": "11cee9ece06a10e04e938c7a5a6405544f4ca2897d8f696f40c7088629b86321",
+    "bytes": 2321320,
+    "page_count": 17
+  },
+  "scope": {
+    "independent_visual_pages": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "engines": [
+      "MuPDF",
+      "Poppler"
+    ],
+    "other_visual_pages": {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reviewer": "root",
+      "status": "別担当。ここでは独立目視合格を主張しない。"
+    },
+    "machine_image_transform_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "model_adoption_result_is_separate": true
+  },
+  "summary": {
+    "independently_visually_reviewed_pages": 9,
+    "proof_images_actually_viewed": 18,
+    "blocking_defects_remaining": 0,
+    "review_result": "担当9–17頁は修正後に検版合格。形状採用は全12例不合格のまま。",
+    "design_appearance_pass_count": 0,
+    "design_appearance_fail_count": 12
+  },
+  "initial_defects_and_corrections": [
+    {
+      "id": "PDF-AR-01",
+      "initial_observation": "修正前PDFの9・11頁の720×720画像が約360.1837×143ptに配置され、横方向約2.519倍の歪み。13・14頁は約266.6378×184ptで約1.449倍の歪みを検出。",
+      "affected_pages_independently_seen": [
+        9,
+        11,
+        13,
+        14
+      ],
+      "reported_to_root": true,
+      "correction": "原画像の寸法から等比fit矩形を明示してPDFを再生成。",
+      "verification": "該当頁をMuPDFとPopplerで再目視し、全17頁の画像transformを独立計算。原画像に対する軸倍率比は全87図で1、最大誤差4.2681927436838407e-7。",
+      "status": "fixed"
+    },
+    {
+      "id": "PDF-JP-01",
+      "initial_observation": "修正前9・11頁の中列赤字キャプション末尾で句点「。」だけが単独行になった。",
+      "affected_pages_independently_seen": [
+        9,
+        11
+      ],
+      "reported_to_root": true,
+      "correction": "日本語の行頭禁則を適用して再生成。",
+      "verification": "両エンジンで再目視。末尾はそれぞれ「つ。」「る。」の2字折返しとなり、句点単独行・欠落・他要素への重なりはない。",
+      "status": "fixed"
+    }
+  ],
+  "independent_machine_checks": {
+    "image_isotropy": {
+      "method": "PDF各画像transformの列ノルムを元のpixel幅・高さで割り、x倍率/y倍率と1との差を評価。",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "image_instances_checked": 87,
+      "max_absolute_scale_ratio_error": 4.2681927436838407e-07,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    "pdf_to_png_identity": {
+      "method": "元PNGをfitz.Pixmap(source_png)で復号し、PDFのRGB xrefとsmaskをfitz.Pixmap(rgb, mask)で結合。両者のPixmap.samplesをSHA-256比較した。透明画像はPyMuPDFが生成する8-bit premultiplied RGBA（整数丸め後）、不透明断面は8-bit RGB。",
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "image_instances_checked": 48,
+      "all_match": true,
+      "detail_in": "pages[].source_images",
+      "comparison_representation": "PyMuPDFの整数8-bit premultiplied RGBA、または不透明8-bit RGB",
+      "source_nonpremultiplied_rgba_bytes_exact_claim": false,
+      "purpose": "PDF図のケース・方向と保存PNGの対応確認。元PNGの非premultiply RGBA全byte一致や可逆格納を主張する検査ではない。",
+      "rounding_limit": "PNG読込とPDF smask結合で得られる同じPixmap表現へ丸めた後の一致。半透明縁の元RGB値の微差はこの比較だけでは検出しない。",
+      "separate_raw_alpha_rgb_audit": {
+        "path": "data/pdf-image-audit.json",
+        "reviewer": "root",
+        "sha256": "bcc6172a354fb2dcc8c7a8a1ae619c201675b6c9ee93e1b2234211f4f002b68e",
+        "scope": "87配置のalpha全値と不透明RGBの一致、および半透明縁のalpha重み付きRGB差を別方式で確認。",
+        "max_alpha_weighted_rgb_error_8bit": 0.7529411764705882,
+        "note": "このraw alpha/RGB検査と、当記録の丸め後Pixmapハッシュ一致は異なる検査である。"
+      }
+    },
+    "render_to_model_identity": {
+      "method": "担当頁内の各render PNGのSHA-256とモデルSHA-256を、対応するrender JSONおよび保存bbmodelから再計算して照合。",
+      "render_images_checked": 34,
+      "pass": true
+    },
+    "inventory": {
+      "editable_models": 12,
+      "render_pngs": 56,
+      "section_pngs": 26,
+      "pass": true
+    },
+    "measurement_counts": {
+      "case_count": 12,
+      "static_geometry_pass": 4,
+      "static_geometry_fail": 8,
+      "appearance_pass": 0,
+      "appearance_fail": 12
+    },
+    "evidence_inputs": [
+      {
+        "path": "data/page-map.json",
+        "sha256": "4412e0d98bee3e35324c3c0dd0aa6a6aaacd0b888af061bfbfc391c594ceb6b2"
+      },
+      {
+        "path": "data/measurements.csv",
+        "sha256": "a14be2c01e3aafa9b3c95563558ec06a63b934389c1efebc2c01a688d9163c0e"
+      },
+      {
+        "path": "data/appearance-independent.json",
+        "sha256": "656e6cc6606680e4de3fc52a02d12a4d12361836fcb4cf53fa4a04bae0c833f5"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page": 9,
+      "title": "上向き / 一辺だけを変えて小・標準・大を比べる",
+      "cases": [
+        "U-small",
+        "U-standard",
+        "U-large"
+      ],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 9,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-09-mupdf.png",
+          "proof_sha256": "f659e2cf3ae4dfdf68c0f09e611a318df6d9e8cc20f6665c4d9d833910da9bae",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-09.png",
+          "proof_sha256": "ee65c8f8000ddc5a1829661e032edb309952dd02a58161a08471daa3a12ffe8c",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "U-small / U-standard / U-largeの3列、正面・真横・斜め下の3方向計9図を両エンジンの描画で目視した。",
+        "S=2.40 / 2.80 / 3.20u、開き8°、上下−65°のラベルと図の対応を確認。3例とも外観不合格の理由が赤字で読める。",
+        "正方形画像が等比で配置され、初回の横伸長は解消。中列キャプション末尾は「つ。」の2字折返しで、句点単独行・欠落・重なりはない。"
+      ],
+      "max_image_aspect_ratio_error": 4.2681927436838407e-07,
+      "source_images": [
+        {
+          "source_png": "renders/U-small__front.png",
+          "source_png_sha256": "adfe7126d8ed3afd15c0bd3d89574c78b67015e0b700984b8e678bc3202b0ede",
+          "canonical_pixel_sha256": "fd6db1e90ec0ce38330e1d8f9f7168c467f04b90b330f29231613c7996001f85",
+          "source_model": "models/U-small.bbmodel",
+          "source_model_sha256": "a329302dd5513117c8cf0a2ad06435f75b87f412fa4928eddde54530a0cd65cf",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/U-small__side.png",
+          "source_png_sha256": "3f9357a5adf472da5b0d36462621fd75bb8c34a65498f9877979e83f7fd6ec3c",
+          "canonical_pixel_sha256": "ca99a91c941641870078d54830260851a7a3ad53341e0bb49aad9f69c85bddc4",
+          "source_model": "models/U-small.bbmodel",
+          "source_model_sha256": "a329302dd5513117c8cf0a2ad06435f75b87f412fa4928eddde54530a0cd65cf",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/U-small__under.png",
+          "source_png_sha256": "1b55c62c2b19e657308815c186e9114b2b286955c202a6ac49dd81462c92ad2c",
+          "canonical_pixel_sha256": "875a0bc6cbef8fa9d270852cf66f08f2fe6c9df71d9f17237caee33bb4bb541b",
+          "source_model": "models/U-small.bbmodel",
+          "source_model_sha256": "a329302dd5513117c8cf0a2ad06435f75b87f412fa4928eddde54530a0cd65cf",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/U-standard__front.png",
+          "source_png_sha256": "8200241ce250713ca38c3e38e6784fa051ba5ed5b5420d836bb20972147abf8f",
+          "canonical_pixel_sha256": "697bf3666e0a96a022b8aabec464306344a49667bc1afdd817d56bfb80dea5a6",
+          "source_model": "models/U-standard.bbmodel",
+          "source_model_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/U-standard__side.png",
+          "source_png_sha256": "8f70c84d694c704792d701861d1d6c8aa6d4b3faed601e5313d59713e795ce7e",
+          "canonical_pixel_sha256": "799cb8a129d80e96d92c10210ff3eceead969dcb06dcea5f07892a4e1431ada5",
+          "source_model": "models/U-standard.bbmodel",
+          "source_model_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/U-standard__under.png",
+          "source_png_sha256": "fc382c30f5b1a257a7fa1178dc86f16aabf5e24f4157eb0d9e15ff49f9834839",
+          "canonical_pixel_sha256": "7cdaaa2a7f220ecd715ad4b2a4ec0a969412116806f052f78bf70ef6c08faba1",
+          "source_model": "models/U-standard.bbmodel",
+          "source_model_sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/U-large__front.png",
+          "source_png_sha256": "1a458bdf4cd6f509494e94a954678346360d05c195762b433d92d494db1d52cc",
+          "canonical_pixel_sha256": "5576ec4452508f57bf321d6221e99317b8a00265cde2eec2682ef5aa92c5c764",
+          "source_model": "models/U-large.bbmodel",
+          "source_model_sha256": "350f0f9b1bfdeb54f332d24691673e009dc0a846530488a476997007e94ff78d",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/U-large__side.png",
+          "source_png_sha256": "572803b5bd686b8fcd1dc4b8ac923c59ef4c032f1a88c74921234283446c80d7",
+          "canonical_pixel_sha256": "554534669afb989acfd8d5d97544a46594367e2213ba81902f17dbac6edb7e07",
+          "source_model": "models/U-large.bbmodel",
+          "source_model_sha256": "350f0f9b1bfdeb54f332d24691673e009dc0a846530488a476997007e94ff78d",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/U-large__under.png",
+          "source_png_sha256": "0773e6e4f33761eee8a1209a2c6dd023fa0f62c5f10cf471df75a4562ae4a40e",
+          "canonical_pixel_sha256": "6866e1db2a8b326f4dfe691f52acf4a025115769b10f1bb8ca33c9b8d311165e",
+          "source_model": "models/U-large.bbmodel",
+          "source_model_sha256": "350f0f9b1bfdeb54f332d24691673e009dc0a846530488a476997007e94ff78d",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "title": "上向き / 大小の水平・側面断面と実測",
+      "cases": [
+        "U-small",
+        "U-standard",
+        "U-large"
+      ],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 6,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-10-mupdf.png",
+          "proof_sha256": "af2ec9c81539f39408b21ce188b4864fd222bc6d8e7118bf559ab2fadec089c9",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-10.png",
+          "proof_sha256": "7ffd3b465f40ac82819709a4582d46cd230c12dceb155016cc7a94ac0b3241eb",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "上向き3サイズの水平断面と側面断面、計6図を目視。水平Y=20.000u、側面X=1.790 / 1.555 / 1.320uの表示とサイズ順が対応する。",
+        "表の実出幅0.906 / 1.057 / 1.577u、前根元空き0 / 0 / 0.419641u、中央間1.391997 / 0.557330 / −0.380850uをCSVの丸め値と照合した。",
+        "胸郭付け根等の成立は小・標準、3.20uは不成立。幾何上の成立と全例外観不合格を別に説明している。"
+      ],
+      "max_image_aspect_ratio_error": 7.207586893986928e-08,
+      "source_images": [
+        {
+          "source_png": "figures/sections/U-small__horizontal.png",
+          "source_png_sha256": "de5e4d74ed659fcc1fd0102c3f0efab3e8d2b5b1ce27c691128cd199a9e8995a",
+          "canonical_pixel_sha256": "7431c2c061dbfe3c7f00607ddecb4c0f7e47e1bbd4fac8f41ae84046bd2a2873",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/U-small__side-section.png",
+          "source_png_sha256": "5db27cf428976a9d5c4f1b615bf110ecd788d698131e18b9511dba57082a2f40",
+          "canonical_pixel_sha256": "74cd2af0ec82b827084f0a559ca22812c7e63602dd36299820f12eb6811f6870",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/U-standard__horizontal.png",
+          "source_png_sha256": "b48035df7418aa9a4dffb77281c793a51ee2fe65e0ef74e0d2e4cb04ad6d16fa",
+          "canonical_pixel_sha256": "e378e714e17e07a2ac1a011634cc3be7e3c9f07df8b40bfd72a8124972943cbd",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/U-standard__side-section.png",
+          "source_png_sha256": "f273a8d5f1159fd8e77b6301179bf2d302cd0302c66f4afde57926237615ed07",
+          "canonical_pixel_sha256": "caa318098648959ee263db66e6d4b48a754262dce6ec65f1145557f6ed82dd96",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/U-large__horizontal.png",
+          "source_png_sha256": "b72fa84faeff54427d709ca2ac54861da6d1485f58f45ee8fd32831a82d8b77b",
+          "canonical_pixel_sha256": "b2d34f34c03e072875e92fae7674cb42a0616a1ca6bd822f6d9d8f217f8925cb",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/U-large__side-section.png",
+          "source_png_sha256": "cf0d5b880bd5aa240d231152d365f7a71af4eb4d850744b64d1095d2b6735128",
+          "canonical_pixel_sha256": "3f30b7fe89fbd3ecd9175a5bbf61116939ebde07b7967f05a17a0fbbf776d134",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "title": "開き / 平行移動ではなくハの字の角度を変える",
+      "cases": [
+        "D-opening-04",
+        "D-standard",
+        "D-opening-12"
+      ],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 9,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-11-mupdf.png",
+          "proof_sha256": "1b81382ef5496544ff2a6ecaf3c49f303341a091e5b4dd4a90a411137e3c522a",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-11.png",
+          "proof_sha256": "4c9e0fe6662ffd200d3f0467108c8a1486ef9bb18f3b9cca39c38b2a72dc2517",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "D-opening-04 / D-standard / D-opening-12の3列、正面・真横・斜め下の計9図を目視。S=2.80u、上下+65°固定、開き4° / 8° / 12°の順が一致する。",
+        "ハの字角の差と中央の折れを読めるが、図中の広面・横棚は残り、赤字の全例不合格と独立外観所見は一致する。",
+        "初回の横伸長と句点単独行は解消。中列の最終「る。」は2字の折返しで、文字や画像の欠落はない。"
+      ],
+      "max_image_aspect_ratio_error": 4.2681927436838407e-07,
+      "source_images": [
+        {
+          "source_png": "renders/D-opening-04__front.png",
+          "source_png_sha256": "34503754e91cf22ee0ba2131d90e24099ca7ca626024b8480d6e5ac0a3192d34",
+          "canonical_pixel_sha256": "4bf33ea9233f2c0e6c1f33d971e28d13594ba9f97dc03d044e2a42071e5c9d57",
+          "source_model": "models/D-opening-04.bbmodel",
+          "source_model_sha256": "22bac1a8937b6340a28fe134ba3cd504650d66cab238ae1df79c9280ba8ffbdf",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/D-opening-04__side.png",
+          "source_png_sha256": "84cc89c4599ea6d04fc3e13bcf7104b9791e7a6560193ad3a65e7b47328983b0",
+          "canonical_pixel_sha256": "d54e2580d68dc61130d7eea620a2da9449dbbd9402300d993bfd114100831c2c",
+          "source_model": "models/D-opening-04.bbmodel",
+          "source_model_sha256": "22bac1a8937b6340a28fe134ba3cd504650d66cab238ae1df79c9280ba8ffbdf",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/D-opening-04__under.png",
+          "source_png_sha256": "d848e2ceb4ddbf8ebf5efadf741d04265e8a6fd2b4ae493df0514e39b4ebf72f",
+          "canonical_pixel_sha256": "485b8a83b755bc52d4b5c152c91933e3046bc49142fac0df40303da3be07897f",
+          "source_model": "models/D-opening-04.bbmodel",
+          "source_model_sha256": "22bac1a8937b6340a28fe134ba3cd504650d66cab238ae1df79c9280ba8ffbdf",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/D-standard__front.png",
+          "source_png_sha256": "a4140737904f1789fa4f311f8ff2f5bd871f6a4715ef206a6394b0156557e44e",
+          "canonical_pixel_sha256": "e89e431d6e1e4484b1837c9bb90f76f03cb378de4491389398b56720f10ebea7",
+          "source_model": "models/D-standard.bbmodel",
+          "source_model_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/D-standard__side.png",
+          "source_png_sha256": "4376e6638644f39c40a6c5c3944bc6832a09cdbeb30056f487c96b2c017df11e",
+          "canonical_pixel_sha256": "c945806e0b7fe9af5bc5714420ea9f3167d5d61ed57cb023fbe26cb9ffa9b9f4",
+          "source_model": "models/D-standard.bbmodel",
+          "source_model_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/D-standard__under.png",
+          "source_png_sha256": "1e5d9973725a449f6ff7104ad231333a3ae6bebd35da49ccb3fd4195410810c5",
+          "canonical_pixel_sha256": "b6152061e4477e3475d984fed0c0068a1fa1228c1ff910e80000109a9a3b422f",
+          "source_model": "models/D-standard.bbmodel",
+          "source_model_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/D-opening-12__front.png",
+          "source_png_sha256": "4374ea7f8d6a5c3dea1d95d92cce9b3b9fd453dc020bcdc43493a16dae68b83f",
+          "canonical_pixel_sha256": "fe1bf25c8cb65060d53e880b9c5d4713d337574edfa3e1c84f93c5b741670902",
+          "source_model": "models/D-opening-12.bbmodel",
+          "source_model_sha256": "39f77c665ad1bb4ed205e56766490000c2736720f4520af73538f3201f7fb4aa",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/D-opening-12__side.png",
+          "source_png_sha256": "697844d1432d2d8c13588373ff00c554918553afa0f6bfa9722d93f5e66a0600",
+          "canonical_pixel_sha256": "218d57a0a810a939e34a06a14524458ee9b4db3fcb15b0a441dbc53b39b0ea5d",
+          "source_model": "models/D-opening-12.bbmodel",
+          "source_model_sha256": "39f77c665ad1bb4ed205e56766490000c2736720f4520af73538f3201f7fb4aa",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/D-opening-12__under.png",
+          "source_png_sha256": "b0afccd294fefb87a3970540337573df9fb92c130cf30dd3bd2d37c6f12b38ca",
+          "canonical_pixel_sha256": "100d5067be941a77e6962d2f86f5934eb5f9c50de96b15eba2f76f80467e60ef",
+          "source_model": "models/D-opening-12.bbmodel",
+          "source_model_sha256": "39f77c665ad1bb4ed205e56766490000c2736720f4520af73538f3201f7fb4aa",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "title": "開き / 水平断面で方向と中央の奥行きを読む",
+      "cases": [
+        "D-opening-04",
+        "D-standard",
+        "D-opening-12"
+      ],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 6,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-12-mupdf.png",
+          "proof_sha256": "7e8ea6ae5c2abfe8b4ebf6a5a490d7c9af483597cceece54a16377d2ad7282b3",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-12.png",
+          "proof_sha256": "d67c9c7b393e875c944e7c62b369e51ec3e135d4bfb0083a648c970b075cfb7b",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "開き4° / 8° / 12°の水平断面と側面断面、計6図を目視。水平断面の傾きの差、中央奥への開口、側面断面X=1.674 / 1.555 / 1.444uを確認した。",
+        "表の4°脇根元空き0.017455u、12°前根元空き0.089217u、標準8°は両方0uという値と判定をCSVに照合した。",
+        "表示上は各例とも外観不合格。中央間の負値と静止幾何判定の読み方も本文に収まっている。"
+      ],
+      "max_image_aspect_ratio_error": 7.207586893986928e-08,
+      "source_images": [
+        {
+          "source_png": "figures/sections/D-opening-04__horizontal.png",
+          "source_png_sha256": "8c404093280eb5f34e123d980e7358376b09b4795b63f4c4282444932bbd2ce0",
+          "canonical_pixel_sha256": "a73ecc691833c1470412a622ef63431232d19308065385eb49212d8b7f41853e",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/D-opening-04__side-section.png",
+          "source_png_sha256": "68e78b438d9320c314aa738f2f60088168da34cf8e47e7921d687d710d2f5e13",
+          "canonical_pixel_sha256": "5b489f6f1f280fd8583c8fce34efea719828f8d3462a31d58a4d0f985a019b30",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/D-standard__horizontal.png",
+          "source_png_sha256": "8ba8efb3c8181acad2f916729bebaddfcba9f54eb8db573f713907b65d642d16",
+          "canonical_pixel_sha256": "2c97fc279fefcd8e4abfdecaa552b4718c8ef975f21cc06020b090e7c3137c91",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/D-standard__side-section.png",
+          "source_png_sha256": "3a3dc27d4fc1a7e89e76e75f395bc962dd0445e9502f6eecbcdc668a266361b0",
+          "canonical_pixel_sha256": "0a7fa132eb6aa1bbd00f0c853c4874e88fb93e39d5ceb4c4dc819f6e89f891af",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/D-opening-12__horizontal.png",
+          "source_png_sha256": "b7d3eadaa2296ae8fe9fb4ab36d91373c4c24f1189ba84f4b48333de6e5bd95a",
+          "canonical_pixel_sha256": "7a90df2eee628e34cea52c43fff50f60492039fbe4ecc7baf6d1a297fc914301",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/D-opening-12__side-section.png",
+          "source_png_sha256": "3276a39f06d3ffbcdbfc4d83bea4131dca17c26ccb217d80a4232c5b01d200b7",
+          "canonical_pixel_sha256": "fcef7c40cb5f2db27d9515b6c8c89820bbe59603b6d752639df6f50fdd4d4080",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "title": "薄い胸郭 / 大きいサイズの背面まで確認",
+      "cases": [
+        "thin-D-large",
+        "thin-U-large"
+      ],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 8,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-13-mupdf.png",
+          "proof_sha256": "98e5be654be00cc3f85de7ce62997df3390d62902306c7c5e05e75c76112f4f7",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-13.png",
+          "proof_sha256": "7794262987cefb0a75fc290e3ee2bd390df3eb2f6a8974134ee42ae5d3dd2492",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "thin-D-large / thin-U-largeの2段、正面・真横・斜め下・背面の4方向計8図を目視。S=3.20u、開き8°、上下±65°が図と対応する。",
+        "初回の縦横比歪みは解消し、腰下端も画像枠内に収まる。両例の横長板状の外観に対する不合格理由と図は一致する。",
+        "前根元空き0.919641u、中央間−0.521391u、背面余裕0.120uを確認。背面図の見た目と座標検査の役割を分けた脚注も読める。"
+      ],
+      "max_image_aspect_ratio_error": 1.6585640272293034e-07,
+      "source_images": [
+        {
+          "source_png": "renders/thin-D-large__front.png",
+          "source_png_sha256": "38926457a114f49ffac75ccee7ce39d9b63f581c92d103ac6538befac2b7665e",
+          "canonical_pixel_sha256": "77d00ff0f9550bebe1d9c9016aabaffe19432dd8d1482f6110ef0aaa75c6b399",
+          "source_model": "models/thin-D-large.bbmodel",
+          "source_model_sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/thin-D-large__side.png",
+          "source_png_sha256": "b51cf75060ca4f8dc7e55f26c34384128e28b7bd0c83d849d0b242472a0f47a1",
+          "canonical_pixel_sha256": "7cd5bb16d363548125de9177066e683cd982299b4dcee7583df18c20905cda50",
+          "source_model": "models/thin-D-large.bbmodel",
+          "source_model_sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/thin-D-large__under.png",
+          "source_png_sha256": "a60c922c33c148fd824f0903a1bc61ed726e1e2c6a824b3dc65241a669e5a53e",
+          "canonical_pixel_sha256": "fbb5c5cbf434b9e0231bc5d700928178cba9343a6625a6f72c70ea9978f95178",
+          "source_model": "models/thin-D-large.bbmodel",
+          "source_model_sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/thin-D-large__back.png",
+          "source_png_sha256": "5e743725b23608f945e71e1bcd43359ea7e0e1aa3994f602a49a4ffaafec657f",
+          "canonical_pixel_sha256": "c78f811aac5578633e27105c1aef94712357b70c8915e704b8a7cdfc3fd93081",
+          "source_model": "models/thin-D-large.bbmodel",
+          "source_model_sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/thin-U-large__front.png",
+          "source_png_sha256": "a65067fbac7369a03923fe79c79d9f142dbd09ad96dee5910423be77b914ecc8",
+          "canonical_pixel_sha256": "893dd9b7c54adf0570bf43259313f7bb041be66340e6588044bab4c8d2942372",
+          "source_model": "models/thin-U-large.bbmodel",
+          "source_model_sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/thin-U-large__side.png",
+          "source_png_sha256": "a6aa5c12c3f542f2518596f8e8a5b704e68d01e17e9f4688fb25227e9443f7e2",
+          "canonical_pixel_sha256": "ab2e522fc9521dac988fa1d0ba0aed91cd2c5a333bd4eb136f80243a76d9f653",
+          "source_model": "models/thin-U-large.bbmodel",
+          "source_model_sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/thin-U-large__under.png",
+          "source_png_sha256": "d9a5097d8826663d645b23ba21ac0d4c591e2f232784ea834a0d4ab7989ba06b",
+          "canonical_pixel_sha256": "52c52f3835f80758c396562e800fc314a7e66cc7a0f0c834dc524eef5ed5824f",
+          "source_model": "models/thin-U-large.bbmodel",
+          "source_model_sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/thin-U-large__back.png",
+          "source_png_sha256": "81d07fab380ff71f7ac89d56807a84e7f46621c569b67cf1094009d263daae00",
+          "canonical_pixel_sha256": "3987d44888431a1a31d8f2d9f53c5fbd497146ead60c35fae1df6bc1bcbd7c91",
+          "source_model": "models/thin-U-large.bbmodel",
+          "source_model_sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "title": "Lean / 大きいサイズの背面まで確認",
+      "cases": [
+        "lean-D-large",
+        "lean-U-large"
+      ],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 8,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-14-mupdf.png",
+          "proof_sha256": "b7963ca0999d4f6a9008440679bfcfb65355c2bf2c9589796a5274a78f999fba",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-14.png",
+          "proof_sha256": "6ed1de72be5b75b37b5ab0d4ac8baccbc905ca31e077346b804ced924c3f631c",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "lean-D-large / lean-U-largeの2段、正面・真横・斜め下・背面の計8図を目視。薄い胴との対比で板状の胸が強く読める図と不合格の記述が一致する。",
+        "S=3.20u、開き8°、上下±65°、前根元空き0.999641u、中央間−0.683877u、背面余裕0.120uの表示を確認。",
+        "初回の縦横比歪みは解消し、四方向のモデル・余白・ラベルに抜けや取り違えを認めない。"
+      ],
+      "max_image_aspect_ratio_error": 1.6585640272293034e-07,
+      "source_images": [
+        {
+          "source_png": "renders/lean-D-large__front.png",
+          "source_png_sha256": "fab0c8ef935c7bc73131258b90e3954a9d73deaa5f2a6f8a6d48236873ab6d43",
+          "canonical_pixel_sha256": "0b5d2668366dd83b19e72bcaf8f158ce6d9a34135d45ab122458c257d0ba8100",
+          "source_model": "models/lean-D-large.bbmodel",
+          "source_model_sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/lean-D-large__side.png",
+          "source_png_sha256": "b36d3ead0ae1b8ae0d1bd0506d39232fd0f81c81698e14bdaf6cb9388a270d96",
+          "canonical_pixel_sha256": "c1edac955943cecf120b768e65af82e44e01f700804a5dfa13b4ec1f6d4d8682",
+          "source_model": "models/lean-D-large.bbmodel",
+          "source_model_sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/lean-D-large__under.png",
+          "source_png_sha256": "ae6b82f62886172480eac0ef9da91ddc72c178e1096992743f6f20f1de2d832a",
+          "canonical_pixel_sha256": "49c55b65682f31b07acbaf919ae8f33e7d9db5eed7df8f2d9dfc6049ca6e42fd",
+          "source_model": "models/lean-D-large.bbmodel",
+          "source_model_sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/lean-D-large__back.png",
+          "source_png_sha256": "8aff9667eb2275dc6e424d912c1ba5e24e60621db3c248100acd4ec40c99e84c",
+          "canonical_pixel_sha256": "eb344b3f05a6ba9605ea77b99b1f302984916e7e3a7edd65da04171b1fd977c9",
+          "source_model": "models/lean-D-large.bbmodel",
+          "source_model_sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/lean-U-large__front.png",
+          "source_png_sha256": "32390fb8c51afdcc4aba3379a127b43acb87d5b0bcc1a1f7432816d525ac6c03",
+          "canonical_pixel_sha256": "92638ca9aa912eefd78dead858cdb9eb7823b1084d8e076a13ef23ca37fce704",
+          "source_model": "models/lean-U-large.bbmodel",
+          "source_model_sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/lean-U-large__side.png",
+          "source_png_sha256": "3f85547478774ca0125041c99ab3ad48f009c49b8d8e198fadef3f7779db2864",
+          "canonical_pixel_sha256": "057055c70bd5b5050f4a5c7bc803d8ca61aad7f63b991173478a91079059fd9d",
+          "source_model": "models/lean-U-large.bbmodel",
+          "source_model_sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/lean-U-large__under.png",
+          "source_png_sha256": "8bfed6221fbea32a93aa471744585ee94860119428dafd268c48950467ac0e6c",
+          "canonical_pixel_sha256": "ae12932bbfe9ef208b41e939393c863cf4eaeffe8fa62722d866f902ab87dc9c",
+          "source_model": "models/lean-U-large.bbmodel",
+          "source_model_sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        },
+        {
+          "source_png": "renders/lean-U-large__back.png",
+          "source_png_sha256": "9c997d12bcaa098c2a1c8a5532147cdff11b2bc75117f18515c59735200a6308",
+          "canonical_pixel_sha256": "b558a7394b52ef8fe94e00ccfc64cfcc8fd37cead09bb235c1456b2a63043f1c",
+          "source_model": "models/lean-U-large.bbmodel",
+          "source_model_sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a",
+          "render_metadata_matches_model_and_png": true,
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit premultiplied RGBA / integer-rounded Pixmap.samples"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "title": "大サイズの不成立 / 空きの場所を特定する",
+      "cases": [
+        "D-large",
+        "U-large"
+      ],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 2,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-15-mupdf.png",
+          "proof_sha256": "82a09a2473ef4d836668ca2561b98c663eb8b5a6654db5020e3ab85fc7459925",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-15.png",
+          "proof_sha256": "8dc6c783d501c2d57f01a712dc92fbf1fc4fc2149a0580f00721c65468486879",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "D-large / U-largeの側面断面X=3.100uを目視。赤線と丸印は胸郭前面から箱までの局所的な空きを示し、0.419641uの値が両図に入っている。",
+        "前方補正0.368266 / 0.868266 / 0.948266u、前根元空き0.419641 / 0.919641 / 0.999641uの標準・薄い胸郭・Lean表をCSVと照合した。",
+        "脇寄りの断面で測った空きを「下端全体の隙間」と呼ばない旨の注記を確認。接続不成立と外観不合格の表示も一致する。"
+      ],
+      "max_image_aspect_ratio_error": 1.2520032033336292e-07,
+      "source_images": [
+        {
+          "source_png": "figures/sections/D-large__gap-section.png",
+          "source_png_sha256": "78c98883cbf47551298c90e1488263afac4d6c72c2c08d45a9f2d1075032ca77",
+          "canonical_pixel_sha256": "35b7300e52f4ad6625a6f19634a3779584f3fd2590b46ec7d34fcd736e5389c8",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        },
+        {
+          "source_png": "figures/sections/U-large__gap-section.png",
+          "source_png_sha256": "0cfe484b4038bf3b05c99b7d918a6e5109fe370a5c684eb4b9e24a79a8191050",
+          "canonical_pixel_sha256": "f1feec935cbe8bf880c688be13e7d8858d1f6972e3f56c8213466d3b722082ec",
+          "canonical_pixel_samples_match": true,
+          "canonical_pixel_representation": "PyMuPDF 8-bit opaque RGB Pixmap.samples"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "title": "全12例 / 入力・出幅・接続判定の一覧",
+      "cases": [
+        "D-standard",
+        "U-standard",
+        "D-small",
+        "D-large",
+        "U-small",
+        "U-large",
+        "D-opening-04",
+        "D-opening-12",
+        "thin-D-large",
+        "thin-U-large",
+        "lean-D-large",
+        "lean-U-large"
+      ],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 0,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-16-mupdf.png",
+          "proof_sha256": "3657148c7a399f57a1000c6b40e59e6263f6aaf9e8c411319bc413fc99bdf00b",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-16.png",
+          "proof_sha256": "37ae061fe192fbaa7c84182314468663ffb1c98a6544c2bf26dc5a6272d3808e",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "全12例の行、入力S・開き・上下角、実出幅、中心間隔、前・脇の根元空き、中央間、胸郭付け根等の判定を両描画で読んだ。",
+        "表はデータの丸め値と一致し、幾何4例成立・8例不成立と、全12例外観不合格を区別している。",
+        "U-standardの胴前面への方向別離隔0.485418uを別記し、その数値を付け根断絶の合否にそのまま置き換えない説明を確認。CJK文字・行数・罫線の欠落なし。"
+      ],
+      "max_image_aspect_ratio_error": 0,
+      "source_images": []
+    },
+    {
+      "page": 17,
+      "title": "保存物と、今回確定していないこと",
+      "cases": [],
+      "review_result": "検版合格",
+      "cjk_glyphs_readable": true,
+      "text_or_figure_clipping_observed": false,
+      "missing_figures_observed": false,
+      "case_view_and_result_labels_match": true,
+      "source_image_count": 0,
+      "proofs": [
+        {
+          "engine": "MuPDF",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-17-mupdf.png",
+          "proof_sha256": "cd582b0db5420ede87d0357b750485d1a2c562ed6500629d3fbbb3cf380df581",
+          "actually_visually_reviewed": true
+        },
+        {
+          "engine": "Poppler",
+          "proof_path_relative_to_repo": "tmp/pdfs/bust-v06/page-poppler-17.png",
+          "proof_sha256": "acb9c9c83e9fbc081d07e05c1271c5be573ab58d041c3dee1b5368f882539e4c",
+          "actually_visually_reviewed": true
+        }
+      ],
+      "visual_notes": [
+        "編集原本12点、無地56図、断面26図という保存物の記述を現存ファイル数に照合した。比較ページ画像の記載、設計・原因・刊行記録の保存先も読める。",
+        "参考は見え方だけを使い、モデル・テクスチャ・推定寸法を取り込まない説明を確認。公式free形式の回転順ZYX照合と、GUI実開き・動作・MOD実機は検証対象外という確認範囲が明記される。",
+        "今回の12点と配置式の不合格を、二立方体の全配置不可能の証明に広げていない。正式採用・MOD・01-02へ進まないこと、B-F2 v17・BODY-R5・以前の保存原本保持の記述と引継ぎリンクに欠落なし。"
+      ],
+      "max_image_aspect_ratio_error": 0,
+      "source_images": []
+    }
+  ],
+  "limits": [
+    "これはPDF担当9–17頁の独立検版記録であり、1–8頁の目視記録はrootの別担当に委ねる。",
+    "PDFの検版合格は形状の外観採用を意味しない。12例の外観不合格、正式採用なしという本文を維持した。",
+    "Blockbench GUIでの実開き、関節運動、衣服、Minecraft実機の検証はこの記録に含めない。",
+    "画像ハッシュの完全一致は上記PyMuPDFの丸め後premultiplied Pixmap表現での一致に限る。元PNGの非premultiply RGBA全byteがPDF内で同一という意味ではない。"
+  ],
+  "post_proof_csv_line_endings": {
+    "performed_by": "root",
+    "old_sha256": "3761594fb3696060e36fcf73d002ac6c6671a832076b8b5affca6171d0327690",
+    "new_sha256": "a14be2c01e3aafa9b3c95563558ec06a63b934389c1efebc2c01a688d9163c0e",
+    "change": "CRLF to LF only; csv.reader row/value equality asserted",
+    "numeric_cells_unchanged": true,
+    "pdf_unchanged": true
+  }
+}

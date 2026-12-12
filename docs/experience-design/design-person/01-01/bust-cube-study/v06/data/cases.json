@@ -1,0 +1,1193 @@
+{
+  "edition": "P01-01-BUST-SIZE-SHAPE-v06",
+  "base_commit": "2464ec789f7f8e29516c972f2070544ecb0b00c7",
+  "stage": "transfer",
+  "coordinate_system": "+Y up, -Z front; 1 block = 1 m = 16 u",
+  "status": "review only, no formal adoption",
+  "constants": {
+    "outboard_u": 0.1,
+    "root_depth_ratio": 0.35,
+    "back_margin_u": 0.12,
+    "top_margin_u": 0.02
+  },
+  "cases": [
+    {
+      "id": "D-standard",
+      "series": "orientation",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-standard.bbmodel",
+      "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "input": {
+        "edge_u": 2.8,
+        "opening_deg": 8.0,
+        "downward_deg": 65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "body": "standard",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.5546936409448706,
+            19.91950353171171,
+            -0.6200000000000002
+          ],
+          "half_extent_u": [
+            1.6453063590551296,
+            1.860496468288289,
+            2.0372325858964477
+          ],
+          "origin_u": [
+            1.5546936409448706,
+            19.91950353171171,
+            -0.33004498816642397
+          ],
+          "unrotated_center_u": [
+            1.5143397028090793,
+            20.17973457735414,
+            -0.4513927176391708
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9399100236671522
+          ],
+          "nominal_center_z_u": -0.6200000000000002,
+          "back_limited_center_z_u": -0.5572325858964476,
+          "forward_correction_u": 0.0,
+          "normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.5546936409448706,
+            19.91950353171171,
+            -0.6200000000000002
+          ],
+          "half_extent_u": [
+            1.6453063590551296,
+            1.860496468288289,
+            2.0372325858964477
+          ],
+          "origin_u": [
+            -1.5546936409448706,
+            19.91950353171171,
+            -0.33004498816642397
+          ],
+          "unrotated_center_u": [
+            -1.5143397028090793,
+            20.17973457735414,
+            -0.4513927176391708
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9399100236671522
+          ],
+          "nominal_center_z_u": -0.6200000000000002,
+          "back_limited_center_z_u": -0.5572325858964476,
+          "forward_correction_u": 0.0,
+          "normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "U-standard",
+      "series": "orientation",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-standard.bbmodel",
+      "sha256": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589",
+      "input": {
+        "edge_u": 2.8,
+        "opening_deg": 8.0,
+        "downward_deg": -65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "body": "standard",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.5546936409448706,
+            19.91950353171171,
+            -0.6200000000000002
+          ],
+          "half_extent_u": [
+            1.6453063590551296,
+            1.860496468288289,
+            2.0372325858964477
+          ],
+          "origin_u": [
+            1.5546936409448706,
+            19.91950353171171,
+            -0.33004498816642397
+          ],
+          "unrotated_center_u": [
+            1.5143397028090793,
+            19.659272486069284,
+            -0.4513927176391708
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9399100236671522
+          ],
+          "nominal_center_z_u": -0.6200000000000002,
+          "back_limited_center_z_u": -0.5572325858964476,
+          "forward_correction_u": 0.0,
+          "normal": [
+            0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.5546936409448706,
+            19.91950353171171,
+            -0.6200000000000002
+          ],
+          "half_extent_u": [
+            1.6453063590551296,
+            1.860496468288289,
+            2.0372325858964477
+          ],
+          "origin_u": [
+            -1.5546936409448706,
+            19.91950353171171,
+            -0.33004498816642397
+          ],
+          "unrotated_center_u": [
+            -1.5143397028090793,
+            19.659272486069284,
+            -0.4513927176391708
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9399100236671522
+          ],
+          "nominal_center_z_u": -0.6200000000000002,
+          "back_limited_center_z_u": -0.5572325858964476,
+          "forward_correction_u": 0.0,
+          "normal": [
+            -0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "D-small",
+      "series": "size",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-small.bbmodel",
+      "sha256": "3d7b529c92cf964bb2301049bf8b84b8bbfb56d059c27db5b8d864915bd9f8ef",
+      "input": {
+        "edge_u": 2.4,
+        "opening_deg": 8.0,
+        "downward_deg": 65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "body": "standard",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.7897374065241747,
+            20.185288741467183,
+            -0.7600000000000001
+          ],
+          "half_extent_u": [
+            1.4102625934758255,
+            1.5947112585328191,
+            1.7461993593398124
+          ],
+          "origin_u": [
+            1.7897374065241747,
+            20.185288741467183,
+            -0.5114671327140776
+          ],
+          "unrotated_center_u": [
+            1.7551483166934965,
+            20.408343923446406,
+            -0.6154794722621464
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.577065734571845
+          ],
+          "nominal_center_z_u": -0.7600000000000001,
+          "back_limited_center_z_u": -0.2661993593398123,
+          "forward_correction_u": 0.0,
+          "normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.7897374065241747,
+            20.185288741467183,
+            -0.7600000000000001
+          ],
+          "half_extent_u": [
+            1.4102625934758255,
+            1.5947112585328191,
+            1.7461993593398124
+          ],
+          "origin_u": [
+            -1.7897374065241747,
+            20.185288741467183,
+            -0.5114671327140776
+          ],
+          "unrotated_center_u": [
+            -1.7551483166934965,
+            20.408343923446406,
+            -0.6154794722621464
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.577065734571845
+          ],
+          "nominal_center_z_u": -0.7600000000000001,
+          "back_limited_center_z_u": -0.2661993593398123,
+          "forward_correction_u": 0.0,
+          "normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "D-large",
+      "series": "size",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-large.bbmodel",
+      "sha256": "796e8875c6b1c6fb86d86b4855e2107aac32c71a2bfab621fb9c32b6a2895019",
+      "input": {
+        "edge_u": 3.2,
+        "opening_deg": 8.0,
+        "downward_deg": 65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "body": "standard",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.319649875365566,
+            19.65371832195624,
+            -0.8482658124530834
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            1.319649875365566,
+            19.65371832195624,
+            -0.3327557498453117
+          ],
+          "unrotated_center_u": [
+            1.2479047413763251,
+            20.11638224275997,
+            -0.5484994792681077
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9344885003093767
+          ],
+          "nominal_center_z_u": -0.4800000000000002,
+          "back_limited_center_z_u": -0.8482658124530834,
+          "forward_correction_u": 0.3682658124530832,
+          "normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.319649875365566,
+            19.65371832195624,
+            -0.8482658124530834
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            -1.319649875365566,
+            19.65371832195624,
+            -0.3327557498453117
+          ],
+          "unrotated_center_u": [
+            -1.2479047413763251,
+            20.11638224275997,
+            -0.5484994792681077
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9344885003093767
+          ],
+          "nominal_center_z_u": -0.4800000000000002,
+          "back_limited_center_z_u": -0.8482658124530834,
+          "forward_correction_u": 0.3682658124530832,
+          "normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "U-small",
+      "series": "size",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-small.bbmodel",
+      "sha256": "a329302dd5513117c8cf0a2ad06435f75b87f412fa4928eddde54530a0cd65cf",
+      "input": {
+        "edge_u": 2.4,
+        "opening_deg": 8.0,
+        "downward_deg": -65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "body": "standard",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.7897374065241747,
+            20.185288741467183,
+            -0.7600000000000001
+          ],
+          "half_extent_u": [
+            1.4102625934758255,
+            1.5947112585328191,
+            1.7461993593398124
+          ],
+          "origin_u": [
+            1.7897374065241747,
+            20.185288741467183,
+            -0.5114671327140776
+          ],
+          "unrotated_center_u": [
+            1.7551483166934965,
+            19.96223355948796,
+            -0.6154794722621464
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.577065734571845
+          ],
+          "nominal_center_z_u": -0.7600000000000001,
+          "back_limited_center_z_u": -0.2661993593398123,
+          "forward_correction_u": 0.0,
+          "normal": [
+            0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.7897374065241747,
+            20.185288741467183,
+            -0.7600000000000001
+          ],
+          "half_extent_u": [
+            1.4102625934758255,
+            1.5947112585328191,
+            1.7461993593398124
+          ],
+          "origin_u": [
+            -1.7897374065241747,
+            20.185288741467183,
+            -0.5114671327140776
+          ],
+          "unrotated_center_u": [
+            -1.7551483166934965,
+            19.96223355948796,
+            -0.6154794722621464
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.577065734571845
+          ],
+          "nominal_center_z_u": -0.7600000000000001,
+          "back_limited_center_z_u": -0.2661993593398123,
+          "forward_correction_u": 0.0,
+          "normal": [
+            -0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "U-large",
+      "series": "size",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/U-large.bbmodel",
+      "sha256": "350f0f9b1bfdeb54f332d24691673e009dc0a846530488a476997007e94ff78d",
+      "input": {
+        "edge_u": 3.2,
+        "opening_deg": 8.0,
+        "downward_deg": -65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "body": "standard",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.319649875365566,
+            19.65371832195624,
+            -0.8482658124530834
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            1.319649875365566,
+            19.65371832195624,
+            -0.3327557498453117
+          ],
+          "unrotated_center_u": [
+            1.2479047413763251,
+            19.191054401152513,
+            -0.5484994792681077
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9344885003093767
+          ],
+          "nominal_center_z_u": -0.4800000000000002,
+          "back_limited_center_z_u": -0.8482658124530834,
+          "forward_correction_u": 0.3682658124530832,
+          "normal": [
+            0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.319649875365566,
+            19.65371832195624,
+            -0.8482658124530834
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            -1.319649875365566,
+            19.65371832195624,
+            -0.3327557498453117
+          ],
+          "unrotated_center_u": [
+            -1.2479047413763251,
+            19.191054401152513,
+            -0.5484994792681077
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9344885003093767
+          ],
+          "nominal_center_z_u": -0.4800000000000002,
+          "back_limited_center_z_u": -0.8482658124530834,
+          "forward_correction_u": 0.3682658124530832,
+          "normal": [
+            -0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "D-opening-04",
+      "series": "opening",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-opening-04.bbmodel",
+      "sha256": "22bac1a8937b6340a28fe134ba3cd504650d66cab238ae1df79c9280ba8ffbdf",
+      "input": {
+        "edge_u": 2.8,
+        "opening_deg": 4.0,
+        "downward_deg": 65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "body": "standard",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.6736286565950564,
+            19.91950353171171,
+            -0.6200000000000002
+          ],
+          "half_extent_u": [
+            1.5263713434049437,
+            1.860496468288289,
+            1.9536234556415395
+          ],
+          "origin_u": [
+            1.6736286565950564,
+            19.91950353171171,
+            -0.3357494212300704
+          ],
+          "unrotated_center_u": [
+            1.6538003385603395,
+            20.176494498970744,
+            -0.4555862773396183
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9285011575398593
+          ],
+          "nominal_center_z_u": -0.6200000000000002,
+          "back_limited_center_z_u": -0.4736234556415394,
+          "forward_correction_u": 0.0,
+          "normal": [
+            0.029480359678902977,
+            -0.9063077870366499,
+            -0.42158878489581864
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.6736286565950564,
+            19.91950353171171,
+            -0.6200000000000002
+          ],
+          "half_extent_u": [
+            1.5263713434049437,
+            1.860496468288289,
+            1.9536234556415395
+          ],
+          "origin_u": [
+            -1.6736286565950564,
+            19.91950353171171,
+            -0.3357494212300704
+          ],
+          "unrotated_center_u": [
+            -1.6538003385603395,
+            20.176494498970744,
+            -0.4555862773396183
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9285011575398593
+          ],
+          "nominal_center_z_u": -0.6200000000000002,
+          "back_limited_center_z_u": -0.4736234556415394,
+          "forward_correction_u": 0.0,
+          "normal": [
+            -0.029480359678902977,
+            -0.9063077870366499,
+            -0.42158878489581864
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "D-opening-12",
+      "series": "opening",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-opening-12.bbmodel",
+      "sha256": "39f77c665ad1bb4ed205e56766490000c2736720f4520af73538f3201f7fb4aa",
+      "input": {
+        "edge_u": 2.8,
+        "opening_deg": 12.0,
+        "downward_deg": 65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "source_sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a",
+      "body": "standard",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.4437743924903843,
+            19.91950353171171,
+            -0.6309165237747719
+          ],
+          "half_extent_u": [
+            1.7562256075096159,
+            1.860496468288289,
+            2.110916523774772
+          ],
+          "origin_u": [
+            1.4437743924903843,
+            19.91950353171171,
+            -0.3258386352642498
+          ],
+          "unrotated_center_u": [
+            1.3803451328590497,
+            20.18995593025536,
+            -0.45195265987153976
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9483227294715005
+          ],
+          "nominal_center_z_u": -0.6200000000000002,
+          "back_limited_center_z_u": -0.6309165237747719,
+          "forward_correction_u": 0.010916523774771703,
+          "normal": [
+            0.0878672773689712,
+            -0.9063077870366499,
+            -0.4133830387479567
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.4437743924903843,
+            19.91950353171171,
+            -0.6309165237747719
+          ],
+          "half_extent_u": [
+            1.7562256075096159,
+            1.860496468288289,
+            2.110916523774772
+          ],
+          "origin_u": [
+            -1.4437743924903843,
+            19.91950353171171,
+            -0.3258386352642498
+          ],
+          "unrotated_center_u": [
+            -1.3803451328590497,
+            20.18995593025536,
+            -0.45195265987153976
+          ],
+          "centerline_overlap_z_u": [
+            -1.6,
+            0.9483227294715005
+          ],
+          "nominal_center_z_u": -0.6200000000000002,
+          "back_limited_center_z_u": -0.6309165237747719,
+          "forward_correction_u": 0.010916523774771703,
+          "normal": [
+            -0.0878672773689712,
+            -0.9063077870366499,
+            -0.4133830387479567
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.6
+        ],
+        [
+          3.1,
+          21.8,
+          1.6
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "thin-D-large",
+      "series": "back-transfer",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/thin-D-large.bbmodel",
+      "sha256": "cffca5ca6a573763a012c631ff0af42e686441a3c9a7c4ef764635ebcca0fa18",
+      "input": {
+        "edge_u": 3.2,
+        "opening_deg": 8.0,
+        "downward_deg": 65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/body-r5/models/F-thin-bust-small__measurement.bbmodel",
+      "source_sha256": "68127e755161774f6c1ed108282819e429db150bcdacacef30a86437bad05271",
+      "body": "thin",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.319649875365566,
+            19.65371832195624,
+            -1.0982658124530835
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            1.319649875365566,
+            19.65371832195624,
+            -0.33275574984531175
+          ],
+          "unrotated_center_u": [
+            1.2131114661363087,
+            20.340754158248526,
+            -0.6531258217353282
+          ],
+          "centerline_overlap_z_u": [
+            -1.35,
+            0.6844885003093766
+          ],
+          "nominal_center_z_u": -0.2300000000000002,
+          "back_limited_center_z_u": -1.0982658124530835,
+          "forward_correction_u": 0.8682658124530833,
+          "normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.319649875365566,
+            19.65371832195624,
+            -1.0982658124530835
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            -1.319649875365566,
+            19.65371832195624,
+            -0.33275574984531175
+          ],
+          "unrotated_center_u": [
+            -1.2131114661363087,
+            20.340754158248526,
+            -0.6531258217353282
+          ],
+          "centerline_overlap_z_u": [
+            -1.35,
+            0.6844885003093766
+          ],
+          "nominal_center_z_u": -0.2300000000000002,
+          "back_limited_center_z_u": -1.0982658124530835,
+          "forward_correction_u": 0.8682658124530833,
+          "normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.35
+        ],
+        [
+          3.1,
+          21.8,
+          1.35
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "thin-U-large",
+      "series": "back-transfer",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/thin-U-large.bbmodel",
+      "sha256": "8393856a686152c40b0fde3f1233e9707fa6ba83b481f5af0e60fe98d0ca9bdb",
+      "input": {
+        "edge_u": 3.2,
+        "opening_deg": 8.0,
+        "downward_deg": -65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/body-r5/models/F-thin-bust-small__measurement.bbmodel",
+      "source_sha256": "68127e755161774f6c1ed108282819e429db150bcdacacef30a86437bad05271",
+      "body": "thin",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.319649875365566,
+            19.65371832195624,
+            -1.0982658124530835
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            1.319649875365566,
+            19.65371832195624,
+            -0.33275574984531175
+          ],
+          "unrotated_center_u": [
+            1.2131114661363087,
+            18.966682485663956,
+            -0.6531258217353282
+          ],
+          "centerline_overlap_z_u": [
+            -1.35,
+            0.6844885003093766
+          ],
+          "nominal_center_z_u": -0.2300000000000002,
+          "back_limited_center_z_u": -1.0982658124530835,
+          "forward_correction_u": 0.8682658124530833,
+          "normal": [
+            0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.319649875365566,
+            19.65371832195624,
+            -1.0982658124530835
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            -1.319649875365566,
+            19.65371832195624,
+            -0.33275574984531175
+          ],
+          "unrotated_center_u": [
+            -1.2131114661363087,
+            18.966682485663956,
+            -0.6531258217353282
+          ],
+          "centerline_overlap_z_u": [
+            -1.35,
+            0.6844885003093766
+          ],
+          "nominal_center_z_u": -0.2300000000000002,
+          "back_limited_center_z_u": -1.0982658124530835,
+          "forward_correction_u": 0.8682658124530833,
+          "normal": [
+            -0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.1,
+          18.2,
+          -1.35
+        ],
+        [
+          3.1,
+          21.8,
+          1.35
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "lean-D-large",
+      "series": "back-transfer",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/lean-D-large.bbmodel",
+      "sha256": "d97448869bb97531bbeb24cccb49ec71d6f79910cce6b158e892a7a50d53133b",
+      "input": {
+        "edge_u": 3.2,
+        "opening_deg": 8.0,
+        "downward_deg": 65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/body-r5/models/F-lean-bust-small__measurement.bbmodel",
+      "source_sha256": "6469f448b10b72380509bb01a8aaa41f2bd032d5531b6b447d328b94b495c1e9",
+      "body": "lean",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.2496498753655658,
+            19.65371832195624,
+            -1.1382658124530836
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            1.2496498753655658,
+            19.65371832195624,
+            -0.33275574984531175
+          ],
+          "unrotated_center_u": [
+            1.1375445420979058,
+            20.376653664726696,
+            -0.6698660365300835
+          ],
+          "centerline_overlap_z_u": [
+            -1.31,
+            0.6444885003093765
+          ],
+          "nominal_center_z_u": -0.19000000000000017,
+          "back_limited_center_z_u": -1.1382658124530836,
+          "forward_correction_u": 0.9482658124530834,
+          "normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.2496498753655658,
+            19.65371832195624,
+            -1.1382658124530836
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            -1.2496498753655658,
+            19.65371832195624,
+            -0.33275574984531175
+          ],
+          "unrotated_center_u": [
+            -1.1375445420979058,
+            20.376653664726696,
+            -0.6698660365300835
+          ],
+          "centerline_overlap_z_u": [
+            -1.31,
+            0.6444885003093765
+          ],
+          "nominal_center_z_u": -0.19000000000000017,
+          "back_limited_center_z_u": -1.1382658124530836,
+          "forward_correction_u": 0.9482658124530834,
+          "normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.03,
+          18.2,
+          -1.31
+        ],
+        [
+          3.03,
+          21.8,
+          1.31
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    },
+    {
+      "id": "lean-U-large",
+      "series": "back-transfer",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/lean-U-large.bbmodel",
+      "sha256": "778d8eede97483c40b65225c92c9cc62a93e9d25aba62245d6423e0b1f93c44a",
+      "input": {
+        "edge_u": 3.2,
+        "opening_deg": 8.0,
+        "downward_deg": -65.0
+      },
+      "source": "docs/experience-design/design-person/01-01/body-r5/models/F-lean-bust-small__measurement.bbmodel",
+      "source_sha256": "6469f448b10b72380509bb01a8aaa41f2bd032d5531b6b447d328b94b495c1e9",
+      "body": "lean",
+      "sides": {
+        "breast_R": {
+          "world_center_u": [
+            1.2496498753655658,
+            19.65371832195624,
+            -1.1382658124530836
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            1.2496498753655658,
+            19.65371832195624,
+            -0.33275574984531175
+          ],
+          "unrotated_center_u": [
+            1.1375445420979058,
+            18.930782979185786,
+            -0.6698660365300835
+          ],
+          "centerline_overlap_z_u": [
+            -1.31,
+            0.6444885003093765
+          ],
+          "nominal_center_z_u": -0.19000000000000017,
+          "back_limited_center_z_u": -1.1382658124530836,
+          "forward_correction_u": 0.9482658124530834,
+          "normal": [
+            0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        },
+        "breast_L": {
+          "world_center_u": [
+            -1.2496498753655658,
+            19.65371832195624,
+            -1.1382658124530836
+          ],
+          "half_extent_u": [
+            1.880350124634434,
+            2.126281678043759,
+            2.3282658124530835
+          ],
+          "origin_u": [
+            -1.2496498753655658,
+            19.65371832195624,
+            -0.33275574984531175
+          ],
+          "unrotated_center_u": [
+            -1.1375445420979058,
+            18.930782979185786,
+            -0.6698660365300835
+          ],
+          "centerline_overlap_z_u": [
+            -1.31,
+            0.6444885003093765
+          ],
+          "nominal_center_z_u": -0.19000000000000017,
+          "back_limited_center_z_u": -1.1382658124530836,
+          "forward_correction_u": 0.9482658124530834,
+          "normal": [
+            -0.05881709400880573,
+            0.9063077870366499,
+            -0.4185053698688819
+          ]
+        }
+      },
+      "chest_bounds_u": [
+        [
+          -3.03,
+          18.2,
+          -1.31
+        ],
+        [
+          3.03,
+          21.8,
+          1.31
+        ]
+      ],
+      "body_except_two_bust_cubes_preserved": true
+    }
+  ],
+  "source_register": {
+    "standard": {
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v03/models/F-attachment-candidate__measurement.bbmodel",
+      "sha256": "2c0adb2c84c32ee9e1f066c6c22fc888d8a84f09606216b66e052f967751b65a"
+    },
+    "thin": {
+      "path": "docs/experience-design/design-person/01-01/body-r5/models/F-thin-bust-small__measurement.bbmodel",
+      "sha256": "68127e755161774f6c1ed108282819e429db150bcdacacef30a86437bad05271"
+    },
+    "lean": {
+      "path": "docs/experience-design/design-person/01-01/body-r5/models/F-lean-bust-small__measurement.bbmodel",
+      "sha256": "6469f448b10b72380509bb01a8aaa41f2bd032d5531b6b447d328b94b495c1e9"
+    }
+  }
+}

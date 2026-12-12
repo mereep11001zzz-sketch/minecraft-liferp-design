@@ -2,7 +2,7 @@
 
 [現行の進行順](phase-sequence.md#design-order) ／ [従来の人物仕様](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/people.md) ／ [旧D06・人物生成](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-06.md) ／ [旧D07・身体と動作](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-07.md)
 
-**範囲は合意済み。01-01の設計基盤はBODY-R5、現在の追加比較はBUST-DEFORMATION v05。全25点外観不合格・正式採用なし。実装は未実施。** 立つ・歩く・座るは素体を確かめる最初の比較であって、01の上限ではない。『01-01』〜『01-09』は一つの設計フェーズの項目ID。独立したフェーズやCodexへの個別発注にはしない。旧「設計01・地形」と旧「01.0・素体照合」の番号は変更しない。
+**範囲は合意済み。01-01の設計基盤はBODY-R5、現在の追加比較はBUST-SIZE-SHAPE v06。全12例外観不合格・正式採用なし。実装は未実施。** 立つ・歩く・座るは素体を確かめる最初の比較であって、01の上限ではない。『01-01』〜『01-09』は一つの設計フェーズの項目ID。独立したフェーズやCodexへの個別発注にはしない。旧「設計01・地形」と旧「01.0・素体照合」の番号は変更しない。
 
 | ID | 項目 | ここで決めること・渡すもの |
 |---|---|---|
@@ -36,7 +36,13 @@
 
 静的測定点・寸法・比較用の静止姿勢は01-01、動作の関節軸・可動域・動作中の接触と姿勢間のつなぎは01-02、視線・表情の動きは01-03、肌色・描き込み・顔立ち・髪・服は02。静的座高の基準・値が未設定の間は01-01の条件5は未達。部位質量を置かず物理重心の合格を主張しない。
 
-## 01-01の追加比較｜BUST-DEFORMATION v05
+## 01-01の追加比較｜BUST-SIZE-SHAPE v06
+
+**追加比較 BUST-SIZE-SHAPE v06：立方体一辺・ハの字の開き・トップ面の上下角を独立入力にした12例。全12例外観不合格・正式採用なし。** 胸郭接続などの数値の形状条件は4例通過・8例不通過。サイズは一辺で変更し、出幅は結果として測定する。サイズから角度への自動連動や選択式の型にはしない。寸法・角度は検証値で、採用値・許容範囲は未設定。
+
+[レビューPDF・A3横17頁](design-person/01-01/bust-cube-study/v06/review.pdf) ／ [索引・結果](design-person/01-01/bust-cube-study/v06/README.md) ／ [編集原本12点](design-person/01-01/bust-cube-study/v06/models/) ／ [配置式と失敗記録](design-person/01-01/bust-cube-study/v06/design.md) ／ [独立幾何検査](design-person/01-01/bust-cube-study/v06/data/independent-geometry.json)。最初は **3頁 → 5・6頁 → 7〜10頁 → 15頁**。初回上下2例の外観不合格を受け、表示・非表示で胸郭の段と箱の露出を切り分け、指定の対照と薄い胸郭・Leanの背面診断に限定した。数値通過のU-standardにも胴前面方向の離隔0.485418uがあり、全面密着とは扱わない。B-F2 v17・BODY-R5の胸郭と胴を保持し、正式採用・MOD実装・01-02へ進めない。
+
+## 01-01の前の追加比較｜BUST-DEFORMATION v05
 
 **出幅・左右間隔・面の外向き／下向きを分け、ひとつの連続配置式で25点を比較。接続の数値条件は9点成立、全25点外観不合格・正式採用なし。** v04の後続保存を引き継ぎ、外向き・下向きを選択式の別案にしない。左右各1立方体を保ち、小さめは出幅を抑えて表す。胸郭幅の変更は女性試作だけ。胴と標準原本を保持し、胸郭とバストの下端は揃えない。
 
@@ -62,7 +68,7 @@
 
 ### 作業履歴｜P01-01-COMP-R1の棚卸し
 
-以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。現在の資料とレビュー対象は上記BODY-R5を参照する。
+以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。設計基盤はBODY-R5、現在の追加レビュー対象は上記BUST-SIZE-SHAPE v06を参照する。
 
 **P01-01-COMP-R1：完成条件7項目と成人15案の棚卸しを整理。01-01全体は未完成。** 最新の標準候補は男性B-M2 v16・女性B-F2 v17で、採用未判定。旧成人15案は別系列の比較履歴として、11案を差分規則の再検証候補、4案を参考に分類した。最新2体の56箱×2姿勢＝112行の寸法と、336面の整数UVを読み取り照合した。
 
@@ -132,4 +138,4 @@
 
 [v10の原本・PDF・確認記録](design-person/01-01/roughs/b-m2-b-f2/v10/publication-audit.md)では原本4点・図版10枚・PDF13頁、独立数値確認496項目・失敗0、保存点 `5ef55fe` の39ファイル再取得を確認した。v10当時の太もも外面を腰に合わせる変更は今回の条件とは区別する。[v09の記録](design-person/01-01/roughs/b-m2-b-f2/v09/publication-audit.md)と以前の版、[成人15案・30頁PDF](design-person/01-01/review.pdf)も比較履歴として保持する。
 
-[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。BODY-R1を継承し、現在の設計レビュー版は冒頭のBODY-R5。正式採用は未決。v17と以前の比較は原本の履歴として保持し、関節・動作・実装の合格へ読み替えない。
+[既存の素体照合手順](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/specs/01.0-natural-body.md)と[原本記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/sources.md)から、同じ人物の元画像・編集原本・人物ID・採用範囲を確認する。旧V2のR79は同条件で使える比較原本であり、新LifeRPの採用原本や全年齢の標準寸法と同一視しない。原本未確認の部位は未確認のまま。BODY-R1を継承する設計基盤はBODY-R5。現在の追加レビュー対象は冒頭のBUST-SIZE-SHAPE v06。正式採用は未決。v17と以前の比較は原本の履歴として保持し、関節・動作・実装の合格へ読み替えない。

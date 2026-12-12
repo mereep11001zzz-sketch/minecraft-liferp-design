@@ -1,0 +1,19 @@
+{
+  "initial_pair": [
+    "D-standard",
+    "U-standard"
+  ],
+  "initial_model_hashes": {
+    "D-standard.bbmodel": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+    "U-standard.bbmodel": "a556c59d8e01309c25964f5e6dcfc755c63d8d439a7856ad3702215f34f48589"
+  },
+  "initial_appearance": "both rejected: broad exposed panels and continuous chest-to-abdomen shelf",
+  "decision": "Do visibility diagnosis before any further models. Additional models limited to requested size/opening controls and thin/Lean back diagnostics; no candidate catalogue or adoption domain.",
+  "diagnosis": {
+    "bust_hidden": "The continuous shelf remains in exactly the same body location. Its geometry is the fixed chest-to-abdomen step.",
+    "chest_hidden": "The continuous chest shelf disappears but two broad cube planes remain. This is a diagnostic visibility state, not a design proposal.",
+    "inference": "Shelf cause is chest/body geometry; panel cause is cube exposure. No single overall primary cause is claimed."
+  },
+  "diagnostic_manifest_sha256": "7fc5c00ef92cfef3997d5d1b7ebf60cd25a2a832d95a064bd8f2405acf47cf3e",
+  "authoring_stage": "recorded after first two cases, before the required minimal comparison expansion"
+}
