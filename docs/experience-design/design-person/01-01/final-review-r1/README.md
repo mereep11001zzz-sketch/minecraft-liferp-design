@@ -2,6 +2,188 @@
 
 **最終レビュー提出版。正式採用なし。** 2026-12-13 JST。標準B-M2 v16・B-F2 v17、BODY-R5の保存派生、確認済みv09の胸2箱をつないだ。変更のある派生だけを追加し、旧72体格の一括再生成と既存原本の上書きは行っていない。
 
+## 画像で最終レビュー
+
+R1の保存原図をこのページに直接表示します。各図を押すと元のPNGを開けます。全身図は無地の設計レンダーで、ゲーム内映像ではありません。
+
+[①標準](#1-男女の標準素体) ／ [②年齢・身長](#2-年齢と身長) ／ [③体格・胸](#3-体格の変形と胸) ／ [④姿勢](#4-静止姿勢) ／ [⑤測定](#5-測定と引き渡し) ／ [⑥UV](#6-uv) ／ [⑦同じ版の資料](#7-同じ版の資料と採否)
+
+### 1. 男女の標準素体
+
+男性はB-M2 v16の形を保持。女性はB-F2 v17を保持し、胸部の左右2箱だけをv09と一致させています。正面では胸郭・胴・腰が独立した箱として読めるか、側面では胴が腰より浅く、腕や脚が一塊に見えないかを確認します。
+
+| 男性・正面 | 女性・正面 |
+| :--: | :--: |
+| [![B-M2 v16・正面](renders/M-standard--measurement--34p0x600x900__front.png)](renders/M-standard--measurement--34p0x600x900__front.png) | [![B-F2 v17＋v09・正面](renders/F-standard--measurement--34p0x600x900__front.png)](renders/F-standard--measurement--34p0x600x900__front.png) |
+
+| 男性・側面 | 女性・側面 |
+| :--: | :--: |
+| [![B-M2 v16・側面](renders/M-standard--measurement--34p0x600x900__side.png)](renders/M-standard--measurement--34p0x600x900__side.png) | [![B-F2 v17＋v09・側面](renders/F-standard--measurement--34p0x600x900__side.png)](renders/F-standard--measurement--34p0x600x900__side.png) |
+
+<details>
+<summary>女性の統合前後・Tポーズ・男女の背面と斜め（PDF 3–6頁）</summary>
+
+| 統合前・側面 | 統合後・側面 |
+| :--: | :--: |
+| [![統合前・側面](renders/F-before--measurement--34p0x600x900__side.png)](renders/F-before--measurement--34p0x600x900__side.png) | [![統合後・側面](renders/F-standard--measurement--34p0x600x900__side.png)](renders/F-standard--measurement--34p0x600x900__side.png) |
+
+| 背面 | 斜め |
+| :--: | :--: |
+| [![男性・背面](renders/M-standard--measurement--34p0x600x900__back.png)](renders/M-standard--measurement--34p0x600x900__back.png) | [![男性・斜め](renders/M-standard--measurement--34p0x600x900__oblique.png)](renders/M-standard--measurement--34p0x600x900__oblique.png) |
+| [![女性・背面](renders/F-standard--measurement--34p0x600x900__back.png)](renders/F-standard--measurement--34p0x600x900__back.png) | [![女性・斜め](renders/F-standard--measurement--34p0x600x900__oblique.png)](renders/F-standard--measurement--34p0x600x900__oblique.png) |
+
+| 男性・Tポーズ | 女性・Tポーズ |
+| :--: | :--: |
+| [![男性・Tポーズ正面](renders/M-standard--T--34p0x1100x900__front.png)](renders/M-standard--T--34p0x1100x900__front.png) | [![女性・Tポーズ正面](renders/F-standard--T--34p0x1100x900__front.png)](renders/F-standard--T--34p0x1100x900__front.png) |
+
+</details>
+
+### 2. 年齢と身長
+
+年齢差は部位比率、同年齢の身長差は低め・基準・高めで比較。成人の等倍縮小で子どもを作らず、高齢者も年齢だけで猫背にしません。[年齢設計と出典](age-design.md)｜PDF 33–44頁
+
+<details>
+<summary>年齢代表と同年齢の身長差を表示</summary>
+
+| 3歳 | 13歳 | 25歳 | 70歳 |
+| :--: | :--: | :--: | :--: |
+| [![3歳](renders/AGE-F-3-center--measurement--34p0x600x900__front.png)](renders/AGE-F-3-center--measurement--34p0x600x900__front.png) | [![13歳](renders/AGE-F-13-center--measurement--34p0x600x900__front.png)](renders/AGE-F-13-center--measurement--34p0x600x900__front.png) | [![25歳](renders/AGE-F-25-reference--measurement--34p0x600x900__front.png)](renders/AGE-F-25-reference--measurement--34p0x600x900__front.png) | [![70歳](renders/AGE-F-70-reference--measurement--34p0x600x900__front.png)](renders/AGE-F-70-reference--measurement--34p0x600x900__front.png) |
+
+男性6歳：
+
+| 低め | 基準 | 高め |
+| :--: | :--: | :--: |
+| [![低め](renders/AGE-M-6-low--measurement--23x600x900__front.png)](renders/AGE-M-6-low--measurement--23x600x900__front.png) | [![基準](renders/AGE-M-6-center--measurement--23x600x900__front.png)](renders/AGE-M-6-center--measurement--23x600x900__front.png) | [![高め](renders/AGE-M-6-high--measurement--23x600x900__front.png)](renders/AGE-M-6-high--measurement--23x600x900__front.png) |
+
+女性25歳（胸は比較用S2.20u固定）：
+
+| 低め | 基準 | 高め |
+| :--: | :--: | :--: |
+| [![低め](renders/AGE-F-25-low--measurement--34x600x900__front.png)](renders/AGE-F-25-low--measurement--34x600x900__front.png) | [![基準](renders/AGE-F-25-center--measurement--34x600x900__front.png)](renders/AGE-F-25-center--measurement--34x600x900__front.png) | [![高め](renders/AGE-F-25-high--measurement--34x600x900__front.png)](renders/AGE-F-25-high--measurement--34x600x900__front.png) |
+
+</details>
+
+### 3. 体格の変形と胸
+
+骨格・筋肉・体脂肪・下腹・胸は独立入力。筋肉は胸郭幅や腕・脚の張り、体脂肪は腹・腰・背中・太ももの量、下腹は前への出方で見分けます。ウェーブ・ストレート・ナチュラルは骨格の代表例で、固定タイプではありません。[変形設計](deformation-design.md)｜PDF 7–25頁
+
+<details>
+<summary>筋肉・体脂肪・下腹・骨格の比較を表示</summary>
+
+男性・筋肉（正面）：
+
+| 少なめ | 基準 | 多め |
+| :--: | :--: | :--: |
+| [![少なめ](renders/M-muscle-low--measurement--34p0x600x900__front.png)](renders/M-muscle-low--measurement--34p0x600x900__front.png) | [![基準](renders/M-standard--measurement--34p0x600x900__front.png)](renders/M-standard--measurement--34p0x600x900__front.png) | [![多め](renders/M-muscle-high--measurement--34p0x600x900__front.png)](renders/M-muscle-high--measurement--34p0x600x900__front.png) |
+
+女性・体脂肪（側面）：
+
+| 少なめ | 比較基準 | 多め |
+| :--: | :--: | :--: |
+| [![少なめ](renders/F-flesh-low--measurement--34p0x600x900__side.png)](renders/F-flesh-low--measurement--34p0x600x900__side.png) | [![比較基準](renders/F-control-standard--measurement--34p0x600x900__side.png)](renders/F-control-standard--measurement--34p0x600x900__side.png) | [![多め](renders/F-control-flesh-high--measurement--34p0x600x900__side.png)](renders/F-control-flesh-high--measurement--34p0x600x900__side.png) |
+
+女性・下腹だけ変更（側面）：
+
+| 比較基準 | 中間 | 出幅大 |
+| :--: | :--: | :--: |
+| [![比較基準](renders/F-control-standard--measurement--34p0x600x900__side.png)](renders/F-control-standard--measurement--34p0x600x900__side.png) | [![中間](renders/F-belly-0p5--measurement--34p0x600x900__side.png)](renders/F-belly-0p5--measurement--34p0x600x900__side.png) | [![出幅大](renders/F-belly-1p0--measurement--34p0x600x900__side.png)](renders/F-belly-1p0--measurement--34p0x600x900__side.png) |
+
+女性・骨格（正面）：
+
+| ウェーブ | ストレート | ナチュラル |
+| :--: | :--: | :--: |
+| [![ウェーブ](renders/R5-F-wave--measurement--34p0x600x900__front.png)](renders/R5-F-wave--measurement--34p0x600x900__front.png) | [![ストレート](renders/R5-F-straight--measurement--34p0x600x900__front.png)](renders/R5-F-straight--measurement--34p0x600x900__front.png) | [![ナチュラル](renders/R5-F-natural--measurement--34p0x600x900__front.png)](renders/R5-F-natural--measurement--34p0x600x900__front.png) |
+
+</details>
+
+胸はv06 D（修正前）の方向を継いだv09を標準形に、左右各1個の立方体で表します。大きさ・基準角の位置・ハの字の開き・面の向きを記録し、形をプリセットの選択にしません。横からは上下の指定辺と背面、上からは開きと中央奥の胸郭を見ます。胸の底辺に強制的に揃えず、接合部の空きや角の突き抜けがないことを確認します。
+
+| 小さめ・側面 | 標準・側面 | 大きめ・側面 |
+| :--: | :--: | :--: |
+| [![小さめ・側面](renders/F-cube-small--measurement--torso--10p8x720x720__side.png)](renders/F-cube-small--measurement--torso--10p8x720x720__side.png) | [![標準・側面](renders/F-standard--measurement--torso--10p8x720x720__side.png)](renders/F-standard--measurement--torso--10p8x720x720__side.png) | [![大きめ・側面](renders/F-cube-large--measurement--torso--10p8x720x720__side.png)](renders/F-cube-large--measurement--torso--10p8x720x720__side.png) |
+
+[![胸の真横断面・上下の指定辺と背面](figures/bust-sections.png)](figures/bust-sections.png)
+
+<details>
+<summary>中間・ハの字・細身（Lean）・薄い胸郭を表示</summary>
+
+| 小さめと標準の中間 | 標準 |
+| :--: | :--: |
+| [![小さめと標準の中間](renders/F-cube-small-mid--measurement--torso--10p8x720x720__side.png)](renders/F-cube-small-mid--measurement--torso--10p8x720x720__side.png) | [![標準](renders/F-standard--measurement--torso--10p8x720x720__side.png)](renders/F-standard--measurement--torso--10p8x720x720__side.png) |
+
+| 標準と大きめの中間 | 大きめ |
+| :--: | :--: |
+| [![標準と大きめの中間](renders/F-cube-large-mid--measurement--torso--10p8x720x720__side.png)](renders/F-cube-large-mid--measurement--torso--10p8x720x720__side.png) | [![大きめ](renders/F-cube-large--measurement--torso--10p8x720x720__side.png)](renders/F-cube-large--measurement--torso--10p8x720x720__side.png) |
+
+[![水平断面・ハの字と中央奥の胸郭](figures/bust-horizontal.png)](figures/bust-horizontal.png)
+
+細身（Lean）・側面：
+
+| 小さめ | 中間 | 大きめ |
+| :--: | :--: | :--: |
+| [![小さめ](renders/F-lean-cube-small--measurement--torso--10p8x720x720__side.png)](renders/F-lean-cube-small--measurement--torso--10p8x720x720__side.png) | [![中間](renders/F-lean-cube-middle--measurement--torso--10p8x720x720__side.png)](renders/F-lean-cube-middle--measurement--torso--10p8x720x720__side.png) | [![大きめ](renders/F-lean-cube-large--measurement--torso--10p8x720x720__side.png)](renders/F-lean-cube-large--measurement--torso--10p8x720x720__side.png) |
+
+薄い胸郭・側面：
+
+| 小さめ | 中間 | 大きめ |
+| :--: | :--: | :--: |
+| [![小さめ](renders/F-thorax-low-cube-small--measurement--torso--10p8x720x720__side.png)](renders/F-thorax-low-cube-small--measurement--torso--10p8x720x720__side.png) | [![中間](renders/F-thorax-low-cube-middle--measurement--torso--10p8x720x720__side.png)](renders/F-thorax-low-cube-middle--measurement--torso--10p8x720x720__side.png) | [![大きめ](renders/F-thorax-low-cube-large--measurement--torso--10p8x720x720__side.png)](renders/F-thorax-low-cube-large--measurement--torso--10p8x720x720__side.png) |
+
+</details>
+
+### 4. 静止姿勢
+
+姿勢は体格・年齢と切り離し、足の支持と前向きの視線で判断します。女性標準の身構えで腕を外へ追加2°開いた形は採用候補です。[姿勢設計](posture-design.md)｜PDF 26–32頁
+
+<details>
+<summary>女性の静止6姿勢・旧交差との比較を表示</summary>
+
+| 自然立ち | 直立 | 前かがみ |
+| :--: | :--: | :--: |
+| [![自然立ち](renders/posture-F-standard-natural--measurement--34p0x600x900__side.png)](renders/posture-F-standard-natural--measurement--34p0x600x900__side.png) | [![直立](renders/posture-F-standard-upright--measurement--34p0x600x900__side.png)](renders/posture-F-standard-upright--measurement--34p0x600x900__side.png) | [![前かがみ](renders/posture-F-standard-forward--measurement--34p0x600x900__side.png)](renders/posture-F-standard-forward--measurement--34p0x600x900__side.png) |
+
+| 胸張り | 片足支持 | 身構え |
+| :--: | :--: | :--: |
+| [![胸張り](renders/posture-F-standard-imposing--measurement--34p0x600x900__side.png)](renders/posture-F-standard-imposing--measurement--34p0x600x900__side.png) | [![片足支持](renders/posture-F-standard-weight_shift--measurement--34p0x600x900__side.png)](renders/posture-F-standard-weight_shift--measurement--34p0x600x900__side.png) | [![身構え](renders/posture-F-standard-braced--measurement--34p0x600x900__side.png)](renders/posture-F-standard-braced--measurement--34p0x600x900__side.png) |
+
+[![前かがみ・身構えの旧交差と修正候補](figures/posture-focus.png)](figures/posture-focus.png)
+
+</details>
+
+### 5. 測定と引き渡し
+
+1ブロック＝1m＝16u。床・原点・立位と座位の測り方を統一します。服・家具・道具へ渡す寸法であり、動作中の接触が検証済みという意味ではありません。[測定契約](measurement-contract.md)／[寸法CSV](data/measurements.csv)｜PDF 45–47頁
+
+<details>
+<summary>立位・座高・手の接点の測定図を表示</summary>
+
+[![床・原点と立位測定](figures/measurement-standing.png)](figures/measurement-standing.png)
+
+[![太もも下面からの静的座高](figures/measurement-seated.png)](figures/measurement-seated.png)
+
+[![手の静的接点](figures/measurement-hands.png)](figures/measurement-hands.png)
+
+</details>
+
+### 6. UV
+
+空の顔は8×8px、整数UVと最小1pxの面間隔を維持。全身の64×64固定はせず、肌・表情・髪・服のデザインはここに混ぜません。[UV設計](uv-design.md)｜PDF 48–51頁
+
+<details>
+<summary>8×8の顔・全身・胸のUV診断を表示</summary>
+
+[![顔8×8と全身のピクセル密度](figures/uv-body-panels.png)](figures/uv-body-panels.png)
+
+[![胸の大小と1ピクセル線のUV診断](figures/uv-size-panels.png)](figures/uv-size-panels.png)
+
+</details>
+
+### 7. 同じ版の資料と採否
+
+- **引き継ぐ決定**：マイクラ風の角のある素体、男女標準原本、胴より幅・奥行きのある独立した腰箱、開き手の5本指と掌につながる親指、v09の標準胸。男性の掌は手首の接続面を維持し、女性の前腕は男性標準の相対的な太さを反映したv17を参照します。[設計・原本の照合](design.md)／[編集原本索引](models/README.md)
+- **最終レビューで判断**：胸の大小は前への出幅で比較し、箱の体積が必ず順に増えるという意味ではありません。低身長や薄い胸郭で標準胸が成立しない範囲と、身構えの腕2°変更は採否を分けます。静止した代表例の合格を、すべての入力や動作の合格にはしません。[採否・残件](decision-register.md)
+- **版を統一**：このページの画像、[57頁PDF](review.pdf)、[編集原本](models/README.md)、[入力表](data/input-parameters.csv)、[寸法表](data/measurements.csv)は最終レビューR1。図とPDFの対応は[ページ対応表](data/page-map.json)、全画像は[比較レンダー](renders/)と[断面・測定・UV図](figures/)から確認できます。図・数値・原本の保存記録は[刊行記録](publication-audit.md)を参照してください。正式採用はこのレビューの後です。
+
 ## 最初に見るページ
 
 [日本語PDF・A3横57頁](review.pdf) ／ [編集原本270点と入力・寸法表のZIP](editable-models.zip) ／ [編集原本の索引](models/README.md)
