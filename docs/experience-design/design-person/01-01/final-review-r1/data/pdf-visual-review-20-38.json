@@ -1,0 +1,919 @@
+{
+  "edition": "P01-01-FINAL-REVIEW-R1",
+  "reviewer": "age_design",
+  "review_date_jst": "2026-12-13",
+  "pdf_path": "docs/experience-design/design-person/01-01/final-review-r1/review.pdf",
+  "pdf_sha256": "889615bcfd31db6ed7a4d0ea5de4b60bd2a33f615db19b0ddbf4f758c31fe3cd",
+  "page_range": [
+    20,
+    38
+  ],
+  "page_count_reviewed": 19,
+  "method": "Each rendered PDF page opened individually with view_image. No contact-sheet-only approval. Numeric descriptions cross-checked against saved case measurements where noted.",
+  "render_dpi": 86.4,
+  "all_pages_individually_viewed": true,
+  "status": "PASS",
+  "all_pass": true,
+  "issues": [
+    {
+      "id": "QA20-38-01",
+      "pages": [
+        22,
+        23
+      ],
+      "severity": "review_clarity",
+      "status": "RESOLVED",
+      "finding": "副題で一辺と面角を明示すると述べるが図のラベルにない。細身大2.50uと薄胸大2.60uの違いが図単体では分からない。",
+      "requested_change": "各パネルにSと面角を入力値から追加。",
+      "resolution_ja": "22/23頁を再実見。上段正面・下段真横に並び、各候補のS/面角を明記。細身大S2.50uと薄胸大S2.60uが図単体で区別できる。",
+      "resolution_pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea"
+    },
+    {
+      "id": "QA20-38-02",
+      "pages": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "severity": "support_reading",
+      "status": "RESOLVED",
+      "finding": "床Y=0が文字のみで図中の基準線がない。片足支持は両足接地である意図がラベルだけでは読み取りにくい。",
+      "requested_change": "各姿勢図に床Y=0の細線、右主支持・左補助で両足接地の注記。モデル変更不要。",
+      "resolution_ja": "26〜31頁の全12枠×6頁を再実見。Y=0線が足裏の高さを通り、右主・左補助で両足接地の注記が各頁に表示される。図の欠け・文字衝突なし。",
+      "resolution_pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea"
+    },
+    {
+      "id": "QA20-38-03",
+      "pages": [
+        35
+      ],
+      "severity": "measurement_label",
+      "status": "RESOLVED",
+      "finding": "仰臥の寸法が全高、視点名が内部キーsupine-side。",
+      "requested_change": "体長（軸長）と仰臥・側面に変更。",
+      "resolution_ja": "35頁を再実見。見出し同年齢の体長、各寸法体長（軸長）、各視点仰臥・側面へ変更。33/34頁の乳児も体長（軸長）に統一。",
+      "resolution_pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea"
+    },
+    {
+      "id": "QA20-38-04",
+      "pages": [
+        36,
+        37,
+        38
+      ],
+      "severity": "contextual_note",
+      "status": "RESOLVED",
+      "finding": "3/6/10歳頁の脚注が16/25/70歳の胸固定条件で、掲載年齢への説明ではない。",
+      "requested_change": "該当年齢では頭・手足・横幅・奥行きを保ち長さを分配する比較条件へ置換。",
+      "resolution_ja": "36〜38頁を再実見。掲載年齢に合う頭・首・腰の箱高と断面の固定、脚60/胸郭20/胴20、上腕前腕各0.225×身長差の説明へ変更。",
+      "resolution_pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea"
+    }
+  ],
+  "pages": [
+    {
+      "page": 20,
+      "image_path": "tmp/final-review/proof/page-20.png",
+      "image_sha256": "3c6b92dfe4f5f2266027d045471d73aaa8c9f7e16a712314f5c2b93fbeb81004",
+      "title": "胸 / 真横の実断面と指定辺",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "6断面を個別に実見。X=1.50u/2.75uを小・標準・大で同軸範囲に揃え、紫の上側指定辺、赤の下側指定辺、胸郭底の破線と余白を読める。",
+        "小S2.20uのX=2.75uは胸の断面なしN/Aと表示。文字欠け・グラフ重なりなし。"
+      ],
+      "initial_image_sha256": "3c6b92dfe4f5f2266027d045471d73aaa8c9f7e16a712314f5c2b93fbeb81004",
+      "review_method_latest": "initial individual visual review retained after SHA-256 image identity verification",
+      "unchanged_image_sha256_verified": true,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": []
+    },
+    {
+      "page": 21,
+      "image_path": "tmp/final-review/proof/page-21.png",
+      "image_sha256": "919a1e8125ee5466103d3622a17bbd09eb62c96963648c3d2aa5bebd875744a6",
+      "title": "胸 / ハの字と中央奥の胸郭",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "Y=20uの水平断面3枚を実見。左右±8°、中央前方から胸郭前面へ届く破線と終点が読める。",
+        "小・標準・大の中央露出間隔0.57484uを同じ縮尺で比較可能。文字欠け・図の重なりなし。"
+      ],
+      "initial_image_sha256": "919a1e8125ee5466103d3622a17bbd09eb62c96963648c3d2aa5bebd875744a6",
+      "review_method_latest": "initial individual visual review retained after SHA-256 image identity verification",
+      "unchanged_image_sha256_verified": true,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": []
+    },
+    {
+      "page": 22,
+      "image_path": "tmp/final-review/proof/page-22.png",
+      "image_sha256": "9858b0e4508034ca12df192b1b3f90177bdecb0d23250ac06d5d0de0eba0d87b",
+      "title": "胸 / 細身の大小",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "細身の小・中・大の正面/真横6図を実見。胸郭と胴の大きさ・照明を固定し、前方突出の違いが読める。",
+        "22/23頁を再実見。上段正面・下段真横に並び、各候補のS/面角を明記。細身大S2.50uと薄胸大S2.60uが図単体で区別できる。"
+      ],
+      "initial_image_sha256": "ac45247342d442bb9efe1b7250f830e6ca4f159943f6191aabf09d7150f7a9fe",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-01"
+      ]
+    },
+    {
+      "page": 23,
+      "image_path": "tmp/final-review/proof/page-23.png",
+      "image_sha256": "15059ca696e19f69686113476f349828ac58b393192e5c5fd438158cccd7aad5",
+      "title": "胸 / 薄い胸郭の大小",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "薄い胸郭の小・中・大の正面/真横6図を実見。体格・カメラ・照明の比較条件が揃う。",
+        "22/23頁を再実見。上段正面・下段真横に並び、各候補のS/面角を明記。細身大S2.50uと薄胸大S2.60uが図単体で区別できる。"
+      ],
+      "initial_image_sha256": "b73a014016649d93ae9a3fc0ec020ad04e66850c7523ef7e606de718309874df",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-01"
+      ]
+    },
+    {
+      "page": 24,
+      "image_path": "tmp/final-review/proof/page-24.png",
+      "image_sha256": "2979089275298c551aa54272fb2895cf5d29b77999aa90b4bdc242a0a6e7d2dd",
+      "title": "胸 / 開きと薄い細身",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "開き6/8/10°と薄い細身S1.80uの3方向を実見。後面には新胸の突き出しが見えず、各枠の図とラベルは収まる。",
+        "中央の8°は副題と3列の順で読める。出幅の数値と尺度を確認。"
+      ],
+      "initial_image_sha256": "2979089275298c551aa54272fb2895cf5d29b77999aa90b4bdc242a0a6e7d2dd",
+      "review_method_latest": "initial individual visual review retained after SHA-256 image identity verification",
+      "unchanged_image_sha256_verified": true,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": []
+    },
+    {
+      "page": 25,
+      "image_path": "tmp/final-review/proof/page-25.png",
+      "image_sha256": "9c2fddf43303a16ba0297577476decb1d7575ba31ed5a2eb9b1ad2d9da4e7523",
+      "title": "胸の入力・補間と成立範囲",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "5段階のS、面角、出幅、胸郭底余裕、背面余裕を実見し台帳と照合。小2.20/80、標準2.80/71、大2.60/60を明記。",
+        "基準角の絶対座標、回転順、必要上限、402有限標本、最小下余白0.003235432uと動作保証をしない記述が読める。",
+        "標準Sの細身/薄胸への不許容と、低身長44頁への参照あり。文字欠け・表の衝突なし。"
+      ],
+      "initial_image_sha256": "9c2fddf43303a16ba0297577476decb1d7575ba31ed5a2eb9b1ad2d9da4e7523",
+      "review_method_latest": "initial individual visual review retained after SHA-256 image identity verification",
+      "unchanged_image_sha256_verified": true,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": []
+    },
+    {
+      "page": 26,
+      "image_path": "tmp/final-review/proof/page-26.png",
+      "image_sha256": "cc7528c3f2fbd79ecc2100b0577f2539083b329afe03e2a85a4d67486d828188",
+      "title": "静止6姿勢 / 男性・標準",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "男性標準6姿勢の正面/真横12枠を全て実見。視線方向と全身同縮尺、足先までの表示は揃う。",
+        "26〜31頁の全12枠×6頁を再実見。Y=0線が足裏の高さを通り、右主・左補助で両足接地の注記が各頁に表示される。図の欠け・文字衝突なし。"
+      ],
+      "initial_image_sha256": "014902a324e2576b51d37e32d82ab02bde5c9ffced16a2b1391baec502ac883a",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-02"
+      ]
+    },
+    {
+      "page": 27,
+      "image_path": "tmp/final-review/proof/page-27.png",
+      "image_sha256": "eeada1ea6dbfdde71e5268ebf0bf6cdb26b4187985b6d5dfa6a20bc8245a54b7",
+      "title": "静止6姿勢 / 男性・細身",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "男性細身6姿勢12枠を全て実見。頭、胴、指先、足先の欠けなし。標準より細い断面が見える。",
+        "26〜31頁の全12枠×6頁を再実見。Y=0線が足裏の高さを通り、右主・左補助で両足接地の注記が各頁に表示される。図の欠け・文字衝突なし。"
+      ],
+      "initial_image_sha256": "66d6d919797278e1c233eb9bb2aba8223d9909c91e49af4057160be48ca0cd71",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-02"
+      ]
+    },
+    {
+      "page": 28,
+      "image_path": "tmp/final-review/proof/page-28.png",
+      "image_sha256": "07ce6658728b2ef19b1986f108af3d85d7dceb3f43fa526aee224374d5bea452",
+      "title": "静止6姿勢 / 男性・高脂肪",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "男性高脂肪6姿勢12枠を全て実見。腹・太ももの量感と姿勢差を同縮尺で比較可能。",
+        "26〜31頁の全12枠×6頁を再実見。Y=0線が足裏の高さを通り、右主・左補助で両足接地の注記が各頁に表示される。図の欠け・文字衝突なし。"
+      ],
+      "initial_image_sha256": "05cd4cf534c9455b22d8b1ed4112ea193b386e7d674ced2f47fd41e1a6629fbc",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-02"
+      ]
+    },
+    {
+      "page": 29,
+      "image_path": "tmp/final-review/proof/page-29.png",
+      "image_sha256": "b6886f154e048e27bec85b15c3ca636e79038a8cff5c60253556fd9350e8e048",
+      "title": "静止6姿勢 / 女性・標準",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "女性標準6姿勢12枠を全て実見。新胸の見え方と前かがみ/身構えを正面・真横で読める。",
+        "26〜31頁の全12枠×6頁を再実見。Y=0線が足裏の高さを通り、右主・左補助で両足接地の注記が各頁に表示される。図の欠け・文字衝突なし。"
+      ],
+      "initial_image_sha256": "65ef666ff84d38cf7359db5e9ba9ae3e8a44055ddd506b2694f3aa337a793a24",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-02"
+      ]
+    },
+    {
+      "page": 30,
+      "image_path": "tmp/final-review/proof/page-30.png",
+      "image_sha256": "db1411087091cbbc6c34cf6c18fdf45d1ece08c7b4f93cc8e2e875501dd0fda3",
+      "title": "静止6姿勢 / 女性・細身",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "女性細身6姿勢12枠を全て実見。新胸はこの体格の明示Sを使い、体格と姿勢の違いを読める。",
+        "26〜31頁の全12枠×6頁を再実見。Y=0線が足裏の高さを通り、右主・左補助で両足接地の注記が各頁に表示される。図の欠け・文字衝突なし。"
+      ],
+      "initial_image_sha256": "6c7444e4e8cbd5c3fc2f7e1b6bb371611882a7483384cd2f3a4b1566c1fd2ae4",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-02"
+      ]
+    },
+    {
+      "page": 31,
+      "image_path": "tmp/final-review/proof/page-31.png",
+      "image_sha256": "fcbd9c925307b9c8e000a635269b3e21e1149d92980918fe28c8fa2c5b67d23a",
+      "title": "静止6姿勢 / 女性・高脂肪",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "女性高脂肪6姿勢12枠を全て実見。腹・腰・太もも、新胸の正面と真横が同じカメラで揃う。",
+        "26〜31頁の全12枠×6頁を再実見。Y=0線が足裏の高さを通り、右主・左補助で両足接地の注記が各頁に表示される。図の欠け・文字衝突なし。"
+      ],
+      "initial_image_sha256": "bd6ecf3e238fc48afa55cabbe1f18aa514d1d903d5a17908384d794ad0bb1930",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-02"
+      ]
+    },
+    {
+      "page": 32,
+      "image_path": "tmp/final-review/proof/page-32.png",
+      "image_sha256": "e3875e1a93ff31f4aea6bab7fbc722b923c3d0e2d2dbbe6bfc72ed25e7fde0a6",
+      "title": "前かがみ・身構え / 旧交差の再検証",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "標準女性身構えの修正前0°/候補追加2°と、旧薄い細身の前かがみ/身構えを個別に実見。色見出しで不許容と数値通過候補を区別できる。",
+        "胸郭外交差0.002663uから胸郭内余裕0.002908uへの変更を文字で確認。微小交差自体を画像だけで判定したとは扱わない説明あり。",
+        "上腕・前腕・掌・指を肩回りに一体で開く候補、薄い細身へは追加2°を適用しない区別が読める。"
+      ],
+      "initial_image_sha256": "e3875e1a93ff31f4aea6bab7fbc722b923c3d0e2d2dbbe6bfc72ed25e7fde0a6",
+      "review_method_latest": "initial individual visual review retained after SHA-256 image identity verification",
+      "unchanged_image_sha256_verified": true,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": []
+    },
+    {
+      "page": 33,
+      "image_path": "tmp/final-review/proof/page-33.png",
+      "image_sha256": "050876b75a32209b58b0d5d6b566ca07c457a314148d96a6aa57d2411d1d0c7d",
+      "title": "年齢代表 / 男性",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "男性0.5/3/6/10/13/16/25/70歳8体を全て実見。0.6750〜1.8500mの値、頭身と部位比率の変化が同縮尺で見える。",
+        "70歳を一律猫背にしない。乳児は軸長の治具表示で自立能力を意味しない脚注あり。",
+        "乳児の寸法が体長（軸長）表記へ変更された最終頁を再実見。その他の図・数値・行配置に欠けや衝突なし。"
+      ],
+      "initial_image_sha256": "76891f255ff24b657a498ce688693afae77cc065ea75b288cf7358b142681b37",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": []
+    },
+    {
+      "page": 34,
+      "image_path": "tmp/final-review/proof/page-34.png",
+      "image_sha256": "4544e92bd885c04e10b13baf3ce4cac135d5f3e3792190863e629455880803ec",
+      "title": "年齢代表 / 女性",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "女性0.5/3/6/10/13/16/25/70歳8体を全て実見。年齢基準の既定S図として低高比較用S2.20uと別に読む。",
+        "幼少期の胸郭内配置、16/25歳の変化、70歳が直立のままであることを確認。値・文字・図の欠けなし。",
+        "乳児の寸法が体長（軸長）表記へ変更された最終頁を再実見。その他の図・数値・行配置に欠けや衝突なし。"
+      ],
+      "initial_image_sha256": "90a2c2024d65f75afb03d57738c6c626275c39a9f43aaad9ae387e00381bdd0c",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": []
+    },
+    {
+      "page": 35,
+      "image_path": "tmp/final-review/proof/page-35.png",
+      "image_sha256": "abc76836b9471aa7a56ba923d2ad85baafed7ad30ad4ccd78fe5ae1b32efbf07",
+      "title": "同年齢の身長 / 0.5歳",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "乳児0.5歳の男女各低め/基準/高め6体を仰臥で実見。各身体の長さ差と頭・手足寸法の固定が同縮尺で読める。",
+        "35頁を再実見。見出し同年齢の体長、各寸法体長（軸長）、各視点仰臥・側面へ変更。33/34頁の乳児も体長（軸長）に統一。"
+      ],
+      "initial_image_sha256": "00d4c1fd06bcbbeed359534a1c7ca52d5bd8a6c8b168ceddec1785de6233193d",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-03"
+      ]
+    },
+    {
+      "page": 36,
+      "image_path": "tmp/final-review/proof/page-36.png",
+      "image_sha256": "5dc188099210b27ee119b42f4e04ece413ce50477254acf0ad98b3f96086bf01",
+      "title": "同年齢の身長 / 3歳",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "3歳の男女低め/基準/高め6体を実見。M0.8750/0.9500/1.0250m、F0.8625/0.9375/1.0125mが台帳と一致。頭幅・手足を保った身長差が読める。",
+        "36〜38頁を再実見。掲載年齢に合う頭・首・腰の箱高と断面の固定、脚60/胸郭20/胴20、上腕前腕各0.225×身長差の説明へ変更。"
+      ],
+      "initial_image_sha256": "6323c6f3ff846dabba3f0666b8f5908d81a67e16182e98738e9da51097ec390b",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-04"
+      ]
+    },
+    {
+      "page": 37,
+      "image_path": "tmp/final-review/proof/page-37.png",
+      "image_sha256": "b9c08d1cc7d6a69f722256b95eaf5cacf6d900411e34c0cc632162dda26b79a0",
+      "title": "同年齢の身長 / 6歳",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "6歳の男女低め/基準/高め6体を実見。M1.1000/1.2000/1.3000m、F1.0875/1.1875/1.2875mが台帳と一致。縮尺・照明・部位比率の表示に問題なし。",
+        "36〜38頁を再実見。掲載年齢に合う頭・首・腰の箱高と断面の固定、脚60/胸郭20/胴20、上腕前腕各0.225×身長差の説明へ変更。"
+      ],
+      "initial_image_sha256": "d89257c5ecbba783ec81eb84ab6abb25fb5883dba82ec2fb1777e577dae5a9e7",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-04"
+      ]
+    },
+    {
+      "page": 38,
+      "image_path": "tmp/final-review/proof/page-38.png",
+      "image_sha256": "e6f5068839ccca4533e87b1f6ee874a21c7a46cd7a1945019c7c22604de55db0",
+      "title": "同年齢の身長 / 10歳",
+      "reviewed_individually": true,
+      "result": "PASS",
+      "japanese_text_readable": true,
+      "clipping_or_overlap_observed": false,
+      "observed_scale_and_lighting_consistent": true,
+      "observations_ja": [
+        "10歳の男女低め/基準/高め6体を実見。両性1.2750/1.4000/1.5250mが台帳と一致し、男女で頭身/骨格が異なることを読める。",
+        "36〜38頁を再実見。掲載年齢に合う頭・首・腰の箱高と断面の固定、脚60/胸郭20/胴20、上腕前腕各0.225×身長差の説明へ変更。"
+      ],
+      "initial_image_sha256": "836c13cd18f21264e38d2186952f2b2747177fa346396544168ce9ad262356ca",
+      "review_method_latest": "individually reopened revised page image",
+      "unchanged_image_sha256_verified": false,
+      "unresolved_issue_ids": [],
+      "resolved_issue_ids": [
+        "QA20-38-04"
+      ]
+    }
+  ],
+  "scope": "Publication visual check, not formal design adoption, dynamic-contact, physical-center-of-mass, or Blockbench GUI certification.",
+  "unresolved_issue_count": 0,
+  "resolved_issue_count": 4,
+  "revised_pages_reopened_individually": [
+    22,
+    23,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "unchanged_pages_image_sha256_verified": [
+    20,
+    21,
+    24,
+    25,
+    32
+  ],
+  "initial_review": {
+    "edition": "P01-01-FINAL-REVIEW-R1",
+    "reviewer": "age_design",
+    "review_date_jst": "2026-12-13",
+    "pdf_path": "docs/experience-design/design-person/01-01/final-review-r1/review.pdf",
+    "pdf_sha256": "0b00a33888f995ebc9671b36c37e9b437f40dad8530f268a732f93045925e430",
+    "page_range": [
+      20,
+      38
+    ],
+    "page_count_reviewed": 19,
+    "method": "Each rendered PDF page opened individually with view_image. No contact-sheet-only approval. Numeric descriptions cross-checked against saved case measurements where noted.",
+    "render_dpi": 86.4,
+    "all_pages_individually_viewed": true,
+    "status": "REVISION_REQUESTED",
+    "all_pass": false,
+    "issues": [
+      {
+        "id": "QA20-38-01",
+        "pages": [
+          22,
+          23
+        ],
+        "severity": "review_clarity",
+        "status": "OPEN",
+        "finding": "副題で一辺と面角を明示すると述べるが図のラベルにない。細身大2.50uと薄胸大2.60uの違いが図単体では分からない。",
+        "requested_change": "各パネルにSと面角を入力値から追加。"
+      },
+      {
+        "id": "QA20-38-02",
+        "pages": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "severity": "support_reading",
+        "status": "OPEN",
+        "finding": "床Y=0が文字のみで図中の基準線がない。片足支持は両足接地である意図がラベルだけでは読み取りにくい。",
+        "requested_change": "各姿勢図に床Y=0の細線、右主支持・左補助で両足接地の注記。モデル変更不要。"
+      },
+      {
+        "id": "QA20-38-03",
+        "pages": [
+          35
+        ],
+        "severity": "measurement_label",
+        "status": "OPEN",
+        "finding": "仰臥の寸法が全高、視点名が内部キーsupine-side。",
+        "requested_change": "体長（軸長）と仰臥・側面に変更。"
+      },
+      {
+        "id": "QA20-38-04",
+        "pages": [
+          36,
+          37,
+          38
+        ],
+        "severity": "contextual_note",
+        "status": "OPEN",
+        "finding": "3/6/10歳頁の脚注が16/25/70歳の胸固定条件で、掲載年齢への説明ではない。",
+        "requested_change": "該当年齢では頭・手足・横幅・奥行きを保ち長さを分配する比較条件へ置換。"
+      }
+    ],
+    "pages": [
+      {
+        "page": 20,
+        "image_path": "tmp/final-review/proof/page-20.png",
+        "image_sha256": "3c6b92dfe4f5f2266027d045471d73aaa8c9f7e16a712314f5c2b93fbeb81004",
+        "title": "胸 / 真横の実断面と指定辺",
+        "reviewed_individually": true,
+        "result": "PASS",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "6断面を個別に実見。X=1.50u/2.75uを小・標準・大で同軸範囲に揃え、紫の上側指定辺、赤の下側指定辺、胸郭底の破線と余白を読める。",
+          "小S2.20uのX=2.75uは胸の断面なしN/Aと表示。文字欠け・グラフ重なりなし。"
+        ],
+        "issue_ids": []
+      },
+      {
+        "page": 21,
+        "image_path": "tmp/final-review/proof/page-21.png",
+        "image_sha256": "919a1e8125ee5466103d3622a17bbd09eb62c96963648c3d2aa5bebd875744a6",
+        "title": "胸 / ハの字と中央奥の胸郭",
+        "reviewed_individually": true,
+        "result": "PASS",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "Y=20uの水平断面3枚を実見。左右±8°、中央前方から胸郭前面へ届く破線と終点が読める。",
+          "小・標準・大の中央露出間隔0.57484uを同じ縮尺で比較可能。文字欠け・図の重なりなし。"
+        ],
+        "issue_ids": []
+      },
+      {
+        "page": 22,
+        "image_path": "tmp/final-review/proof/page-22.png",
+        "image_sha256": "ac45247342d442bb9efe1b7250f830e6ca4f159943f6191aabf09d7150f7a9fe",
+        "title": "胸 / 細身の大小",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "細身の小・中・大の正面/真横6図を実見。胸郭と胴の大きさ・照明を固定し、前方突出の違いが読める。",
+          "副題は一辺と面角を明示すると述べるが、各図ラベルはsmall/middle/largeと出幅だけ。S/角度の表示追加が必要。"
+        ],
+        "issue_ids": [
+          "QA20-38-01"
+        ]
+      },
+      {
+        "page": 23,
+        "image_path": "tmp/final-review/proof/page-23.png",
+        "image_sha256": "b73a014016649d93ae9a3fc0ec020ad04e66850c7523ef7e606de718309874df",
+        "title": "胸 / 薄い胸郭の大小",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "薄い胸郭の小・中・大の正面/真横6図を実見。体格・カメラ・照明の比較条件が揃う。",
+          "22頁と同じく各候補のS/角度が図にない。薄胸大S2.60と細身大S2.50を図上で識別できる表示が必要。"
+        ],
+        "issue_ids": [
+          "QA20-38-01"
+        ]
+      },
+      {
+        "page": 24,
+        "image_path": "tmp/final-review/proof/page-24.png",
+        "image_sha256": "2979089275298c551aa54272fb2895cf5d29b77999aa90b4bdc242a0a6e7d2dd",
+        "title": "胸 / 開きと薄い細身",
+        "reviewed_individually": true,
+        "result": "PASS",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "開き6/8/10°と薄い細身S1.80uの3方向を実見。後面には新胸の突き出しが見えず、各枠の図とラベルは収まる。",
+          "中央の8°は副題と3列の順で読める。出幅の数値と尺度を確認。"
+        ],
+        "issue_ids": []
+      },
+      {
+        "page": 25,
+        "image_path": "tmp/final-review/proof/page-25.png",
+        "image_sha256": "9c2fddf43303a16ba0297577476decb1d7575ba31ed5a2eb9b1ad2d9da4e7523",
+        "title": "胸の入力・補間と成立範囲",
+        "reviewed_individually": true,
+        "result": "PASS",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "5段階のS、面角、出幅、胸郭底余裕、背面余裕を実見し台帳と照合。小2.20/80、標準2.80/71、大2.60/60を明記。",
+          "基準角の絶対座標、回転順、必要上限、402有限標本、最小下余白0.003235432uと動作保証をしない記述が読める。",
+          "標準Sの細身/薄胸への不許容と、低身長44頁への参照あり。文字欠け・表の衝突なし。"
+        ],
+        "issue_ids": []
+      },
+      {
+        "page": 26,
+        "image_path": "tmp/final-review/proof/page-26.png",
+        "image_sha256": "014902a324e2576b51d37e32d82ab02bde5c9ffced16a2b1391baec502ac883a",
+        "title": "静止6姿勢 / 男性・標準",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "男性標準6姿勢の正面/真横12枠を全て実見。視線方向と全身同縮尺、足先までの表示は揃う。",
+          "床Y=0は副題だけで図中の床線がない。支持足と床を図で読み取れる細線、片足支持の右主/左補助・両足接地の注記を要求。"
+        ],
+        "issue_ids": [
+          "QA20-38-02"
+        ]
+      },
+      {
+        "page": 27,
+        "image_path": "tmp/final-review/proof/page-27.png",
+        "image_sha256": "66d6d919797278e1c233eb9bb2aba8223d9909c91e49af4057160be48ca0cd71",
+        "title": "静止6姿勢 / 男性・細身",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "男性細身6姿勢12枠を全て実見。頭、胴、指先、足先の欠けなし。標準より細い断面が見える。",
+          "床表示と片足支持の注記は26頁と同じ修正対象。"
+        ],
+        "issue_ids": [
+          "QA20-38-02"
+        ]
+      },
+      {
+        "page": 28,
+        "image_path": "tmp/final-review/proof/page-28.png",
+        "image_sha256": "05cd4cf534c9455b22d8b1ed4112ea193b386e7d674ced2f47fd41e1a6629fbc",
+        "title": "静止6姿勢 / 男性・高脂肪",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "男性高脂肪6姿勢12枠を全て実見。腹・太ももの量感と姿勢差を同縮尺で比較可能。",
+          "床表示と片足支持の注記は26頁と同じ修正対象。"
+        ],
+        "issue_ids": [
+          "QA20-38-02"
+        ]
+      },
+      {
+        "page": 29,
+        "image_path": "tmp/final-review/proof/page-29.png",
+        "image_sha256": "65ef666ff84d38cf7359db5e9ba9ae3e8a44055ddd506b2694f3aa337a793a24",
+        "title": "静止6姿勢 / 女性・標準",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "女性標準6姿勢12枠を全て実見。新胸の見え方と前かがみ/身構えを正面・真横で読める。",
+          "床表示と片足支持の注記は26頁と同じ修正対象。追加2°候補の具体説明は32頁にある。"
+        ],
+        "issue_ids": [
+          "QA20-38-02"
+        ]
+      },
+      {
+        "page": 30,
+        "image_path": "tmp/final-review/proof/page-30.png",
+        "image_sha256": "6c7444e4e8cbd5c3fc2f7e1b6bb371611882a7483384cd2f3a4b1566c1fd2ae4",
+        "title": "静止6姿勢 / 女性・細身",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "女性細身6姿勢12枠を全て実見。新胸はこの体格の明示Sを使い、体格と姿勢の違いを読める。",
+          "床表示と片足支持の注記は26頁と同じ修正対象。"
+        ],
+        "issue_ids": [
+          "QA20-38-02"
+        ]
+      },
+      {
+        "page": 31,
+        "image_path": "tmp/final-review/proof/page-31.png",
+        "image_sha256": "bd6ecf3e238fc48afa55cabbe1f18aa514d1d903d5a17908384d794ad0bb1930",
+        "title": "静止6姿勢 / 女性・高脂肪",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "女性高脂肪6姿勢12枠を全て実見。腹・腰・太もも、新胸の正面と真横が同じカメラで揃う。",
+          "床表示と片足支持の注記は26頁と同じ修正対象。"
+        ],
+        "issue_ids": [
+          "QA20-38-02"
+        ]
+      },
+      {
+        "page": 32,
+        "image_path": "tmp/final-review/proof/page-32.png",
+        "image_sha256": "e3875e1a93ff31f4aea6bab7fbc722b923c3d0e2d2dbbe6bfc72ed25e7fde0a6",
+        "title": "前かがみ・身構え / 旧交差の再検証",
+        "reviewed_individually": true,
+        "result": "PASS",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "標準女性身構えの修正前0°/候補追加2°と、旧薄い細身の前かがみ/身構えを個別に実見。色見出しで不許容と数値通過候補を区別できる。",
+          "胸郭外交差0.002663uから胸郭内余裕0.002908uへの変更を文字で確認。微小交差自体を画像だけで判定したとは扱わない説明あり。",
+          "上腕・前腕・掌・指を肩回りに一体で開く候補、薄い細身へは追加2°を適用しない区別が読める。"
+        ],
+        "issue_ids": []
+      },
+      {
+        "page": 33,
+        "image_path": "tmp/final-review/proof/page-33.png",
+        "image_sha256": "76891f255ff24b657a498ce688693afae77cc065ea75b288cf7358b142681b37",
+        "title": "年齢代表 / 男性",
+        "reviewed_individually": true,
+        "result": "PASS",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "男性0.5/3/6/10/13/16/25/70歳8体を全て実見。0.6750〜1.8500mの値、頭身と部位比率の変化が同縮尺で見える。",
+          "70歳を一律猫背にしない。乳児は軸長の治具表示で自立能力を意味しない脚注あり。"
+        ],
+        "issue_ids": []
+      },
+      {
+        "page": 34,
+        "image_path": "tmp/final-review/proof/page-34.png",
+        "image_sha256": "90a2c2024d65f75afb03d57738c6c626275c39a9f43aaad9ae387e00381bdd0c",
+        "title": "年齢代表 / 女性",
+        "reviewed_individually": true,
+        "result": "PASS",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "女性0.5/3/6/10/13/16/25/70歳8体を全て実見。年齢基準の既定S図として低高比較用S2.20uと別に読む。",
+          "幼少期の胸郭内配置、16/25歳の変化、70歳が直立のままであることを確認。値・文字・図の欠けなし。"
+        ],
+        "issue_ids": []
+      },
+      {
+        "page": 35,
+        "image_path": "tmp/final-review/proof/page-35.png",
+        "image_sha256": "00d4c1fd06bcbbeed359534a1c7ca52d5bd8a6c8b168ceddec1785de6233193d",
+        "title": "同年齢の身長 / 0.5歳",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "乳児0.5歳の男女各低め/基準/高め6体を仰臥で実見。各身体の長さ差と頭・手足寸法の固定が同縮尺で読める。",
+          "仰臥表示なのに寸法ラベルが全高、視点ラベルがsupine-side。体長（軸長）、仰臥・側面へ修正を要求。"
+        ],
+        "issue_ids": [
+          "QA20-38-03"
+        ]
+      },
+      {
+        "page": 36,
+        "image_path": "tmp/final-review/proof/page-36.png",
+        "image_sha256": "6323c6f3ff846dabba3f0666b8f5908d81a67e16182e98738e9da51097ec390b",
+        "title": "同年齢の身長 / 3歳",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "3歳の男女低め/基準/高め6体を実見。M0.8750/0.9500/1.0250m、F0.8625/0.9375/1.0125mが台帳と一致。頭幅・手足を保った身長差が読める。",
+          "脚注が別年齢16/25/70歳の胸S説明に固定されている。3歳の固定条件に合わせると誤読を避けられる。"
+        ],
+        "issue_ids": [
+          "QA20-38-04"
+        ]
+      },
+      {
+        "page": 37,
+        "image_path": "tmp/final-review/proof/page-37.png",
+        "image_sha256": "d89257c5ecbba783ec81eb84ab6abb25fb5883dba82ec2fb1777e577dae5a9e7",
+        "title": "同年齢の身長 / 6歳",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "6歳の男女低め/基準/高め6体を実見。M1.1000/1.2000/1.3000m、F1.0875/1.1875/1.2875mが台帳と一致。縮尺・照明・部位比率の表示に問題なし。",
+          "脚注は36頁と同じ別年齢の説明があり、年齢に応じた注記へ置換する修正対象。"
+        ],
+        "issue_ids": [
+          "QA20-38-04"
+        ]
+      },
+      {
+        "page": 38,
+        "image_path": "tmp/final-review/proof/page-38.png",
+        "image_sha256": "836c13cd18f21264e38d2186952f2b2747177fa346396544168ce9ad262356ca",
+        "title": "同年齢の身長 / 10歳",
+        "reviewed_individually": true,
+        "result": "REVISION_REQUESTED",
+        "japanese_text_readable": true,
+        "clipping_or_overlap_observed": false,
+        "observed_scale_and_lighting_consistent": true,
+        "observations_ja": [
+          "10歳の男女低め/基準/高め6体を実見。両性1.2750/1.4000/1.5250mが台帳と一致し、男女で頭身/骨格が異なることを読める。",
+          "脚注は36頁と同じ別年齢の説明があり、年齢に応じた注記へ置換する修正対象。"
+        ],
+        "issue_ids": [
+          "QA20-38-04"
+        ]
+      }
+    ],
+    "scope": "Publication visual check, not formal design adoption, dynamic-contact, physical-center-of-mass, or Blockbench GUI certification."
+  },
+  "final_result_ja": "担当20〜38頁の19頁すべて実見済み。修正版14頁を個別再実見、残り5頁は実見済み画像とのSHA-256一致を確認。4件の表示・意味の修正を解消し、残る検版不具合0。正式な見た目採用とは別。",
+  "publication_pdf_sha256": "889615bcfd31db6ed7a4d0ea5de4b60bd2a33f615db19b0ddbf4f758c31fe3cd",
+  "publication_correspondence": {
+    "previous_reviewed_pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea",
+    "method": "All reviewed page raster SHA-256 are identical; only page 43 outside this range changed. Review carried forward by /root.",
+    "all_assigned_pages_unchanged": true
+  },
+  "previous_binary_with_identical_assigned_pages_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea"
+}

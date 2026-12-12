@@ -1,0 +1,180 @@
+{
+  "version": "P01-01-FINAL-REVIEW-R1",
+  "poses": [
+    {
+      "id": "posture-F-lean-forward",
+      "sex": "F",
+      "body_case": "lean",
+      "posture_key": "forward",
+      "label_ja": "少し前かがみ",
+      "parameters": {
+        "label": "少し前かがみ",
+        "pelvis": [
+          0,
+          -0.14,
+          0.52
+        ],
+        "pelvis_roll": 0,
+        "abdomen_pitch": -11,
+        "chest_pitch": -11,
+        "torso_roll": 0,
+        "stance": 0.15,
+        "step": [
+          0,
+          0
+        ],
+        "toe": 0,
+        "arm_spread": 0,
+        "arm_forward": 8,
+        "elbow": 5,
+        "shoulder_drop": 0.04,
+        "shoulder_back": 0,
+        "support": "両足で支える"
+      },
+      "support_label_ja": "両足で支える",
+      "source_body_case": "F-lean",
+      "source_body_model": "docs/experience-design/design-person/01-01/final-review-r1/models/F-lean__measurement.bbmodel",
+      "source_body_sha256": "62f714ea6f1a0daf9dd11e79ca587b7f33e8bc2cf71e5879ee8a817a28694e22",
+      "source_pose": "docs/experience-design/design-person/01-01/body-r3/models/posture-F-lean-forward.bbmodel",
+      "source_pose_sha256": "3e5c9d0d852cdf52bf2569135d9931d409401093d64a24d10b198d388c596dfd",
+      "model_path": "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-lean-forward.bbmodel",
+      "model_sha256": "0c4d14a428d7cd4d4d7290ecb397069fa5707d60e6a883378e4c391da0130624",
+      "mode": "new bust only",
+      "declared_pose_adjustment": null,
+      "audit": {
+        "status": "PASS",
+        "errors": [],
+        "nonbreast_elements_unchanged": 27,
+        "nonbreast_changed": [],
+        "nonbreast_comparison_scope": "all element fields except faces; current face mapping follows current texture",
+        "nonbreast_uv_face_changes": [],
+        "all_faces_match_current_body": true,
+        "declared_pose_edit_audit": null,
+        "maximum_local_dimension_error_u": 3.552713678800501e-15,
+        "gaze_forward": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "sole_contacts": {
+          "R": {
+            "corners_u": [
+              [
+                0.5999999999999999,
+                0.0,
+                -2.7
+              ],
+              [
+                0.5999999999999999,
+                0.0,
+                1.5
+              ],
+              [
+                3.0,
+                0.0,
+                -2.7
+              ],
+              [
+                3.0,
+                0.0,
+                1.5
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          },
+          "L": {
+            "corners_u": [
+              [
+                -3.0,
+                0.0,
+                -2.7
+              ],
+              [
+                -3.0,
+                0.0,
+                1.5
+              ],
+              [
+                -0.5999999999999999,
+                0.0,
+                -2.7
+              ],
+              [
+                -0.5999999999999999,
+                0.0,
+                1.5
+              ]
+            ],
+            "min_y_u": 0.0,
+            "max_y_u": 0.0,
+            "flat_on_floor": true
+          }
+        },
+        "bust_chest_frame_error_u": 5.218048215738236e-15,
+        "bust_intersections": [
+          {
+            "parts": [
+              "breast_L",
+              "breast_R"
+            ],
+            "separation_u": 0.0,
+            "minimum_separating_translation_u": 0.013741178571801682,
+            "interior_overlap": true,
+            "contact_or_overlap": true,
+            "positive_volume": true,
+            "volume_u3": 1.8855020806029183e-05,
+            "vertices_u": [
+              [
+                -0.006938110500352973,
+                20.219602547396875,
+                0.17121017155213983
+              ],
+              [
+                4.651508924754344e-16,
+                20.06806105930328,
+                0.1503756402467468
+              ],
+              [
+                0.006938110500353886,
+                20.219602547396875,
+                0.1712101715521397
+              ],
+              [
+                4.596018946636912e-16,
+                20.22703300943272,
+                0.1194746234363599
+              ],
+              [
+                1.6284418013045215e-18,
+                20.219788602928215,
+                0.17216734428309216
+              ]
+            ],
+            "outside_chest_u": 0.0,
+            "maximum_signed_chest_plane_distance_u": -0.5245453840229715,
+            "inside_chest": true
+          }
+        ],
+        "external_bust_intersections": [],
+        "saved_joint_contact_evidence": {
+          "source_pose": "posture-F-lean-forward",
+          "inherited_from_identical_nonbreast_elements": true,
+          "source_audit_status": "PASS"
+        },
+        "scope": "finite static geometry and visual support; no physical COM, mass, joint range or motion contact result"
+      },
+      "allowed": true
+    }
+  ],
+  "pose_count": 1,
+  "new_female_count": 1,
+  "reused_male_count": 0,
+  "formal_adoption": false,
+  "required_comparison_count": 1,
+  "legacy_recheck_count": 0,
+  "declared_pose_adjustment_count": 0,
+  "physical_com_tested": false,
+  "dynamic_contact_tested": false
+}

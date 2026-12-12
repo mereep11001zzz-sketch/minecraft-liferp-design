@@ -1,0 +1,75 @@
+{
+  "edition": "P01-01-FINAL-REVIEW-R1",
+  "preliminary_model_count": 270,
+  "preliminary_pass_count": 264,
+  "failed_model_paths": [
+    "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-braced.bbmodel",
+    "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-forward.bbmodel",
+    "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-imposing.bbmodel",
+    "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-natural.bbmodel",
+    "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-upright.bbmodel",
+    "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-weight_shift.bbmodel"
+  ],
+  "cause_ja": "新標準の48×96画像を姿勢へコピーし、R3姿勢の大きな画像用UVを非胸へ残した。画像とUVの組が不一致。",
+  "representative_path": "models/postures/posture-F-standard-forward.bbmodel",
+  "representative_pre_fix_sha256": "9eac3b3690c3d97ea4172b3285da1f7dc8039d5cc5296c22fc6170f27081401f",
+  "representative_neck_north_before": {
+    "uv": [
+      15,
+      124,
+      17,
+      125
+    ],
+    "texture": 0
+  },
+  "current_standard_neck_north": {
+    "uv": [
+      15,
+      82,
+      17,
+      83
+    ],
+    "texture": 0
+  },
+  "current_standard_texture0_size": [
+    48,
+    96
+  ],
+  "remedy_ja": "保存姿勢の形状・支点・回転を保持し、同体格の現行モデルから非胸のface定義と画像をセットでコピー。全6姿勢を再監査する。",
+  "final_status_reference": "uv-audit.json",
+  "resolved": true,
+  "final_model_count": 270,
+  "final_pass_count": 270,
+  "corrected_models": [
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-braced.bbmodel",
+      "sha256": "2291905e68e16563a72fe1ddc263a6a826223a382449c707b4e0ca70b72658a2",
+      "uv_pass": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-forward.bbmodel",
+      "sha256": "0e1e7d50c46500157fa82e6ac690ba00bdd7dcf7c602195f424b41535ce793e3",
+      "uv_pass": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-imposing.bbmodel",
+      "sha256": "5cd6e60f061361ba1128e70fd731142e666e042a92a7b0eee2199e779335fd19",
+      "uv_pass": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-natural.bbmodel",
+      "sha256": "ccd723189b9bb1c0480ca38a8dcafdbaba10e07b5767a69866edcaa19667f122",
+      "uv_pass": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-upright.bbmodel",
+      "sha256": "219f2ac9f73acb5358f0fe041504ee6fca7fdbceccf9bd14a521da5fab6aa07e",
+      "uv_pass": true
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-weight_shift.bbmodel",
+      "sha256": "2cf6b88cf16618b08f1f76a1ff15f6c47d3184030b71f629a3c02ee02eb7ece9",
+      "uv_pass": true
+    }
+  ]
+}

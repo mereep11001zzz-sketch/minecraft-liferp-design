@@ -4,7 +4,17 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-## 現在の追加比較｜基準D1体の下側露出修正 v09
+### 01-01 最終設計レビュー｜FINAL-REVIEW-R1
+
+**01-01は最終レビュー待ち。男性B-M2 v16・女性B-F2 v17を保ち、女性標準胸へ確認済みv09の左右2立方体を統合した。** BODY-R5の保存体格・年齢・姿勢を基に、影響する差分と未確認の端を設計・検証し、92ケース（体格41＋年齢51）、38静止姿勢、診断8点を含む270原本のUVを結んだ。列挙した有限の対象に残る数値上の未解決必須条件は0。全入力域・動作中の接触・物理重心の合格は主張しない。
+
+[最終レビューPDF・57頁](docs/experience-design/design-person/01-01/final-review-r1/review.pdf) ／ [索引・原本・入力表](docs/experience-design/design-person/01-01/final-review-r1/README.md) ／ [設計本文](docs/experience-design/design-person/01-01/final-review-r1/design.md) ／ [採否・残件](docs/experience-design/design-person/01-01/final-review-r1/decision-register.md)。最初は **2頁→5〜6頁→17〜25頁→29〜32頁→33〜44頁→45〜51頁**。標準統合、体格と胸、姿勢、年齢・身長、測定・UVの順で確認する。
+
+標準女性の身構えは腕を追加2°外へ開く候補を明記した。低身長と既定胸サイズの不成立は補正せず制限として残し、女性16・25・70歳の同年齢低め・基準・高めは全3体ともS2.20uで比較する。バスト標準形の確認と01-01全体の採用は別。PDF検版と固定コミットからの再取得の実施状態は[刊行・保存記録](docs/experience-design/design-person/01-01/final-review-r1/publication-audit.md)を参照する。正式採用、mainへのマージ、01-02、MOD実装へは進めない。
+
+## 比較履歴｜基準D1体の下側露出修正 v09（当時の記録）
+
+以下は各保存時点の比較履歴。v09標準胸の確認後に01-01全体へ統合した現在の対象は、上記FINAL-REVIEW-R1を参照する。
 
 **v08の基準D（v06 D-standardを保持）の複製1体だけを、角度と配置で修正したv09。正式採用なし・大小未展開。** 左右各1個の立方体とハの字、胸郭・胴を保ち、上下の白丸位置を胸郭内に収めた。下端余裕は **+0.020957u**。前へのふくらみと胴が奥へ引く輪郭は残るが、出幅は **17.89%減**（1.057233→0.868137u）。
 
@@ -24,7 +34,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ### 前の追加比較｜v06（当時の記録）
 
-以下はv06・v07当時の記録。現在の追加比較と条件は冒頭のv09を優先する。
+以下はv06・v07当時の記録。後続のv09の結果と、現在のFINAL-REVIEW-R1の設計・判定は冒頭からたどる。
 
 **追加比較 BUST-SIZE-SHAPE v06：立方体一辺・ハの字の開き・トップ面の上下角を独立入力にした12例。全12例外観不合格・正式採用なし。** 胸郭接続などの数値の形状条件は4例通過・8例不通過。サイズは一辺で変更し、出幅は結果として測定する。サイズから角度への自動連動や選択式の型にはしない。寸法・角度は検証値で、採用値・許容範囲は未設定。
 
@@ -60,11 +70,11 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 影響する新6姿勢は43・44頁。自然立ち・直立・胸張り・片足支持は静止確認済み。**前かがみ・身構えは同側上腕と交差するため、この新しい胸形状との組合せを不許容**とする。保存R4の不許容3件も解除していない。原本ハッシュ・全頁目視・固定コミット再取得は[刊行記録](docs/experience-design/design-person/01-01/body-r5/publication-audit.md)、受け渡し先は[影響確認](docs/experience-design/design-person/01-01/body-r5/phase-impact.md)。
 
-前版の[BODY-R4・119頁と照合済み原本](docs/experience-design/design-person/01-01/body-r4/README.md)、[BODY-R3](docs/experience-design/design-person/01-01/body-r3/README.md)、[BODY-R2](docs/experience-design/design-person/01-01/body-r2/README.md)、[BODY-R1](docs/experience-design/design-person/01-01/body-r1/README.md)を保持。現行モデルはBODY-R5のケース台帳が選び、R4の追加比較・保存姿勢は履歴参照を維持する。次は今回版の見え方のレビュー。正式採用・01-02・MOD実装・Codex起動には進めない。
+前版の[BODY-R4・119頁と照合済み原本](docs/experience-design/design-person/01-01/body-r4/README.md)、[BODY-R3](docs/experience-design/design-person/01-01/body-r3/README.md)、[BODY-R2](docs/experience-design/design-person/01-01/body-r2/README.md)、[BODY-R1](docs/experience-design/design-person/01-01/body-r1/README.md)を保持。R5保存時点のモデルはBODY-R5のケース台帳が選び、R4の追加比較・保存姿勢は履歴参照を維持する。現在のレビュー対象と原本は冒頭のFINAL-REVIEW-R1を参照。正式採用・01-02・MOD実装・Codex起動には進めない。
 
 ### 作業履歴｜P01-01-COMP-R1の棚卸し
 
-以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。設計基盤はBODY-R5、現在の追加比較は冒頭の基準D1体の下側露出修正 v09を参照する。
+以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。BODY-R5とv09を引き継いだ現在のレビュー対象は、冒頭のFINAL-REVIEW-R1を参照する。
 
 **P01-01-COMP-R1：完成条件7項目と成人15案の棚卸しを整理。01-01全体は未完成。** 最新の標準候補は男性B-M2 v16・女性B-F2 v17で、採用未判定。旧成人15案は別系列の比較履歴として、11案を差分規則の再検証候補、4案を参考に分類した。最新2体の56箱×2姿勢＝112行の寸法と、336面の整数UVを読み取り照合した。
 

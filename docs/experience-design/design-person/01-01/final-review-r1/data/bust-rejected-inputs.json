@@ -1,0 +1,636 @@
+{
+  "cases": [
+    {
+      "id": "lean-standard-size",
+      "source": "../body-r3/models/F-lean__measurement.bbmodel",
+      "path": "diagnostics/lean-standard-size.bbmodel",
+      "inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      },
+      "audit": {
+        "pass": false,
+        "failures": [
+          "R:upper_design_edge_inside",
+          "R:entire_root_inside",
+          "R:entire_down_face_inside",
+          "R:no_rear_protrusion",
+          "L:upper_design_edge_inside",
+          "L:entire_root_inside",
+          "L:entire_down_face_inside",
+          "L:no_rear_protrusion"
+        ],
+        "sides": {
+          "R": {
+            "checks": {
+              "is_true_cube": true,
+              "upper_design_edge_inside": false,
+              "lower_design_edge_inside": true,
+              "entire_root_inside": false,
+              "entire_down_face_inside": false,
+              "all_vertices_above_chest_bottom": true,
+              "all_vertices_below_chest_top": true,
+              "no_rear_protrusion": false,
+              "central_corridor_visible": true,
+              "forward_face_points_forward": true,
+              "no_inflate_or_stretch": true
+            },
+            "pass": false,
+            "edge_u": 2.8,
+            "projection_u": 0.8681368434261074,
+            "bottom_clearance_u": 0.020957155841873742,
+            "rear_clearance_u": -0.42595432311504977,
+            "root_min_margin_u": -0.42595432311504977,
+            "upper_edge_min_margin_u": -0.02531213677534394,
+            "lower_edge_min_margin_u": 0.020957155841873742,
+            "down_face_min_margin_u": -0.42595432311504977,
+            "exterior_half_gap_u": 0.2874217906509575,
+            "forward_face_normal": [
+              0.045310329629648184,
+              -0.9455185755993167,
+              -0.3223997475580461
+            ],
+            "bounds_chest_frame_u": [
+              [
+                -0.08589256180925536,
+                18.220957155841873,
+                -2.1781368434261075
+              ],
+              [
+                3.182181059738359,
+                21.78,
+                1.7359543231150498
+              ]
+            ],
+            "upper_edge_u": [
+              [
+                0.2825615442989473,
+                21.78,
+                -1.2754175502635783
+              ],
+              [
+                3.0553121367753437,
+                21.78,
+                -0.885732867575395
+              ]
+            ],
+            "lower_edge_u": [
+              [
+                0.04097636115375958,
+                18.220957155841873,
+                0.4435503472643374
+              ],
+              [
+                2.813726953630156,
+                18.220957155841873,
+                0.8332350299525206
+              ]
+            ],
+            "down_face_u": [
+              [
+                0.04097636115375958,
+                18.220957155841873,
+                0.4435503472643374
+              ],
+              [
+                -0.08589256180925536,
+                20.86840916751996,
+                1.3462696404268666
+              ],
+              [
+                2.813726953630156,
+                18.220957155841873,
+                0.8332350299525206
+              ],
+              [
+                2.6868580306671417,
+                20.86840916751996,
+                1.7359543231150498
+              ]
+            ],
+            "visible_prominence": true
+          },
+          "L": {
+            "checks": {
+              "is_true_cube": true,
+              "upper_design_edge_inside": false,
+              "lower_design_edge_inside": true,
+              "entire_root_inside": false,
+              "entire_down_face_inside": false,
+              "all_vertices_above_chest_bottom": true,
+              "all_vertices_below_chest_top": true,
+              "no_rear_protrusion": false,
+              "central_corridor_visible": true,
+              "forward_face_points_forward": true,
+              "no_inflate_or_stretch": true
+            },
+            "pass": false,
+            "edge_u": 2.8,
+            "projection_u": 0.8681368434261074,
+            "bottom_clearance_u": 0.020957155841873742,
+            "rear_clearance_u": -0.42595432311504977,
+            "root_min_margin_u": -0.42595432311504977,
+            "upper_edge_min_margin_u": -0.02531213677534394,
+            "lower_edge_min_margin_u": 0.020957155841873742,
+            "down_face_min_margin_u": -0.42595432311504977,
+            "exterior_half_gap_u": 0.2874217906509575,
+            "forward_face_normal": [
+              -0.045310329629648184,
+              -0.9455185755993167,
+              -0.3223997475580461
+            ],
+            "bounds_chest_frame_u": [
+              [
+                -3.182181059738359,
+                18.220957155841873,
+                -2.1781368434261075
+              ],
+              [
+                0.08589256180925536,
+                21.78,
+                1.7359543231150498
+              ]
+            ],
+            "upper_edge_u": [
+              [
+                -3.0553121367753437,
+                21.78,
+                -0.885732867575395
+              ],
+              [
+                -0.2825615442989473,
+                21.78,
+                -1.2754175502635783
+              ]
+            ],
+            "lower_edge_u": [
+              [
+                -2.813726953630156,
+                18.220957155841873,
+                0.8332350299525206
+              ],
+              [
+                -0.04097636115375958,
+                18.220957155841873,
+                0.4435503472643374
+              ]
+            ],
+            "down_face_u": [
+              [
+                -2.813726953630156,
+                18.220957155841873,
+                0.8332350299525206
+              ],
+              [
+                -2.6868580306671417,
+                20.86840916751996,
+                1.7359543231150498
+              ],
+              [
+                -0.04097636115375958,
+                18.220957155841873,
+                0.4435503472643374
+              ],
+              [
+                0.08589256180925536,
+                20.86840916751996,
+                1.3462696404268666
+              ]
+            ],
+            "visible_prominence": true
+          }
+        },
+        "tolerance_u": 1e-08,
+        "proof": "Root and down face corners inside the convex chest certify the complete faces and edges; exposed cube halves are separated by x=0. Pose collision checked separately."
+      },
+      "allowed": false,
+      "reason": "入力を補正せず、必要な包含条件を外れる組合せとして拒否する"
+    },
+    {
+      "id": "thin-standard-size",
+      "source": "../body-r2/models/F-thorax-low__measurement.bbmodel",
+      "path": "diagnostics/thin-standard-size.bbmodel",
+      "inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      },
+      "audit": {
+        "pass": false,
+        "failures": [
+          "R:entire_root_inside",
+          "R:entire_down_face_inside",
+          "R:no_rear_protrusion",
+          "L:entire_root_inside",
+          "L:entire_down_face_inside",
+          "L:no_rear_protrusion"
+        ],
+        "sides": {
+          "R": {
+            "checks": {
+              "is_true_cube": true,
+              "upper_design_edge_inside": true,
+              "lower_design_edge_inside": true,
+              "entire_root_inside": false,
+              "entire_down_face_inside": false,
+              "all_vertices_above_chest_bottom": true,
+              "all_vertices_below_chest_top": true,
+              "no_rear_protrusion": false,
+              "central_corridor_visible": true,
+              "forward_face_points_forward": true,
+              "no_inflate_or_stretch": true
+            },
+            "pass": false,
+            "edge_u": 2.8,
+            "projection_u": 0.868136843426107,
+            "bottom_clearance_u": 0.020957155841873742,
+            "rear_clearance_u": -0.3459543231150497,
+            "root_min_margin_u": -0.3459543231150497,
+            "upper_edge_min_margin_u": 0.019999999999999574,
+            "lower_edge_min_margin_u": 0.020957155841873742,
+            "down_face_min_margin_u": -0.3459543231150497,
+            "exterior_half_gap_u": 0.2874217906509575,
+            "forward_face_normal": [
+              0.045310329629648184,
+              -0.9455185755993167,
+              -0.3223997475580461
+            ],
+            "bounds_chest_frame_u": [
+              [
+                -0.08589256180925536,
+                18.220957155841873,
+                -2.218136843426107
+              ],
+              [
+                3.182181059738359,
+                21.78,
+                1.6959543231150498
+              ]
+            ],
+            "upper_edge_u": [
+              [
+                0.2825615442989473,
+                21.78,
+                -1.3154175502635783
+              ],
+              [
+                3.0553121367753437,
+                21.78,
+                -0.9257328675753951
+              ]
+            ],
+            "lower_edge_u": [
+              [
+                0.04097636115375952,
+                18.220957155841873,
+                0.4035503472643376
+              ],
+              [
+                2.813726953630156,
+                18.220957155841877,
+                0.793235029952521
+              ]
+            ],
+            "down_face_u": [
+              [
+                0.04097636115375952,
+                18.220957155841873,
+                0.4035503472643376
+              ],
+              [
+                -0.08589256180925536,
+                20.86840916751996,
+                1.3062696404268666
+              ],
+              [
+                2.813726953630156,
+                18.220957155841877,
+                0.793235029952521
+              ],
+              [
+                2.6868580306671417,
+                20.86840916751996,
+                1.6959543231150498
+              ]
+            ],
+            "visible_prominence": true
+          },
+          "L": {
+            "checks": {
+              "is_true_cube": true,
+              "upper_design_edge_inside": true,
+              "lower_design_edge_inside": true,
+              "entire_root_inside": false,
+              "entire_down_face_inside": false,
+              "all_vertices_above_chest_bottom": true,
+              "all_vertices_below_chest_top": true,
+              "no_rear_protrusion": false,
+              "central_corridor_visible": true,
+              "forward_face_points_forward": true,
+              "no_inflate_or_stretch": true
+            },
+            "pass": false,
+            "edge_u": 2.8,
+            "projection_u": 0.868136843426107,
+            "bottom_clearance_u": 0.020957155841873742,
+            "rear_clearance_u": -0.3459543231150497,
+            "root_min_margin_u": -0.3459543231150497,
+            "upper_edge_min_margin_u": 0.019999999999999574,
+            "lower_edge_min_margin_u": 0.020957155841873742,
+            "down_face_min_margin_u": -0.3459543231150497,
+            "exterior_half_gap_u": 0.2874217906509575,
+            "forward_face_normal": [
+              -0.045310329629648184,
+              -0.9455185755993167,
+              -0.3223997475580461
+            ],
+            "bounds_chest_frame_u": [
+              [
+                -3.182181059738359,
+                18.220957155841873,
+                -2.218136843426107
+              ],
+              [
+                0.08589256180925536,
+                21.78,
+                1.6959543231150498
+              ]
+            ],
+            "upper_edge_u": [
+              [
+                -3.0553121367753437,
+                21.78,
+                -0.9257328675753951
+              ],
+              [
+                -0.2825615442989473,
+                21.78,
+                -1.3154175502635783
+              ]
+            ],
+            "lower_edge_u": [
+              [
+                -2.813726953630156,
+                18.220957155841877,
+                0.793235029952521
+              ],
+              [
+                -0.04097636115375952,
+                18.220957155841873,
+                0.4035503472643376
+              ]
+            ],
+            "down_face_u": [
+              [
+                -2.813726953630156,
+                18.220957155841877,
+                0.793235029952521
+              ],
+              [
+                -2.6868580306671417,
+                20.86840916751996,
+                1.6959543231150498
+              ],
+              [
+                -0.04097636115375952,
+                18.220957155841873,
+                0.4035503472643376
+              ],
+              [
+                0.08589256180925536,
+                20.86840916751996,
+                1.3062696404268666
+              ]
+            ],
+            "visible_prominence": true
+          }
+        },
+        "tolerance_u": 1e-08,
+        "proof": "Root and down face corners inside the convex chest certify the complete faces and edges; exposed cube halves are separated by x=0. Pose collision checked separately."
+      },
+      "allowed": false,
+      "reason": "入力を補正せず、必要な包含条件を外れる組合せとして拒否する"
+    },
+    {
+      "id": "oversize-standard",
+      "source": "../body-r1/models/F-standard__measurement.bbmodel",
+      "path": "diagnostics/oversize-standard.bbmodel",
+      "inputs": {
+        "edge_u": 3.1,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      },
+      "audit": {
+        "pass": false,
+        "failures": [
+          "R:upper_design_edge_inside",
+          "R:lower_design_edge_inside",
+          "R:entire_root_inside",
+          "R:entire_down_face_inside",
+          "R:all_vertices_above_chest_bottom",
+          "R:no_rear_protrusion",
+          "L:upper_design_edge_inside",
+          "L:lower_design_edge_inside",
+          "L:entire_root_inside",
+          "L:entire_down_face_inside",
+          "L:all_vertices_above_chest_bottom",
+          "L:no_rear_protrusion"
+        ],
+        "sides": {
+          "R": {
+            "checks": {
+              "is_true_cube": true,
+              "upper_design_edge_inside": false,
+              "lower_design_edge_inside": false,
+              "entire_root_inside": false,
+              "entire_down_face_inside": false,
+              "all_vertices_above_chest_bottom": false,
+              "all_vertices_below_chest_top": true,
+              "no_rear_protrusion": false,
+              "central_corridor_visible": true,
+              "forward_face_points_forward": true,
+              "no_inflate_or_stretch": true
+            },
+            "pass": false,
+            "edge_u": 3.0999999999999996,
+            "projection_u": 0.9648567676935214,
+            "bottom_clearance_u": -0.36036886317506855,
+            "rear_clearance_u": -0.16860130954847463,
+            "root_min_margin_u": -0.25239255739781497,
+            "upper_edge_min_margin_u": -0.25239255739781497,
+            "lower_edge_min_margin_u": -0.36036886317506855,
+            "down_face_min_margin_u": -0.36036886317506855,
+            "exterior_half_gap_u": 0.2874217906509575,
+            "forward_face_normal": [
+              0.045310329629648184,
+              -0.9455185755993167,
+              -0.3223997475580461
+            ],
+            "bounds_chest_frame_u": [
+              [
+                -0.12536978746370575,
+                17.83963113682493,
+                -2.5648567676935214
+              ],
+              [
+                3.492854579249725,
+                21.78,
+                1.7686013095484747
+              ]
+            ],
+            "upper_edge_u": [
+              [
+                0.2825615442989473,
+                21.78,
+                -1.5654175502635783
+              ],
+              [
+                3.352392557397815,
+                21.78,
+                -1.1339809372873755
+              ]
+            ],
+            "lower_edge_u": [
+              [
+                0.015092234388203618,
+                17.83963113682493,
+                0.337725479142329
+              ],
+              [
+                3.0849232474870716,
+                17.839631136824934,
+                0.7691620921185316
+              ]
+            ],
+            "down_face_u": [
+              [
+                0.015092234388203618,
+                17.83963113682493,
+                0.337725479142329
+              ],
+              [
+                -0.12536978746370575,
+                20.770738721182813,
+                1.3371646965722719
+              ],
+              [
+                3.0849232474870716,
+                17.839631136824934,
+                0.7691620921185316
+              ],
+              [
+                2.9444612256351625,
+                20.770738721182813,
+                1.7686013095484747
+              ]
+            ],
+            "visible_prominence": true
+          },
+          "L": {
+            "checks": {
+              "is_true_cube": true,
+              "upper_design_edge_inside": false,
+              "lower_design_edge_inside": false,
+              "entire_root_inside": false,
+              "entire_down_face_inside": false,
+              "all_vertices_above_chest_bottom": false,
+              "all_vertices_below_chest_top": true,
+              "no_rear_protrusion": false,
+              "central_corridor_visible": true,
+              "forward_face_points_forward": true,
+              "no_inflate_or_stretch": true
+            },
+            "pass": false,
+            "edge_u": 3.0999999999999996,
+            "projection_u": 0.9648567676935214,
+            "bottom_clearance_u": -0.36036886317506855,
+            "rear_clearance_u": -0.16860130954847463,
+            "root_min_margin_u": -0.25239255739781497,
+            "upper_edge_min_margin_u": -0.25239255739781497,
+            "lower_edge_min_margin_u": -0.36036886317506855,
+            "down_face_min_margin_u": -0.36036886317506855,
+            "exterior_half_gap_u": 0.2874217906509575,
+            "forward_face_normal": [
+              -0.045310329629648184,
+              -0.9455185755993167,
+              -0.3223997475580461
+            ],
+            "bounds_chest_frame_u": [
+              [
+                -3.492854579249725,
+                17.83963113682493,
+                -2.5648567676935214
+              ],
+              [
+                0.12536978746370575,
+                21.78,
+                1.7686013095484747
+              ]
+            ],
+            "upper_edge_u": [
+              [
+                -3.352392557397815,
+                21.78,
+                -1.1339809372873755
+              ],
+              [
+                -0.2825615442989473,
+                21.78,
+                -1.5654175502635783
+              ]
+            ],
+            "lower_edge_u": [
+              [
+                -3.0849232474870716,
+                17.839631136824934,
+                0.7691620921185316
+              ],
+              [
+                -0.015092234388203618,
+                17.83963113682493,
+                0.337725479142329
+              ]
+            ],
+            "down_face_u": [
+              [
+                -3.0849232474870716,
+                17.839631136824934,
+                0.7691620921185316
+              ],
+              [
+                -2.9444612256351625,
+                20.770738721182813,
+                1.7686013095484747
+              ],
+              [
+                -0.015092234388203618,
+                17.83963113682493,
+                0.337725479142329
+              ],
+              [
+                0.12536978746370575,
+                20.770738721182813,
+                1.3371646965722719
+              ]
+            ],
+            "visible_prominence": true
+          }
+        },
+        "tolerance_u": 1e-08,
+        "proof": "Root and down face corners inside the convex chest certify the complete faces and edges; exposed cube halves are separated by x=0. Pose collision checked separately."
+      },
+      "allowed": false,
+      "reason": "入力を補正せず、必要な包含条件を外れる組合せとして拒否する"
+    }
+  ]
+}

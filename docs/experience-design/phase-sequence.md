@@ -4,6 +4,14 @@
 
 [前の31設計・5実装の固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/5b8f790a054148d0166411e4af47790e5937bf4a/docs/experience-design/phase-sequence.md) ／ [既存の全411要素の台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/inventory.md) ／ [旧ID対応](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/old-id-map.md) ／ [採用・レビュー記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-reviews.md) ／ [刊行・版合わせのルール](phase-publication.md)
 
+## 現在地｜01-01の最終設計レビュー待ち
+
+**01-01「素体と体格差」は[FINAL-REVIEW-R1](design-person/01-01/final-review-r1/README.md)で最終レビューを受ける。** 標準男性B-M2 v16・女性B-F2 v17を保ち、女性標準胸へ確認済みv09の左右2立方体を統合。BODY-R5を引き継いだ92ケース（体格41＋年齢51）、38静止姿勢、診断8点を含むUV270原本が対象で、有限の保存例に残る数値未解決必須条件は0。全入力域・物理重心・動作中の接触の合格とはしない。
+
+[最終レビューPDF・57頁](design-person/01-01/final-review-r1/review.pdf)は **2頁→5〜6頁→17〜25頁→29〜32頁→33〜44頁→45〜51頁**。標準女性の身構えで腕を追加2°開く候補、低身長と胸サイズの成立制限、女性16・25・70歳の身長比較で全3体をS2.20uに揃えた条件を含め、見た目を判断する。[採否・残件](design-person/01-01/final-review-r1/decision-register.md)／[検版・固定保存記録](design-person/01-01/final-review-r1/publication-audit.md)
+
+PDF検版・固定コミット再取得の実施状態は刊行記録で確認する。v09標準形の確認と01-01全体の採用は別で、正式採用・mainへのマージ・01-02・MOD実装へは進めない。01-01の[完成条件7項目](phase-01-person.md#01-01の完成条件)と設計フェーズの順序は変更しない。
+
 > **旧設計01「地形・地表・歩行」は新14に継承。** P01-R2の[検版済み64頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf)・[原本と記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-01/README.md)・[旧31設計／5実装に対する影響表](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-01/phase-impact.md)はそのまま。保存と検版は済み、設計採用・実機検証・他冊の未反映の扱いは変更しない。草花C・根元Jなど従来の部分採用は継承する。
 
 <a id="design-order"></a>

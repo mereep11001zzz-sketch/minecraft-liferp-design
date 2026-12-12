@@ -1,0 +1,53 @@
+{
+  "edition": "P01-01-FINAL-REVIEW-R1",
+  "reviewer": "uv_render",
+  "method": "実PNGを表示して5図すべて目視。原本から描画した図とタイトル・凡例・画素数・縮尺を照合。",
+  "figures": [
+    {
+      "path": "figures/uv-body-panels.png",
+      "sha256": "7738ea9ebd4931c23aac7cd197671525a04cd633e28aef5fb21a7f15b7924a9b",
+      "no_text_overlap_or_clip": true,
+      "model_views_visible": true,
+      "labels_match_saved_models": true,
+      "fixed_scale_within_comparison": true,
+      "visual_layout_pass": true
+    },
+    {
+      "path": "figures/uv-torso-panels.png",
+      "sha256": "49f98646203aba61347cf79803555c0639ed413bf4f3f33e56591b921a129745",
+      "no_text_overlap_or_clip": true,
+      "model_views_visible": true,
+      "labels_match_saved_models": true,
+      "fixed_scale_within_comparison": true,
+      "visual_layout_pass": true
+    },
+    {
+      "path": "figures/uv-chest-isolated-panels.png",
+      "sha256": "9caba6e80f2033b021a2143b6c1e1db5bcdfc35b1374adecbc2bf5aa59562d5c",
+      "no_text_overlap_or_clip": true,
+      "model_views_visible": true,
+      "labels_match_saved_models": true,
+      "fixed_scale_within_comparison": true,
+      "visual_layout_pass": true
+    },
+    {
+      "path": "figures/uv-atlas.png",
+      "sha256": "41833ce23bbbbf01f364635d921f8d385389fe55d41d1e41e62a9231776a54ca",
+      "no_text_overlap_or_clip": true,
+      "model_views_visible": true,
+      "labels_match_saved_models": true,
+      "fixed_scale_within_comparison": true,
+      "visual_layout_pass": true
+    },
+    {
+      "path": "figures/uv-size-panels.png",
+      "sha256": "935ae8942848411a4e4b2c92204fcfbc5d1efd70e1b3bd38b5d4519742493029",
+      "no_text_overlap_or_clip": true,
+      "model_views_visible": true,
+      "labels_match_saved_models": true,
+      "fixed_scale_within_comparison": true,
+      "visual_layout_pass": true
+    }
+  ],
+  "resolved_layout_issue": "アトラス図の初回草稿は保存原本の未使用画像も重ねていたため、面が実際に参照する画像0と画像3だけを表示するように修正。最終図は重なりなし。"
+}

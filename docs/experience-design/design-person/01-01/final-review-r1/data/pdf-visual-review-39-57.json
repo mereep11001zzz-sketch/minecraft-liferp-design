@@ -1,0 +1,502 @@
+{
+  "version": "P01-01-FINAL-REVIEW-R1",
+  "pdf_path": "review.pdf",
+  "pdf_sha256": "889615bcfd31db6ed7a4d0ea5de4b60bd2a33f615db19b0ddbf4f758c31fe3cd",
+  "page_range": [
+    39,
+    57
+  ],
+  "pages_individually_viewed": 19,
+  "proof_dpi": 86.4,
+  "status": "PASS",
+  "blocking_geometry_or_numeric_issues": 0,
+  "age_table_checks": [
+    {
+      "age": 0.5,
+      "expected": [
+        "67.5",
+        "62.5–72.5",
+        "66.25",
+        "61.25–71.25"
+      ],
+      "extracted": [
+        "67.5",
+        "62.5–72.5",
+        "66.25",
+        "61.25–71.25"
+      ],
+      "pass": true
+    },
+    {
+      "age": 3,
+      "expected": [
+        "95",
+        "87.5–102.5",
+        "93.75",
+        "86.25–101.25"
+      ],
+      "extracted": [
+        "95",
+        "87.5–102.5",
+        "93.75",
+        "86.25–101.25"
+      ],
+      "pass": true
+    },
+    {
+      "age": 6,
+      "expected": [
+        "120",
+        "110–130",
+        "118.75",
+        "108.75–128.75"
+      ],
+      "extracted": [
+        "120",
+        "110–130",
+        "118.75",
+        "108.75–128.75"
+      ],
+      "pass": true
+    },
+    {
+      "age": 10,
+      "expected": [
+        "140",
+        "127.5–152.5",
+        "140",
+        "127.5–152.5"
+      ],
+      "extracted": [
+        "140",
+        "127.5–152.5",
+        "140",
+        "127.5–152.5"
+      ],
+      "pass": true
+    },
+    {
+      "age": 13,
+      "expected": [
+        "158.75",
+        "143.75–172.5",
+        "156.25",
+        "141.25–170"
+      ],
+      "extracted": [
+        "158.75",
+        "143.75–172.5",
+        "156.25",
+        "141.25–170"
+      ],
+      "pass": true
+    },
+    {
+      "age": 16,
+      "expected": [
+        "177.5",
+        "160–192.5",
+        "172.5",
+        "155–187.5"
+      ],
+      "extracted": [
+        "177.5",
+        "160–192.5",
+        "172.5",
+        "155–187.5"
+      ],
+      "pass": true
+    },
+    {
+      "age": 25,
+      "expected": [
+        "185",
+        "165–200",
+        "177.5",
+        "157.5–192.5"
+      ],
+      "extracted": [
+        "185",
+        "165–200",
+        "177.5",
+        "157.5–192.5"
+      ],
+      "pass": true
+    },
+    {
+      "age": 70,
+      "expected": [
+        "185",
+        "165–200",
+        "177.5",
+        "157.5–192.5"
+      ],
+      "extracted": [
+        "185",
+        "165–200",
+        "177.5",
+        "157.5–192.5"
+      ],
+      "pass": true
+    }
+  ],
+  "age_bust_limit_checks": [
+    {
+      "id": "AGE-F-16-low",
+      "expected": [
+        "1.5500",
+        "2.324896",
+        "2.20",
+        "2.297719",
+        "不許容：下側の包含"
+      ],
+      "extracted": [
+        "1.5500",
+        "2.324896",
+        "2.20",
+        "2.297719",
+        "不許容：下側の包含"
+      ],
+      "pass": true
+    },
+    {
+      "id": "AGE-F-16-center",
+      "expected": [
+        "1.7250",
+        "2.324896",
+        "2.20",
+        "2.738287",
+        "PASS"
+      ],
+      "extracted": [
+        "1.7250",
+        "2.324896",
+        "2.20",
+        "2.738287",
+        "PASS"
+      ],
+      "pass": true
+    },
+    {
+      "id": "AGE-F-25-low",
+      "expected": [
+        "1.5750",
+        "2.800000",
+        "2.20",
+        "2.312981",
+        "不許容：下側の包含"
+      ],
+      "extracted": [
+        "1.5750",
+        "2.800000",
+        "2.20",
+        "2.312981",
+        "不許容：下側の包含"
+      ],
+      "pass": true
+    },
+    {
+      "id": "AGE-F-25-center",
+      "expected": [
+        "1.7750",
+        "2.800000",
+        "2.20",
+        "2.816488",
+        "PASS"
+      ],
+      "extracted": [
+        "1.7750",
+        "2.800000",
+        "2.20",
+        "2.816488",
+        "PASS"
+      ],
+      "pass": true
+    },
+    {
+      "id": "AGE-F-25-high",
+      "expected": [
+        "1.9250",
+        "2.800000",
+        "2.20",
+        "3.194117",
+        "PASS"
+      ],
+      "extracted": [
+        "1.9250",
+        "2.800000",
+        "2.20",
+        "3.194117",
+        "PASS"
+      ],
+      "pass": true
+    },
+    {
+      "id": "AGE-F-70-low",
+      "expected": [
+        "1.5750",
+        "2.800000",
+        "2.20",
+        "2.312981",
+        "不許容：下側の包含"
+      ],
+      "extracted": [
+        "1.5750",
+        "2.800000",
+        "2.20",
+        "2.312981",
+        "不許容：下側の包含"
+      ],
+      "pass": true
+    }
+  ],
+  "measurement_table_audit": "data/pdf-measurement-table-audit.json",
+  "pages": [
+    {
+      "page": 39,
+      "image_path": "tmp/final-review/proof/page-39.png",
+      "image_sha256": "cc78f0b17ff4c0e0b79b3ed5b9fd206644b03d5125def928ac609db50cb145ed",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "13歳男女6体を同縮尺・同画角で表示。低/基準/高の床位置と頭部サイズが揃い、身長値は入力台帳と一致。本文・頁番号・下部リンクに切れなし。 最終版の注記は13歳に適用する部位配分へ修正され、対象外の16/25/70歳胸サイズ注記は除去された。再目視済み。",
+      "initial_image_sha256": "4e1e313779578eb185ecec8e7cc6583d0b9b061154e5fd5b7321cd3ef803f65d",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "cc78f0b17ff4c0e0b79b3ed5b9fd206644b03d5125def928ac609db50cb145ed"
+    },
+    {
+      "page": 40,
+      "image_path": "tmp/final-review/proof/page-40.png",
+      "image_sha256": "64183726492e6800190c55d01168fec9e1a2c5d10bea5a55eb13655dd533d237",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "16歳男女6体。女性は3体ともS2.20uで、低身長だけの自動修正になっていない。胸と支持足まで図内に収まり、注記を判読できる。",
+      "initial_image_sha256": "64183726492e6800190c55d01168fec9e1a2c5d10bea5a55eb13655dd533d237",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "64183726492e6800190c55d01168fec9e1a2c5d10bea5a55eb13655dd533d237"
+    },
+    {
+      "page": 41,
+      "image_path": "tmp/final-review/proof/page-41.png",
+      "image_sha256": "ad458654ed25bc69fba8208450d689b9a67bfd2f0742a33a0e0a06a8bd047439",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "25歳男女6体。男性1.65/1.85/2.00m、女性1.575/1.775/1.925mの表示・床・比較縮尺を確認。",
+      "initial_image_sha256": "ad458654ed25bc69fba8208450d689b9a67bfd2f0742a33a0e0a06a8bd047439",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "ad458654ed25bc69fba8208450d689b9a67bfd2f0742a33a0e0a06a8bd047439"
+    },
+    {
+      "page": 42,
+      "image_path": "tmp/final-review/proof/page-42.png",
+      "image_sha256": "75ab876592c74a2f2ad306fedaad6078fc2563c6ab6246188816d4651f41887c",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "70歳男女6体。成人と同じ身長範囲を設計値として表示し、年齢だけの一律猫背なし。図・文字とも切れなし。",
+      "initial_image_sha256": "75ab876592c74a2f2ad306fedaad6078fc2563c6ab6246188816d4651f41887c",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "75ab876592c74a2f2ad306fedaad6078fc2563c6ab6246188816d4651f41887c"
+    },
+    {
+      "page": 43,
+      "image_path": "tmp/final-review/proof/page-43.png",
+      "image_sha256": "ddecea392280993871ab0b629fadd44e01e10d86d007707771fbe7bed75ffd5a",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "8年齢の基準/範囲をage-parametersと全32表示セル照合。観測値を別列に分け、出生側/100歳境界・13歳補間・高さ配分・姿勢非固定の説明を確認。表全体と出典注記が判読可能。 最終版で「腰の箱高と断面を保持」へ明確化。腰高の世界座標を固定する意味にならず、周囲の行と表に切れ・重なりなし。p43を再実見済み。",
+      "initial_image_sha256": "44177096b2d54ef51717f816f4710e6fcac7df8165bee5be1f6d191e4d5d5b02",
+      "final_revision_review": "individually viewed revised page",
+      "previous_image_sha256": "44177096b2d54ef51717f816f4710e6fcac7df8165bee5be1f6d191e4d5d5b02"
+    },
+    {
+      "page": 44,
+      "image_path": "tmp/final-review/proof/page-44.png",
+      "image_sha256": "0a87943cabe3901cc271aa9a12690d5bedb56bfdfefbc1f0bc0f373e04a07e9b",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "6行×5表示値をage-bust-limitsと全件照合。必要条件と十分条件を区別し、黙った入力補正なし。図表切れなし。英単語の改行を「別の基準原本」へ修正し、再目視で正常。",
+      "initial_image_sha256": "286da8741bf9dde8f37d50b04a95e35554eac140123e3cf09bed804b040f5393",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "0a87943cabe3901cc271aa9a12690d5bedb56bfdfefbc1f0bc0f373e04a07e9b"
+    },
+    {
+      "page": 45,
+      "image_path": "tmp/final-review/proof/page-45.png",
+      "image_sha256": "14737d21b6392f5b8f955347b9094b1a6f28159e841e21e60277f5ff2a4ffd76",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "直立4図が同縮尺・同照明。男女の全高、肩、目線、腰、股下と床/原点、u/m値を確認。腰/股下の引出線は分離され重なりなし。",
+      "initial_image_sha256": "14737d21b6392f5b8f955347b9094b1a6f28159e841e21e60277f5ff2a4ffd76",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "14737d21b6392f5b8f955347b9094b1a6f28159e841e21e60277f5ff2a4ffd76"
+    },
+    {
+      "page": 46,
+      "image_path": "tmp/final-review/proof/page-46.png",
+      "image_sha256": "5cfe78c5735f312fa80ba793fde53694325db6faa211c60acab3571908922d71",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "保存座位4体の太もも下面/頭頂と16.7/16.0/17.8/17.0uを確認。同縮尺。R5原本22件一致と実椅子接触未確認を明記。",
+      "initial_image_sha256": "5cfe78c5735f312fa80ba793fde53694325db6faa211c60acab3571908922d71",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "5cfe78c5735f312fa80ba793fde53694325db6faa211c60acab3571908922d71"
+    },
+    {
+      "page": 47,
+      "image_path": "tmp/final-review/proof/page-47.png",
+      "image_sha256": "dc010a2e1f27f20857b67a7d132943d621444b1e8348e07efef7e4df2c98a03d",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "左右手4図とW/C/Nの投影・世界座標を確認。局所前面と静的基準を明記し、握り/接触への合格拡張なし。内部点の透視注記と軸凡例が判読可能。",
+      "initial_image_sha256": "dc010a2e1f27f20857b67a7d132943d621444b1e8348e07efef7e4df2c98a03d",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "dc010a2e1f27f20857b67a7d132943d621444b1e8348e07efef7e4df2c98a03d"
+    },
+    {
+      "page": 48,
+      "image_path": "tmp/final-review/proof/page-48.png",
+      "image_sha256": "388e8c614d3848b9f42f59f098d5fcff3f0080b73221d16fbc3d80ebe96fec57",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "全身の男女チェック柄/1px線8図を確認。顔8×8を診断柄として示し、肌・顔立ちの描画なし。全身64×64固定なし、形状を画素に丸めない注記あり。",
+      "initial_image_sha256": "388e8c614d3848b9f42f59f098d5fcff3f0080b73221d16fbc3d80ebe96fec57",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "388e8c614d3848b9f42f59f098d5fcff3f0080b73221d16fbc3d80ebe96fec57"
+    },
+    {
+      "page": 49,
+      "image_path": "tmp/final-review/proof/page-49.png",
+      "image_sha256": "3212fa2e66b31932ea7c27f39743161d31178a6e5b990eabbdbd7bee7e42ccf4",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "小/標準/大の胸を同縮尺で比較。S=2.20/2.80/2.60と2/3/3px、u/px値を確認。大小が出幅区分である注記を確認。形状・線の切れなし。",
+      "initial_image_sha256": "3212fa2e66b31932ea7c27f39743161d31178a6e5b990eabbdbd7bee7e42ccf4",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "3212fa2e66b31932ea7c27f39743161d31178a6e5b990eabbdbd7bee7e42ccf4"
+    },
+    {
+      "page": 50,
+      "image_path": "tmp/final-review/proof/page-50.png",
+      "image_sha256": "13b73cf52c2c67be51873c668f1be918b68916714fbb0586e2ec0fb0fa1abee4",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "胸だけの正面/背面/斜め下をチェック柄と1px線で確認。内包面の診断表示と通常外観を区別。箱・面の削除なし、余白と重なりの注記を確認。",
+      "initial_image_sha256": "13b73cf52c2c67be51873c668f1be918b68916714fbb0586e2ec0fb0fa1abee4",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "13b73cf52c2c67be51873c668f1be918b68916714fbb0586e2ec0fb0fa1abee4"
+    },
+    {
+      "page": 51,
+      "image_path": "tmp/final-review/proof/page-51.png",
+      "image_sha256": "20956f1af5b967889e5d556e605f16d0223fbfe933d24a693b4cf3fe36fcdb15",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "身体48×96と胸16×32のアトラス、空顔8×8赤枠、胸12面各3×3pxを確認。余白を視認でき、標準女性6姿勢UV修正の説明あり。",
+      "initial_image_sha256": "20956f1af5b967889e5d556e605f16d0223fbfe933d24a693b4cf3fe36fcdb15",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "20956f1af5b967889e5d556e605f16d0223fbfe933d24a693b4cf3fe36fcdb15"
+    },
+    {
+      "page": 52,
+      "image_path": "tmp/final-review/proof/page-52.png",
+      "image_sha256": "874f4a1c5d428fec4e81ac466fc58bd528bac96090b8650daeb66b95eaed392a",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "寸法表1–20行を個別に目視。20行×8値を測定JSONの3桁表示と完全一致確認。列見出し、ID、最終行、脚注に切れなし。",
+      "initial_image_sha256": "874f4a1c5d428fec4e81ac466fc58bd528bac96090b8650daeb66b95eaed392a",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "874f4a1c5d428fec4e81ac466fc58bd528bac96090b8650daeb66b95eaed392a"
+    },
+    {
+      "page": 53,
+      "image_path": "tmp/final-review/proof/page-53.png",
+      "image_sha256": "10902a4a3a1c98e99a0e6cc0b47ce37e61bb3d47a47d578e1722d7b5c697fb54",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "寸法表21–40行を個別に目視。長いthorax識別子も列内に収まり、20行×8値をJSONと完全一致確認。",
+      "initial_image_sha256": "10902a4a3a1c98e99a0e6cc0b47ce37e61bb3d47a47d578e1722d7b5c697fb54",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "10902a4a3a1c98e99a0e6cc0b47ce37e61bb3d47a47d578e1722d7b5c697fb54"
+    },
+    {
+      "page": 54,
+      "image_path": "tmp/final-review/proof/page-54.png",
+      "image_sha256": "b78e095d360169e81189752d41409158b3f26bce304668d8aa51748aad798646",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "寸法表41–60行を個別に目視。乳児3ケースの静的座高N/Aを確認。20行×8値をJSONと完全一致確認。",
+      "initial_image_sha256": "b78e095d360169e81189752d41409158b3f26bce304668d8aa51748aad798646",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "b78e095d360169e81189752d41409158b3f26bce304668d8aa51748aad798646"
+    },
+    {
+      "page": 55,
+      "image_path": "tmp/final-review/proof/page-55.png",
+      "image_sha256": "3b99a2b41117903f0a6e4b8fc7b7c5b212c97e0deafc316dc300763a9fa9b26b",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "寸法表61–80行を個別に目視。女性乳児3ケースの静的座高N/Aを確認。20行×8値をJSONと完全一致確認。",
+      "initial_image_sha256": "3b99a2b41117903f0a6e4b8fc7b7c5b212c97e0deafc316dc300763a9fa9b26b",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "3b99a2b41117903f0a6e4b8fc7b7c5b212c97e0deafc316dc300763a9fa9b26b"
+    },
+    {
+      "page": 56,
+      "image_path": "tmp/final-review/proof/page-56.png",
+      "image_sha256": "9d5135885ff12df9d0106f43b89146fd3541d3fb7fe78118d556b721622e4d23",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "寸法表81–92行を個別に目視。12行×8値をJSONと完全一致確認。乳児の治具座標を自立高さと扱わない注記あり。全6,393行を独立文にして数値途中の改行を除去。再目視で正常。",
+      "initial_image_sha256": "6709e33fe25ae64659765e87aa1aea6f3d79c41cfebc27a3d496b9749360dfb3",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "9d5135885ff12df9d0106f43b89146fd3541d3fb7fe78118d556b721622e4d23"
+    },
+    {
+      "page": 57,
+      "image_path": "tmp/final-review/proof/page-57.png",
+      "image_sha256": "f3a7bf4cb6056ad4e799066e27b8a256e139e76a817d7bf2d07b880357b4549c",
+      "individually_viewed": true,
+      "status": "PASS",
+      "notes_ja": "確定した定義、レビュー判断、有限代表での未解決数値条件、後工程を分離。正式採用/main/01-02/MODへ進まない境界を確認。表・リンク6項目・最下段注記に切れなし。",
+      "initial_image_sha256": "f3a7bf4cb6056ad4e799066e27b8a256e139e76a817d7bf2d07b880357b4549c",
+      "final_revision_review": "identical image SHA-256 to preceding individually reviewed proof",
+      "previous_image_sha256": "f3a7bf4cb6056ad4e799066e27b8a256e139e76a817d7bf2d07b880357b4549c"
+    }
+  ],
+  "initial_pdf_sha256": "0b00a33888f995ebc9671b36c37e9b437f40dad8530f268a732f93045925e430",
+  "resolved_typesetting_fixes": [
+    {
+      "page": 44,
+      "issue": "reference word split re / ference",
+      "proposed": "別の基準原本など、日本語へ短縮"
+    },
+    {
+      "page": 56,
+      "issue": "6,393行 split 6, / 393行",
+      "proposed": "全6,393行を独立した短い文へ"
+    }
+  ],
+  "unresolved_issues": [],
+  "final_revision": {
+    "individually_reinspected_pages": [
+      43
+    ],
+    "other_page_images_same_sha256": 18,
+    "numeric_cells_rechecked": 798,
+    "page_count_unchanged": 57,
+    "reason": "Clarified that fixed pelvis height means local box dimension, not world-coordinate waist height."
+  },
+  "review_revisions": [
+    {
+      "pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea",
+      "individually_reinspected_pages": [
+        39,
+        44,
+        56
+      ],
+      "other_page_images_same_sha256": 16,
+      "numeric_cells_rechecked": 798,
+      "page_count_unchanged": 57
+    }
+  ],
+  "previous_pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea"
+}

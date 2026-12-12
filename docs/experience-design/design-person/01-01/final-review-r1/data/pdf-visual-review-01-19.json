@@ -1,0 +1,1552 @@
+{
+  "reviewer": "uv_render",
+  "pdf_path": "docs/experience-design/design-person/01-01/final-review-r1/review.pdf",
+  "pdf_sha256": "889615bcfd31db6ed7a4d0ea5de4b60bd2a33f615db19b0ddbf4f758c31fe3cd",
+  "pdf_page_count": 57,
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "all_pages_individually_viewed": true,
+  "review_status": "pass",
+  "issues": [
+    {
+      "id": "P16-SUBTITLE-ORDER",
+      "page": 16,
+      "severity": "must_correct_label",
+      "status": "resolved",
+      "finding_ja": "副題の左から男女4ケースという案内が、上段男性/下段女性かつ正面・真横を2図ずつ並べた実配置と一致しない。",
+      "proposed_ja": "上段は男性、下段は女性。各段は左2図が筋肉 -1・脂肪 -1、右2図が +1・+1（正面／真横）。",
+      "resolution_ja": "修正版PDF p16を再実見し、副題が男女の段・入力値の列と正面/真横の組を正しく説明することを確認。",
+      "resolved_pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea"
+    }
+  ],
+  "optional_layout_note_ja": "p17–19は提案を反映し、上段に同方向3サイズ、下段に別方向3サイズを配置。各列の同ケース対応を修正後PDFで確認済み。",
+  "records": [
+    {
+      "page": 1,
+      "title": "01-01 素体と体格差 / 最終設計レビュー",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-01.png",
+      "proof_image_sha256": "f20e6a2786bcb6f09ab2b50094d62d49103929489d2bbe4382975b57428ae645",
+      "visual_findings_ja": [
+        "「最初に見るページ」が冒頭にあり、2、5–6、17–25、29–32、33–44、45–51、52–57頁への案内を読める。表の行・列、最下行、右端まで文字切れなし。",
+        "41体格・51年齢/身長・38静止姿勢の対象数と、旧72体格を一括生成していない説明を確認。",
+        "B-M2 v16、B-F2 v17＋v09左右2立方体の起点と、数値検査と01-01全体の正式採用を分けた記述を確認。",
+        "作業ブランチ、今回範囲、設計本文/原本一覧/刊行・保存後照合の3リンクを確認。頁番号01/57、単位16u=1mのフッターに欠けなし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": null
+      },
+      "supplementary": {
+        "pdf_image_objects": 0,
+        "pdf_link_count": 3,
+        "text_spans_outside_page": [],
+        "render_records": []
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 2,
+      "title": "7項目の判定と、今回判断すること",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-02.png",
+      "proof_image_sha256": "8785d969108a604f3ac88ee58cb4021be7e8ff4075aaddfbcb49d89be84c0b42",
+      "visual_findings_ja": [
+        "7項目の判定表を全セル確認。各項目の判定、根拠ページ/台帳、レビューで判断する点が別列になっており、図/本文への案内は読める。",
+        "標準統合・年齢51・体格41/胸402標本・静止36＋2・測定92/6393部位行・UV270/45984面の対象を明示。保存の項目は固定照合記録を参照する表現。",
+        "未解決0の表現は「この保存版の有限代表」「数値必須条件」に限定されている。成立しない入力を不許容例として残す説明あり。",
+        "物理重心・動作中接触・関節可動域・椅子実接触・握りは未確認と明記され、任意連続入力や全72体格への一般化も否定されている。正式採用保留の副題と矛盾なし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": null
+      },
+      "supplementary": {
+        "pdf_image_objects": 0,
+        "pdf_link_count": 1,
+        "text_spans_outside_page": [],
+        "render_records": []
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 3,
+      "title": "標準男性 / 測定直立の四方向",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-03.png",
+      "proof_image_sha256": "1a70aa0cda9d7a81fdd8311fa661f00025452b1a1a5a7f495c859fa301bbedc0",
+      "visual_findings_ja": [
+        "男性測定直立の保存B-M2 v16と最終定義を上下4方向で確認。全8図があり、頭・手・足を含む輪郭は枠内。",
+        "正面/真横/背面/斜めの順が上下で揃う。全高1.8500m、同じ照明と見かけの全高で、同一原本参照の説明と外観が対応。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 8,
+        "pdf_link_count": 10,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/M-before--measurement--34p0x600x900__front.png",
+            "image_sha256": "f365b24b7a1cf81db817c3cb40bb5b8b1dd6736de911e2bcaa2da53c138c0e9b",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-before--measurement--34p0x600x900__side.png",
+            "image_sha256": "34036a32f6da1b252a7808fd7695c2d7485d00d7961792a402e98f315d969e5e",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-before--measurement--34p0x600x900__back.png",
+            "image_sha256": "03061d63bb640ae795fd4894dabbf276bedf734e021ae5ca061f250468b6034a",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-before--measurement--34p0x600x900__oblique.png",
+            "image_sha256": "62d4240a1f8f6cd32c5f7f743d3ea914c30fa3f846e0189e33f86886ccba5c30",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__front.png",
+            "image_sha256": "f365b24b7a1cf81db817c3cb40bb5b8b1dd6736de911e2bcaa2da53c138c0e9b",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__side.png",
+            "image_sha256": "34036a32f6da1b252a7808fd7695c2d7485d00d7961792a402e98f315d969e5e",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__back.png",
+            "image_sha256": "03061d63bb640ae795fd4894dabbf276bedf734e021ae5ca061f250468b6034a",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__oblique.png",
+            "image_sha256": "62d4240a1f8f6cd32c5f7f743d3ea914c30fa3f846e0189e33f86886ccba5c30",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 4,
+      "title": "標準男性 / Tポーズの四方向",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-04.png",
+      "proof_image_sha256": "e69d32c76b5a747b9d5612d43db23f87999be7b74a64b9254995cde8a12eeba8",
+      "visual_findings_ja": [
+        "男性Tポーズの保存原本と最終定義を上下4方向で確認。左右指先が枠内に収まり、横方向の画像切れなし。",
+        "正面/真横/背面/斜めの上下対応と全高1.8500mの表示を確認。頁内共通の横長画角の注記あり。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 8,
+        "pdf_link_count": 10,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/M-before--T--34p0x1100x900__front.png",
+            "image_sha256": "3df1824a2de34b275fa85a76a36b9d5b718108174142c54ed59561a46ee094b9",
+            "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-before--T--34p0x1100x900__side.png",
+            "image_sha256": "4bbd932e78baddf4bfd3570ce5b2b5a7299e92a65819a1973291918a0ed7ec09",
+            "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-before--T--34p0x1100x900__back.png",
+            "image_sha256": "40ea4779df5c59fe317942af760788e16580b5838bc549f8218d96e943577b36",
+            "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-before--T--34p0x1100x900__oblique.png",
+            "image_sha256": "2db2918f9a2cdf3f2ae9bb5c67bc5ead9d32e3f78238056f803b87a4a2ae90a9",
+            "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--T--34p0x1100x900__front.png",
+            "image_sha256": "3df1824a2de34b275fa85a76a36b9d5b718108174142c54ed59561a46ee094b9",
+            "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--T--34p0x1100x900__side.png",
+            "image_sha256": "4bbd932e78baddf4bfd3570ce5b2b5a7299e92a65819a1973291918a0ed7ec09",
+            "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--T--34p0x1100x900__back.png",
+            "image_sha256": "40ea4779df5c59fe317942af760788e16580b5838bc549f8218d96e943577b36",
+            "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--T--34p0x1100x900__oblique.png",
+            "image_sha256": "2db2918f9a2cdf3f2ae9bb5c67bc5ead9d32e3f78238056f803b87a4a2ae90a9",
+            "source_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 5,
+      "title": "標準女性 / 測定直立の四方向",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-05.png",
+      "proof_image_sha256": "d666ada07b92de2cd941bb8109b1ba5d0fa3b5a5c4716c7fa38dc1fc60a4d321",
+      "visual_findings_ja": [
+        "女性測定直立の保存B-F2 v17とv09胸統合後を上下4方向・8図で確認。上下の方向ラベルは一致し、最終定義の全高は全4図1.7750m。",
+        "頭・首・肩・胴・腰・腕・手指・脚・足の輪郭を上下で比較。胸2箱の外観変更が正面・真横・斜めに出ている。背面の比較も表示されている。",
+        "共通照明・共通縮尺のため、胸以外の全高や手足の位置が比較できる。胸以外27要素の照合は頁下の注記と原本台帳リンクへつながる。",
+        "小見出し「保存原本」「最終レビュー定義」、上下段の案内、原本の版番号が読める。8図とも頭上・手・足の欠落や文字との重なりなし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 8,
+        "pdf_link_count": 10,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/F-before--measurement--34p0x600x900__front.png",
+            "image_sha256": "774d0d02ea11b1997476b20a5163bb81fc4853f06608a88bbe8ef16efcffd877",
+            "source_sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-before--measurement--34p0x600x900__side.png",
+            "image_sha256": "d27f01180c44eaca3cedd8a9f213fee0c299774b334a5c4cb22e8dd5f2d7c527",
+            "source_sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-before--measurement--34p0x600x900__back.png",
+            "image_sha256": "84820e3501b1ef57e67072f5a2d705d7bf31278ecbbc8879b56915a3dc448077",
+            "source_sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-before--measurement--34p0x600x900__oblique.png",
+            "image_sha256": "19c26c586fa63fe0dfaf751f5800cb396260eb53066500a9c62d2274b934b151",
+            "source_sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--34p0x600x900__front.png",
+            "image_sha256": "859b5eb24a0b690404e2fd9067cb9b6e86268426c447c152f14865493cf47917",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--34p0x600x900__side.png",
+            "image_sha256": "baae0593f8a8942d6591d215ae56d1edfd8d6a3568dbde4c81165780913b6630",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--34p0x600x900__back.png",
+            "image_sha256": "b2aa699e4dced281bdde1a2a676957de6e7daae38784910251da232d7cf5369a",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--34p0x600x900__oblique.png",
+            "image_sha256": "9a70fb5494b4fdc3f1a2387d183c3cf48af173ccadbe7f476918f49ed8d6a9fc",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 6,
+      "title": "標準女性 / Tポーズの四方向",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-06.png",
+      "proof_image_sha256": "253bfbec8a400848ea284e59f3e8c7f77cbe1dd76143fcdb71d145bd1d56de9c",
+      "visual_findings_ja": [
+        "女性Tポーズの保存B-F2 v17とv09胸統合後を上下4方向・8図で確認。最終定義の全高は全4図1.7750m。",
+        "両手の指先まで全図に収まり、正面・背面の腕展開と斜めの奥行きを比較できる。真横は腕が重なる方向であることとラベルが整合。",
+        "胸の変更は正面/真横/斜めに現れ、頭・胴腰・脚・手の全体比率は上下で対応する。頁内のカメラ・照明・縮尺を揃える注記がある。",
+        "上下の版ラベル、方向ラベル、全高、頁下の説明が欠けず読める。表現は正式採用ではなく最終レビュー定義。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 8,
+        "pdf_link_count": 10,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/F-before--T--34p0x1100x900__front.png",
+            "image_sha256": "2da03d6cb9109aa09fb26c60f6b14072e90c5c882e414687404f320b849b4e34",
+            "source_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-before--T--34p0x1100x900__side.png",
+            "image_sha256": "c4d787a48a53c67d77201fe40b17fcf0e176ff3ec1b74bbff3beff3379765e39",
+            "source_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-before--T--34p0x1100x900__back.png",
+            "image_sha256": "74143434232e0ff815d74065c686095ddb5b91eadd31177441fb6f561770d54e",
+            "source_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-before--T--34p0x1100x900__oblique.png",
+            "image_sha256": "2eb4460062f4ddddf7f5ea93ada7ea22067c340fa347babf6c9d62324074c9f1",
+            "source_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--T--34p0x1100x900__front.png",
+            "image_sha256": "8a1d7422c437a97ce1129310777e9919ae296215594b960d023d66b911873e47",
+            "source_sha256": "7d6298548ec0954999aa458e58a4332bd243bf263c5cdffff300afa2bdd97d21",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--T--34p0x1100x900__side.png",
+            "image_sha256": "a43c44730242f555363ea351707d2dcdcbc3b32487c21e12022e79330c443a7e",
+            "source_sha256": "7d6298548ec0954999aa458e58a4332bd243bf263c5cdffff300afa2bdd97d21",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--T--34p0x1100x900__back.png",
+            "image_sha256": "e058a43337eedbf2f3ec5fca135658097a2a15b2a4eb46d612d3ed9e76adb2d2",
+            "source_sha256": "7d6298548ec0954999aa458e58a4332bd243bf263c5cdffff300afa2bdd97d21",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--T--34p0x1100x900__oblique.png",
+            "image_sha256": "57c9235dc1e7faba9a6bc3b288ef046600c734182ef59ea954625755b597facd",
+            "source_sha256": "7d6298548ec0954999aa458e58a4332bd243bf263c5cdffff300afa2bdd97d21",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 7,
+      "title": "男性 / 筋肉だけを変える",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-07.png",
+      "proof_image_sha256": "c4170d5f3e4e251d28ade38bb8afdae582ad9d4c73dd3bdcc0cf0d1a6e9036dd",
+      "visual_findings_ja": [
+        "男性筋肉-1/0/+1が上段正面、下段真横で並ぶ。全6図の全高1.8500mが一致。",
+        "胸郭幅、腕、太ももの変化を無地で判別できる。固定入力、造形入力であって生理学的筋肉率ではない注記が読める。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/M-muscle-low--measurement--34p0x600x900__front.png",
+            "image_sha256": "f95b473868848627cfda78aff6372369336b3bcbc14f895bf0f0e3078f0e85a1",
+            "source_sha256": "e21f7313069ed45f47b83b118f00119a3b41f687447b0f3da8013f548e2d103c",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-muscle-low--measurement--34p0x600x900__side.png",
+            "image_sha256": "c7ce185dcf0c165134345f03857af663ca4dc138d15025a6f056fa7776d53315",
+            "source_sha256": "e21f7313069ed45f47b83b118f00119a3b41f687447b0f3da8013f548e2d103c",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__front.png",
+            "image_sha256": "f365b24b7a1cf81db817c3cb40bb5b8b1dd6736de911e2bcaa2da53c138c0e9b",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__side.png",
+            "image_sha256": "34036a32f6da1b252a7808fd7695c2d7485d00d7961792a402e98f315d969e5e",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-muscle-high--measurement--34p0x600x900__front.png",
+            "image_sha256": "cba8370a5e2daa7f75762e0e239ca28044f09a548b4867ace10fdef38f8dfaef",
+            "source_sha256": "3a3b2513bc09674e227bd194b3e27314864e13a5e1f5a8bb3af447ff4f6e926d",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-muscle-high--measurement--34p0x600x900__side.png",
+            "image_sha256": "f22821f324f84c80fb4b3559070c5802598a807a11476cee05c91f3c9cf91bf8",
+            "source_sha256": "3a3b2513bc09674e227bd194b3e27314864e13a5e1f5a8bb3af447ff4f6e926d",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 8,
+      "title": "女性 / 筋肉だけを変える",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-08.png",
+      "proof_image_sha256": "ea4655f6c3b08c89e7cab03c34760994b0d39e8f92e9a92e2d7182ec52a6266c",
+      "visual_findings_ja": [
+        "女性筋肉-1/0/+1が上段正面、下段真横で並ぶ。全6図の全高1.7750mが一致。",
+        "胸郭幅と腕/太ももが変わり、S2.20u固定胸との独立比較になっている。図・ラベル・文字の欠落なし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/F-muscle-low--measurement--34p0x600x900__front.png",
+            "image_sha256": "87ff18bf099a8effeb87768fcdae5fee7444840fac39ad3dd356cf807adc7870",
+            "source_sha256": "6949bcfe8ce9e2bfc318a2507bff326c2860b65925905907627ca72d1f229094",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-muscle-low--measurement--34p0x600x900__side.png",
+            "image_sha256": "12301a25c625f3615fb5230d2a1adfc617efa7a4c3798473f52dd7c6283056cc",
+            "source_sha256": "6949bcfe8ce9e2bfc318a2507bff326c2860b65925905907627ca72d1f229094",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-standard--measurement--34p0x600x900__front.png",
+            "image_sha256": "680d005b5ea1dd8e160f159203da8427fb8ba6b25663e055eb747a68f7c34702",
+            "source_sha256": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-standard--measurement--34p0x600x900__side.png",
+            "image_sha256": "a3c095e4226e59574daa1575db6f3db3c54e56b7e9fd9588fc3d4ae625f03cc6",
+            "source_sha256": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-muscle-high--measurement--34p0x600x900__front.png",
+            "image_sha256": "64444b577a57d04a7b8e08d681818678fbb23c231213a37ada0990b52a6b108e",
+            "source_sha256": "8b0a5b4334a60caaf3a28179c1c5da083a2450112955c04e04504fbe2199506b",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-muscle-high--measurement--34p0x600x900__side.png",
+            "image_sha256": "59b1c14e62abf03c2009ad4c83e515237ed250a6e0a75bf4486230ac4c62e2fc",
+            "source_sha256": "8b0a5b4334a60caaf3a28179c1c5da083a2450112955c04e04504fbe2199506b",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 9,
+      "title": "男性 / 体脂肪だけを変える",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-09.png",
+      "proof_image_sha256": "3c2665c8438c9cda3a945c5de97c25d47845ca476acecb98ffc063b520a22903",
+      "visual_findings_ja": [
+        "男性体脂肪-1/0/+1が上段正面、下段真横で並ぶ。全6図全高1.8500m、輪郭/床の相対位置は同じ縮尺で比較可能。",
+        "腹、腰、太ももと側面厚みの差が無地で見える。筋肉・骨格・身長・下腹固定の注記が読める。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/M-flesh-low--measurement--34p0x600x900__front.png",
+            "image_sha256": "a19b6fa87de29e4f47b7e36e4281853878d56bfbffc76bfce1dd95c43f702b41",
+            "source_sha256": "6cb3f847acfa3985c214a073575c3b6cac4ba3ec82b9e8ed7692cd3e9001699a",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-flesh-low--measurement--34p0x600x900__side.png",
+            "image_sha256": "3bb0fb6ae30670bd0da385a5fff21c8edb937bf556e34b6d530b000c4bde0315",
+            "source_sha256": "6cb3f847acfa3985c214a073575c3b6cac4ba3ec82b9e8ed7692cd3e9001699a",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__front.png",
+            "image_sha256": "f365b24b7a1cf81db817c3cb40bb5b8b1dd6736de911e2bcaa2da53c138c0e9b",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__side.png",
+            "image_sha256": "34036a32f6da1b252a7808fd7695c2d7485d00d7961792a402e98f315d969e5e",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-flesh-high--measurement--34p0x600x900__front.png",
+            "image_sha256": "2c00da58c0e076a371c4b6c342f00287902d8e5c2e615439dd8abe1d1f6f1614",
+            "source_sha256": "5abab61cf4c7eaf2319455a5a2dbcab19673e8e1b7d208ff9fa6ca1b2a5c46fb",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-flesh-high--measurement--34p0x600x900__side.png",
+            "image_sha256": "620006994a69e69807717a2417d321cb126ae8df3ddfbd6356f282e2bfeb24d5",
+            "source_sha256": "5abab61cf4c7eaf2319455a5a2dbcab19673e8e1b7d208ff9fa6ca1b2a5c46fb",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 10,
+      "title": "女性 / 体脂肪だけを変える",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-10.png",
+      "proof_image_sha256": "c9ab54e58a5369fecfb6cc17320fb0ce3bb291e200e26dfb5266bc97ea1078a3",
+      "visual_findings_ja": [
+        "女性体脂肪-1/0/+1の正面/真横が6図あり、全高1.7750mで一致。",
+        "腹・腰・太ももの変化とS2.20u固定胸の説明が対応。脂肪入力で胸を拡大しない注記、背面比較への案内に文字切れなし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/F-flesh-low--measurement--34p0x600x900__front.png",
+            "image_sha256": "24df12ef3ec83020db84899fc1de16f70910712b983dda5a24f42da13184843d",
+            "source_sha256": "bf5f1d47dd213befcdf5d5de895bd8117c6db0df827827c92f1c9bbfd360af2f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-flesh-low--measurement--34p0x600x900__side.png",
+            "image_sha256": "fa5072a76c5003bb9a5ac74c28193186b7a69536fc3472003e5d10a98b6e6170",
+            "source_sha256": "bf5f1d47dd213befcdf5d5de895bd8117c6db0df827827c92f1c9bbfd360af2f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-standard--measurement--34p0x600x900__front.png",
+            "image_sha256": "680d005b5ea1dd8e160f159203da8427fb8ba6b25663e055eb747a68f7c34702",
+            "source_sha256": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-standard--measurement--34p0x600x900__side.png",
+            "image_sha256": "a3c095e4226e59574daa1575db6f3db3c54e56b7e9fd9588fc3d4ae625f03cc6",
+            "source_sha256": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-flesh-high--measurement--34p0x600x900__front.png",
+            "image_sha256": "f099b7b60705d2f1ed4050a9c3c574aab25c5f5b662d59b4a065ae81eff4c534",
+            "source_sha256": "9fc3a245e2f0efc8aa58d195e761145f921f894bc4e1c3f237541e5416bfccd7",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-flesh-high--measurement--34p0x600x900__side.png",
+            "image_sha256": "7f89f5c9d98ab3f5bfa73c56cdb51853f09800d18c461d02db9aee36b9d100eb",
+            "source_sha256": "9fc3a245e2f0efc8aa58d195e761145f921f894bc4e1c3f237541e5416bfccd7",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 11,
+      "title": "背面 / 体脂肪の分布",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-11.png",
+      "proof_image_sha256": "13e52de528188fc29ac8b62e80f92b0ebb45d820be11374928c4ff166beec723",
+      "visual_findings_ja": [
+        "上段男性、下段女性、左から脂肪-1/0/+1の背面6図。各性別の全高は同じで、男女の高さの差も残る。",
+        "背中・腰・太ももの背面幅の違いが見える。性別と符号のラベルが図に対応し、欠けなし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/M-flesh-low--measurement--34p0x600x900__back.png",
+            "image_sha256": "08961f54bd14dac5a4776d44ba8c6eebae3283b7a7bff4c7764f442e929a5a09",
+            "source_sha256": "6cb3f847acfa3985c214a073575c3b6cac4ba3ec82b9e8ed7692cd3e9001699a",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__back.png",
+            "image_sha256": "03061d63bb640ae795fd4894dabbf276bedf734e021ae5ca061f250468b6034a",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-flesh-high--measurement--34p0x600x900__back.png",
+            "image_sha256": "0679d2fb4fb61bb25f609f4cfecad0866e5dbaebd88ba17a58e5ab129801b17c",
+            "source_sha256": "5abab61cf4c7eaf2319455a5a2dbcab19673e8e1b7d208ff9fa6ca1b2a5c46fb",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-flesh-low--measurement--34p0x600x900__back.png",
+            "image_sha256": "2bbe5c432579323c54e13a45b9baea7845a8f2a6932a0297af2cb759cd3ab9ef",
+            "source_sha256": "bf5f1d47dd213befcdf5d5de895bd8117c6db0df827827c92f1c9bbfd360af2f",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-standard--measurement--34p0x600x900__back.png",
+            "image_sha256": "b2aa699e4dced281bdde1a2a676957de6e7daae38784910251da232d7cf5369a",
+            "source_sha256": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-flesh-high--measurement--34p0x600x900__back.png",
+            "image_sha256": "fa3c53a850d3349a29a3598364b2f019d1caa359fe4c4392b1da7fbb770d8980",
+            "source_sha256": "9fc3a245e2f0efc8aa58d195e761145f921f894bc4e1c3f237541e5416bfccd7",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 12,
+      "title": "男性 / 下腹を独立して出す",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-12.png",
+      "proof_image_sha256": "0696ea81ee36cb83d622046241b5a146a64d29d80b30985a0f61c9af192bb3c9",
+      "visual_findings_ja": [
+        "男性下腹0/0.5/1.0の正面と真横6図。全高1.8500mは共通。",
+        "前面の出方の変化が見え、幅・背面・脚を変えない説明、最大1.40u/0.35uの注記が読める。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__front.png",
+            "image_sha256": "f365b24b7a1cf81db817c3cb40bb5b8b1dd6736de911e2bcaa2da53c138c0e9b",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-standard--measurement--34p0x600x900__side.png",
+            "image_sha256": "34036a32f6da1b252a7808fd7695c2d7485d00d7961792a402e98f315d969e5e",
+            "source_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-belly-0p5--measurement--34p0x600x900__front.png",
+            "image_sha256": "ac3ebdd43e71bdf40caf6a4a8440858db83cd99b15c4ba366f39f04e34bc607c",
+            "source_sha256": "0e5af6b891c7d6667b5d61083853c6d8ca8ab5bc64448869fe5c6cb33bcc186c",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-belly-0p5--measurement--34p0x600x900__side.png",
+            "image_sha256": "16a77f94c687a7723b32d7df309eb5d9c4be6e608fbfef35d34c282ab5aa852a",
+            "source_sha256": "0e5af6b891c7d6667b5d61083853c6d8ca8ab5bc64448869fe5c6cb33bcc186c",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-belly-1p0--measurement--34p0x600x900__front.png",
+            "image_sha256": "40559dcfe1d11bdd30b88ba37c3b5276192eda06a244dc8b2a2a1c84841f168e",
+            "source_sha256": "a7d4dd385a52cf1f435e197f02556239c68adadfc7d6e123408fb6e5b1f8275d",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-belly-1p0--measurement--34p0x600x900__side.png",
+            "image_sha256": "2f5f2dca8fc0e6879c448873a548c323115463afe795744e431795e36bfed3ce",
+            "source_sha256": "a7d4dd385a52cf1f435e197f02556239c68adadfc7d6e123408fb6e5b1f8275d",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 13,
+      "title": "女性 / 下腹を独立して出す",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-13.png",
+      "proof_image_sha256": "769700c696307552b442617bf6120daff7d00a9832e7fab7d5e4abe335debbbc",
+      "visual_findings_ja": [
+        "女性下腹0/0.5/1.0の正面と真横6図。全高1.7750mは共通。",
+        "前面の出方と、胸を含む他入力固定の比較が読める。ラベル/全高/注記の切れなし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/F-control-standard--measurement--34p0x600x900__front.png",
+            "image_sha256": "680d005b5ea1dd8e160f159203da8427fb8ba6b25663e055eb747a68f7c34702",
+            "source_sha256": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-control-standard--measurement--34p0x600x900__side.png",
+            "image_sha256": "a3c095e4226e59574daa1575db6f3db3c54e56b7e9fd9588fc3d4ae625f03cc6",
+            "source_sha256": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-belly-0p5--measurement--34p0x600x900__front.png",
+            "image_sha256": "0098cbc6db878920e1c41cfeb8807f48010732f43c7bd8727d29ebc3d61ffade",
+            "source_sha256": "ecbe5ab1096b5117fce081abdb904d2d440bb7e7ae058d99ea0a2061b1b48332",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-belly-0p5--measurement--34p0x600x900__side.png",
+            "image_sha256": "8c56a86ae17507f523189c98cdb2ef4e6f3dcb8724402630dc5bacb896746bc9",
+            "source_sha256": "ecbe5ab1096b5117fce081abdb904d2d440bb7e7ae058d99ea0a2061b1b48332",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-belly-1p0--measurement--34p0x600x900__front.png",
+            "image_sha256": "f83c3350a87e2e82f19031aaf6844089628e5563fec5b4263f91bac7c76fb945",
+            "source_sha256": "da01aa6a1016a63c573221d61763f52a1331a5c8c3c13be5a3114fcabb0903eb",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-belly-1p0--measurement--34p0x600x900__side.png",
+            "image_sha256": "158e3055f8142dda6bb2747427d143448ad6ae7cae953a2cdccca827d00fc6e1",
+            "source_sha256": "da01aa6a1016a63c573221d61763f52a1331a5c8c3c13be5a3114fcabb0903eb",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 14,
+      "title": "男性 / 骨格3代表",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-14.png",
+      "proof_image_sha256": "1bbd025c5c22fa826d16bd42b419757e3a52822852cb0b305791586802313ae9",
+      "visual_findings_ja": [
+        "男性のウェーブ/ストレート/ナチュラル代表を上段正面、下段真横で確認。全高1.8500mは共通。",
+        "肩・胸郭・骨盤・胴脚の違いを無地図で比較できる。個別骨格入力を使う代表例という副題が明示されている。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/R5-M-wave--measurement--34p0x600x900__front.png",
+            "image_sha256": "a1c7b1f8a514ba2938f69306d5ae02cd7581d71f77fa1a1f835165e6254c2dce",
+            "source_sha256": "caecaed97e1dcad4922662fe8917a7da42d107fca4fdb9163f49aa883a24fe69",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-M-wave--measurement--34p0x600x900__side.png",
+            "image_sha256": "cbd0913054589b2a2b44c3b8a86e120576e3cdb85676647b1ab8e59a191b7a36",
+            "source_sha256": "caecaed97e1dcad4922662fe8917a7da42d107fca4fdb9163f49aa883a24fe69",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-M-straight--measurement--34p0x600x900__front.png",
+            "image_sha256": "7cf74f74458ad313fdbc6ae948df654d0b801f196fdb555b0831fde7228bf12e",
+            "source_sha256": "ae4fe1ef6704dcf19bcea607125a6d6e60c17ea2ac3ec8d68ed38a71ed654f21",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-M-straight--measurement--34p0x600x900__side.png",
+            "image_sha256": "c701eaeba866d301c8cf6354278ec7246fb083d1c0e2908b8c68d3269f4082ef",
+            "source_sha256": "ae4fe1ef6704dcf19bcea607125a6d6e60c17ea2ac3ec8d68ed38a71ed654f21",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-M-natural--measurement--34p0x600x900__front.png",
+            "image_sha256": "9527de790a16a645b13c7627d6244381e26d250be56c625b078da6a4fc2fef97",
+            "source_sha256": "3ab4b208392d42b4f39dcb780be46ee89f9071ccd96d3734ffd68cbfd9970dc5",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-M-natural--measurement--34p0x600x900__side.png",
+            "image_sha256": "dd1003a260fa8f9306f4fb6aa3a7a52e51aa41be3fecd532703685e09fd7df48",
+            "source_sha256": "3ab4b208392d42b4f39dcb780be46ee89f9071ccd96d3734ffd68cbfd9970dc5",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 15,
+      "title": "女性 / 骨格3代表",
+      "status": "pass",
+      "review_method": "opened individual full-page 86.4dpi proof image; page 5 header additionally checked in enlarged crop; text bounds and source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-15.png",
+      "proof_image_sha256": "7be1604d431c421748e3815349ac85726fabdd9c7ab84715505ea37d25f03bc9",
+      "visual_findings_ja": [
+        "女性のウェーブ/ストレート/ナチュラル代表を上段正面、下段真横で確認。全高1.7750mは共通。",
+        "局所胸S2.20uと面角71度固定の注記があり、骨格代表の差を胸の大小と混同しない説明になっている。ラベル/図に欠けなし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/R5-F-wave--measurement--34p0x600x900__front.png",
+            "image_sha256": "24b65e89b66ab3cf9de1515d1e65a63efefdeded7ad4ea88b624ad12c3e7e32b",
+            "source_sha256": "0cbbe93ac66bff60cc59b8c903996acb8b6f6d4b4e8556aadde55800ad3997d3",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-F-wave--measurement--34p0x600x900__side.png",
+            "image_sha256": "a76a653ff22cbfd004dcec8896a84ca9d96a57f6ae3df077e3f16629478b5e24",
+            "source_sha256": "0cbbe93ac66bff60cc59b8c903996acb8b6f6d4b4e8556aadde55800ad3997d3",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-F-straight--measurement--34p0x600x900__front.png",
+            "image_sha256": "adc9c16831de71006a7cc15b094810c01bb615bc287df08f0f1f4da654dd63eb",
+            "source_sha256": "6e1aed136255ae927475b2b634d3d6474ed46e865461c6778fee0c806b5fe116",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-F-straight--measurement--34p0x600x900__side.png",
+            "image_sha256": "a2c6fa4f7886ba8a8c96f8b766d5fe64ae9fbca64147a146b2aec6e2efe0292c",
+            "source_sha256": "6e1aed136255ae927475b2b634d3d6474ed46e865461c6778fee0c806b5fe116",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-F-natural--measurement--34p0x600x900__front.png",
+            "image_sha256": "2eb57f1db52798ecc35791c984623d90e01602e8df5ee09c030f45520ffec58a",
+            "source_sha256": "263ad05a35a2a0e1dda11a596e24cc4731abe6c65fcbe729684a600aa2b8053b",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/R5-F-natural--measurement--34p0x600x900__side.png",
+            "image_sha256": "7fd6020ce86cbf22fe2d45750bdb851c4373d7d19aefbf4fe9289b195870b36d",
+            "source_sha256": "263ad05a35a2a0e1dda11a596e24cc4731abe6c65fcbe729684a600aa2b8053b",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "same proof-image SHA-256 as the individually viewed initial PDF page"
+    },
+    {
+      "page": 16,
+      "title": "筋肉と体脂肪 / 組合せの両端",
+      "status": "pass",
+      "review_method": "opened revised individual full-page 86.4dpi proof image; text bounds and original source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-16.png",
+      "proof_image_sha256": "c606212744fb070b4c2dee66c5898dbf22b6e5fa4297574a32a1d589f61a429f",
+      "visual_findings_ja": [
+        "全8図を再確認。上段男性・下段女性、各段左2図が筋肉-1/脂肪-1の正面/真横、右2図が+1/+1の正面/真横である。",
+        "副題が「上段は男性、下段は女性。各段は左2図が筋肉-1・脂肪-1、右2図が+1・+1（正面／真横）」へ修正され、実配置と一致した。",
+        "全高1.8500m/1.7750m、図とラベル、頁下の限定条件を再確認。図抜け・文字切れ・重なりなし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 8,
+        "pdf_link_count": 10,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/M-mass-ll--measurement--34p0x600x900__front.png",
+            "image_sha256": "3a931736a61cbdea50d9e40858ea4c0e44e437521066bb93a4e8ca0c2666090b",
+            "source_sha256": "1045e66954d8ce41572402e7389ef404d3076d1b52baeb57103dcf8278c236a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-mass-ll--measurement--34p0x600x900__side.png",
+            "image_sha256": "fed914dab41c3cb04f06f5b7e596d7090d2593e9c04a47424df905fbf01e2e2a",
+            "source_sha256": "1045e66954d8ce41572402e7389ef404d3076d1b52baeb57103dcf8278c236a1",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-mass-hh--measurement--34p0x600x900__front.png",
+            "image_sha256": "510caf021296921a52e7743c36a8d5d71bac79604a966fa3e773b80b5fabcf01",
+            "source_sha256": "8ab14ce3cc5c4edfa4a5da39c2a1f5862e7d82f91765e53fdaf32ace2047de1b",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/M-mass-hh--measurement--34p0x600x900__side.png",
+            "image_sha256": "5a811bb27d457fb63058e75047ed7e714c69c4e984f0c73406424f800c00009b",
+            "source_sha256": "8ab14ce3cc5c4edfa4a5da39c2a1f5862e7d82f91765e53fdaf32ace2047de1b",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-mass-ll--measurement--34p0x600x900__front.png",
+            "image_sha256": "454691b5b567b88637451b8de6cdee8a89feaf3fceceabcc032d0bcc41c5ebf8",
+            "source_sha256": "657533e61891cd167fb225dc621605c6f817cf2dbe4d433c0da2009d05646e47",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-mass-ll--measurement--34p0x600x900__side.png",
+            "image_sha256": "4e9b9a90da1358772cc8584f9a5097bd6b0899ba94edfd7deeeb4926c6becef2",
+            "source_sha256": "657533e61891cd167fb225dc621605c6f817cf2dbe4d433c0da2009d05646e47",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-mass-hh--measurement--34p0x600x900__front.png",
+            "image_sha256": "6d4f63cc9bee4fadd65b8712e5f5f3f5416af18d2a147e2779e2d82667dbe4f4",
+            "source_sha256": "efcea182e26de3c4a79d94eaeed6713ee64c560a983a9825fdea15360d169cf7",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-mass-hh--measurement--34p0x600x900__side.png",
+            "image_sha256": "703e6f3b2a22448542ba1f66349f3bb84aa870211a0a40c90f589a05b91486f9",
+            "source_sha256": "efcea182e26de3c4a79d94eaeed6713ee64c560a983a9825fdea15360d169cf7",
+            "span_u": 34.0,
+            "pixels_per_u": 26.470588235294116,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "revised full page individually viewed"
+    },
+    {
+      "page": 17,
+      "title": "胸 / 小さめから標準",
+      "status": "pass",
+      "review_method": "opened revised individual full-page 86.4dpi proof image; text bounds and original source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-17.png",
+      "proof_image_sha256": "74454798e1a5175dddac9c500739a24b3c8cbeef2c6fa4db47970141c8c91174",
+      "visual_findings_ja": [
+        "全6図を再確認。上段が正面で小さめ/中間/標準、下段が同じ順の真横へ変更され、各列が同じケースに揃った。",
+        "出幅0.3437u、0.5853u、0.8681uが各列の上下で一致し、同方向の横並びで変化を比較できる。",
+        "図は元画像のまま同縮尺・同照明。胸郭・胴腰の輪郭、中央奥の胸郭、胸の下縁が欠けず、サイズを出幅で読む注記も読める。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/F-cube-small--measurement--torso--10p8x720x720__front.png",
+            "image_sha256": "2d777a29cd5110b5a9d1bb830ac944b4d55e001451499ff691fb669fa2407e3b",
+            "source_sha256": "ef48b9e31bbd0216ae474a49d5a965b1ce19c1b846890ef2401e8463a124b185",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-small--measurement--torso--10p8x720x720__side.png",
+            "image_sha256": "722c92c11de21fdd28d9e0d40f495d29c764f34411f9850fb7e1be4ccedd1d69",
+            "source_sha256": "ef48b9e31bbd0216ae474a49d5a965b1ce19c1b846890ef2401e8463a124b185",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-small-mid--measurement--torso--10p8x720x720__front.png",
+            "image_sha256": "546d2655a4ff950f1c465abdfc761ff34135475588a573e629857ca4814ca3b2",
+            "source_sha256": "175be658af15a0ca7187653c28c185522937bc359638fc00ac0f7d073411a6c1",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-small-mid--measurement--torso--10p8x720x720__side.png",
+            "image_sha256": "eac19639ec9fcc478c75ebd31d8641931b1f4f4cb4062e6f9903b738b4d0a135",
+            "source_sha256": "175be658af15a0ca7187653c28c185522937bc359638fc00ac0f7d073411a6c1",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--torso--10p8x720x720__front.png",
+            "image_sha256": "01c94bfbb39fbc68520213d2e841f4a04109356e2dc3d783c06a9bd22182207e",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--torso--10p8x720x720__side.png",
+            "image_sha256": "1517b5516a0524f646030f727d2f0523b15682353ea3c93d1a1bedb319f80a3b",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "revised full page individually viewed"
+    },
+    {
+      "page": 18,
+      "title": "胸 / 標準から大きめ",
+      "status": "pass",
+      "review_method": "opened revised individual full-page 86.4dpi proof image; text bounds and original source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-18.png",
+      "proof_image_sha256": "a8fc42126588768fd7291e3100f31a6dba9a42bb2424a4fc772c31e507f0f882",
+      "visual_findings_ja": [
+        "全6図を再確認。上段が正面で標準/中間/大きめ、下段が同じ順の真横へ変更され、各列が同じケースに揃った。",
+        "出幅0.8681u、1.0742u、1.2528uが各列上下で一致する。同方向を横に並べたため、正面の面積と真横の出幅の違いを直接比較できる。",
+        "原図・縮尺・照明は保持され、図抜け・輪郭切れ・文字欠けなし。一辺Sの単調増加ではない注記も確認。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/F-standard--measurement--torso--10p8x720x720__front.png",
+            "image_sha256": "01c94bfbb39fbc68520213d2e841f4a04109356e2dc3d783c06a9bd22182207e",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--torso--10p8x720x720__side.png",
+            "image_sha256": "1517b5516a0524f646030f727d2f0523b15682353ea3c93d1a1bedb319f80a3b",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-large-mid--measurement--torso--10p8x720x720__front.png",
+            "image_sha256": "93c9a708196e7c1df38db7a0bf81f9db7766594792c3cfb3400ab4698e0dc8ad",
+            "source_sha256": "ca0279f56ec967ed2dabf557d6874c2693ed77a397393cf1aa3603c2efe7bc8a",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-large-mid--measurement--torso--10p8x720x720__side.png",
+            "image_sha256": "bc7d8075337c72c9861d6d7eb4a77146175b1b2254615285b6797a4f46f0b8c1",
+            "source_sha256": "ca0279f56ec967ed2dabf557d6874c2693ed77a397393cf1aa3603c2efe7bc8a",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-large--measurement--torso--10p8x720x720__front.png",
+            "image_sha256": "8849809c75cd0a55667e854438f406fbb625bf75ee96e30d6c515a727f9250d6",
+            "source_sha256": "a512285210346d8b2b44e3aa8413025ebc10a744405cfe917fdafb3c71b4a6fb",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-large--measurement--torso--10p8x720x720__side.png",
+            "image_sha256": "aef85d86a20f93e6f861980ffd2b66d89e74615aa0a5f382154dcdc8c636f42f",
+            "source_sha256": "a512285210346d8b2b44e3aa8413025ebc10a744405cfe917fdafb3c71b4a6fb",
+            "span_u": 10.8,
+            "pixels_per_u": 66.66666666666666,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "revised full page individually viewed"
+    },
+    {
+      "page": 19,
+      "title": "胸 / 斜め下と背面",
+      "status": "pass",
+      "review_method": "opened revised individual full-page 86.4dpi proof image; text bounds and original source render sidecars are supplementary only",
+      "proof_image": "tmp/final-review/proof/page-19.png",
+      "proof_image_sha256": "66591a86c82d968b735eb2f8b44f80a9f8d866c58d3b375a2e17b29f2e0d13d5",
+      "visual_findings_ja": [
+        "全6図を再確認。上段が斜め下で小さめ/標準/大きめ、下段が同じ順の背面へ変更され、各列が同じケースに揃った。",
+        "全6図は修正済みspan12.0u/720×720pxの元画像で共通縮尺。骨盤下端を含めて全輪郭が枠内にあり、余白が保たれる。",
+        "各ケースの出幅と方向ラベルは上下で対応し、胸の下面・付け根・背面を比較できる。標準の側方輪郭と胸郭後面も読める。",
+        "埋まった面を透視しないこと、次頁の実断面で内部包含を確認する説明を再確認。図抜け・文字切れ・重なりなし。"
+      ],
+      "visual_checks": {
+        "text_clipping": false,
+        "missing_figures": false,
+        "overlap_obscuring_content": false,
+        "labels_match_layout": true,
+        "same_scale_and_light_within_comparison": true
+      },
+      "supplementary": {
+        "pdf_image_objects": 6,
+        "pdf_link_count": 8,
+        "text_spans_outside_page": [],
+        "render_records": [
+          {
+            "image": "renders/F-cube-small--measurement--torso--12p0x720x720__under.png",
+            "image_sha256": "5527c4be645c8c0b3cb91a95f825dbba9ff2b782d5a7ed8ab79e3a2d5bd5b6e0",
+            "source_sha256": "ef48b9e31bbd0216ae474a49d5a965b1ce19c1b846890ef2401e8463a124b185",
+            "span_u": 12.0,
+            "pixels_per_u": 60.0,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-small--measurement--torso--12p0x720x720__back.png",
+            "image_sha256": "67bd17b1bcf086000b606736d24644638e8fde709ce8478ea080dc66ca93042a",
+            "source_sha256": "ef48b9e31bbd0216ae474a49d5a965b1ce19c1b846890ef2401e8463a124b185",
+            "span_u": 12.0,
+            "pixels_per_u": 60.0,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--torso--12p0x720x720__under.png",
+            "image_sha256": "32ce2391d90b1dfe92b576cdcaa0825eb1007ef74a4eda44483e086271fce1d8",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 12.0,
+            "pixels_per_u": 60.0,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-standard--measurement--torso--12p0x720x720__back.png",
+            "image_sha256": "fc1479f47baf2c44bd7258748136106395a19ae53d0cacb283290fb19721bf67",
+            "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+            "span_u": 12.0,
+            "pixels_per_u": 60.0,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-large--measurement--torso--12p0x720x720__under.png",
+            "image_sha256": "03f0af65fc98522af31f201f109b68782b684e7598252b88bbe6b5225268623f",
+            "source_sha256": "a512285210346d8b2b44e3aa8413025ebc10a744405cfe917fdafb3c71b4a6fb",
+            "span_u": 12.0,
+            "pixels_per_u": 60.0,
+            "clipped_vertex_count": 0
+          },
+          {
+            "image": "renders/F-cube-large--measurement--torso--12p0x720x720__back.png",
+            "image_sha256": "67bd17b1bcf086000b606736d24644638e8fde709ce8478ea080dc66ca93042a",
+            "source_sha256": "a512285210346d8b2b44e3aa8413025ebc10a744405cfe917fdafb3c71b4a6fb",
+            "span_u": 12.0,
+            "pixels_per_u": 60.0,
+            "clipped_vertex_count": 0
+          }
+        ]
+      },
+      "final_revision_check": "revised full page individually viewed"
+    }
+  ],
+  "initial_review": {
+    "pdf_sha256": "0b00a33888f995ebc9671b36c37e9b437f40dad8530f268a732f93045925e430",
+    "changed_pages_previous_records": [
+      {
+        "page": 16,
+        "pdf_sha256": "0b00a33888f995ebc9671b36c37e9b437f40dad8530f268a732f93045925e430",
+        "proof_image_sha256": "37737dc42c20c7fb34b25f24490685347246eafa503665ebde3f23dbd35240f5",
+        "status": "needs_revision",
+        "visual_findings_ja": [
+          "全8図を確認。上段男性・下段女性。各段左2図が筋肉-1/脂肪-1の正面/真横、右2図が+1/+1の正面/真横。",
+          "画像自体は同縮尺・同照明で欠けなし。全高は男性1.8500m・女性1.7750mで対応。",
+          "副題「左から男性-1/-1、男性+1/+1、女性-1/-1、女性+1/+1」は実際の2段配置を正しく説明していないため修正が必要。"
+        ]
+      },
+      {
+        "page": 17,
+        "pdf_sha256": "0b00a33888f995ebc9671b36c37e9b437f40dad8530f268a732f93045925e430",
+        "proof_image_sha256": "485d9d89823b2c0845cd254b53282ecd68021553e9b4a1acc95cd953e2ea1e29",
+        "status": "pass",
+        "visual_findings_ja": [
+          "小さめ→中間→標準の胸を正面/真横の全6図で確認。胸郭・胴腰を含む切り出しに欠けなし。",
+          "出幅0.3437u、0.5853u、0.8681uの順に、正面の見える範囲と真横の張り出しが変わる。各ケース2方向の表示値は一致。",
+          "各図は同じ照明・同じ縮尺。標準のハの字と中央奥の胸郭が読める。現配置はケースごとの正面/真横を行順で並べるため中間の2図が上下段に分かれるが、ラベルは正しい。",
+          "サイズを胸郭前面からの出幅として読む説明と、一辺Sの単調増加ではない注記を確認。"
+        ]
+      },
+      {
+        "page": 18,
+        "pdf_sha256": "0b00a33888f995ebc9671b36c37e9b437f40dad8530f268a732f93045925e430",
+        "proof_image_sha256": "0240baa8d528e0cd993c00f6d12a82bb38055044ab5908d80897130960f43c06",
+        "status": "pass",
+        "visual_findings_ja": [
+          "標準→中間→大きめの胸を正面/真横の全6図で確認。出幅0.8681u、1.0742u、1.2528uのラベルが各ケース2方向で一致。",
+          "標準と大きめの箱の向き・下縁・側面張り出しを同じ縮尺/照明で比較できる。図の切れ・抜けなし。",
+          "中間ケース2方向が上下段に分かれる現配置でもラベルは明確。サイズは出幅で読む注記があり、大きめ＝一辺が最大という誤読を防ぐ。"
+        ]
+      },
+      {
+        "page": 19,
+        "pdf_sha256": "0b00a33888f995ebc9671b36c37e9b437f40dad8530f268a732f93045925e430",
+        "proof_image_sha256": "0290f7a00a8f82686a3c2f4440c22200bd61f067621246c99583f1cca79b8389",
+        "status": "pass",
+        "visual_findings_ja": [
+          "小さめ・標準・大きめの斜め下/背面を全6図確認。修正済みspan12.0u画像が使用され、骨盤下側の輪郭が全図で枠内に収まる。",
+          "全6図を同縮尺で比較でき、胸の下面、付け根、背面の外観が読める。標準の背面に見える側方輪郭と、大きめ/小さめの胸郭後面を区別できる。",
+          "出幅0.3437u/0.8681u/1.2528u、方向ラベル、胸郭内に納め背面へ出さない説明、次頁の実断面案内に文字切れなし。",
+          "埋まった面は透視せず不透明な外観として描くことが明記され、この図だけで内部包含を判定する説明にはなっていない。"
+        ]
+      }
+    ],
+    "initial_review_status": "revision_requested"
+  },
+  "all_pages_pass": true,
+  "mandatory_issues_remaining": 0,
+  "final_revision": {
+    "reopened_pages": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "unchanged_pages_verified_by_image_sha256": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "all_original_figure_hashes_unchanged": true,
+    "remarks_ja": "変更4頁を再実見。初回で実見した1–15頁はproof SHA完全一致を確認。"
+  },
+  "publication_pdf_sha256": "889615bcfd31db6ed7a4d0ea5de4b60bd2a33f615db19b0ddbf4f758c31fe3cd",
+  "publication_correspondence": {
+    "previous_reviewed_pdf_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea",
+    "method": "All reviewed page raster SHA-256 are identical; only page 43 outside this range changed. Review carried forward by /root.",
+    "all_assigned_pages_unchanged": true
+  },
+  "previous_binary_with_identical_assigned_pages_sha256": "598a1443870a7bd8f223d69875b04a19b8f4d1d131f7a162f85025091c027fea"
+}

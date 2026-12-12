@@ -1,0 +1,63 @@
+{
+  "checked_at_jst": "2026-12-13",
+  "source_scope": "body shape design, not medical or developmental assessment",
+  "inherited_numeric_reference_file": "../body-r1/data/reference-values.json",
+  "sources": [
+    {
+      "id": "MEXT2025",
+      "url": "https://www.mext.go.jp/content/20260213-mxt_chousa01-000046876_1.pdf",
+      "official_read": "2026-12-13",
+      "location": "PDF physical page4, printed page3",
+      "note": "2025年度の身長平均。2015座高とは別集団。",
+      "values_cm": {
+        "M": {
+          "6": 116.6,
+          "10": 139.5,
+          "13": 161.1,
+          "16": 169.9
+        },
+        "F": {
+          "6": 115.6,
+          "10": 140.9,
+          "13": 155.0,
+          "16": 157.5
+        }
+      }
+    },
+    {
+      "id": "CFA2023",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/b32105e4-fa26-42eb-97d0-2e5cbaef703a/011205f8/20241225_policies_boshihoken_r5-nyuuyoujityousa_09.pdf",
+      "official_read": "2026-12-13",
+      "location": "表2, PDF page2",
+      "note": "6〜7か月未満の中央値：男67.6cm、女66.3cm。0.5歳ぴったりの値ではない。",
+      "values": {
+        "age_bin": "6..7 months",
+        "M_cm": {
+          "P3": 63.2,
+          "P50": 67.6,
+          "P97": 71.6
+        },
+        "F_cm": {
+          "P3": 61.9,
+          "P50": 66.3,
+          "P97": 70.3
+        }
+      }
+    },
+    {
+      "id": "AIST9192",
+      "url": "https://www.airc.aist.go.jp/dhrt/91-92/index.html",
+      "official_read": "2026-12-13",
+      "location": "1.3 被験者; 2 寸法項目定義",
+      "note": "青年18〜29歳と60歳以上の別標本。群差を一人の加齢縮小率へ転用しない。B1/I1数値はR1照合記録を引継ぎ。"
+    },
+    {
+      "id": "MEXT2015",
+      "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000031399257",
+      "official_read": "inherited 2026-12-11 retrieval",
+      "location": "R1保存の公式Excel抽出記録",
+      "note": "今回のweb取得は不達。保存された抽出ハッシュ・行番号を引継ぎ、新規再取得済みとは扱わない。"
+    }
+  ],
+  "inherited_reference_git_blob": "561962fde685717a405be693d3b50bf63a11ce0d"
+}

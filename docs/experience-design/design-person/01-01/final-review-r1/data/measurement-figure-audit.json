@@ -1,0 +1,2957 @@
+{
+  "version": "P01-01-FINAL-REVIEW-R1",
+  "method": "exact saved geometry ray render; annotation points projected with identical camera basis; models unmodified",
+  "render_records": [
+    {
+      "id": "M-standard-standing-front",
+      "inputs": {
+        "model_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "front",
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            15.3,
+            0
+          ],
+          "span": 34.0,
+          "width": 480,
+          "height": 1200,
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "M-standard-standing-front.png",
+      "image_sha256": "9e6150ef92d13abe968602604f4e643b297ebe3e62a731de61eaa36cbe2c856a",
+      "model_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        0.0,
+        15.3,
+        -100.0
+      ],
+      "pixels_per_u_vertical": 35.294117647058826,
+      "selected_names": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "projected_bbox_px": [
+        13.106925965461382,
+        95.29411764705881,
+        466.89307403453864,
+        1140.0
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        240.0,
+        1140.0
+      ],
+      "visible_subpixels": 253132,
+      "textures": [
+        {
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size": [
+            48,
+            96
+          ]
+        }
+      ],
+      "render_seconds": 2.777,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "M-standard-standing-side",
+      "inputs": {
+        "model_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "side",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            15.3,
+            0
+          ],
+          "span": 34.0,
+          "width": 480,
+          "height": 1200,
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "M-standard-standing-side.png",
+      "image_sha256": "3b109eb2218c2dc900a0cd86f8d6f2b0a6c32c489fafa18a930b3c0eccc012a8",
+      "model_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        100.0,
+        15.3,
+        0.0
+      ],
+      "pixels_per_u_vertical": 35.294117647058826,
+      "selected_names": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "projected_bbox_px": [
+        134.11764705882354,
+        95.29411764705881,
+        345.88235294117646,
+        1140.0
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        240.0,
+        1140.0
+      ],
+      "visible_subpixels": 127685,
+      "textures": [
+        {
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size": [
+            48,
+            96
+          ]
+        }
+      ],
+      "render_seconds": 0.708,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "F-standard-standing-front",
+      "inputs": {
+        "model_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "front",
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            0,
+            15.3,
+            0
+          ],
+          "span": 34.0,
+          "width": 480,
+          "height": 1200,
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "F-standard-standing-front.png",
+      "image_sha256": "837cdcd92576647f95abe0a4fb34adf0e1d77b34bee5bbb38fb21a426f89a27d",
+      "model_path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        0.0,
+        15.3,
+        -100.0
+      ],
+      "pixels_per_u_vertical": 35.294117647058826,
+      "selected_names": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "projected_bbox_px": [
+        38.72236070997103,
+        137.64705882352945,
+        441.27763929002896,
+        1140.0
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        240.0,
+        1140.0
+      ],
+      "visible_subpixels": 225540,
+      "textures": [
+        {
+          "sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "75c7193e1640fd67b4ea0568d5313e5ab1981dd887d6b70e284c6341e46d25f7",
+          "size": [
+            16,
+            32
+          ]
+        }
+      ],
+      "render_seconds": 2.643,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "F-standard-standing-side",
+      "inputs": {
+        "model_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "side",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            15.3,
+            0
+          ],
+          "span": 34.0,
+          "width": 480,
+          "height": 1200,
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "F-standard-standing-side.png",
+      "image_sha256": "d234c228a0754f54140fe27e82fa2e1f6a891b70cc0f8907b05290e2ed1264da",
+      "model_path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        100.0,
+        15.3,
+        0.0
+      ],
+      "pixels_per_u_vertical": 35.294117647058826,
+      "selected_names": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "projected_bbox_px": [
+        137.6470588235294,
+        137.64705882352945,
+        342.3529411764706,
+        1140.0
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        240.0,
+        1140.0
+      ],
+      "visible_subpixels": 115998,
+      "textures": [
+        {
+          "sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "75c7193e1640fd67b4ea0568d5313e5ab1981dd887d6b70e284c6341e46d25f7",
+          "size": [
+            16,
+            32
+          ]
+        }
+      ],
+      "render_seconds": 0.711,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "M-standard-seat",
+      "inputs": {
+        "model_sha256": "2b2a74d7648073b558ba090be02a30aeccda05d8e823eb8b267e8d29e5f23936",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "side",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            12,
+            -3.4
+          ],
+          "span": 28.0,
+          "width": 520,
+          "height": 1100,
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "M-standard-seat.png",
+      "image_sha256": "5db54b1a135e01c14c70444d83770c746bc5f469d996944af56d72f61efe5339",
+      "model_path": "docs/experience-design/design-person/01-01/body-r1/models/M-standard__seat.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        100.0,
+        12.0,
+        -3.4
+      ],
+      "pixels_per_u_vertical": 39.285714285714285,
+      "selected_names": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "projected_bbox_px": [
+        8.57142857142857,
+        126.02857142857134,
+        507.8142857142857,
+        1021.4285714285714
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        126.42857142857144,
+        1021.4285714285714
+      ],
+      "visible_subpixels": 152527,
+      "textures": [
+        {
+          "sha256": "6d2b618db0f5a037a29b0738df933cd72d61537e020fb1f995db77b7a928881e",
+          "size": [
+            48,
+            144
+          ]
+        }
+      ],
+      "render_seconds": 0.824,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "F-standard-seat",
+      "inputs": {
+        "model_sha256": "517daa2af1eaf6e16f51ad85658eda04f87078bbcd1cbe9e0f9c59753807cf93",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "side",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            12,
+            -3.4
+          ],
+          "span": 28.0,
+          "width": 520,
+          "height": 1100,
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "F-standard-seat.png",
+      "image_sha256": "fc2e29a3d515ad175b28e416805a1ad2c200080a77663d15d2cea3b4325abece",
+      "model_path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__seat.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        100.0,
+        12.0,
+        -3.4
+      ],
+      "pixels_per_u_vertical": 39.285714285714285,
+      "selected_names": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "projected_bbox_px": [
+        12.500000000000014,
+        163.74285714285713,
+        490.5285714285714,
+        1021.4285714285714
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        126.42857142857144,
+        1021.4285714285714
+      ],
+      "visible_subpixels": 139266,
+      "textures": [
+        {
+          "sha256": "74e1474b6ae12d34f1e31163df3ccd76c6c08acd2f76f622f6648d092fa46858",
+          "size": [
+            48,
+            144
+          ]
+        },
+        {
+          "sha256": "75c7193e1640fd67b4ea0568d5313e5ab1981dd887d6b70e284c6341e46d25f7",
+          "size": [
+            16,
+            32
+          ]
+        }
+      ],
+      "render_seconds": 0.811,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "M-flesh-high-seat",
+      "inputs": {
+        "model_sha256": "95e8aa9a02bd06e5f6f3a8960088fa24c0ac21be5ba94d4bb9e8cfd4f94e6b83",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "side",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            12,
+            -3.4
+          ],
+          "span": 28.0,
+          "width": 520,
+          "height": 1100,
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "M-flesh-high-seat.png",
+      "image_sha256": "a4cd72ef985ad3ff95e1dc705a528b35c10324219f2fe3480788b06a08de6fbd",
+      "model_path": "docs/experience-design/design-person/01-01/body-r3/models/M-flesh-high__seat.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        100.0,
+        12.0,
+        -3.4
+      ],
+      "pixels_per_u_vertical": 39.285714285714285,
+      "selected_names": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "projected_bbox_px": [
+        8.57142857142857,
+        105.40357142857141,
+        507.8142857142857,
+        1021.4285714285714
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        126.42857142857144,
+        1021.4285714285714
+      ],
+      "visible_subpixels": 178421,
+      "textures": [
+        {
+          "sha256": "d73191c52772dcdcbef3785d492e863b315162a33ab0723c52dfe1e93ace7bad",
+          "size": [
+            48,
+            176
+          ]
+        }
+      ],
+      "render_seconds": 0.923,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "F-flesh-high-seat",
+      "inputs": {
+        "model_sha256": "3df475a28ed8400249e85f08f155dac9e27ac6438420b32b57de47d69db1216d",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "side",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "center": [
+            0,
+            12,
+            -3.4
+          ],
+          "span": 28.0,
+          "width": 520,
+          "height": 1100,
+          "selected_names": [
+            "head",
+            "neck",
+            "chest",
+            "abdomen",
+            "pelvis",
+            "breast_R",
+            "breast_L",
+            "arm_R_upper",
+            "arm_R_lower",
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb",
+            "arm_L_upper",
+            "arm_L_lower",
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb",
+            "leg_R_thigh",
+            "leg_R_shin",
+            "leg_R_foot",
+            "leg_L_thigh",
+            "leg_L_shin",
+            "leg_L_foot"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "F-flesh-high-seat.png",
+      "image_sha256": "ccc3bed53771fae6ae8f0579035c8add2ec7cce46e3b180715af9c995d7f61ae",
+      "model_path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-flesh-high__seat.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        100.0,
+        12.0,
+        -3.4
+      ],
+      "pixels_per_u_vertical": 39.285714285714285,
+      "selected_names": [
+        "head",
+        "neck",
+        "chest",
+        "abdomen",
+        "pelvis",
+        "breast_R",
+        "breast_L",
+        "arm_R_upper",
+        "arm_R_lower",
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb",
+        "arm_L_upper",
+        "arm_L_lower",
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb",
+        "leg_R_thigh",
+        "leg_R_shin",
+        "leg_R_foot",
+        "leg_L_thigh",
+        "leg_L_shin",
+        "leg_L_foot"
+      ],
+      "projected_bbox_px": [
+        12.500000000000014,
+        147.0464285714285,
+        490.5285714285714,
+        1021.4285714285714
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        126.42857142857144,
+        1021.4285714285714
+      ],
+      "visible_subpixels": 163962,
+      "textures": [
+        {
+          "sha256": "122e6add3eb8154675dd9625bd368833fd2e04cbe881d502cd05b81e20275dc3",
+          "size": [
+            48,
+            176
+          ]
+        },
+        {
+          "sha256": "75c7193e1640fd67b4ea0568d5313e5ab1981dd887d6b70e284c6341e46d25f7",
+          "size": [
+            16,
+            32
+          ]
+        }
+      ],
+      "render_seconds": 0.942,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "M-standard-hand-R",
+      "inputs": {
+        "model_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "oblique",
+          "direction": [
+            0.8,
+            0.22,
+            -1.0
+          ],
+          "center": [
+            5.3845396212418315,
+            12.227363505232395,
+            -0.39574057584724665
+          ],
+          "span": 6.0,
+          "width": 600,
+          "height": 800,
+          "selected_names": [
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "M-standard-hand-R.png",
+      "image_sha256": "c15254e7e5ea431b4498f95da6e28c6b63a1ffd3c266a92961ca1239db319377",
+      "model_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        66.95215249318986,
+        29.158457045018103,
+        -77.35525666578226
+      ],
+      "pixels_per_u_vertical": 133.33333333333334,
+      "selected_names": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb"
+      ],
+      "projected_bbox_px": [
+        75.03794950077958,
+        154.89520705775575,
+        474.62497345304723,
+        642.6179262037607
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        827.6535820786431,
+        1923.8669483103272
+      ],
+      "visible_subpixels": 122945,
+      "textures": [
+        {
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size": [
+            48,
+            96
+          ]
+        }
+      ],
+      "render_seconds": 0.336,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "M-standard-hand-L",
+      "inputs": {
+        "model_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "oblique",
+          "direction": [
+            0.8,
+            0.22,
+            -1.0
+          ],
+          "center": [
+            -5.3845396212418315,
+            12.227363505232395,
+            -0.39574057584724665
+          ],
+          "span": 6.0,
+          "width": 600,
+          "height": 800,
+          "selected_names": [
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "M-standard-hand-L.png",
+      "image_sha256": "4dba3562056414d3ce7e94573d57c397e1e9d511635fea0c6bce570a84cfc78d",
+      "model_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        56.18307325070619,
+        29.158457045018103,
+        -77.35525666578226
+      ],
+      "pixels_per_u_vertical": 133.33333333333334,
+      "selected_names": [
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ],
+      "projected_bbox_px": [
+        75.03794950077955,
+        131.5688522437885,
+        459.03746973972426,
+        638.8543939366743
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        -293.5781628381394,
+        2075.7363847340325
+      ],
+      "visible_subpixels": 140157,
+      "textures": [
+        {
+          "sha256": "b604b5dd9248e156fe0ce1bdd4d67b0da67f849d2cc5727d85a0b2f688353a20",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "816868f0514a43ddb91d1c2f202f14772a499d8437e25920010f1ccadab3db06",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "2613f8f69f9b93f1cd7b815bef66ebfd5e178d61d0719bf2655cd9d27810ebef",
+          "size": [
+            48,
+            96
+          ]
+        }
+      ],
+      "render_seconds": 0.395,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "F-standard-hand-R",
+      "inputs": {
+        "model_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "oblique",
+          "direction": [
+            0.8,
+            0.22,
+            -1.0
+          ],
+          "center": [
+            4.889033123458485,
+            11.900817390377888,
+            -0.3639713440718202
+          ],
+          "span": 6.0,
+          "width": 600,
+          "height": 800,
+          "selected_names": [
+            "hand_R_palm",
+            "hand_R_index",
+            "hand_R_middle",
+            "hand_R_ring",
+            "hand_R_little",
+            "hand_R_thumb"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "F-standard-hand-R.png",
+      "image_sha256": "4acc937e69b932df062665c6fb4ab57be5dba4e4b811b1dc0e7c9f7351e89ef2",
+      "model_path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        66.4566459954065,
+        28.831910930163595,
+        -77.32348743400684
+      ],
+      "pixels_per_u_vertical": 133.33333333333334,
+      "selected_names": [
+        "hand_R_palm",
+        "hand_R_index",
+        "hand_R_middle",
+        "hand_R_ring",
+        "hand_R_little",
+        "hand_R_thumb"
+      ],
+      "projected_bbox_px": [
+        120.39909119516668,
+        172.20402269199315,
+        457.5351876841263,
+        625.2163649009171
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        778.7096504465565,
+        1888.5038971679478
+      ],
+      "visible_subpixels": 95934,
+      "textures": [
+        {
+          "sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "75c7193e1640fd67b4ea0568d5313e5ab1981dd887d6b70e284c6341e46d25f7",
+          "size": [
+            16,
+            32
+          ]
+        }
+      ],
+      "render_seconds": 0.269,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    },
+    {
+      "id": "F-standard-hand-L",
+      "inputs": {
+        "model_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+        "view": {
+          "name": "oblique",
+          "direction": [
+            0.8,
+            0.22,
+            -1.0
+          ],
+          "center": [
+            -4.889033123458485,
+            11.900817390377888,
+            -0.3639713440718202
+          ],
+          "span": 6.0,
+          "width": 600,
+          "height": 800,
+          "selected_names": [
+            "hand_L_palm",
+            "hand_L_index",
+            "hand_L_middle",
+            "hand_L_ring",
+            "hand_L_little",
+            "hand_L_thumb"
+          ]
+        },
+        "variant": "plain",
+        "supersample": 1
+      },
+      "image": "F-standard-hand-L.png",
+      "image_sha256": "b74697eed1bc722c43bf435bcb9edd74796a3690db2de7297b4b7995aa125f7c",
+      "model_path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+      "projection": "orthographic",
+      "camera_position_u": [
+        56.67857974848954,
+        28.831910930163595,
+        -77.32348743400684
+      ],
+      "pixels_per_u_vertical": 133.33333333333334,
+      "selected_names": [
+        "hand_L_palm",
+        "hand_L_index",
+        "hand_L_middle",
+        "hand_L_ring",
+        "hand_L_little",
+        "hand_L_thumb"
+      ],
+      "projected_bbox_px": [
+        115.9838779409138,
+        154.8824341864689,
+        418.96861651326174,
+        622.0284158805221
+      ],
+      "clipped_vertex_count": 0,
+      "floor_origin_px": [
+        -239.34194273812798,
+        2026.39771118825
+      ],
+      "visible_subpixels": 108004,
+      "textures": [
+        {
+          "sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005",
+          "size": [
+            48,
+            96
+          ]
+        },
+        {
+          "sha256": "75c7193e1640fd67b4ea0568d5313e5ab1981dd887d6b70e284c6341e46d25f7",
+          "size": [
+            16,
+            32
+          ]
+        }
+      ],
+      "render_seconds": 0.299,
+      "exact_saved_cube_geometry": true,
+      "image_retouching": false,
+      "texture_filter": "nearest; actual saved per-face UV winding",
+      "light_rig": [
+        {
+          "name": "Key",
+          "direction": [
+            -35,
+            39.8,
+            -44.9
+          ],
+          "strength": 0.57,
+          "samples_disk": [
+            [
+              0.04,
+              0.0
+            ],
+            [
+              -0.05108641443006843,
+              0.046799340387224435
+            ],
+            [
+              0.007819594537972234,
+              -0.08910024658361904
+            ],
+            [
+              0.06439111656549888,
+              0.08398680912767395
+            ],
+            [
+              -0.11816561823785143,
+              -0.020901834045517396
+            ],
+            [
+              0.11193678911073701,
+              -0.07120502260078558
+            ],
+            [
+              -0.037440665306140174,
+              0.13927740872601554
+            ],
+            [
+              -0.07140340923459557,
+              -0.13748291948339209
+            ]
+          ]
+        },
+        {
+          "name": "Fill",
+          "direction": [
+            45,
+            7.8,
+            -14.9
+          ],
+          "strength": 0.2,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        },
+        {
+          "name": "Rim",
+          "direction": [
+            10,
+            26.8,
+            42.1
+          ],
+          "strength": 0.23,
+          "samples_disk": [
+            [
+              0.09,
+              0.0
+            ],
+            [
+              -0.11494443246765394,
+              0.10529851587125497
+            ]
+          ]
+        }
+      ],
+      "ambient": 0.38,
+      "variant": "plain"
+    }
+  ],
+  "figures": [
+    {
+      "figure": "figures/measurement-standing.png",
+      "annotations": [
+        {
+          "case": "M-standard",
+          "view": "front",
+          "name": "肩",
+          "world_xyz_u": [
+            -3.8,
+            22.2,
+            0.0
+          ],
+          "figure_pixel": [
+            559.1176470588235,
+            676.4705882352941
+          ],
+          "label_y": 676.4705882352941,
+          "value_u": 22.2
+        },
+        {
+          "case": "M-standard",
+          "view": "front",
+          "name": "目線",
+          "world_xyz_u": [
+            0.0,
+            26.975,
+            -3.0
+          ],
+          "figure_pixel": [
+            425.0,
+            507.9411764705882
+          ],
+          "label_y": 507.9411764705882,
+          "value_u": 26.975
+        },
+        {
+          "case": "M-standard",
+          "view": "front",
+          "name": "腰",
+          "world_xyz_u": [
+            0.0,
+            15.8,
+            0.0
+          ],
+          "figure_pixel": [
+            425.0,
+            902.3529411764706
+          ],
+          "label_y": 880.3529411764706,
+          "value_u": 15.8
+        },
+        {
+          "case": "M-standard",
+          "view": "front",
+          "name": "股下",
+          "world_xyz_u": [
+            0.0,
+            14.3,
+            0.0
+          ],
+          "figure_pixel": [
+            425.0,
+            955.2941176470588
+          ],
+          "label_y": 977.2941176470588,
+          "value_u": 14.3
+        },
+        {
+          "case": "M-standard",
+          "view": "side",
+          "name": "肩",
+          "world_xyz_u": [
+            3.8,
+            22.2,
+            0.0
+          ],
+          "figure_pixel": [
+            1195.0,
+            676.4705882352941
+          ],
+          "label_y": 676.4705882352941,
+          "value_u": 22.2
+        },
+        {
+          "case": "M-standard",
+          "view": "side",
+          "name": "目線",
+          "world_xyz_u": [
+            0.0,
+            26.975,
+            -3.0
+          ],
+          "figure_pixel": [
+            1300.8823529411766,
+            507.9411764705882
+          ],
+          "label_y": 507.9411764705882,
+          "value_u": 26.975
+        },
+        {
+          "case": "M-standard",
+          "view": "side",
+          "name": "腰",
+          "world_xyz_u": [
+            0.0,
+            15.8,
+            0.0
+          ],
+          "figure_pixel": [
+            1195.0,
+            902.3529411764706
+          ],
+          "label_y": 880.3529411764706,
+          "value_u": 15.8
+        },
+        {
+          "case": "M-standard",
+          "view": "side",
+          "name": "股下",
+          "world_xyz_u": [
+            0.0,
+            14.3,
+            0.0
+          ],
+          "figure_pixel": [
+            1195.0,
+            955.2941176470588
+          ],
+          "label_y": 977.2941176470588,
+          "value_u": 14.3
+        },
+        {
+          "case": "F-standard",
+          "view": "front",
+          "name": "肩",
+          "world_xyz_u": [
+            -3.4,
+            21.3,
+            0.0
+          ],
+          "figure_pixel": [
+            2085.0,
+            708.2352941176471
+          ],
+          "label_y": 708.2352941176471,
+          "value_u": 21.3
+        },
+        {
+          "case": "F-standard",
+          "view": "front",
+          "name": "目線",
+          "world_xyz_u": [
+            0.0,
+            25.8625,
+            -2.9
+          ],
+          "figure_pixel": [
+            1965.0,
+            547.2058823529412
+          ],
+          "label_y": 547.2058823529412,
+          "value_u": 25.8625
+        },
+        {
+          "case": "F-standard",
+          "view": "front",
+          "name": "腰",
+          "world_xyz_u": [
+            0.0,
+            15.2,
+            0.0
+          ],
+          "figure_pixel": [
+            1965.0,
+            923.529411764706
+          ],
+          "label_y": 901.529411764706,
+          "value_u": 15.2
+        },
+        {
+          "case": "F-standard",
+          "view": "front",
+          "name": "股下",
+          "world_xyz_u": [
+            0.0,
+            13.7,
+            0.0
+          ],
+          "figure_pixel": [
+            1965.0,
+            976.4705882352941
+          ],
+          "label_y": 998.4705882352941,
+          "value_u": 13.7
+        },
+        {
+          "case": "F-standard",
+          "view": "side",
+          "name": "肩",
+          "world_xyz_u": [
+            3.4,
+            21.3,
+            0.0
+          ],
+          "figure_pixel": [
+            2735.0,
+            708.2352941176471
+          ],
+          "label_y": 708.2352941176471,
+          "value_u": 21.3
+        },
+        {
+          "case": "F-standard",
+          "view": "side",
+          "name": "目線",
+          "world_xyz_u": [
+            0.0,
+            25.8625,
+            -2.9
+          ],
+          "figure_pixel": [
+            2837.3529411764707,
+            547.2058823529412
+          ],
+          "label_y": 547.2058823529412,
+          "value_u": 25.8625
+        },
+        {
+          "case": "F-standard",
+          "view": "side",
+          "name": "腰",
+          "world_xyz_u": [
+            0.0,
+            15.2,
+            0.0
+          ],
+          "figure_pixel": [
+            2735.0,
+            923.529411764706
+          ],
+          "label_y": 901.529411764706,
+          "value_u": 15.2
+        },
+        {
+          "case": "F-standard",
+          "view": "side",
+          "name": "股下",
+          "world_xyz_u": [
+            0.0,
+            13.7,
+            0.0
+          ],
+          "figure_pixel": [
+            2735.0,
+            976.4705882352941
+          ],
+          "label_y": 998.4705882352941,
+          "value_u": 13.7
+        }
+      ],
+      "sha256": "072b9cead82e4aa2772f0611c394f5edde79b7cb090bb2f54eac2d24ce66b3bd",
+      "pixel_size": [
+        3200,
+        2000
+      ]
+    },
+    {
+      "figure": "figures/measurement-seated.png",
+      "annotations": [
+        {
+          "case": "M-standard",
+          "thigh_plane_y_u": 6.091999999999999,
+          "head_top_y_u": 22.792,
+          "sitting_height_u": 16.700000000000003,
+          "plane_figure_y": 1102.1,
+          "head_figure_pixel": [
+            308.42857142857144,
+            446.02857142857135
+          ]
+        },
+        {
+          "case": "F-standard",
+          "thigh_plane_y_u": 5.831999999999998,
+          "head_top_y_u": 21.832,
+          "sitting_height_u": 16.000000000000004,
+          "plane_figure_y": 1112.3142857142857,
+          "head_figure_pixel": [
+            1078.4285714285716,
+            483.74285714285713
+          ]
+        },
+        {
+          "case": "M-flesh-high",
+          "thigh_plane_y_u": 5.516999999999999,
+          "head_top_y_u": 23.317,
+          "sitting_height_u": 17.8,
+          "plane_figure_y": 1124.6892857142857,
+          "head_figure_pixel": [
+            1848.4285714285716,
+            425.4035714285714
+          ]
+        },
+        {
+          "case": "F-flesh-high",
+          "thigh_plane_y_u": 5.256999999999998,
+          "head_top_y_u": 22.257,
+          "sitting_height_u": 17.000000000000004,
+          "plane_figure_y": 1134.9035714285715,
+          "head_figure_pixel": [
+            2618.4285714285716,
+            467.0464285714285
+          ]
+        }
+      ],
+      "sha256": "30c4427fc6ba2f0c0f3bddf2c3bae8860bb71220888276103c66fbe213ff67b4",
+      "pixel_size": [
+        3200,
+        2000
+      ]
+    },
+    {
+      "figure": "figures/measurement-hands.png",
+      "annotations": [
+        {
+          "case": "M-standard",
+          "side": "R",
+          "name": "W",
+          "world_xyz_u": [
+            5.2760095102,
+            13.8291340994,
+            0.0
+          ],
+          "figure_pixel": [
+            423.3374134333125,
+            501.00733020045845
+          ]
+        },
+        {
+          "case": "M-standard",
+          "side": "R",
+          "name": "C",
+          "world_xyz_u": [
+            5.384539621241831,
+            13.213629253767369,
+            5.551115123125783e-17
+          ],
+          "figure_pixel": [
+            412.037709620252,
+            583.4203420893264
+          ]
+        },
+        {
+          "case": "M-standard",
+          "side": "R",
+          "name": "N",
+          "world_xyz_u": [
+            4.448972255880234,
+            13.048663484983786,
+            1.665334536937735e-17
+          ],
+          "figure_pixel": [
+            509.445092919407,
+            591.904514758721
+          ]
+        },
+        {
+          "case": "M-standard",
+          "side": "L",
+          "name": "W",
+          "world_xyz_u": [
+            -5.2760095102,
+            13.8291340994,
+            0.0
+          ],
+          "figure_pixel": [
+            1170.7380058071913,
+            504.06839167615135
+          ]
+        },
+        {
+          "case": "M-standard",
+          "side": "L",
+          "name": "C",
+          "world_xyz_u": [
+            -5.384539621241832,
+            13.21362925376737,
+            6.938893903907228e-17
+          ],
+          "figure_pixel": [
+            1182.037709620252,
+            583.4203420893261
+          ]
+        },
+        {
+          "case": "M-standard",
+          "side": "L",
+          "name": "N",
+          "world_xyz_u": [
+            -4.448972255880234,
+            13.048663484983786,
+            1.665334536937735e-17
+          ],
+          "figure_pixel": [
+            1084.6303263210968,
+            618.2919310483811
+          ]
+        },
+        {
+          "case": "F-standard",
+          "side": "R",
+          "name": "W",
+          "world_xyz_u": [
+            4.7891854213,
+            13.4215379759,
+            0.0
+          ],
+          "figure_pixel": [
+            1965.0795813622299,
+            512.3404476617659
+          ]
+        },
+        {
+          "case": "F-standard",
+          "side": "R",
+          "name": "C",
+          "world_xyz_u": [
+            4.889033123458485,
+            12.855273517917981,
+            5.551115123125783e-17
+          ],
+          "figure_pixel": [
+            1954.6838538542142,
+            588.1604185995243
+          ]
+        },
+        {
+          "case": "F-standard",
+          "side": "R",
+          "name": "N",
+          "world_xyz_u": [
+            4.1750475025246345,
+            12.729378589109455,
+            2.3592239273284597e-17
+          ],
+          "figure_pixel": [
+            2029.021067424622,
+            594.6351819524837
+          ]
+        },
+        {
+          "case": "F-standard",
+          "side": "L",
+          "name": "W",
+          "world_xyz_u": [
+            -4.7891854213,
+            13.4215379759,
+            0.0
+          ],
+          "figure_pixel": [
+            2714.2881263461986,
+            515.1566242194034
+          ]
+        },
+        {
+          "case": "F-standard",
+          "side": "L",
+          "name": "C",
+          "world_xyz_u": [
+            -4.889033123458486,
+            12.855273517917981,
+            5.551115123125783e-17
+          ],
+          "figure_pixel": [
+            2724.6838538542142,
+            588.1604185995243
+          ]
+        },
+        {
+          "case": "F-standard",
+          "side": "L",
+          "name": "N",
+          "world_xyz_u": [
+            -4.1750475025246345,
+            12.729378589109455,
+            2.3592239273284597e-17
+          ],
+          "figure_pixel": [
+            2650.3466402838067,
+            614.7729470156453
+          ]
+        }
+      ],
+      "sha256": "e78111ca78200943855d98327de4861b4e1a464f9e697a7463325ca53a7dbc73",
+      "pixel_size": [
+        3200,
+        2000
+      ]
+    }
+  ],
+  "clipped_vertices_total": 0,
+  "visual_review": {
+    "status": "PASS",
+    "reviewed_at_client_date": "2026-12-13",
+    "method": "Each 3200x2000 figure viewed at 1600x1000; standing plate re-reviewed after separating waist and inseam callouts.",
+    "notes": [
+      "All 12 saved model renders have zero clipped vertices; all plates use matching per-group orthographic scale and identical lighting.",
+      "Standing: floor and origin, head-top arrow, shoulder pivot, empty-face eye line, waist and design-inseam annotation endpoints inspected; four u/m rows are legible without overlap.",
+      "Seated: four identical-scale originals, actual thigh-bottom plane and headtop markers inspected; static reference visibly distinguished from untested chair contact.",
+      "Hands: R/L wrist, palm center and transformed local north-face centers inspected; all world coordinates and axis legends are legible. Internal reference points are explicitly annotated as see-through."
+    ]
+  },
+  "source_hash_readback": "PASS: all 12 render input hashes match current saved originals"
+}

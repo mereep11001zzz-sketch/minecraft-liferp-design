@@ -1,0 +1,82 @@
+{
+  "scope": "Read-only independent recovery audit; no model or texture edits and no regeneration",
+  "source_commit": "190a155",
+  "source_root": "/workspace/scratch/c9d118aa667a/liferp-design",
+  "uv": {
+    "saved_model_hash_checks": 270,
+    "serialized_face_perimeter_checks": 45984,
+    "new_chest_face_perimeter_checks": 1968,
+    "new_chest_opaque_gutter_failures": 0,
+    "opaque_inherited_gutter_model_count": 30,
+    "opaque_inherited_gutter_face_count": 120,
+    "affected_parts": {
+      "abdomen": 120
+    },
+    "affected_models": [
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large-mid__T.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large-mid__measurement.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large__T.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large__measurement.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-opening-10__T.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-opening-10__measurement.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-opening-6__T.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-opening-6__measurement.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-small-mid__T.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-small-mid__measurement.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-small__T.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-small__measurement.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__T.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-braced.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-forward.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-imposing.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-natural.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-upright.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-weight_shift.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/uv/F-cube-large__checker.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/uv/F-cube-large__line.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/uv/F-cube-small__checker.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/uv/F-cube-small__line.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/uv/F-standard__checker.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/uv/F-standard__line.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/uv/M-standard__checker.bbmodel",
+      "docs/experience-design/design-person/01-01/final-review-r1/models/uv/M-standard__line.bbmodel",
+      "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel",
+      "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel"
+    ],
+    "edge_case_summary": "All 120 affected face gutters are abdomen east/west/up/down, inherited body atlas; no opaque corner failures. UV rectangles are separated >=1px and do not overlap. Alpha transparency is a different property from UV rectangle separation.",
+    "verified_blank_uniform_8x8_face_count": 262,
+    "per_face_pixel_budget_mismatches": 0,
+    "model_hash_mismatches": 0
+  },
+  "measurement": {
+    "rows_independently_recomputed": 92,
+    "static_seat_rows": 86,
+    "max_delta_u": 0,
+    "hash_mismatches": 0,
+    "fields": "world bounds, total height/axis length, floor, waist high, body width/depth, static sitting height"
+  },
+  "age": {
+    "cases": 51,
+    "source_originals_hash_checked": 48,
+    "same_age_height_groups": 16,
+    "issues": [],
+    "invariants": "Same-age low/center/high preserve non-bust X/Z sizes and all rotations; head/neck/pelvis/hand/foot dimensions unchanged. All referenced source and output hashes match."
+  },
+  "documentation_correction": {
+    "file": "docs/experience-design/design-person/01-01/final-review-r1/uv-design.md",
+    "line": 42,
+    "current": "| 面間余白 | 同じ画像の面矩形どうしに最低1pxの透明な間隔 |",
+    "proposed": "| 面間余白 | 同じ画像の面矩形どうしに最低1pxの未割当て領域。画像の透明度とは別に検査 |",
+    "additional_paragraph": "面間余白のPASSはUV矩形の間隔を指す。新胸の専用画像には1px以上の透明余白を設ける。保持した身体画像では、過去に胴のUVを縮めた部分の未使用画素が不透明のまま残る。今回の照合では30原本・胴120面に該当し、使用面の重なりはない。身体画像のバイト列は原本保持のため変更しない。",
+    "line15_new_chest_transparent_gutter_claim": "Correct; no change needed",
+    "pdf_transparency_mentions": [
+      {
+        "page": 19,
+        "text": "埋まった面は透視せず、不透明な外観として描く。次の断面図で内部と包含を確認する。"
+      }
+    ],
+    "pdf_regeneration_needed_for_this_correction": false,
+    "pdf_reason": "57-page PDF says 最小余白1px / 意図しない重なりなし on page 50, not transparent gutter. Only transparent-related text is 不透明な外観 on page 19."
+  }
+}
