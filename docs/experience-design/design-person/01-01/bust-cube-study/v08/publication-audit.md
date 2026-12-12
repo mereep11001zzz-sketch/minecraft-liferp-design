@@ -45,7 +45,29 @@
 
 ## 6. GitHub保存後の照合
 
-この節は、刊行コミットから別のGitオブジェクト保管先へ取得し直した結果を追記する。保存前の検版を保存後照合へ読み替えない。
+同じ作業ブランチ `work/bust-deformation-v05` に最初の刊行コミット `074ac96f4fe83eab7e7594b771e827a8cbb10f4d` を保存。PDF・モデル・図を変えず、再取得検証の描画手順と原因記録を `1896bd3c3633a1f6d75dfbbfa0c8363ed051f9ff` へ追記した。この固定コミットを、ローカルの既存Gitオブジェクトを共用しない別の取得先にネットワークから取り直し、結果は **PASS**。
+
+| 照合対象 | 保存後の結果 |
+|---|---|
+| 成果台帳151点 | 全件のbytes・SHA-256・ローカル検版版とバイト一致 |
+| 編集原本11点 | JSONとして開き直し、29要素・左右2立方体・27要素保持・階層・テクスチャを照合 |
+| 標準のD-standard-v06 | 指定v06 D-standardとバイト一致 |
+| 保護対象4原本 | B-F2 v17・BODY-R5・v06などの固定保存点のSHA-256と一致 |
+| PDF | 24頁・3,610,595 bytes・第5節のSHA-256と一致 |
+| 全頁の再描画 | 全24頁を再描画。検版PNGとRGB全画素一致・許容誤差0 |
+| 原本ZIP | 成果台帳とSHA-256一致。内包11原本はZIP監査のとおり |
+
+最初の再描画では、ファイルのバイトが一致しているのに図の画素だけが異なった。新しいプロセス7条件で調べ、画像を含む `get_text('dict')` の後のMuPDFキャッシュ状態に依存することを確認した。検版時と同じ `get_text()` → `get_text('dict')` → `get_image_info()` → 1.2倍描画の順序へ検証をそろえると、全24頁が完全一致した。PDF・モデル・図を変更せず、比較の許容誤差も緩めていない。[原因と再現記録](data/renderer-retrieval-check.json)を参照。
+
+全件の結果は[fixed-commit-verification.json](data/fixed-commit-verification.json)、照合処理は[verify_publication.py](tools/verify_publication.py)。この照合のPASSは保存の一致を示し、外観不合格の解除・正式採用を意味しない。今回の追記は本刊行記録と保存後照合記録の2点だけで、PDF・原本・図・入力・測定値を変更していない。
+
+固定リンク：
+
+- [24頁レビューPDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1896bd3c3633a1f6d75dfbbfa0c8363ed051f9ff/docs/experience-design/design-person/01-01/bust-cube-study/v08/review.pdf)
+- [編集原本11点の索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1896bd3c3633a1f6d75dfbbfa0c8363ed051f9ff/docs/experience-design/design-person/01-01/bust-cube-study/v08/models/README.md)
+- [編集原本ZIP](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1896bd3c3633a1f6d75dfbbfa0c8363ed051f9ff/docs/experience-design/design-person/01-01/bust-cube-study/v08/editable-models.zip)
+- [v08設計索引](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1896bd3c3633a1f6d75dfbbfa0c8363ed051f9ff/docs/experience-design/design-person/01-01/bust-cube-study/v08/README.md)
+- [共通式と結果](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1896bd3c3633a1f6d75dfbbfa0c8363ed051f9ff/docs/experience-design/design-person/01-01/bust-cube-study/v08/design.md)
 
 ## 7. 最初に見る頁と停止範囲
 
