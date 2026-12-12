@@ -13,7 +13,7 @@
  "pdf":{
   "path":"docs/experience-design/design-person/01-01/final-review-r2/review.pdf",
   "relative_path":"../review.pdf",
-  "sha256":"46c17620de9eb4a20ea56e676a60dc5e6176a4a9b4915d43cc1bda7da951ce22",
+  "sha256":"5841498df9f1f7f6bd46b5d761c4afe47c9854aeaba346bb6850bd7e8a4119ea",
   "page_count":100,
   "all_pages_visually_reviewed":true
  },
@@ -36,7 +36,7 @@
   {
    "path":"docs/experience-design/design-person/01-01/final-review-r2/data/page-map.json",
    "relative_path":"page-map.json",
-   "sha256":"e3559ef0d913e31aa41e4c577c7156e0bd9f4babd898cc1b7e3263025a447d8c"
+   "sha256":"a72c32265cdd6a64a7979f0a4cd961a65186f81c4a0939c4361e1c7d9f2bdfca"
   },
   {
    "path":"docs/experience-design/design-person/01-01/final-review-r2/data/combined-audit.json",
@@ -61,7 +61,7 @@
   {
    "path":"docs/experience-design/design-person/01-01/final-review-r2/data/pdf-proof.json",
    "relative_path":"pdf-proof.json",
-   "sha256":"42a803cc3f8e3f028f91e56e9da1f0ef3cab9797fb514a176107f5f00d862009"
+   "sha256":"77dca860d1b6a5cddd2aab5f5caa90067e1064990766011ef79ce93ed39fb99e"
   }
  ],
  "interpretation_ja":[
@@ -25435,7 +25435,7 @@
     7
    ],
    "requirement_ja":"GitHub固定リンクの画像/PDF/編集原本を再取得",
-   "scope_ja":"公開保存点の固定コミット再取得は後続で実施予定。現時点では未完了。",
+   "scope_ja":"現review.pdfと一致する有効な固定取得記録が未確認のため未完了。判定理由: record_missing_or_unreadable",
    "case_ids":[],
    "pose_ids":[],
    "model_refs":[],
@@ -25464,8 +25464,13 @@
       "relative_path":"../publication-audit.md"
      }
     ],
-    "scope_ja":"公開保存点の固定コミット再取得は後続で実施予定。現時点では未完了。",
-    "not_application_roundtrip":true
+    "scope_ja":"現review.pdfと一致する有効な固定取得記録が未確認のため未完了。判定理由: record_missing_or_unreadable",
+    "not_application_roundtrip":true,
+    "fixed_content_gate":{
+     "pass":false,
+     "status":"PENDING_FIXED_COMMIT_RETRIEVAL",
+     "reason":"record_missing_or_unreadable"
+    }
    },
    "appearance_result":{
     "status":"NOT_APPLICABLE",
@@ -25484,7 +25489,7 @@
     },
     "note_ja":"実アプリは全96対象で未実施。選外の継承原本をこの行だけで新たな実アプリ必須対象に増やさず、JSON検査から合格を推定しない。"
    },
-   "limitation_ja":"ブランチURLだけを固定リンクとして扱わない。取得先コミットと画像/PDF/原本のSHAを照合してからこの行を更新する。",
+   "limitation_ja":"ブランチURLだけを固定リンクとして扱わない。PASS_FIXED_RETRIEVAL、正確な固定コミット、全100頁RGB一致、検証PDF SHAと現review.pdfの一致を満たす記録が揃うまでPENDINGを保つ。",
    "complete_requirement_gate":false,
    "formal_adoption":false
   }
@@ -25500,6 +25505,11 @@
   "passed":0
  },
  "fixed_commit_retrieval":"PENDING_FOLLOWUP",
+ "fixed_retrieval_evaluation":{
+  "pass":false,
+  "status":"PENDING_FIXED_COMMIT_RETRIEVAL",
+  "reason":"record_missing_or_unreadable"
+ },
  "all_input_combinations_verified":false,
  "formal_adoption":false,
  "complete_final_review_gate":false,

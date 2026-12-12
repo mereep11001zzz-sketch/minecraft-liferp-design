@@ -33,7 +33,7 @@ R1 `8e5c1b186dcb0016f8de5a17e5c9f615a20c761d` を起点に、同じ `work/bust-d
 - [35〜67頁の目視記録](data/pdf-visual-035-067.json)
 - [68〜100頁の目視記録と112行の寸法照合](data/pdf-visual-068-100.json)
 
-検版対象PDF：12,182,312 bytes、SHA-256 `46c17620de9eb4a20ea56e676a60dc5e6176a4a9b4915d43cc1bda7da951ce22`。目視記録は実際に見た各頁PNGのSHAを含む。PDF内リンクを固定参照へ更新する場合は画素同一を再検査し、この値も保存版に揃える。
+検版対象PDF：12,187,663 bytes、SHA-256 `5841498df9f1f7f6bd46b5d761c4afe47c9854aeaba346bb6850bd7e8a4119ea`。目視記録は実際に見た各頁PNGのSHAを含む。PDF内の720リンクを同じ原本・図を保存した `94c26c44eea2be92ff400746b58d15c0698ebdae` へ固定し、全100頁のRGB・PNG SHAが目視検版済み版と同一であることを再確認した。各原本のバイト列は一致し、頁対応のURLメタデータだけが異なる。[固定リンク差替え記録](data/pdf-fixed-link-audit.json)
 
 ## 5. 固定保存点からの再取得
 

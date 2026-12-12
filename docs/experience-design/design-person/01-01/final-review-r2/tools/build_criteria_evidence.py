@@ -1,6 +1,6 @@
 from pathlib import Path
 from collections import defaultdict, Counter
-import csv, hashlib, json, os
+import csv, hashlib, json, os, re
 
 HERE=Path(__file__).resolve().parent
 # Resolve the checkout root from this saved tool, not the caller working directory.
@@ -44,6 +44,63 @@ def unique(items):
         k=json.dumps(x,ensure_ascii=False,sort_keys=True)
         if k not in seen:out.append(x);seen.add(k)
     return out
+
+def fixed_retrieval_gate(record,current_pdf_sha256,pdf_path):
+    """Recognize only the exact successful scope recorded by verify_fixed_delivery.py.
+
+    This evaluates an existing record; it performs no retrieval and certifies
+    neither this later criteria file nor the retrieval record itself.
+    """
+    def pending(reason):
+        return {'pass':False,'status':'PENDING_FIXED_COMMIT_RETRIEVAL','reason':reason}
+    if not isinstance(record,dict):return pending('record_missing_or_unreadable')
+    if record.get('status')!='PASS_FIXED_RETRIEVAL':return pending('record_status_is_not_PASS_FIXED_RETRIEVAL')
+    commit=record.get('fixed_commit')
+    if not isinstance(commit,str) or not re.fullmatch(r'[0-9a-fA-F]{40}',commit):
+        return pending('exact_fixed_commit_SHA_missing')
+    environment=record.get('checkout_environment',{})
+    if not isinstance(environment,dict) or environment.get('head')!=commit or environment.get('head_matches_requested_commit') is not True:
+        return pending('recorded_checkout_head_does_not_match_fixed_commit')
+    summary=record.get('summary',{})
+    pdf=record.get('pdf',{})
+    files=record.get('files',[])
+    if not isinstance(summary,dict) or not isinstance(pdf,dict) or not isinstance(files,list):
+        return pending('record_schema_invalid')
+    if record.get('errors')!=[] or summary.get('error_count')!=0:
+        return pending('retrieval_errors_recorded')
+    if not files or summary.get('all_expected_file_hashes_and_sizes_match') is not True or summary.get('files_compared')!=len(files) or summary.get('expected_file_count')!=len(files):
+        return pending('file_scope_is_not_fully_matched')
+    if any(not isinstance(item,dict) or item.get('match') is not True for item in files):
+        return pending('a_recorded_file_does_not_match')
+    pdf_rows=[(i,item) for i,item in enumerate(files) if item.get('path')==pdf_path]
+    if len(pdf_rows)!=1:return pending('verified_PDF_file_record_is_not_unique')
+    pdf_index,pdf_file=pdf_rows[0]
+    if pdf_file.get('actual_sha256')!=current_pdf_sha256 or pdf_file.get('expected_sha256')!=current_pdf_sha256:
+        return pending('verified_PDF_SHA_differs_from_current_review_PDF')
+    if pdf.get('path')!=pdf_path or pdf.get('expected_page_count')!=100 or pdf.get('actual_page_count')!=100:
+        return pending('verified_PDF_is_not_the_current_100_page_target')
+    if pdf.get('all_100_RGB_hashes_match') is not True or summary.get('all_100_PDF_RGB_hashes_match') is not True or summary.get('PDF_pages_compared')!=100:
+        return pending('100_page_RGB_match_not_confirmed')
+    pages=pdf.get('pages',[])
+    if not isinstance(pages,list) or len(pages)!=100 or any(not isinstance(page,dict) or type(page.get('page')) is not int for page in pages):
+        return pending('exactly_100_page_records_required')
+    if sorted(page['page'] for page in pages)!=list(range(1,101)):
+        return pending('page_numbers_missing_or_duplicated')
+    for page in pages:
+        expected=page.get('expected_RGB_sha256'); actual=page.get('actual_RGB_sha256')
+        if page.get('match') is not True or not isinstance(expected,str) or not re.fullmatch(r'[0-9a-fA-F]{64}',expected) or actual!=expected:
+            return pending('a_page_RGB_record_does_not_match')
+        pixels=page.get('expected_pixels')
+        if not isinstance(pixels,list) or len(pixels)!=2 or any(type(n) is not int or n<=0 for n in pixels) or page.get('actual_pixels')!=pixels:
+            return pending('a_page_dimension_record_does_not_match')
+    limits=record.get('scope_limits')
+    if not isinstance(limits,list) or not limits or not all(isinstance(x,str) for x in limits):
+        return pending('recorded_scope_limits_missing')
+    return {'pass':True,'status':'PASS_FIXED_CONTENT_RETRIEVAL','fixed_commit':commit,
+            'verified_pdf_sha256':current_pdf_sha256,'verified_file_count':len(files),
+            'pdf_file_record_index':pdf_index,'verified_page_count':100,
+            'record_scope_limits':limits,'later_record_itself_independently_retrieved':False,
+            'later_criteria_file_independently_retrieved':False}
 
 MAN=load(f'{DATA}/model-manifest.json')
 CASES=load(f'{DATA}/cases-combined.json')['cases']
@@ -232,12 +289,41 @@ add('C6-current-bust-UV',[6],'新しい胸6ケースの現行UVを実際の面�
 add('C6-reference-retention',[6,7],'R1残存270原本と登録参照を一括で照合',[2,92,100],status='PASS_FILE_REFERENCE_AUDIT',refs=[r2('inherited-model-audit.json'),r2('inherited-reference-audit.json'),r2('inherited-figure-audit.json')],model_sets=[{'selection_ja':'R1の270原本。体格41/年齢51/静止38/UV診断を台帳の役割で追跡。','count':270,**r2('inherited-model-audit.json','/models')}],input_extra=[r1('cases.json'),r1('postures.json')],appearance='NOT_APPLICABLE',summary='270原本不変、8,027ハッシュ参照・履歴を含む346固有モデル、259レンダー・315図を読み直し。数に入っていることを未表現組合せの合格理由にしない。')
 add('C6-application-roundtrip',[6],'新規76＋標準/主要境界20＝96原本の実アプリ必須確認',[92,99,100],status='NOT_RUN_REQUIRED_APPLICATION',refs=[r2('application-checklist.json'),r2('application-environment.json')],model_sets=[{'selection_ja':'新規候補/姿勢/失敗原本と男女標準・主要境界/UV代表を列挙した必須96。','count':96,**r2('application-checklist.json','/models')}],input_extra=[r2('model-manifest.json')],appearance='NOT_APPLICABLE',summary='96対象を特定済み。開く→別名保存→再読込、形・回転・UV・内蔵画像の実アプリ確認は全件未実施。',limit='ブラウザ接続エラーとBlockbench WebGL起動エラーを記録。JSON成功・別レンダー・PDFを実アプリ合格にしない。完成ゲートは未通過。')
 
-# 7. Evidence, delivery, PDF proof, fixed publication remains pending.
+# 7. Evidence, delivery, PDF proof, and conditionally verified fixed content.
 add('C7-image-model-page-map',[7],'実比較画像と原本SHA・PDF100頁の同版対応',[1,2,99,100],status='PASS_ARTIFACT_CORRESPONDENCE',refs=[r2('page-map.json'),r2('pdf-proof.json'),r2('age-figures.json'),r2('bust-figures.json'),r2('posture-figures.json'),r2('supplement-figures.json')],model_sets=[{'selection_ja':'全候補台帳。図はpage-mapの298配置と個別図台帳の実原本SHAを使う。',**r2('model-manifest.json','/models'),'count':342}],input_extra=[r2('cases-combined.json'),r2('postures-combined.json'),r2('bust-cases.json','/cases')],appearance='NOT_APPLICABLE',summary='この対応表から各条件の入力・原本ID・図・PDF頁・判定へ移れる。モデル更新に伴う図は現原本のSHAで照合。',limit='参照整合は正式採用でも実アプリ再現合格でもない。固定保存点の再取得は別行。')
 add('C7-pdf-all-pages-proof',[7],'日本語PDF100頁を全頁目視し、画像と表を検版',[1,2,93,94,95,96,97,98,100],status='PASS_PDF_VISUAL_PROOF',refs=[r2('pdf-proof.json'),r2('pdf-visual-001-034.json'),r2('pdf-visual-035-067.json'),r2('pdf-visual-068-100.json')],appearance='NOT_APPLICABLE',summary='分担3記録が1〜100頁を欠番なく覆い、実見PNG SHAと現PDFに一致。図298配置と測定112行672セルを照合。',limit='PDF検版の合格だけを最終完成にしない。実アプリ96件が必須残件。')
 add('C7-packages-and-register',[7],'候補/UV原本と不成立原本を分け、再現台帳と配布原本を結ぶ',[100],status='PASS_PACKAGE_READBACK',refs=[r2('package-audit.json'),r2('package-candidate-manifest.json'),r2('package-rejected-manifest.json'),ref(f'{R2}/package-README.md'),ref(f'{R2}/models/README.md')],model_sets=[{'selection_ja':'候補/UV342をeditable-models.zip、不成立9をrejected-diagnostics.zipへ別梱包。','candidate_count':342,'rejected_count':9,**r2('model-manifest.json')}],input_extra=[ref(f'{DATA}/input-parameters-combined.csv')],appearance='NOT_APPLICABLE',summary='同原本のハッシュをZIP読戻しで照合。失敗例を候補のZIPへ混在させず、仕様・入力・測定の台帳と結ぶ。',limit='梱包済み原本の全件実アプリ再現済みという意味ではない。')
 add('C7-common-documents',[7],'索引・採否・Phase 01・ルートREADMEの参照入口を揃える',[1,2,99,100],status='PASS_LOCAL_DOCUMENT_TARGETS',refs=[ref(f'{R2}/README.md'),ref(f'{R2}/models/README.md'),ref(f'{R2}/decision-register.md'),ref(f'{R2}/design.md'),ref('docs/experience-design/phase-01-person.md'),ref(f'{BASE}/README.md'),ref('README.md')],appearance='NOT_APPLICABLE',summary='ローカルの参照先と同じR2台帳への入口を確認。確認済み/要判断/未成立/実アプリ未実施を分離。',limit='同じ固定GitHubコミットからの取得が完了するまでは公開保存点の同版一致と断言しない。')
-add('C7-fixed-commit-retrieval',[7],'GitHub固定リンクの画像/PDF/編集原本を再取得',[100],status='PENDING_FIXED_COMMIT_RETRIEVAL',refs=[ref(f'{R2}/publication-audit.md')],appearance='NOT_APPLICABLE',summary='公開保存点の固定コミット再取得は後続で実施予定。現時点では未完了。',limit='ブランチURLだけを固定リンクとして扱わない。取得先コミットと画像/PDF/原本のSHAを照合してからこの行を更新する。')
+_retrieval_path=f'{DATA}/fixed-retrieval.json'
+_retrieval_record=None
+_retrieval_read_error=None
+if (ROOT/_retrieval_path).is_file():
+    try:
+        _retrieval_record=load(_retrieval_path)
+    except (OSError,ValueError,TypeError) as exc:
+        _retrieval_read_error=type(exc).__name__
+FIXED_RETRIEVAL=fixed_retrieval_gate(_retrieval_record,digest(f'{R2}/review.pdf'),f'{R2}/review.pdf')
+if _retrieval_read_error:FIXED_RETRIEVAL['record_read_error']=_retrieval_read_error
+if FIXED_RETRIEVAL['pass']:
+    add('C7-fixed-commit-retrieval',[7],'固定コミットの画像/PDF/編集原本を再取得して内容を照合',[100],
+        status='PASS_FIXED_CONTENT_RETRIEVAL',
+        refs=[r2('fixed-retrieval.json','/fixed_commit'),r2('fixed-retrieval.json','/summary'),
+              r2('fixed-retrieval.json','/files'),r2('fixed-retrieval.json',f"/files/{FIXED_RETRIEVAL['pdf_file_record_index']}"),
+              r2('fixed-retrieval.json','/pdf/pages'),r2('fixed-retrieval.json','/scope_limits'),ref(f'{R2}/publication-audit.md')],
+        appearance='NOT_APPLICABLE',
+        summary=f"固定コミット {FIXED_RETRIEVAL['fixed_commit']} の記録対象{FIXED_RETRIEVAL['verified_file_count']}ファイルに限定して一致。再取得PDFのSHAは現review.pdfと一致し、100頁のRGBと寸法も一致。",
+        limit='取得済みの固定コミットとfiles/scope_limitsに列挙した範囲だけの判定。後から作成したfixed-retrieval.json、今回更新するcriteria、後続コミット自身を再取得済みとはしない。ブラウザの表示動作や実アプリ96件の再保存確認は証明しない。')
+    rows[-1]['numeric_result']['fixed_content_scope']={**FIXED_RETRIEVAL,
+        'record_ref':r2('fixed-retrieval.json'),'local_record_sha256':digest(_retrieval_path),
+        'local_record_hash_purpose_ja':'今回参照した証拠ファイルの同定。証拠ファイル自身が固定コミットから再取得されたという意味ではない。'}
+else:
+    _pending_refs=[ref(f'{R2}/publication-audit.md')]
+    if (ROOT/_retrieval_path).is_file():_pending_refs.append(ref(_retrieval_path))
+    add('C7-fixed-commit-retrieval',[7],'GitHub固定リンクの画像/PDF/編集原本を再取得',[100],
+        status='PENDING_FIXED_COMMIT_RETRIEVAL',refs=_pending_refs,appearance='NOT_APPLICABLE',
+        summary='現review.pdfと一致する有効な固定取得記録が未確認のため未完了。判定理由: '+FIXED_RETRIEVAL['reason'],
+        limit='ブランチURLだけを固定リンクとして扱わない。PASS_FIXED_RETRIEVAL、正確な固定コミット、全100頁RGB一致、検証PDF SHAと現review.pdfの一致を満たす記録が揃うまでPENDINGを保つ。')
+    rows[-1]['numeric_result']['fixed_content_gate']=FIXED_RETRIEVAL
 
 # Integrity validation of every explicit target, JSON Pointer, model and figure hash.
 all_errors=[]
@@ -276,7 +362,7 @@ for n,name in criteria_names.items():
     criteria.append({'criterion':n,'title_ja':name,'evidence_ids':[x['evidence_id'] for x in selected],'evidence_row_count':len(selected),
        'numeric_status_counts':dict(Counter(x['numeric_result']['status'] for x in selected)),
        'application_gate':'PENDING_REQUIRED','appearance_gate':'REVIEW_REQUIRED','formal_adoption':False,'completion_gate':False,
-       'remaining_ja':'必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。'})
+       'remaining_ja':('必須実アプリ96件は全未実施。保存候補の外観採否は要判断。固定内容の取得確認はC7記録のコミット/対象範囲だけであり、後続追記資料の自己検証ではない。' if FIXED_RETRIEVAL['pass'] else '必須実アプリ96件は全未実施。保存候補の外観採否と固定保存点の再取得を別に判断/実施する。')})
 registry_paths=[f'{DATA}/model-manifest.json',f'{DATA}/cases-combined.json',f'{DATA}/postures-combined.json',f'{DATA}/page-map.json',f'{DATA}/combined-audit.json',f'{DATA}/application-checklist.json',f'{DATA}/measurements-combined.json',f'{DATA}/input-parameters-combined.csv',f'{DATA}/pdf-proof.json']
 out={'schema':'liferp.criteria-evidence.v1','edition':'P01-01-FINAL-REVIEW-R2','unit':'1 block = 1 m = 16 u','source_R1_commit':'8e5c1b186dcb0016f8de5a17e5c9f615a20c761d','source_branch':'work/bust-deformation-v05',
  'path_convention':{'path':'repository-root relative','relative_path':'relative to this data directory','json_pointer':'RFC 6901; empty means entire JSON','pdf_pages':'1-based, current 100-page PDF'},
@@ -286,7 +372,8 @@ out={'schema':'liferp.criteria-evidence.v1','edition':'P01-01-FINAL-REVIEW-R2','
  'counts':{k:AUDIT[k] for k in ['inherited_case_count','new_case_count','measurement_case_count','inherited_pose_count','new_pose_count','static_pose_count','candidate_and_uv_model_count','rejected_diagnostic_model_count']},
  'criteria':criteria,'evidence_row_count':len(rows),'rows':rows,
  'application_gate':{'status':'PENDING_REQUIRED','required':96,'new':76,'existing_representatives':20,'open_completed':0,'save_as_completed':0,'reopen_completed':0,'passed':0},
- 'fixed_commit_retrieval':'PENDING_FOLLOWUP','all_input_combinations_verified':False,'formal_adoption':False,'complete_final_review_gate':False,
+ 'fixed_commit_retrieval':FIXED_RETRIEVAL['status'] if FIXED_RETRIEVAL['pass'] else 'PENDING_FOLLOWUP',
+ 'fixed_retrieval_evaluation':FIXED_RETRIEVAL,'all_input_combinations_verified':False,'formal_adoption':False,'complete_final_review_gate':False,
  'validation':{'pass':True,'target_paths_checked':len(PATHS),'json_pointers_checked':len(POINTERS),'distinct_explicit_model_hashes_checked':len(checked_model),'distinct_figure_hashes_checked':len(checked_fig),'all_relative_paths_resolve':True,'all_pdf_pages_in_range':True,'all_required_application_rows_pending':True,'all_112_case_ids_represented':True,'all_64_pose_ids_represented':True,'all_9_rejected_originals_separately_referenced':True,'all_pdf_figure_paths_represented':True,'errors':all_errors}}
 jsonpath=ROOT/DATA/'criteria-evidence.json';jsonpath.write_text(json.dumps(out,ensure_ascii=False,indent=1,separators=(',',':'))+'\n')
 headers=['evidence_id','criteria','requirement_ja','case_ids','pose_ids','model_ids','model_paths','model_set_references','input_references','figure_paths','pdf_pages','numeric_status','numeric_evidence_references','appearance_status','application_status','selected_required_application_count','scope_ja','limitations_ja','complete_requirement_gate']
