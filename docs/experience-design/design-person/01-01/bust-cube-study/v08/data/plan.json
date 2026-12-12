@@ -1,0 +1,162 @@
+{
+  "description_ja": "S・up/south辺の内端A・面方向による共通配置。値の自動補正や不合格例の削除はしない。",
+  "cases": [
+    {
+      "id": "D-standard-v06",
+      "label_ja": "標準 / v06 D原本",
+      "stage": "initial",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0,
+        0,
+        0
+      ],
+      "byte_identical_source": true,
+      "change_ja": "指定原本とバイト一致。配置変更なし。"
+    },
+    {
+      "id": "D-small-fixed-anchor-fail",
+      "label_ja": "小ぶり / 基準点固定・不合格",
+      "stage": "initial",
+      "edge_u": 2.4,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0,
+        0,
+        0
+      ],
+      "diagnostic_failure": true,
+      "change_ja": "一辺だけ2.40uへ。補正前の外側付け根空隙を残す。"
+    },
+    {
+      "id": "D-small",
+      "label_ja": "小ぶり",
+      "stage": "initial",
+      "edge_u": 2.4,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0.419634065079,
+        0,
+        0
+      ],
+      "change_ja": "一辺2.40u。同じ開き・面方向。基準点を片側0.419634u外へ補正し、前外端X=±3.20uを維持。"
+    },
+    {
+      "id": "D-lower-heavy",
+      "label_ja": "下に重みがある",
+      "stage": "initial",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 77,
+      "anchor_delta_u": [
+        0,
+        -0.2,
+        -0.04
+      ],
+      "change_ja": "一辺2.80u。面角65→77°、基準点を下0.20u・前0.04uへ。出幅減少も測定する。"
+    },
+    {
+      "id": "D-lower-fuller-trial",
+      "label_ja": "下に重み / 低く前へ残す比較",
+      "stage": "initial",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 60,
+      "anchor_delta_u": [
+        0,
+        -0.3,
+        0
+      ],
+      "diagnostic_failure": true,
+      "change_ja": "一辺は標準。面角60°、基準点を下へ0.30u。浅い77°例と比較し、下側の張り出しも残す。"
+    },
+    {
+      "id": "D-large",
+      "label_ja": "大きめ",
+      "stage": "remaining",
+      "edge_u": 3.0,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        -0.19,
+        0,
+        -0.08
+      ],
+      "change_ja": "一辺3.00u。同じ開き・面角。基準点を内0.19u・前0.08uへ補正。3.20uを黙って縮小した値ではなく、明示した代表点。"
+    },
+    {
+      "id": "D-inner",
+      "label_ja": "中央寄り / 接続不合格",
+      "stage": "remaining",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        -0.1,
+        0,
+        0
+      ],
+      "change_ja": "標準から基準点だけ内へ0.10u。正面の中央幅は減るが外側付け根の空隙を残す。"
+    },
+    {
+      "id": "D-outer",
+      "label_ja": "外寄り",
+      "stage": "remaining",
+      "edge_u": 2.8,
+      "yaw_deg": 14,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0.1,
+        0,
+        -0.1
+      ],
+      "change_ja": "基準点を外0.10u、ハの字8→14°。背面を収めるため前へ0.10u補正。"
+    },
+    {
+      "id": "D-higher-tip",
+      "label_ja": "先端が高め",
+      "stage": "remaining",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 55,
+      "anchor_delta_u": [
+        0,
+        0,
+        0
+      ],
+      "change_ja": "一辺・基準点・開きを標準と同じにして面角65→55°。専用形状は追加しない。"
+    },
+    {
+      "id": "D-large-outer",
+      "label_ja": "大きめ＋外寄り / 不合格",
+      "stage": "combined",
+      "edge_u": 3.0,
+      "yaw_deg": 14,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        -0.09,
+        0,
+        -0.18
+      ],
+      "change_ja": "大きめの補正(-0.19,0,-0.08)と外寄りの補正(+0.10,0,-0.10)を加算。値を変えず角・背面の失敗を残す。"
+    },
+    {
+      "id": "D-small-low",
+      "label_ja": "小ぶり＋低め",
+      "stage": "combined",
+      "edge_u": 2.4,
+      "yaw_deg": 8,
+      "pitch_deg": 77,
+      "anchor_delta_u": [
+        0.419634065079,
+        -0.2,
+        -0.04
+      ],
+      "change_ja": "小ぶりの外補正と低め77°の位置補正を加算。"
+    }
+  ]
+}

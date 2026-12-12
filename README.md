@@ -4,13 +4,21 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
+## 現在の追加比較｜2立方体・角基準の形の差 v08
+
+**v06 D-standard（修正前）を見た目の基準として保持し、一辺・基準点・面方向から7代表点＋複合2点を比較したv08。正式採用なし。** 白丸はup/south共有辺と側面断面の交点。v06の辺全体は胸郭内だったため、標準原本はバイト保持。v07の前方移動DとUは比較履歴へ戻し、先端面の全面露出条件を撤回した。
+
+[レビューPDF・A3横24頁](docs/experience-design/design-person/01-01/bust-cube-study/v08/review.pdf) ／ [索引・結果](docs/experience-design/design-person/01-01/bust-cube-study/v08/README.md) ／ [編集原本11点](docs/experience-design/design-person/01-01/bust-cube-study/v08/models/README.md) ／ [編集原本ZIP](docs/experience-design/design-person/01-01/bust-cube-study/v08/editable-models.zip) ／ [設計式と失敗位置](docs/experience-design/design-person/01-01/bust-cube-study/v08/design.md) ／ [刊行記録](docs/experience-design/design-person/01-01/bust-cube-study/v08/publication-audit.md)。最初は **2頁→4・5頁→6頁→8頁**。小ぶり・外寄り・小ぶり＋低めは比較条件に合格。大きめ・高め・低めの重み表現には外観不合格が残り、中央寄りと大きめ＋外寄りは幾何も不成立。不合格図と最初に崩れる条件を保存した。B-F2 v17・BODY-R5・旧版は保持し、MOD実装・01-02へ進まない。
+
+### 比較履歴｜下向き配置比較 v07（当時の記録）
+
 **下向き配置比較 v07：D-standard 1体だけを修正。トップ面の四隅・四辺・全面露出は通過、付け根に空きが残り総合不合格。正式採用なし。** 上向きは最新レビュー「形はとてもいい」を優先し、v06原本をそのまま見た目の基準に保持する。全サイズの接続合格とは扱わない。
 
 [レビューPDF・A3横12頁](docs/experience-design/design-person/01-01/bust-cube-study/v07/review.pdf) ／ [索引と結果](docs/experience-design/design-person/01-01/bust-cube-study/v07/README.md) ／ [編集原本1体・比較用2原本](docs/experience-design/design-person/01-01/bust-cube-study/v07/models/README.md) ／ [設計と失敗位置](docs/experience-design/design-person/01-01/bust-cube-study/v07/design.md) ／ [刊行記録](docs/experience-design/design-person/01-01/bust-cube-study/v07/publication-audit.md)。最初は **3頁→4頁→5・6頁→8・9頁**。面の改善と接続の不成立を分け、標準が通っていないため大小・中間角度・Lean・薄い胸郭への新規展開を止めた。v06の上向き5点を含む12原本、B-F2 v17、BODY-R5は保持。MOD実装・正式採用・01-02へ進まない。
 
 ### 前の追加比較｜v06（当時の記録）
 
-上向きの現在の見た目評価は、上記v07の最新レビューを優先する。
+以下はv06・v07当時の記録。現在の見た目基準と条件は冒頭のv08を優先する。
 
 **追加比較 BUST-SIZE-SHAPE v06：立方体一辺・ハの字の開き・トップ面の上下角を独立入力にした12例。全12例外観不合格・正式採用なし。** 胸郭接続などの数値の形状条件は4例通過・8例不通過。サイズは一辺で変更し、出幅は結果として測定する。サイズから角度への自動連動や選択式の型にはしない。寸法・角度は検証値で、採用値・許容範囲は未設定。
 
@@ -50,7 +58,7 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ### 作業履歴｜P01-01-COMP-R1の棚卸し
 
-以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。設計基盤はBODY-R5、現在の追加比較は冒頭の下向き配置比較 v07を参照する。
+以下はBODY-R1着手前の記録。当時の未完事項・次の作業を残す。設計基盤はBODY-R5、現在の追加比較は冒頭の角基準比較 v08を参照する。
 
 **P01-01-COMP-R1：完成条件7項目と成人15案の棚卸しを整理。01-01全体は未完成。** 最新の標準候補は男性B-M2 v16・女性B-F2 v17で、採用未判定。旧成人15案は別系列の比較履歴として、11案を差分規則の再検証候補、4案を参考に分類した。最新2体の56箱×2姿勢＝112行の寸法と、336面の整数UVを読み取り照合した。
 

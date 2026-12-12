@@ -1,0 +1,2362 @@
+{
+  "edition": "P01-01-BUST-ANCHOR-v08",
+  "source_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+  "method": "Fixed rotations, affine cuboid halfspace bounds in t; exact event formulas and 4D linear programming, without grid scans.",
+  "numeric_tolerance_u": 1e-08,
+  "lp_feasibility_tolerance": 1e-09,
+  "left_right": "All paths preserve reflection symmetry; R-side event positions have mirrored L-side counterparts.",
+  "paths": [
+    {
+      "id": "fixed-anchor-shrink",
+      "start_id": "D-standard-v06",
+      "end_id": "D-small-fixed-anchor-fail",
+      "S0": 2.8,
+      "dS": -0.4,
+      "a": 8.0,
+      "b": 65.0,
+      "d0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dd": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formula": "S=2.8-0.4t; a=8; b=65; anchor delta=(0,0,0)",
+      "label_ja": "基準点を固定したまま一辺2.80→2.40u",
+      "endpoints": {
+        "D-standard-v06": {
+          "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+          "world_geometry_matches_path_endpoint": true
+        },
+        "D-small-fixed-anchor-fail": {
+          "sha256": "4d896e9f321b55b9822ee93ba332a7dd6ecd64ad6af7a4528216d6855fe06a5f",
+          "world_geometry_matches_path_endpoint": true
+        }
+      },
+      "constraints": [
+        {
+          "constraint": "up-south-edge-containment",
+          "first_boundary_t": null,
+          "linear_vertex_margins": [
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 3.3625615442989476,
+              "margin_end_u": 3.3625615442989476,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 2.8374384557010526,
+              "margin_end_u": 2.8374384557010526,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.11458244973642184,
+              "margin_end_u": 0.11458244973642184,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 3.0854175502635783,
+              "margin_end_u": 3.0854175502635783,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 6.135312136775344,
+              "margin_end_u": 5.739204909278717,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.06468786322465592,
+              "margin_end_u": 0.46079509072128344,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.5042671324246051,
+              "margin_end_u": 0.44859789204057887,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 2.695732867575395,
+              "margin_end_u": 2.7514021079594215,
+              "first_boundary_t": null
+            }
+          ]
+        },
+        {
+          "constraint": "south-root-face-containment",
+          "first_boundary_t": null,
+          "linear_vertex_margins": [
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 3.0093872818897407,
+              "margin_end_u": 3.0598407479481993,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 3.1906127181102595,
+              "margin_end_u": 3.140159252051801,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 2.396668867126042,
+              "margin_end_u": 2.5657161718223236,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 1.2033311328739593,
+              "margin_end_u": 1.0342838281776778,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 2.627547903208266,
+              "margin_end_u": 2.2685528384265723,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 0.5724520967917344,
+              "margin_end_u": 0.9314471615734279,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 3.3625615442989476,
+              "margin_end_u": 3.3625615442989476,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 2.8374384557010526,
+              "margin_end_u": 2.8374384557010526,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.11458244973642184,
+              "margin_end_u": 0.11458244973642184,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 3.0854175502635783,
+              "margin_end_u": 3.0854175502635783,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 6.135312136775344,
+              "margin_end_u": 5.739204909278717,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.06468786322465592,
+              "margin_end_u": 0.46079509072128344,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.5042671324246051,
+              "margin_end_u": 0.44859789204057887,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 2.695732867575395,
+              "margin_end_u": 2.7514021079594215,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 5.782137874366137,
+              "margin_end_u": 5.4364841129279675,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.4178621256338624,
+              "margin_end_u": 0.7635158870720322,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 2.396668867126042,
+              "margin_end_u": 2.5657161718223236,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 1.2033311328739593,
+              "margin_end_u": 1.0342838281776778,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 3.017232585896449,
+              "margin_end_u": 2.6025682807307295,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 0.18276741410355113,
+              "margin_end_u": 0.5974317192692706,
+              "first_boundary_t": null
+            }
+          ]
+        },
+        {
+          "constraint": "chest-band-back",
+          "domain_present_on_path": true,
+          "maximum_violation_u": 0.0,
+          "first_boundary_t": null,
+          "maximum_witness_xyzt": [
+            2.682137874366137,
+            20.596668867126045,
+            1.417232585896449,
+            0.0
+          ]
+        },
+        {
+          "constraint": "abdomen-band-back",
+          "domain_present_on_path": true,
+          "maximum_violation_u": 0.0,
+          "first_boundary_t": null,
+          "maximum_witness_xyzt": [
+            2.837675650916246,
+            18.2,
+            0.31052379994483975,
+            0.0
+          ]
+        },
+        {
+          "constraint": "chest-front-root-gap",
+          "first_boundary_t": 0.015305237863182252,
+          "support_projection_t_interval": [
+            0.0,
+            1.0
+          ],
+          "facets": [
+            {
+              "constraint": "chest-front-root-gap:facet-0",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.6409216312117607,
+              "first_boundary_t": 0.015305237863182252,
+              "first_contact_xyzt": [
+                3.1,
+                20.68981320811497,
+                -1.6,
+                0.015305237863182252
+              ],
+              "maximum_witness_xyzt": [
+                3.1,
+                19.32872849321671,
+                -2.2409216312117657,
+                0.23830286508349344
+              ],
+              "failure_relation": "strictly beyond contact, subject to recorded numeric tolerance"
+            },
+            {
+              "constraint": "chest-front-root-gap:facet-3",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                0.27866505742714887,
+                19.185848762113785,
+                -1.6,
+                1.0
+              ]
+            },
+            {
+              "constraint": "chest-front-root-gap:facet-4",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                0.27866505742714887,
+                21.53186228438027,
+                -1.6,
+                0.0
+              ]
+            }
+          ],
+          "N_A_rule": "Outside the projection interval the root-direction test is N/A, never zero-gap pass."
+        },
+        {
+          "constraint": "chest-lateral-root-gap",
+          "first_boundary_t": null,
+          "support_projection_t_interval": [
+            0.0,
+            0.015305237863181019
+          ],
+          "facets": [
+            {
+              "constraint": "chest-lateral-root-gap:facet-1",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                20.68981320811497,
+                -1.6,
+                0.0
+              ]
+            },
+            {
+              "constraint": "chest-lateral-root-gap:facet-3",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                18.907282316290228,
+                -1.5560109309698498,
+                0.0
+              ]
+            },
+            {
+              "constraint": "chest-lateral-root-gap:facet-4",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                20.783230010675283,
+                -1.5560109309698498,
+                0.0
+              ]
+            }
+          ],
+          "N_A_rule": "Outside the projection interval the root-direction test is N/A, never zero-gap pass."
+        },
+        {
+          "constraint": "chest-front-center-gap",
+          "first_boundary_t": null,
+          "minimum_center_gap_over_whole_path_u": 0.5573301148542977,
+          "positive_on_whole_path": true,
+          "convex_pieces": [
+            {
+              "piece": "chest-front",
+              "minimum_right_x_u": 0.27866505742714887,
+              "witness_xyzt": [
+                0.27866505742714887,
+                18.744497594528788,
+                -1.6,
+                0.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-front",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  0.27866505742714887,
+                  18.744497594528788,
+                  -1.6,
+                  0.0
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "constraint": "visible-center-gap",
+          "first_boundary_t": null,
+          "minimum_center_gap_over_whole_path_u": 0.5573301148542977,
+          "positive_on_whole_path": true,
+          "convex_pieces": [
+            {
+              "piece": "chest-front",
+              "minimum_right_x_u": 0.27866505742714887,
+              "witness_xyzt": [
+                0.27866505742714887,
+                18.744497594528788,
+                -1.6,
+                0.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-front",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  0.27866505742714887,
+                  18.744497594528788,
+                  -1.6,
+                  0.0
+                ]
+              }
+            },
+            {
+              "piece": "chest-outside-right",
+              "minimum_right_x_u": 3.1,
+              "witness_xyzt": [
+                3.1,
+                18.907282316290228,
+                -1.5560109309698498,
+                0.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-outside-right",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  3.1,
+                  18.907282316290228,
+                  -1.5560109309698498,
+                  0.0
+                ]
+              }
+            },
+            {
+              "piece": "chest-outside-left",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "chest-outside-left",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "abdomen-front",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "abdomen-front",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "abdomen-outside-right",
+              "minimum_right_x_u": 2.45,
+              "witness_xyzt": [
+                2.45,
+                18.059007063423426,
+                0.18964732987117813,
+                0.0
+              ],
+              "zero_crossing": {
+                "constraint": "abdomen-outside-right",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  2.45,
+                  18.059007063423426,
+                  0.18964732987117813,
+                  0.0
+                ]
+              }
+            },
+            {
+              "piece": "abdomen-outside-left",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "abdomen-outside-left",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "above",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "above",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "below",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "below",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            }
+          ]
+        }
+      ],
+      "first_failure_boundary_t": 0.015305237863182252,
+      "first_failure_constraints": [
+        "chest-front-root-gap"
+      ],
+      "failure_order": [
+        {
+          "constraint": "chest-front-root-gap",
+          "t": 0.015305237863182252,
+          "parameters": {
+            "edge_u": 2.793877904854727,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "first_boundary_parameters": {
+        "edge_u": 2.793877904854727,
+        "yaw_deg": 8.0,
+        "pitch_deg": 65.0,
+        "anchor_delta_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "analytic_crosscheck": {
+        "equation": "maxX at chest-front plane = Ax + S/cos(a) + tan(a)*(Az - chest.front)",
+        "source_outer_root_reach_x_u": 3.1061822604792795,
+        "source_outer_root_reach_margin_u": 0.006182260479279389,
+        "fixed_anchor_min_edge_before_slit_u": 2.7938779048547264,
+        "maximum_inward_translation_before_slit_u": 0.006182260479279389
+      },
+      "boundary_validation_probes": [
+        {
+          "t": 0.0,
+          "parameters": {
+            "edge_u": 2.8,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "edge_min_margin_u": 0.019999999999999574,
+          "south_min_margin_u": 0.019999999999999574,
+          "front_root_gap_u": 0.0,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.18276741410355113,
+          "visible_center_gap_u": 0.5573301148542977
+        },
+        {
+          "t": 0.015304237863182253,
+          "parameters": {
+            "edge_u": 2.793878304854727,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "edge_min_margin_u": 0.019999999999999574,
+          "south_min_margin_u": 0.019999999999999574,
+          "front_root_gap_u": 0.0,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.1891135352631803,
+          "visible_center_gap_u": 0.5573301148542977
+        },
+        {
+          "t": 0.015306237863182252,
+          "parameters": {
+            "edge_u": 2.793877504854727,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "edge_min_margin_u": 0.019999999999999574,
+          "south_min_margin_u": 0.019999999999999574,
+          "front_root_gap_u": 2.8741186162140053e-06,
+          "lateral_root_gap_u": null,
+          "lateral_domain_present": false,
+          "whole_cube_chest_back_margin_u": 0.1891143645917892,
+          "visible_center_gap_u": 0.5573301148542977
+        },
+        {
+          "t": 1.0,
+          "parameters": {
+            "edge_u": 2.4,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "edge_min_margin_u": 0.019999999999999574,
+          "south_min_margin_u": 0.019999999999999574,
+          "front_root_gap_u": 0.5558149956447385,
+          "lateral_root_gap_u": null,
+          "lateral_domain_present": false,
+          "whole_cube_chest_back_margin_u": 0.5974317192692706,
+          "visible_center_gap_u": 0.5573301148542977
+        }
+      ],
+      "interpretation_ja": "境界値では接触。記載したtを越えると条件違反が始まる。これはこの直線経路だけの結果で、全入力域の証明ではない。"
+    },
+    {
+      "id": "inward-anchor",
+      "start_id": "D-standard-v06",
+      "end_id": "D-inner",
+      "S0": 2.8,
+      "dS": 0.0,
+      "a": 8.0,
+      "b": 65.0,
+      "d0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dd": [
+        -0.1,
+        0.0,
+        0.0
+      ],
+      "formula": "S=2.8; a=8; b=65; anchor delta=(-0.1t,0,0)",
+      "label_ja": "基準点だけ内へ0→0.10u",
+      "endpoints": {
+        "D-standard-v06": {
+          "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+          "world_geometry_matches_path_endpoint": true
+        },
+        "D-inner": {
+          "sha256": "af0b4b193ecf037d4326232abfaee9d1905a39a3e2c3cb87fb88fecd8bc5e493",
+          "world_geometry_matches_path_endpoint": true
+        }
+      },
+      "constraints": [
+        {
+          "constraint": "up-south-edge-containment",
+          "first_boundary_t": null,
+          "linear_vertex_margins": [
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 3.3625615442989476,
+              "margin_end_u": 3.2625615442989475,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 2.8374384557010526,
+              "margin_end_u": 2.9374384557010527,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.11458244973642184,
+              "margin_end_u": 0.11458244973642184,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 3.0854175502635783,
+              "margin_end_u": 3.0854175502635783,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 6.135312136775344,
+              "margin_end_u": 6.035312136775344,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.06468786322465592,
+              "margin_end_u": 0.164687863224656,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.5042671324246051,
+              "margin_end_u": 0.5042671324246051,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 2.695732867575395,
+              "margin_end_u": 2.695732867575395,
+              "first_boundary_t": null
+            }
+          ]
+        },
+        {
+          "constraint": "south-root-face-containment",
+          "first_boundary_t": null,
+          "linear_vertex_margins": [
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 3.0093872818897407,
+              "margin_end_u": 2.909387281889741,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 3.1906127181102595,
+              "margin_end_u": 3.290612718110259,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 2.396668867126042,
+              "margin_end_u": 2.396668867126042,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 1.2033311328739593,
+              "margin_end_u": 1.2033311328739593,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 2.627547903208266,
+              "margin_end_u": 2.627547903208266,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 0.5724520967917344,
+              "margin_end_u": 0.5724520967917344,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 3.3625615442989476,
+              "margin_end_u": 3.2625615442989475,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 2.8374384557010526,
+              "margin_end_u": 2.9374384557010527,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.11458244973642184,
+              "margin_end_u": 0.11458244973642184,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 3.0854175502635783,
+              "margin_end_u": 3.0854175502635783,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 6.135312136775344,
+              "margin_end_u": 6.035312136775344,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.06468786322465592,
+              "margin_end_u": 0.164687863224656,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.5042671324246051,
+              "margin_end_u": 0.5042671324246051,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 2.695732867575395,
+              "margin_end_u": 2.695732867575395,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 5.782137874366137,
+              "margin_end_u": 5.682137874366138,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.4178621256338624,
+              "margin_end_u": 0.5178621256338625,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 2.396668867126042,
+              "margin_end_u": 2.396668867126042,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 1.2033311328739593,
+              "margin_end_u": 1.2033311328739593,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 3.017232585896449,
+              "margin_end_u": 3.017232585896449,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 0.18276741410355113,
+              "margin_end_u": 0.18276741410355113,
+              "first_boundary_t": null
+            }
+          ]
+        },
+        {
+          "constraint": "chest-band-back",
+          "domain_present_on_path": true,
+          "maximum_violation_u": 0.0,
+          "first_boundary_t": null,
+          "maximum_witness_xyzt": [
+            2.682137874366137,
+            20.596668867126045,
+            1.417232585896449,
+            0.0
+          ]
+        },
+        {
+          "constraint": "abdomen-band-back",
+          "domain_present_on_path": true,
+          "maximum_violation_u": 0.0,
+          "first_boundary_t": null,
+          "maximum_witness_xyzt": [
+            2.837675650916246,
+            18.2,
+            0.31052379994483975,
+            0.0
+          ]
+        },
+        {
+          "constraint": "chest-front-root-gap",
+          "first_boundary_t": 0.06182260479278965,
+          "support_projection_t_interval": [
+            0.0,
+            1.0
+          ],
+          "facets": [
+            {
+              "constraint": "chest-front-root-gap:facet-0",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.6675479032082627,
+              "first_boundary_t": 0.06182260479278965,
+              "first_contact_xyzt": [
+                3.1,
+                18.92799634354341,
+                -1.6,
+                0.06182260479278965
+              ],
+              "maximum_witness_xyzt": [
+                3.1,
+                19.242338196297382,
+                -2.267547903208268,
+                1.0
+              ],
+              "failure_relation": "strictly beyond contact, subject to recorded numeric tolerance"
+            },
+            {
+              "constraint": "chest-front-root-gap:facet-3",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                0.17866505742714883,
+                18.744497594528788,
+                -1.6,
+                1.0
+              ]
+            },
+            {
+              "constraint": "chest-front-root-gap:facet-4",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                0.17866505742714883,
+                21.53186228438027,
+                -1.6,
+                1.0
+              ]
+            }
+          ],
+          "N_A_rule": "Outside the projection interval the root-direction test is N/A, never zero-gap pass."
+        },
+        {
+          "constraint": "chest-lateral-root-gap",
+          "first_boundary_t": null,
+          "support_projection_t_interval": [
+            0.0,
+            0.06182260479278467
+          ],
+          "facets": [
+            {
+              "constraint": "chest-lateral-root-gap:facet-1",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                20.68981320811497,
+                -1.6,
+                0.0
+              ]
+            },
+            {
+              "constraint": "chest-lateral-root-gap:facet-3",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                18.907282316290228,
+                -1.5560109309698498,
+                0.0
+              ]
+            },
+            {
+              "constraint": "chest-lateral-root-gap:facet-4",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                20.783230010675283,
+                -1.5560109309698498,
+                0.0
+              ]
+            }
+          ],
+          "N_A_rule": "Outside the projection interval the root-direction test is N/A, never zero-gap pass."
+        },
+        {
+          "constraint": "chest-front-center-gap",
+          "first_boundary_t": null,
+          "minimum_center_gap_over_whole_path_u": 0.35733011485429766,
+          "positive_on_whole_path": true,
+          "convex_pieces": [
+            {
+              "piece": "chest-front",
+              "minimum_right_x_u": 0.17866505742714883,
+              "witness_xyzt": [
+                0.17866505742714883,
+                18.744497594528788,
+                -1.6,
+                1.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-front",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  0.17866505742714883,
+                  18.744497594528788,
+                  -1.6,
+                  1.0
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "constraint": "visible-center-gap",
+          "first_boundary_t": null,
+          "minimum_center_gap_over_whole_path_u": 0.35733011485429766,
+          "positive_on_whole_path": true,
+          "convex_pieces": [
+            {
+              "piece": "chest-front",
+              "minimum_right_x_u": 0.17866505742714883,
+              "witness_xyzt": [
+                0.17866505742714883,
+                18.744497594528788,
+                -1.6,
+                1.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-front",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  0.17866505742714883,
+                  18.744497594528788,
+                  -1.6,
+                  1.0
+                ]
+              }
+            },
+            {
+              "piece": "chest-outside-right",
+              "minimum_right_x_u": 3.1,
+              "witness_xyzt": [
+                3.1,
+                18.907282316290228,
+                -1.5560109309698498,
+                0.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-outside-right",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  3.1,
+                  18.907282316290228,
+                  -1.5560109309698498,
+                  0.0
+                ]
+              }
+            },
+            {
+              "piece": "chest-outside-left",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "chest-outside-left",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "abdomen-front",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "abdomen-front",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "abdomen-outside-right",
+              "minimum_right_x_u": 2.45,
+              "witness_xyzt": [
+                2.45,
+                18.059007063423426,
+                0.18964732987117813,
+                0.0
+              ],
+              "zero_crossing": {
+                "constraint": "abdomen-outside-right",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  2.45,
+                  18.059007063423426,
+                  0.18964732987117813,
+                  0.0
+                ]
+              }
+            },
+            {
+              "piece": "abdomen-outside-left",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "abdomen-outside-left",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "above",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "above",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "below",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "below",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            }
+          ]
+        }
+      ],
+      "first_failure_boundary_t": 0.06182260479278965,
+      "first_failure_constraints": [
+        "chest-front-root-gap"
+      ],
+      "failure_order": [
+        {
+          "constraint": "chest-front-root-gap",
+          "t": 0.06182260479278965,
+          "parameters": {
+            "edge_u": 2.8,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              -0.006182260479278966,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "first_boundary_parameters": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 65.0,
+        "anchor_delta_u": [
+          -0.006182260479278966,
+          0.0,
+          0.0
+        ]
+      },
+      "analytic_crosscheck": {
+        "equation": "maxX at chest-front plane = Ax + S/cos(a) + tan(a)*(Az - chest.front)",
+        "source_outer_root_reach_x_u": 3.1061822604792795,
+        "source_outer_root_reach_margin_u": 0.006182260479279389,
+        "fixed_anchor_min_edge_before_slit_u": 2.7938779048547264,
+        "maximum_inward_translation_before_slit_u": 0.006182260479279389
+      },
+      "boundary_validation_probes": [
+        {
+          "t": 0.0,
+          "parameters": {
+            "edge_u": 2.8,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "edge_min_margin_u": 0.019999999999999574,
+          "south_min_margin_u": 0.019999999999999574,
+          "front_root_gap_u": 0.0,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.18276741410355113,
+          "visible_center_gap_u": 0.5573301148542977
+        },
+        {
+          "t": 0.06182160479278965,
+          "parameters": {
+            "edge_u": 2.8,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              -0.006182160479278965,
+              0.0,
+              0.0
+            ]
+          },
+          "edge_min_margin_u": 0.019999999999999574,
+          "south_min_margin_u": 0.019999999999999574,
+          "front_root_gap_u": 0.0,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.18276741410355113,
+          "visible_center_gap_u": 0.5449657938957397
+        },
+        {
+          "t": 0.06182360479278965,
+          "parameters": {
+            "edge_u": 2.8,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              -0.006182360479278965,
+              0.0,
+              0.0
+            ]
+          },
+          "edge_min_margin_u": 0.019999999999999574,
+          "south_min_margin_u": 0.019999999999999574,
+          "front_root_gap_u": 7.115369722310305e-07,
+          "lateral_root_gap_u": null,
+          "lateral_domain_present": false,
+          "whole_cube_chest_back_margin_u": 0.18276741410355113,
+          "visible_center_gap_u": 0.5449653938957398
+        },
+        {
+          "t": 1.0,
+          "parameters": {
+            "edge_u": 2.8,
+            "yaw_deg": 8.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              -0.1,
+              0.0,
+              0.0
+            ]
+          },
+          "edge_min_margin_u": 0.019999999999999574,
+          "south_min_margin_u": 0.019999999999999574,
+          "front_root_gap_u": 0.6675479032082681,
+          "lateral_root_gap_u": null,
+          "lateral_domain_present": false,
+          "whole_cube_chest_back_margin_u": 0.18276741410355113,
+          "visible_center_gap_u": 0.35733011485429766
+        }
+      ],
+      "interpretation_ja": "境界値では接触。記載したtを越えると条件違反が始まる。これはこの直線経路だけの結果で、全入力域の証明ではない。"
+    },
+    {
+      "id": "outer-to-large-outer",
+      "start_id": "D-outer",
+      "end_id": "D-large-outer",
+      "S0": 2.8,
+      "dS": 0.2,
+      "a": 14.0,
+      "b": 65.0,
+      "d0": [
+        0.1,
+        0.0,
+        -0.1
+      ],
+      "dd": [
+        -0.19,
+        0.0,
+        -0.08
+      ],
+      "formula": "S=2.8+0.2t; a=14; b=65; anchor delta=(0.1-0.19t,0,-0.1-0.08t)",
+      "label_ja": "外寄りから大きめ補正を加算",
+      "endpoints": {
+        "D-outer": {
+          "sha256": "8958e1516df2736f22ec1ee3c1fb91bd5bbaf79aaf91d40b26386104ec19ffc4",
+          "world_geometry_matches_path_endpoint": true
+        },
+        "D-large-outer": {
+          "sha256": "f08a06cecfed37fd10729d885a33d07d64ab9294c7843b184525b0fb6209f294",
+          "world_geometry_matches_path_endpoint": true
+        }
+      },
+      "constraints": [
+        {
+          "constraint": "up-south-edge-containment",
+          "first_boundary_t": 0.18228062170527226,
+          "linear_vertex_margins": [
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 3.4625615442989472,
+              "margin_end_u": 3.2725615442989473,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 2.737438455701053,
+              "margin_end_u": 2.927438455701053,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.014582449736421754,
+              "margin_end_u": -0.0654175502635781,
+              "first_boundary_t": 0.18228062170527226
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 3.1854175502635784,
+              "margin_end_u": 3.265417550263578,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 6.179389577871737,
+              "margin_end_u": 6.183448723126936,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.02061042212826303,
+              "margin_end_u": 0.016551276873063347,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.6919637574154913,
+              "margin_end_u": 0.6603481365354251,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 2.5080362425845086,
+              "margin_end_u": 2.539651863464575,
+              "first_boundary_t": null
+            }
+          ]
+        },
+        {
+          "constraint": "south-root-face-containment",
+          "first_boundary_t": 0.18228062170527226,
+          "linear_vertex_margins": [
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 2.8486455903563375,
+              "margin_end_u": 2.6147944507890086,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 3.3513544096436627,
+              "margin_end_u": 3.5852055492109915,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 2.396668867126042,
+              "margin_end_u": 2.312145214777903,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 1.2033311328739593,
+              "margin_end_u": 1.2878547852220983,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 2.4768648526029113,
+              "margin_end_u": 2.5727421670933746,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 0,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 0.7231351473970888,
+              "margin_end_u": 0.6272578329066258,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 3.4625615442989472,
+              "margin_end_u": 3.2725615442989473,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 2.737438455701053,
+              "margin_end_u": 2.927438455701053,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.014582449736421754,
+              "margin_end_u": -0.0654175502635781,
+              "first_boundary_t": 0.18228062170527226
+            },
+            {
+              "vertex_index": 1,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 3.1854175502635784,
+              "margin_end_u": 3.265417550263578,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 6.179389577871737,
+              "margin_end_u": 6.183448723126936,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.02061042212826303,
+              "margin_end_u": 0.016551276873063347,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 3.580000000000002,
+              "margin_end_u": 3.580000000000002,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 0.019999999999999574,
+              "margin_end_u": 0.019999999999999574,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 0.6919637574154913,
+              "margin_end_u": 0.6603481365354251,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 2,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 2.5080362425845086,
+              "margin_end_u": 2.539651863464575,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "X",
+              "bound": "min",
+              "margin_start_u": 5.565473623929128,
+              "margin_end_u": 5.525681629616997,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "X",
+              "bound": "max",
+              "margin_start_u": 0.6345263760708728,
+              "margin_end_u": 0.6743183703830025,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Y",
+              "bound": "min",
+              "margin_start_u": 2.396668867126042,
+              "margin_end_u": 2.312145214777903,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Y",
+              "bound": "max",
+              "margin_start_u": 1.2033311328739593,
+              "margin_end_u": 1.2878547852220983,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Z",
+              "bound": "min",
+              "margin_start_u": 3.154246160281981,
+              "margin_end_u": 3.298507853892377,
+              "first_boundary_t": null
+            },
+            {
+              "vertex_index": 3,
+              "axis": "Z",
+              "bound": "max",
+              "margin_start_u": 0.04575383971801905,
+              "margin_end_u": -0.09850785389237715,
+              "first_boundary_t": 0.31715862037212217
+            }
+          ]
+        },
+        {
+          "constraint": "chest-band-back",
+          "domain_present_on_path": true,
+          "maximum_violation_u": 0.0985078538923796,
+          "first_boundary_t": 0.31715862037212816,
+          "first_contact_xyzt": [
+            2.452853249911237,
+            20.569861462158496,
+            1.6,
+            0.31715862037212816
+          ],
+          "maximum_witness_xyzt": [
+            2.425681629616997,
+            20.512145214777906,
+            1.6985078538923797,
+            1.0
+          ],
+          "failure_relation": "strictly beyond contact, subject to recorded numeric tolerance"
+        },
+        {
+          "constraint": "abdomen-band-back",
+          "domain_present_on_path": true,
+          "maximum_violation_u": 0.0,
+          "first_boundary_t": null,
+          "maximum_witness_xyzt": [
+            2.686514806656996,
+            18.2,
+            0.6523631205867709,
+            1.0
+          ]
+        },
+        {
+          "constraint": "chest-front-root-gap",
+          "first_boundary_t": 0.18228062170528336,
+          "support_projection_t_interval": [
+            0.0,
+            1.0
+          ],
+          "facets": [
+            {
+              "constraint": "chest-front-root-gap:facet-0",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                18.770512086147235,
+                -1.6,
+                1.0
+              ]
+            },
+            {
+              "constraint": "chest-front-root-gap:facet-3",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                0.36619735736829034,
+                18.697549904754496,
+                -1.6,
+                0.0
+              ]
+            },
+            {
+              "constraint": "chest-front-root-gap:facet-4",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.06541755026358231,
+              "first_boundary_t": 0.18228062170528336,
+              "first_contact_xyzt": [
+                0.3279282261749432,
+                21.78,
+                -1.6,
+                0.18228062170528336
+              ],
+              "maximum_witness_xyzt": [
+                0.17256154429894735,
+                21.78,
+                -1.6654175502635786,
+                1.0
+              ],
+              "failure_relation": "strictly beyond contact, subject to recorded numeric tolerance"
+            }
+          ],
+          "N_A_rule": "Outside the projection interval the root-direction test is N/A, never zero-gap pass."
+        },
+        {
+          "constraint": "chest-lateral-root-gap",
+          "first_boundary_t": null,
+          "support_projection_t_interval": [
+            0.0,
+            1.0
+          ],
+          "facets": [
+            {
+              "constraint": "chest-lateral-root-gap:facet-1",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                19.005950269973972,
+                -1.6,
+                0.0
+              ]
+            },
+            {
+              "constraint": "chest-lateral-root-gap:facet-3",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                18.730268688553462,
+                -0.9907001306886699,
+                0.0
+              ]
+            },
+            {
+              "constraint": "chest-lateral-root-gap:facet-4",
+              "domain_present_on_path": true,
+              "maximum_violation_u": 0.0,
+              "first_boundary_t": null,
+              "maximum_witness_xyzt": [
+                3.1,
+                21.63328187136773,
+                -1.0060354091727306,
+                1.0
+              ]
+            }
+          ],
+          "N_A_rule": "Outside the projection interval the root-direction test is N/A, never zero-gap pass."
+        },
+        {
+          "constraint": "chest-front-center-gap",
+          "first_boundary_t": null,
+          "minimum_center_gap_over_whole_path_u": 0.31250223428167195,
+          "positive_on_whole_path": true,
+          "convex_pieces": [
+            {
+              "piece": "chest-front",
+              "minimum_right_x_u": 0.15625111714083598,
+              "witness_xyzt": [
+                0.15625111714083598,
+                18.438427678724814,
+                -1.6,
+                1.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-front",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  0.15625111714083598,
+                  18.438427678724814,
+                  -1.6,
+                  1.0
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "constraint": "visible-center-gap",
+          "first_boundary_t": null,
+          "minimum_center_gap_over_whole_path_u": 0.013308630869855065,
+          "positive_on_whole_path": true,
+          "convex_pieces": [
+            {
+              "piece": "chest-front",
+              "minimum_right_x_u": 0.15625111714083598,
+              "witness_xyzt": [
+                0.15625111714083598,
+                18.438427678724814,
+                -1.6,
+                1.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-front",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  0.15625111714083598,
+                  18.438427678724814,
+                  -1.6,
+                  1.0
+                ]
+              }
+            },
+            {
+              "piece": "chest-outside-right",
+              "minimum_right_x_u": 3.1,
+              "witness_xyzt": [
+                3.1,
+                18.50176904851599,
+                -1.0060354091727306,
+                1.0
+              ],
+              "zero_crossing": {
+                "constraint": "chest-outside-right",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  3.1,
+                  18.50176904851599,
+                  -1.0060354091727306,
+                  1.0
+                ]
+              }
+            },
+            {
+              "piece": "chest-outside-left",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "chest-outside-left",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "abdomen-front",
+              "minimum_right_x_u": 0.006654315434927532,
+              "witness_xyzt": [
+                0.006654315434927532,
+                18.150077861945952,
+                -1.0,
+                1.0
+              ],
+              "zero_crossing": {
+                "constraint": "abdomen-front",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  0.006654315434927532,
+                  18.150077861945952,
+                  -1.0,
+                  1.0
+                ]
+              }
+            },
+            {
+              "piece": "abdomen-outside-right",
+              "minimum_right_x_u": 2.45,
+              "witness_xyzt": [
+                2.45,
+                17.79322185366795,
+                0.39790268292598907,
+                1.0
+              ],
+              "zero_crossing": {
+                "constraint": "abdomen-outside-right",
+                "domain_present_on_path": true,
+                "maximum_violation_u": 0.0,
+                "first_boundary_t": null,
+                "maximum_witness_xyzt": [
+                  2.45,
+                  17.79322185366795,
+                  0.39790268292598907,
+                  1.0
+                ]
+              }
+            },
+            {
+              "piece": "abdomen-outside-left",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "abdomen-outside-left",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "above",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "above",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            },
+            {
+              "piece": "below",
+              "minimum_right_x_u": null,
+              "witness_xyzt": null,
+              "zero_crossing": {
+                "constraint": "below",
+                "domain_present_on_path": false,
+                "maximum_violation_u": null,
+                "first_boundary_t": null
+              }
+            }
+          ]
+        }
+      ],
+      "first_failure_boundary_t": 0.18228062170527226,
+      "first_failure_constraints": [
+        "up-south-edge-containment",
+        "south-root-face-containment",
+        "chest-front-root-gap"
+      ],
+      "failure_order": [
+        {
+          "constraint": "up-south-edge-containment",
+          "t": 0.18228062170527226,
+          "parameters": {
+            "edge_u": 2.8364561243410544,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.06536668187599828,
+              0.0,
+              -0.11458244973642179
+            ]
+          }
+        },
+        {
+          "constraint": "south-root-face-containment",
+          "t": 0.18228062170527226,
+          "parameters": {
+            "edge_u": 2.8364561243410544,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.06536668187599828,
+              0.0,
+              -0.11458244973642179
+            ]
+          }
+        },
+        {
+          "constraint": "chest-front-root-gap",
+          "t": 0.18228062170528336,
+          "parameters": {
+            "edge_u": 2.8364561243410567,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.06536668187599617,
+              0.0,
+              -0.11458244973642268
+            ]
+          }
+        },
+        {
+          "constraint": "chest-band-back",
+          "t": 0.31715862037212816,
+          "parameters": {
+            "edge_u": 2.8634317240744256,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.03973986212929565,
+              0.0,
+              -0.12537268962977027
+            ]
+          }
+        }
+      ],
+      "first_boundary_parameters": {
+        "edge_u": 2.8364561243410544,
+        "yaw_deg": 14.0,
+        "pitch_deg": 65.0,
+        "anchor_delta_u": [
+          0.06536668187599828,
+          0.0,
+          -0.11458244973642179
+        ]
+      },
+      "analytic_crosscheck": {},
+      "boundary_validation_probes": [
+        {
+          "t": 0.0,
+          "parameters": {
+            "edge_u": 2.8,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.1,
+              0.0,
+              -0.1
+            ]
+          },
+          "edge_min_margin_u": 0.014582449736421754,
+          "south_min_margin_u": 0.014582449736421754,
+          "front_root_gap_u": 0.0,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.04575383971801905,
+          "visible_center_gap_u": 0.7323947147365807
+        },
+        {
+          "t": 0.18227962170527226,
+          "parameters": {
+            "edge_u": 2.8364559243410543,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.06536687187599827,
+              0.0,
+              -0.11458236973642179
+            ]
+          },
+          "edge_min_margin_u": 7.999999995789153e-08,
+          "south_min_margin_u": 7.999999995789153e-08,
+          "front_root_gap_u": 0.0,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.01945787278015665,
+          "visible_center_gap_u": 0.6558568722423714
+        },
+        {
+          "t": 0.18227962170528336,
+          "parameters": {
+            "edge_u": 2.8364559243410565,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.06536687187599616,
+              0.0,
+              -0.11458236973642268
+            ]
+          },
+          "edge_min_margin_u": 7.999999906971311e-08,
+          "south_min_margin_u": 7.999999906971311e-08,
+          "front_root_gap_u": 0.0,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.019457872780153984,
+          "visible_center_gap_u": 0.6558568722423669
+        },
+        {
+          "t": 0.18228162170527226,
+          "parameters": {
+            "edge_u": 2.836456324341054,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.06536649187599827,
+              0.0,
+              -0.11458252973642179
+            ]
+          },
+          "edge_min_margin_u": -7.999999995789153e-08,
+          "south_min_margin_u": -7.999999995789153e-08,
+          "front_root_gap_u": 7.999999618313325e-08,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.019457584256768357,
+          "visible_center_gap_u": 0.6558560324574108
+        },
+        {
+          "t": 0.18228162170528336,
+          "parameters": {
+            "edge_u": 2.8364563243410563,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.06536649187599616,
+              0.0,
+              -0.11458252973642268
+            ]
+          },
+          "edge_min_margin_u": -8.000000084606995e-08,
+          "south_min_margin_u": -8.000000084606995e-08,
+          "front_root_gap_u": 8.000000484287284e-08,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 0.019457584256765692,
+          "visible_center_gap_u": 0.6558560324574061
+        },
+        {
+          "t": 0.3171576203721282,
+          "parameters": {
+            "edge_u": 2.8634315240744255,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.03974005212929565,
+              0.0,
+              -0.12537260962977026
+            ]
+          },
+          "edge_min_margin_u": -0.010790159893348417,
+          "south_min_margin_u": -0.010790159893348417,
+          "front_root_gap_u": 0.010790159893350415,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": 1.4426169370196362e-07,
+          "visible_center_gap_u": 0.5992226148233516
+        },
+        {
+          "t": 0.31715962037212814,
+          "parameters": {
+            "edge_u": 2.8634319240744253,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              0.03973967212929566,
+              0.0,
+              -0.12537276962977026
+            ]
+          },
+          "edge_min_margin_u": -0.010790319893348332,
+          "south_min_margin_u": -0.010790319893348332,
+          "front_root_gap_u": 0.010790319893350553,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": -1.4426169459014204e-07,
+          "visible_center_gap_u": 0.5992217750383906
+        },
+        {
+          "t": 1.0,
+          "parameters": {
+            "edge_u": 3.0,
+            "yaw_deg": 14.0,
+            "pitch_deg": 65.0,
+            "anchor_delta_u": [
+              -0.09,
+              0.0,
+              -0.18
+            ]
+          },
+          "edge_min_margin_u": -0.0654175502635781,
+          "south_min_margin_u": -0.09850785389237715,
+          "front_root_gap_u": 0.06541755026357676,
+          "lateral_root_gap_u": 0.0,
+          "lateral_domain_present": true,
+          "whole_cube_chest_back_margin_u": -0.09850785389237715,
+          "visible_center_gap_u": 0.013308630869855065
+        }
+      ],
+      "interpretation_ja": "境界値では接触。記載したtを越えると条件違反が始まる。これはこの直線経路だけの結果で、全入力域の証明ではない。"
+    }
+  ],
+  "limits_ja": [
+    "対象は明記した3本の経路のみ。未試験の他の基準点・角度経路や全パラメータ領域には一般化しない。",
+    "外観は別判定。正の胴方向離隔、先端下の張り出し、棚の見え方をこの境界検査で合格にしない。",
+    "側面支持領域が消えた後はN/A。数値0の側面接続合格に読み替えない。"
+  ]
+}

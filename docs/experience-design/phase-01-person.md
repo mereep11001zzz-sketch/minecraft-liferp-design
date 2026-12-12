@@ -2,7 +2,7 @@
 
 [現行の進行順](phase-sequence.md#design-order) ／ [従来の人物仕様](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/people.md) ／ [旧D06・人物生成](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-06.md) ／ [旧D07・身体と動作](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-07.md)
 
-**範囲は合意済み。01-01の設計基盤はBODY-R5、現在の追加比較はBUST-SIZE-SHAPE v06。全12例外観不合格・正式採用なし。実装は未実施。** 立つ・歩く・座るは素体を確かめる最初の比較であって、01の上限ではない。『01-01』〜『01-09』は一つの設計フェーズの項目ID。独立したフェーズやCodexへの個別発注にはしない。旧「設計01・地形」と旧「01.0・素体照合」の番号は変更しない。
+**範囲は合意済み。01-01の設計基盤はBODY-R5、現在の追加比較は[BUST-ANCHOR v08](design-person/01-01/bust-cube-study/v08/README.md)。v06 Dを基準に7代表点＋複合2点と不合格診断2点を比較。外観・接続の不合格を残した比較設計で、正式採用なし。実装は未実施。** 立つ・歩く・座るは素体を確かめる最初の比較であって、01の上限ではない。『01-01』〜『01-09』は一つの設計フェーズの項目ID。独立したフェーズやCodexへの個別発注にはしない。旧「設計01・地形」と旧「01.0・素体照合」の番号は変更しない。
 
 | ID | 項目 | ここで決めること・渡すもの |
 |---|---|---|

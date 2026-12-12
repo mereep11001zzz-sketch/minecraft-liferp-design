@@ -1,0 +1,376 @@
+{
+  "edition": "P01-01-BUST-ANCHOR-v08",
+  "method_ja": "保存JSONから描画した同一の無地・姿勢・カメラ・照明の5視点を目視。断面・独立幾何と照合し、形の差が読めることと完成見本の合格を分けた。",
+  "formal_adoption": false,
+  "comparative_only": true,
+  "reference": "v06/models/D-standard.bbmodel at 02c1a698",
+  "summary": {
+    "seven_representatives": 7,
+    "combined_examples": 2,
+    "additional_rejected_diagnostics": 2,
+    "static_geometry_pass": 8,
+    "static_geometry_fail": 3,
+    "appearance_reference": 1,
+    "appearance_comparison_pass": 3,
+    "appearance_fail": 7
+  },
+  "cases": [
+    {
+      "id": "D-standard-v06",
+      "label_ja": "標準 / v06 D原本",
+      "model_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "static_geometry_pass": true,
+      "appearance_status": "reference",
+      "appearance_pass": null,
+      "appearance_label_ja": "基準保持",
+      "appearance_reason_ja": "指定されたv06 D-standardそのもの。左右の先端面と中央の胸郭を維持。末端の下側張り出し0.140993uも原本どおり残し、下の空間ゼロとはしない。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-standard-v06__front.png",
+          "sha256": "6d8b5650580df96e6487812e2d2d5df824a0ab4119ff6d02d0f4c60daf681156"
+        },
+        "side": {
+          "path": "renders/D-standard-v06__side.png",
+          "sha256": "94a5983bc9abd4f5967f4990e73e8d268247dfc43430fd49d52b730cff9117f8"
+        },
+        "under": {
+          "path": "renders/D-standard-v06__under.png",
+          "sha256": "10d066035557d26d0557b39d3e679350a84ee16961be05839616d7ad87385c7b"
+        },
+        "low_under": {
+          "path": "renders/D-standard-v06__low_under.png",
+          "sha256": "edc9e134172447336ba0bca978208646d2bb86ebd28380effd755ba46a68bc55"
+        },
+        "back": {
+          "path": "renders/D-standard-v06__back.png",
+          "sha256": "2f7f180e479dfc2f894d4d502ed9efabdcf0abe104442fa78e1f3a2d24f28142"
+        }
+      }
+    },
+    {
+      "id": "D-small-fixed-anchor-fail",
+      "label_ja": "小ぶり / 基準点固定・不合格",
+      "model_sha256": "4d896e9f321b55b9822ee93ba332a7dd6ecd64ad6af7a4528216d6855fe06a5f",
+      "static_geometry_pass": false,
+      "appearance_status": "fail",
+      "appearance_pass": false,
+      "appearance_label_ja": "接続不合格",
+      "appearance_reason_ja": "一辺だけ2.40uへ縮めた結果、外側付け根に0.555815uの空き。south面の埋没だけでは合格にできない反例。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-small-fixed-anchor-fail__front.png",
+          "sha256": "3875a0cf75d28f7d6e99e484e618350edad4935599ec2deeda4e3a84fb21387e"
+        },
+        "side": {
+          "path": "renders/D-small-fixed-anchor-fail__side.png",
+          "sha256": "b191582d7cd1edd7af2cec9a7c29ff07116f7aa4a44ed0861b44133feaccae80"
+        },
+        "under": {
+          "path": "renders/D-small-fixed-anchor-fail__under.png",
+          "sha256": "293288ebf9c6938595986d97520a6b2487186193801db3a1ebbbe8dfe28316ae"
+        },
+        "low_under": {
+          "path": "renders/D-small-fixed-anchor-fail__low_under.png",
+          "sha256": "ab820402ddda043e717a6fd1d7be62db6a71776407e7a6aa66ccff6e4884d94f"
+        },
+        "back": {
+          "path": "renders/D-small-fixed-anchor-fail__back.png",
+          "sha256": "3c464f4b45fae2395dfa44dda31c63750596c2d2d358a267c1a711a58dffcbf7"
+        }
+      }
+    },
+    {
+      "id": "D-small",
+      "label_ja": "小ぶり",
+      "model_sha256": "f1a3bdcf03e410baeebf9abd2bfe032cf44742df18b7b6bde92f8eba25f28191",
+      "static_geometry_pass": true,
+      "appearance_status": "pass",
+      "appearance_pass": true,
+      "appearance_label_ja": "比較条件に合格",
+      "appearance_reason_ja": "正面の高さ・真横の出幅が減り、Dの面構成を保持。外補正0.419634uで付け根をつなぎ、中央胸郭が広がる。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-small__front.png",
+          "sha256": "ebd372d138c734ed3b73076e1ddf5f38d6f0dfb3cb90dc4d25807f211ab056f5"
+        },
+        "side": {
+          "path": "renders/D-small__side.png",
+          "sha256": "1a2d5f6785ecca4ea7e8c159b0e4dcf1d189cbc43921eb1048eb478928b7d30b"
+        },
+        "under": {
+          "path": "renders/D-small__under.png",
+          "sha256": "d75564efcae0616c00e5b96c4fb5cf1fb9c59f4b395577d54bd8f48a3408f4fb"
+        },
+        "low_under": {
+          "path": "renders/D-small__low_under.png",
+          "sha256": "d27460a32e3a936ea77b7232bd53520ea500772693b3ddd4d6d969420313e305"
+        },
+        "back": {
+          "path": "renders/D-small__back.png",
+          "sha256": "774206918e84f6f6ecef3dd4e9d7d2f28abced2478181a5b6960383ca78ab9fd"
+        }
+      }
+    },
+    {
+      "id": "D-lower-heavy",
+      "label_ja": "下に重みがある",
+      "model_sha256": "f8efbd78b40476ddf2668986da4f51c190901b72c360218fc48564bd167dfc98",
+      "static_geometry_pass": true,
+      "appearance_status": "fail",
+      "appearance_pass": false,
+      "appearance_label_ja": "低めは成立・重みの外観不合格",
+      "appearance_reason_ja": "前寄りの先端辺は下がり、接続と背面は成立。ただし真横の出幅が1.057233→0.549151uへ減り、重みより浅いくさび状に見える。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-lower-heavy__front.png",
+          "sha256": "50f3b9899f298777d1d5f1ff773ecf7bd3504cfae5ab10337d52ca46b261974d"
+        },
+        "side": {
+          "path": "renders/D-lower-heavy__side.png",
+          "sha256": "e1f85470b589d3a322f4c222a787c014d37bc73ccf70762393d71e78725927d3"
+        },
+        "under": {
+          "path": "renders/D-lower-heavy__under.png",
+          "sha256": "1dcaa72a0fde1cb94aa7a5a18eda7b8b0819120b2c5907bff413c83eeeb31381"
+        },
+        "low_under": {
+          "path": "renders/D-lower-heavy__low_under.png",
+          "sha256": "d4c9ca41e5b7315c130c7e86686f621568dcb69c7514fcaefe42390b3172a284"
+        },
+        "back": {
+          "path": "renders/D-lower-heavy__back.png",
+          "sha256": "317fcbeda38d4554da9a2b39591d30b41e942260c4edbd9e9a4788ebf6769fb1"
+        }
+      }
+    },
+    {
+      "id": "D-lower-fuller-trial",
+      "label_ja": "下に重み / 低く前へ残す比較",
+      "model_sha256": "eba3622364eea3be545dabfd1f85c23c9218e9d0751a17628870d6516b71bb27",
+      "static_geometry_pass": true,
+      "appearance_status": "fail",
+      "appearance_pass": false,
+      "appearance_label_ja": "外観不合格",
+      "appearance_reason_ja": "下へ0.30u・面角60°で量は前へ残るが、下の角が0.544871u突き出し、脇下の別片のように目立つ。代表点にしない。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-lower-fuller-trial__front.png",
+          "sha256": "aa9019e24b2f27f80c328e93ceda6c820f9a921a433f10ea0c7dc7f1141e95ab"
+        },
+        "side": {
+          "path": "renders/D-lower-fuller-trial__side.png",
+          "sha256": "6cb3b9772b0b60b6cb9d08a3601b610a149cc868974b46c820d75b275619585c"
+        },
+        "under": {
+          "path": "renders/D-lower-fuller-trial__under.png",
+          "sha256": "e60fa829e80c738e3b01ea071aa5ea2a0d51cc8ed83e8593d3ca678f7495dc96"
+        },
+        "low_under": {
+          "path": "renders/D-lower-fuller-trial__low_under.png",
+          "sha256": "f40e5a2cbbd61f0f61e76b7b8516ac9fc8e5ff8eace57ed82ffb6c3683a20ce2"
+        },
+        "back": {
+          "path": "renders/D-lower-fuller-trial__back.png",
+          "sha256": "423012351464206f4cf50ac2978361c262723de893e85407f9678a4bfcc3bf02"
+        }
+      }
+    },
+    {
+      "id": "D-large",
+      "label_ja": "大きめ",
+      "model_sha256": "80d1bd05aba94b3f2b8ecdee9dcda05f6db3fcaa41880ecba45b82d8ccff4737",
+      "static_geometry_pass": true,
+      "appearance_status": "fail",
+      "appearance_pass": false,
+      "appearance_label_ja": "外観不合格",
+      "appearance_reason_ja": "大きさは読め、中央も数値上は0.154844u開く。ただし下側の角が0.406778u張り出し、正面の中央が細く一枚に近く見える。見た目の完成例にはしない。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-large__front.png",
+          "sha256": "59442a78524b7aff8ce11114f7f2effc1200a883319e5591f4b5cccc88f8cace"
+        },
+        "side": {
+          "path": "renders/D-large__side.png",
+          "sha256": "db969b11af2f65f84b83052669b5fdfcc78054f9f0834d7269c15d833c5e446d"
+        },
+        "under": {
+          "path": "renders/D-large__under.png",
+          "sha256": "5f6bc194c288b8db453c59e983428edd0c5826583b1e551113ee662e35c50078"
+        },
+        "low_under": {
+          "path": "renders/D-large__low_under.png",
+          "sha256": "62c9df85039c7ba46faf4e7bfb14a3464e12a5e8553aafa2cae923e5e4455a7a"
+        },
+        "back": {
+          "path": "renders/D-large__back.png",
+          "sha256": "00ae72aa64c3fc71d93285bb67f48b8cdf36f2378ad777bdc2609b912c3c61e3"
+        }
+      }
+    },
+    {
+      "id": "D-inner",
+      "label_ja": "中央寄り / 接続不合格",
+      "model_sha256": "af0b4b193ecf037d4326232abfaee9d1905a39a3e2c3cb87fb88fecd8bc5e493",
+      "static_geometry_pass": false,
+      "appearance_status": "fail",
+      "appearance_pass": false,
+      "appearance_label_ja": "接続・外観不合格",
+      "appearance_reason_ja": "中央幅は狭まるが、外側の付け根に0.667548uの前後空隙。小さな移動から先に付け根が崩れる。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-inner__front.png",
+          "sha256": "d8b354ffb372348b4f1bf5cb71ad42d4545130c8f49dc474933a31b2cf1134d2"
+        },
+        "side": {
+          "path": "renders/D-inner__side.png",
+          "sha256": "eddc392c62ffb89a1192bab33fe7ef46d658592a5c410b4d2dfa8c01b67d31f2"
+        },
+        "under": {
+          "path": "renders/D-inner__under.png",
+          "sha256": "c9fc9ae3e1b18b1dd3b98444629502b5e88c5c1fd0eb546bdfbd2e18c753d83e"
+        },
+        "low_under": {
+          "path": "renders/D-inner__low_under.png",
+          "sha256": "5a5af326b0d6c5e49d826ea7c93c5e4a5cb4c49d4f7de0751a9c9907f21a0784"
+        },
+        "back": {
+          "path": "renders/D-inner__back.png",
+          "sha256": "55117018038f69592364adee027d8cde837c51d59493f710f51b656e20810910"
+        }
+      }
+    },
+    {
+      "id": "D-outer",
+      "label_ja": "外寄り",
+      "model_sha256": "8958e1516df2736f22ec1ee3c1fb91bd5bbaf79aaf91d40b26386104ec19ffc4",
+      "static_geometry_pass": true,
+      "appearance_status": "pass",
+      "appearance_pass": true,
+      "appearance_label_ja": "比較条件に合格",
+      "appearance_reason_ja": "左右の開きと中央の胸郭が読め、付け根は連続。基準点外0.10u・開き14°・前補正0.10uをすべて表示。前余裕0.014582uの狭い比較点。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-outer__front.png",
+          "sha256": "f0ae35e987e4c60bbd389716ce9c474a2624c8fcefa0947e239399c9ce2990a6"
+        },
+        "side": {
+          "path": "renders/D-outer__side.png",
+          "sha256": "b17fb75d156556056e867ec7e7f8ff4a80d5d6092dcc2977432d875f02179e38"
+        },
+        "under": {
+          "path": "renders/D-outer__under.png",
+          "sha256": "1c85b120ea72e183ebd4e0ce38ff30b162be6d8a1ee1014e2cd827dabd68f30f"
+        },
+        "low_under": {
+          "path": "renders/D-outer__low_under.png",
+          "sha256": "468021acfc08572bccd83314c62950375becc2e5235ce164fc35216589a14fd8"
+        },
+        "back": {
+          "path": "renders/D-outer__back.png",
+          "sha256": "abd26b2664d12161874816c65b50c4c6c7c89c47a2404ee27efba2f59a64943b"
+        }
+      }
+    },
+    {
+      "id": "D-higher-tip",
+      "label_ja": "先端が高め",
+      "model_sha256": "327512f4fb25af767e3b5691d19a058a7e529ceb99dcc45574c466f4bcdfec15",
+      "static_geometry_pass": true,
+      "appearance_status": "fail",
+      "appearance_pass": false,
+      "appearance_label_ja": "外観不合格",
+      "appearance_reason_ja": "前寄りの先端辺が高くなる差は読める。ただし下側の角が胸郭下へ0.319640u現れ、基準より目立つ。高い先端の操作例として残し、完成例にしない。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-higher-tip__front.png",
+          "sha256": "aef01ea2c1f1f2fb92d9194e1abdda752dddb387672c45c9ef1de60738ab6113"
+        },
+        "side": {
+          "path": "renders/D-higher-tip__side.png",
+          "sha256": "1cf1749e3c5f308f0986aa66de853b487475f9b13fe3a4ee610f70aff5c09052"
+        },
+        "under": {
+          "path": "renders/D-higher-tip__under.png",
+          "sha256": "b079c36744c0fd09405c03acf986eef8a8fd71501d27e8dfbceab3d862be2a1a"
+        },
+        "low_under": {
+          "path": "renders/D-higher-tip__low_under.png",
+          "sha256": "ab831e32781212f40ee390a940f0e349c402fdf1d4bdcb1f87398928f0742d3b"
+        },
+        "back": {
+          "path": "renders/D-higher-tip__back.png",
+          "sha256": "60bf3864246fcd247979a2b8a2892eb3f5bdbf3ff89062f7462171abe40134a5"
+        }
+      }
+    },
+    {
+      "id": "D-large-outer",
+      "label_ja": "大きめ＋外寄り / 不合格",
+      "model_sha256": "f08a06cecfed37fd10729d885a33d07d64ab9294c7843b184525b0fb6209f294",
+      "static_geometry_pass": false,
+      "appearance_status": "fail",
+      "appearance_pass": false,
+      "appearance_label_ja": "角・接続・背面が不合格",
+      "appearance_reason_ja": "単独の補正を加算すると上側辺が前へ0.065418u、背面が0.098508u突出。左右の露出輪郭間も0.013309uまで狭まる。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-large-outer__front.png",
+          "sha256": "2736c280c1eb15d0800940976a43dde7a89ca1ed40a38362063b31de7b828473"
+        },
+        "side": {
+          "path": "renders/D-large-outer__side.png",
+          "sha256": "14789963c4acd33e3783315aa6b25d565a70a229072805728ea7d937c3af6f4d"
+        },
+        "under": {
+          "path": "renders/D-large-outer__under.png",
+          "sha256": "dd81e16907f8f1355222271a2f601a8d62b40c3b617fd159332cd2a0d607af61"
+        },
+        "low_under": {
+          "path": "renders/D-large-outer__low_under.png",
+          "sha256": "9e4c720dd727ed3c0c15a729af9a2563aa450ce90d7c2e07a1c73fbe8a03c335"
+        },
+        "back": {
+          "path": "renders/D-large-outer__back.png",
+          "sha256": "333964a768068ce99d7fe50352559b34708165e40f5e8499ab0501d6ee87ed01"
+        }
+      }
+    },
+    {
+      "id": "D-small-low",
+      "label_ja": "小ぶり＋低め",
+      "model_sha256": "98f19d1180e73330b115c2f541522851ef046471b451f45cf6775fe0c6aac93d",
+      "static_geometry_pass": true,
+      "appearance_status": "pass",
+      "appearance_pass": true,
+      "appearance_label_ja": "比較条件に合格",
+      "appearance_reason_ja": "小ぶりの位置補正に低め77°を組み合わせ、低い先端と小ささは読み分けられる。先端面は薄く、重い形の合格例ではない。",
+      "reviewed_views": {
+        "front": {
+          "path": "renders/D-small-low__front.png",
+          "sha256": "6f90be3dfb22917840d9c6f1eb605ccb3cd420fa090c08f2ab4c11bab03cdad0"
+        },
+        "side": {
+          "path": "renders/D-small-low__side.png",
+          "sha256": "0b4e532f4f3a3b3181b599355ad4cb0803389c47c91351b967c1c1b546cb34ef"
+        },
+        "under": {
+          "path": "renders/D-small-low__under.png",
+          "sha256": "f8278a10ea744cf50f5cd87c6d16d553dd26380898011d7938dff743709b3eeb"
+        },
+        "low_under": {
+          "path": "renders/D-small-low__low_under.png",
+          "sha256": "f92f9470cb4c81d36141b98440b17ab1f98f5dfe179443216943361571655c42"
+        },
+        "back": {
+          "path": "renders/D-small-low__back.png",
+          "sha256": "f851300c94d0e7bc8ae831b58cf2869f7ef43eb18ff5998027f392ecb6054ab1"
+        }
+      }
+    }
+  ],
+  "limits_ja": [
+    "基準保持は正式採用ではない。小ぶり・外寄り・小ぶり＋低めの比較合格も今回の静止比較の範囲。",
+    "下の空間がある先端と、胸郭内から離れる付け根を別図にした。全方向の隙間ゼロとは主張しない。",
+    "外観判定は今回の作業レビュー。ユーザーによる採用判断は未実施。"
+  ]
+}

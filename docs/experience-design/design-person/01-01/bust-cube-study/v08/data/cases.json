@@ -1,0 +1,726 @@
+{
+  "edition": "P01-01-BUST-ANCHOR-v08",
+  "stage": "complete",
+  "source_commit": "02c1a698b8fe58d67ee79fdfc08a5811d5a0f416",
+  "continuation_commit": "c6eb61d0e71bc047fe9f49db1ccd5a4564ae36d7",
+  "source_path": "docs/experience-design/design-person/01-01/bust-cube-study/v06/models/D-standard.bbmodel",
+  "source_sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+  "coordinate_system": "+Y up, -Z front; 1 block = 1 m = 16 u",
+  "anchor_definition": "inboard end of local up-south edge; right from.x/to.y/to.z, left to.x/to.y/to.z",
+  "source_right_anchor_u": [
+    0.2625615442989473,
+    21.78,
+    -1.4854175502635782
+  ],
+  "no_implicit_correction": true,
+  "scope": "comparison design only; no formal adoption, no MOD implementation, no 01-02",
+  "cases": [
+    {
+      "id": "D-standard-v06",
+      "label_ja": "標準 / v06 D原本",
+      "stage": "initial",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0,
+        0,
+        0
+      ],
+      "byte_identical_source": true,
+      "change_ja": "指定原本とバイト一致。配置変更なし。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-standard-v06.bbmodel",
+      "sha256": "e7cbc69aa3a8bf0b7f60eaf706fdbdfc5eb824dd27b3784da774e793824c347d",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            3.035312136775344,
+            21.78,
+            -1.095732867575395
+          ],
+          "world_center_u": [
+            1.5546936409448706,
+            19.91950353171171,
+            -0.6199999999999992
+          ],
+          "north_normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": false
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            -3.035312136775344,
+            21.78,
+            -1.095732867575395
+          ],
+          "world_center_u": [
+            -1.5546936409448706,
+            19.91950353171171,
+            -0.6199999999999992
+          ],
+          "north_normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": false
+        }
+      }
+    },
+    {
+      "id": "D-small-fixed-anchor-fail",
+      "label_ja": "小ぶり / 基準点固定・不合格",
+      "stage": "initial",
+      "edge_u": 2.4,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0,
+        0,
+        0
+      ],
+      "diagnostic_failure": true,
+      "change_ja": "一辺だけ2.40uへ。補正前の外側付け根空隙を残す。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/rejected/D-small-fixed-anchor-fail.bbmodel",
+      "sha256": "4d896e9f321b55b9822ee93ba332a7dd6ecd64ad6af7a4528216d6855fe06a5f",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            2.6392049092787158,
+            21.78,
+            -1.1514021079594212
+          ],
+          "world_center_u": [
+            1.3701033414240245,
+            20.185288741467183,
+            -0.7436310786090827
+          ],
+          "north_normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            -2.6392049092787158,
+            21.78,
+            -1.1514021079594212
+          ],
+          "world_center_u": [
+            -1.3701033414240245,
+            20.185288741467183,
+            -0.7436310786090827
+          ],
+          "north_normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-small",
+      "label_ja": "小ぶり",
+      "stage": "initial",
+      "edge_u": 2.4,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0.419634065079,
+        0,
+        0
+      ],
+      "change_ja": "一辺2.40u。同じ開き・面方向。基準点を片側0.419634u外へ補正し、前外端X=±3.20uを維持。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-small.bbmodel",
+      "sha256": "f1a3bdcf03e410baeebf9abd2bfe032cf44742df18b7b6bde92f8eba25f28191",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.6821956093779473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            3.058838974357716,
+            21.78,
+            -1.1514021079594212
+          ],
+          "world_center_u": [
+            1.7897374065030245,
+            20.185288741467183,
+            -0.7436310786090827
+          ],
+          "north_normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.6821956093779473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            -3.058838974357716,
+            21.78,
+            -1.1514021079594212
+          ],
+          "world_center_u": [
+            -1.7897374065030245,
+            20.185288741467183,
+            -0.7436310786090827
+          ],
+          "north_normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-lower-heavy",
+      "label_ja": "下に重みがある",
+      "stage": "initial",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 77,
+      "anchor_delta_u": [
+        0,
+        -0.2,
+        -0.04
+      ],
+      "change_ja": "一辺2.80u。面角65→77°、基準点を下0.20u・前0.04uへ。出幅減少も測定する。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-lower-heavy.bbmodel",
+      "sha256": "f8efbd78b40476ddf2668986da4f51c190901b72c360218fc48564bd167dfc98",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.2625615442989473,
+            21.580000000000002,
+            -1.5254175502635783
+          ],
+          "outer_end_u": [
+            3.035312136775344,
+            21.580000000000002,
+            -1.135732867575395
+          ],
+          "world_center_u": [
+            1.502918285894977,
+            19.90095043321926,
+            -0.29159920631229386
+          ],
+          "north_normal": [
+            0.03130713579727188,
+            -0.9743700647852352,
+            -0.22276184614647915
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.2625615442989473,
+            21.580000000000002,
+            -1.5254175502635783
+          ],
+          "outer_end_u": [
+            -3.035312136775344,
+            21.580000000000002,
+            -1.135732867575395
+          ],
+          "world_center_u": [
+            -1.502918285894977,
+            19.90095043321926,
+            -0.29159920631229386
+          ],
+          "north_normal": [
+            -0.03130713579727188,
+            -0.9743700647852352,
+            -0.22276184614647915
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-lower-fuller-trial",
+      "label_ja": "下に重み / 低く前へ残す比較",
+      "stage": "initial",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 60,
+      "anchor_delta_u": [
+        0,
+        -0.3,
+        0
+      ],
+      "diagnostic_failure": true,
+      "change_ja": "一辺は標準。面角60°、基準点を下へ0.30u。浅い77°例と比較し、下側の張り出しも残す。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/rejected/D-lower-fuller-trial.bbmodel",
+      "sha256": "eba3622364eea3be545dabfd1f85c23c9218e9d0751a17628870d6516b71bb27",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.2625615442989473,
+            21.48,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            3.035312136775344,
+            21.48,
+            -1.095732867575395
+          ],
+          "world_center_u": [
+            1.5776195938723692,
+            19.567564434701783,
+            -0.783126631317129
+          ],
+          "north_normal": [
+            0.06958655048003273,
+            -0.8660254037844386,
+            -0.4951340343707853
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.2625615442989473,
+            21.48,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            -3.035312136775344,
+            21.48,
+            -1.095732867575395
+          ],
+          "world_center_u": [
+            -1.5776195938723692,
+            19.567564434701783,
+            -0.783126631317129
+          ],
+          "north_normal": [
+            -0.06958655048003273,
+            -0.8660254037844386,
+            -0.4951340343707853
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-large",
+      "label_ja": "大きめ",
+      "stage": "remaining",
+      "edge_u": 3.0,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        -0.19,
+        0,
+        -0.08
+      ],
+      "change_ja": "一辺3.00u。同じ開き・面角。基準点を内0.19u・前0.08uへ補正。3.20uを黙って縮小した値ではなく、明示した代表点。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-large.bbmodel",
+      "sha256": "80d1bd05aba94b3f2b8ecdee9dcda05f6db3fcaa41880ecba45b82d8ccff4737",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.07256154429894729,
+            21.78,
+            -1.5654175502635783
+          ],
+          "outer_end_u": [
+            3.0433657505236584,
+            21.78,
+            -1.1478982473833819
+          ],
+          "world_center_u": [
+            1.4569887907052936,
+            19.786610926833976,
+            -0.6381844606954585
+          ],
+          "north_normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.07256154429894729,
+            21.78,
+            -1.5654175502635783
+          ],
+          "outer_end_u": [
+            -3.0433657505236584,
+            21.78,
+            -1.1478982473833819
+          ],
+          "world_center_u": [
+            -1.4569887907052936,
+            19.786610926833976,
+            -0.6381844606954585
+          ],
+          "north_normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-inner",
+      "label_ja": "中央寄り / 接続不合格",
+      "stage": "remaining",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        -0.1,
+        0,
+        0
+      ],
+      "change_ja": "標準から基準点だけ内へ0.10u。正面の中央幅は減るが外側付け根の空隙を残す。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-inner.bbmodel",
+      "sha256": "af0b4b193ecf037d4326232abfaee9d1905a39a3e2c3cb87fb88fecd8bc5e493",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.16256154429894729,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            2.935312136775344,
+            21.78,
+            -1.095732867575395
+          ],
+          "world_center_u": [
+            1.4546936409448705,
+            19.91950353171171,
+            -0.6199999999999992
+          ],
+          "north_normal": [
+            0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.16256154429894729,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            -2.935312136775344,
+            21.78,
+            -1.095732867575395
+          ],
+          "world_center_u": [
+            -1.4546936409448703,
+            19.91950353171171,
+            -0.6199999999999992
+          ],
+          "north_normal": [
+            -0.05881709400880573,
+            -0.9063077870366499,
+            -0.4185053698688819
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-outer",
+      "label_ja": "外寄り",
+      "stage": "remaining",
+      "edge_u": 2.8,
+      "yaw_deg": 14,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        0.1,
+        0,
+        -0.1
+      ],
+      "change_ja": "基準点を外0.10u、ハの字8→14°。背面を収めるため前へ0.10u補正。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-outer.bbmodel",
+      "sha256": "8958e1516df2736f22ec1ee3c1fb91bd5bbaf79aaf91d40b26386104ec19ffc4",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.36256154429894727,
+            21.78,
+            -1.5854175502635783
+          ],
+          "outer_end_u": [
+            3.079389577871737,
+            21.78,
+            -0.9080362425845088
+          ],
+          "world_center_u": [
+            1.5571544395075225,
+            19.91950353171171,
+            -0.5896762654892662
+          ],
+          "north_normal": [
+            0.10224061099534654,
+            -0.9063077870366499,
+            -0.4100646932131911
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.36256154429894727,
+            21.78,
+            -1.5854175502635783
+          ],
+          "outer_end_u": [
+            -3.079389577871737,
+            21.78,
+            -0.9080362425845088
+          ],
+          "world_center_u": [
+            -1.5571544395075223,
+            19.91950353171171,
+            -0.5896762654892662
+          ],
+          "north_normal": [
+            -0.10224061099534654,
+            -0.9063077870366499,
+            -0.4100646932131911
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-higher-tip",
+      "label_ja": "先端が高め",
+      "stage": "remaining",
+      "edge_u": 2.8,
+      "yaw_deg": 8,
+      "pitch_deg": 55,
+      "anchor_delta_u": [
+        0,
+        0,
+        0
+      ],
+      "change_ja": "一辺・基準点・開きを標準と同じにして面角65→55°。専用形状は追加しない。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-higher-tip.bbmodel",
+      "sha256": "327512f4fb25af767e3b5691d19a058a7e529ceb99dcc45574c466f4bcdfec15",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            3.035312136775344,
+            21.78,
+            -1.095732867575395
+          ],
+          "world_center_u": [
+            1.6010883141095178,
+            19.830180127103947,
+            -0.9501152527156411
+          ],
+          "north_normal": [
+            0.07982641128459869,
+            -0.8191520442889918,
+            -0.5679944299010228
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.2625615442989473,
+            21.78,
+            -1.4854175502635782
+          ],
+          "outer_end_u": [
+            -3.035312136775344,
+            21.78,
+            -1.095732867575395
+          ],
+          "world_center_u": [
+            -1.6010883141095178,
+            19.830180127103947,
+            -0.9501152527156411
+          ],
+          "north_normal": [
+            -0.07982641128459869,
+            -0.8191520442889918,
+            -0.5679944299010228
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-large-outer",
+      "label_ja": "大きめ＋外寄り / 不合格",
+      "stage": "combined",
+      "edge_u": 3.0,
+      "yaw_deg": 14,
+      "pitch_deg": 65,
+      "anchor_delta_u": [
+        -0.09,
+        0,
+        -0.18
+      ],
+      "change_ja": "大きめの補正(-0.19,0,-0.08)と外寄りの補正(+0.10,0,-0.10)を加算。値を変えず角・背面の失敗を残す。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-large-outer.bbmodel",
+      "sha256": "f08a06cecfed37fd10729d885a33d07d64ab9294c7843b184525b0fb6209f294",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.1725615442989473,
+            21.78,
+            -1.6654175502635782
+          ],
+          "outer_end_u": [
+            3.0834487231269367,
+            21.78,
+            -0.939651863464575
+          ],
+          "world_center_u": [
+            1.4524825034509925,
+            19.786610926833976,
+            -0.5985518880053871
+          ],
+          "north_normal": [
+            0.10224061099534654,
+            -0.9063077870366499,
+            -0.4100646932131911
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.1725615442989473,
+            21.78,
+            -1.6654175502635782
+          ],
+          "outer_end_u": [
+            -3.0834487231269367,
+            21.78,
+            -0.939651863464575
+          ],
+          "world_center_u": [
+            -1.4524825034509923,
+            19.786610926833976,
+            -0.5985518880053871
+          ],
+          "north_normal": [
+            -0.10224061099534654,
+            -0.9063077870366499,
+            -0.4100646932131911
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    },
+    {
+      "id": "D-small-low",
+      "label_ja": "小ぶり＋低め",
+      "stage": "combined",
+      "edge_u": 2.4,
+      "yaw_deg": 8,
+      "pitch_deg": 77,
+      "anchor_delta_u": [
+        0.419634065079,
+        -0.2,
+        -0.04
+      ],
+      "change_ja": "小ぶりの外補正と低め77°の位置補正を加算。",
+      "path": "docs/experience-design/design-person/01-01/bust-cube-study/v08/models/D-small-low.bbmodel",
+      "sha256": "98f19d1180e73330b115c2f541522851ef046471b451f45cf6775fe0c6aac93d",
+      "sides": {
+        "breast_R": {
+          "anchor_u": [
+            0.6821956093779473,
+            21.580000000000002,
+            -1.5254175502635783
+          ],
+          "outer_end_u": [
+            3.058838974357716,
+            21.580000000000002,
+            -1.1914021079594213
+          ],
+          "world_center_u": [
+            1.7453585307459727,
+            20.140814657045084,
+            -0.46785896973390684
+          ],
+          "north_normal": [
+            0.03130713579727188,
+            -0.9743700647852352,
+            -0.22276184614647915
+          ],
+          "anchor_saved_as_origin": true
+        },
+        "breast_L": {
+          "anchor_u": [
+            -0.6821956093779473,
+            21.580000000000002,
+            -1.5254175502635783
+          ],
+          "outer_end_u": [
+            -3.058838974357716,
+            21.580000000000002,
+            -1.1914021079594213
+          ],
+          "world_center_u": [
+            -1.7453585307459727,
+            20.140814657045084,
+            -0.46785896973390684
+          ],
+          "north_normal": [
+            -0.03130713579727188,
+            -0.9743700647852352,
+            -0.22276184614647915
+          ],
+          "anchor_saved_as_origin": true
+        }
+      }
+    }
+  ]
+}
