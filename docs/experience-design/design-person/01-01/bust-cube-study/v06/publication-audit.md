@@ -66,7 +66,20 @@ Noto Sans CJK JP Regular/BoldをPDFへ埋め込み、Unicode対応表の存在�
 
 ## 6. 固定コミットからの再取得
 
-資料本体の保存後、固定コミットからPDF・編集原本・ZIP・図版・台帳を別取得先へ読み直し、ハッシュ・全頁描画・原本JSONを照合する。この節と再取得JSONのみを後続コミットで追記し、検版済み資料本体は変更しない。
+**再取得確認済み。資料保存点は `1ceb28257d1aaf526a279b64b5ca5d9e4fa9c826`。** 固定コミットのraw URLから、配布物マニフェストと記載された**全214ファイル**を別取得先へ読み直した。全件のバイト数・SHA-256・Git blob SHA-1が保存前の基準と一致し、取得・照合エラーは0件。初回取得したマニフェスト自体のSHA-256も記録した。対象物の合計は7,236,373 bytes。
+
+| 再取得した対象 | 確認結果 |
+|---|---|
+| PDF | 2,321,320 bytes、上記SHA-256一致。全17頁をMuPDFで再描画し、検版時の17頁とRGB画素が全頁完全一致。全頁の未採用文言も再確認 |
+| 編集原本12点 | 全件JSONを開き直し、cases.jsonのSHA-256と一致。各原本29要素、左右各1個の立方体6面、辺長と保存角を確認 |
+| 原本ZIP | 161,728 bytes、SHA-256 `afa796dc7868de331806d635b21c6792a5ef91d1a4692f77dbf525047b60a7a6`。32エントリ、内部台帳全件一致、CRC破損0。12原本は個別保存ファイルと一致 |
+| 図版・入力・検証・再現コード | マニフェスト記載全件が保存前と同一。再取得のためのモデル・図・PDF再生成は行っていない |
+| Gitの保存ツリー | 再取得したツリー `20d6d92a197dba4e8eee86c6d66297367b94dcd7` が保存前のローカル確定ツリーと完全一致 |
+| 変更範囲と保護原本 | 資料保存の220ファイルはv06と現行索引4ファイルのみ。B-F2 v17・BODY-R5・v03・v04・v05の5ディレクトリは親保存点と同じツリー |
+
+同じ資料保存点の固定リンク：[17頁レビューPDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1ceb28257d1aaf526a279b64b5ca5d9e4fa9c826/docs/experience-design/design-person/01-01/bust-cube-study/v06/review.pdf) ／ [12編集原本と開き方](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1ceb28257d1aaf526a279b64b5ca5d9e4fa9c826/docs/experience-design/design-person/01-01/bust-cube-study/v06/models/README.md) ／ [原本ZIP](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1ceb28257d1aaf526a279b64b5ca5d9e4fa9c826/docs/experience-design/design-person/01-01/bust-cube-study/v06/editable-models.zip) ／ [設計値・配置式](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1ceb28257d1aaf526a279b64b5ca5d9e4fa9c826/docs/experience-design/design-person/01-01/bust-cube-study/v06/design.md) ／ [日本語比較図](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1ceb28257d1aaf526a279b64b5ca5d9e4fa9c826/docs/experience-design/design-person/01-01/bust-cube-study/v06/figures/README.md) ／ [レビュー入口](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/1ceb28257d1aaf526a279b64b5ca5d9e4fa9c826/docs/experience-design/design-person/01-01/bust-cube-study/v06/README.md)。
+
+全ファイル・全頁・原本・ZIPの照合結果は [固定コミット検証記録](data/fixed-commit-verification.json)、保存範囲と保護原本は [Gitツリー検証記録](data/fixed-commit-tree-verification.json) に保存した。本節とこの2記録だけを後続コミットで追記し、検版済みPDF・図版・原本・ZIP・入力は変更しない。
 
 配布物マニフェストは [artifact-manifest.json](data/artifact-manifest.json)。循環参照を避け、マニフェスト自身、本刊行記録、保存後の再取得記録は対象から除く。
 
