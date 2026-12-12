@@ -1,0 +1,1030 @@
+{
+  "source_commit": "8e5c1b186dcb0016f8de5a17e5c9f615a20c761d",
+  "formal_adoption": false,
+  "frozen_original_audit": {
+    "pass": true,
+    "rows": [
+      {
+        "case_id": "M-standard",
+        "pose": "measurement",
+        "frozen_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+        "frozen_sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+        "all_required_original_elements_exactly_equal": true,
+        "pass": true
+      },
+      {
+        "case_id": "M-standard",
+        "pose": "T",
+        "frozen_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel",
+        "frozen_sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+        "all_required_original_elements_exactly_equal": true,
+        "pass": true
+      },
+      {
+        "case_id": "F-standard",
+        "pose": "measurement",
+        "frozen_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_relaxed_down_plain_v17.bbmodel",
+        "frozen_sha256": "3fee1e5c5dd6c6b06cd0a9f8261d0447d33fda75e35fea5926a557b38295d633",
+        "all_required_original_elements_exactly_equal": true,
+        "pass": true,
+        "v09_model_path": "bust-cube-study/v09/models/D-standard-lower-edge-fix.bbmodel",
+        "v09_sha256": "4848c82c29ede87110cbdda449df0585cd3f5797c82cbb92c8274a8644cd8bcb",
+        "v09_world_vertex_max_error_u": {
+          "R": 9.930136612989092e-16,
+          "L": 9.930136612989092e-16
+        },
+        "v09_geometry_field_max_abs_error": {
+          "R": 1.4210854715202004e-14,
+          "L": 1.4210854715202004e-14
+        }
+      },
+      {
+        "case_id": "F-standard",
+        "pose": "T",
+        "frozen_path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v17/models/LifeRP_B-F2_open_plain_v17.bbmodel",
+        "frozen_sha256": "832dd18e650aaa377f89820830e60b76dcdae88a7ab7fb676019bf64dc5a055e",
+        "all_required_original_elements_exactly_equal": true,
+        "pass": true,
+        "v09_model_path": "bust-cube-study/v09/models/D-standard-lower-edge-fix.bbmodel",
+        "v09_sha256": "4848c82c29ede87110cbdda449df0585cd3f5797c82cbb92c8274a8644cd8bcb",
+        "v09_world_vertex_max_error_u": {
+          "R": 9.930136612989092e-16,
+          "L": 9.930136612989092e-16
+        },
+        "v09_geometry_field_max_abs_error": {
+          "R": 1.4210854715202004e-14,
+          "L": 1.4210854715202004e-14
+        }
+      }
+    ]
+  },
+  "models": [
+    {
+      "case_id": "M-standard",
+      "pose": "measurement",
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_relaxed_down_plain_v16.bbmodel",
+      "sha256": "e0b81a2fdb7497e9c93565ce30325cec3cf903ed9c056491f8dac3c9bc99c764",
+      "dimensions_u": {
+        "head": [
+          6.0,
+          6.0,
+          6.0
+        ],
+        "neck": [
+          2.3,
+          0.8000000000000007,
+          2.3
+        ],
+        "chest": [
+          7.2,
+          3.8000000000000007,
+          3.6
+        ],
+        "abdomen": [
+          5.3,
+          3.1999999999999993,
+          2.2
+        ],
+        "pelvis": [
+          5.5,
+          1.5,
+          2.4
+        ],
+        "arm_R_upper": [
+          2.0999999999999996,
+          4.550000000000001,
+          2.1
+        ],
+        "arm_R_lower": [
+          2.0000000000000004,
+          4.249999999999998,
+          1.9
+        ],
+        "hand_R_palm": [
+          1.25,
+          2.0,
+          1.9
+        ]
+      },
+      "hand_checks": [
+        {
+          "side": "R",
+          "five_fingers": true,
+          "palm_contact": [
+            {
+              "finger": "index",
+              "maximum_separating_axis_gap_u": -0.22852985363464207,
+              "intersects_palm": true,
+              "origin_u": [
+                5.4687589874,
+                12.7359974936,
+                -0.675
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999993,
+                0.6
+              ]
+            },
+            {
+              "finger": "middle",
+              "maximum_separating_axis_gap_u": -0.24625542099681041,
+              "intersects_palm": true,
+              "origin_u": [
+                5.4687589874,
+                12.7359974936,
+                -0.225
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999993,
+                0.6
+              ]
+            },
+            {
+              "finger": "ring",
+              "maximum_separating_axis_gap_u": -0.260866490870292,
+              "intersects_palm": true,
+              "origin_u": [
+                5.4687589874,
+                12.7359974936,
+                0.225
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999993,
+                0.6
+              ]
+            },
+            {
+              "finger": "little",
+              "maximum_separating_axis_gap_u": -0.28232166316595375,
+              "intersects_palm": true,
+              "origin_u": [
+                5.4687589874,
+                12.7359974936,
+                0.675
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999993,
+                0.6
+              ]
+            },
+            {
+              "finger": "thumb",
+              "maximum_separating_axis_gap_u": -0.5077526440411082,
+              "intersects_palm": true,
+              "origin_u": [
+                5.3246309999,
+                13.5533879286,
+                -0.75
+              ],
+              "dimensions_u": [
+                1.5999999999999996,
+                0.4900000000000002,
+                0.6000000000000001
+              ]
+            }
+          ],
+          "all_fingers_join_palm": true,
+          "wrist_face_hausdorff_error_u": 1.5660286154117275e-11,
+          "wrist_face_identity_required": true,
+          "wrist_face_identity_pass": true,
+          "scope": "女性掌は v17 の幅・厚みを保持。男性だけ前腕の手首面との完全一致を要求。指の視認性は同条件画像でも判断する。"
+        },
+        {
+          "side": "L",
+          "five_fingers": true,
+          "palm_contact": [
+            {
+              "finger": "index",
+              "maximum_separating_axis_gap_u": -0.22852985363464207,
+              "intersects_palm": true,
+              "origin_u": [
+                -5.4687589874,
+                12.7359974936,
+                -0.675
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999993,
+                0.6
+              ]
+            },
+            {
+              "finger": "middle",
+              "maximum_separating_axis_gap_u": -0.24625542099681041,
+              "intersects_palm": true,
+              "origin_u": [
+                -5.4687589874,
+                12.7359974936,
+                -0.225
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999993,
+                0.6
+              ]
+            },
+            {
+              "finger": "ring",
+              "maximum_separating_axis_gap_u": -0.260866490870292,
+              "intersects_palm": true,
+              "origin_u": [
+                -5.4687589874,
+                12.7359974936,
+                0.225
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999993,
+                0.6
+              ]
+            },
+            {
+              "finger": "little",
+              "maximum_separating_axis_gap_u": -0.28232166316595375,
+              "intersects_palm": true,
+              "origin_u": [
+                -5.4687589874,
+                12.7359974936,
+                0.675
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999993,
+                0.6
+              ]
+            },
+            {
+              "finger": "thumb",
+              "maximum_separating_axis_gap_u": -0.5077526440411082,
+              "intersects_palm": true,
+              "origin_u": [
+                -5.3246309999,
+                13.5533879286,
+                -0.75
+              ],
+              "dimensions_u": [
+                1.5999999999999996,
+                0.4900000000000002,
+                0.6000000000000001
+              ]
+            }
+          ],
+          "all_fingers_join_palm": true,
+          "wrist_face_hausdorff_error_u": 1.5660286154117275e-11,
+          "wrist_face_identity_required": true,
+          "wrist_face_identity_pass": true,
+          "scope": "女性掌は v17 の幅・厚みを保持。男性だけ前腕の手首面との完全一致を要求。指の視認性は同条件画像でも判断する。"
+        }
+      ],
+      "arm_ratios": {
+        "width_forearm_over_upper": 0.9523809523809528,
+        "depth_forearm_over_upper": 0.9047619047619047,
+        "box_length_upper_u": 4.550000000000001,
+        "box_length_forearm_u": 4.249999999999998,
+        "shoulder_to_elbow_u": 4.2500000000008455,
+        "elbow_to_wrist_u": 4.250000000000843
+      },
+      "checks": {
+        "all_elements_are_cubes": true,
+        "chest_abdomen_pelvis_are_separate": true,
+        "abdomen_width_less_than_pelvis": true,
+        "abdomen_depth_less_than_pelvis": true,
+        "pelvis_height_is_1p5u": true,
+        "ten_fingers_join_palms": true,
+        "male_wrist_faces_match": true
+      },
+      "numeric_pass": true,
+      "application_roundtrip": "separate R2 application evidence required"
+    },
+    {
+      "case_id": "M-standard",
+      "pose": "T",
+      "path": "docs/experience-design/design-person/01-01/roughs/b-m2-b-f2/v16/models/LifeRP_B-M2_open_plain_v16.bbmodel",
+      "sha256": "b172de19f8b5bddb18372699ad401a4dd117cb24bebc3909d6e0bf41820e567f",
+      "dimensions_u": {
+        "head": [
+          6.0,
+          6.0,
+          6.0
+        ],
+        "neck": [
+          2.3,
+          0.8000000000000007,
+          2.3
+        ],
+        "chest": [
+          7.2,
+          3.8000000000000007,
+          3.6
+        ],
+        "abdomen": [
+          5.3,
+          3.1999999999999993,
+          2.2
+        ],
+        "pelvis": [
+          5.5,
+          1.5,
+          2.4
+        ],
+        "arm_R_upper": [
+          2.0999999999999996,
+          4.550000000000001,
+          2.1
+        ],
+        "arm_R_lower": [
+          2.000000000000001,
+          4.25,
+          1.9
+        ],
+        "hand_R_palm": [
+          1.25,
+          2.0,
+          1.9
+        ]
+      },
+      "hand_checks": [
+        {
+          "side": "R",
+          "five_fingers": true,
+          "palm_contact": [
+            {
+              "finger": "index",
+              "maximum_separating_axis_gap_u": -0.17646611731005635,
+              "intersects_palm": true,
+              "origin_u": [
+                13.41,
+                22.875,
+                0.0
+              ],
+              "dimensions_u": [
+                2.25,
+                0.4200000000000017,
+                0.6
+              ]
+            },
+            {
+              "finger": "middle",
+              "maximum_separating_axis_gap_u": -0.1509905508110183,
+              "intersects_palm": true,
+              "origin_u": [
+                13.41,
+                22.425,
+                0.0
+              ],
+              "dimensions_u": [
+                2.25,
+                0.4200000000000017,
+                0.6
+              ]
+            },
+            {
+              "finger": "ring",
+              "maximum_separating_axis_gap_u": -0.1509905508110183,
+              "intersects_palm": true,
+              "origin_u": [
+                13.41,
+                21.975,
+                0.0
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999815,
+                0.6
+              ]
+            },
+            {
+              "finger": "little",
+              "maximum_separating_axis_gap_u": -0.17646611731005635,
+              "intersects_palm": true,
+              "origin_u": [
+                13.41,
+                21.525,
+                0.0
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999815,
+                0.6
+              ]
+            },
+            {
+              "finger": "thumb",
+              "maximum_separating_axis_gap_u": -0.39052622690600813,
+              "intersects_palm": true,
+              "origin_u": [
+                12.58,
+                22.95,
+                0.0
+              ],
+              "dimensions_u": [
+                1.5999999999999996,
+                0.490000000000002,
+                0.6
+              ]
+            }
+          ],
+          "all_fingers_join_palm": true,
+          "wrist_face_hausdorff_error_u": 3.552713678800501e-15,
+          "wrist_face_identity_required": true,
+          "wrist_face_identity_pass": true,
+          "scope": "女性掌は v17 の幅・厚みを保持。男性だけ前腕の手首面との完全一致を要求。指の視認性は同条件画像でも判断する。"
+        },
+        {
+          "side": "L",
+          "five_fingers": true,
+          "palm_contact": [
+            {
+              "finger": "index",
+              "maximum_separating_axis_gap_u": -0.17646611731005635,
+              "intersects_palm": true,
+              "origin_u": [
+                -13.41,
+                22.875,
+                0.0
+              ],
+              "dimensions_u": [
+                2.25,
+                0.4200000000000017,
+                0.6
+              ]
+            },
+            {
+              "finger": "middle",
+              "maximum_separating_axis_gap_u": -0.1509905508110183,
+              "intersects_palm": true,
+              "origin_u": [
+                -13.41,
+                22.425,
+                0.0
+              ],
+              "dimensions_u": [
+                2.25,
+                0.4200000000000017,
+                0.6
+              ]
+            },
+            {
+              "finger": "ring",
+              "maximum_separating_axis_gap_u": -0.1509905508110183,
+              "intersects_palm": true,
+              "origin_u": [
+                -13.41,
+                21.975,
+                0.0
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999815,
+                0.6
+              ]
+            },
+            {
+              "finger": "little",
+              "maximum_separating_axis_gap_u": -0.17646611731005635,
+              "intersects_palm": true,
+              "origin_u": [
+                -13.41,
+                21.525,
+                0.0
+              ],
+              "dimensions_u": [
+                2.25,
+                0.41999999999999815,
+                0.6
+              ]
+            },
+            {
+              "finger": "thumb",
+              "maximum_separating_axis_gap_u": -0.39052622690600813,
+              "intersects_palm": true,
+              "origin_u": [
+                -12.58,
+                22.95,
+                0.0
+              ],
+              "dimensions_u": [
+                1.5999999999999996,
+                0.490000000000002,
+                0.6
+              ]
+            }
+          ],
+          "all_fingers_join_palm": true,
+          "wrist_face_hausdorff_error_u": 3.552713678800501e-15,
+          "wrist_face_identity_required": true,
+          "wrist_face_identity_pass": true,
+          "scope": "女性掌は v17 の幅・厚みを保持。男性だけ前腕の手首面との完全一致を要求。指の視認性は同条件画像でも判断する。"
+        }
+      ],
+      "arm_ratios": {
+        "width_forearm_over_upper": 0.952380952380953,
+        "depth_forearm_over_upper": 0.9047619047619047,
+        "box_length_upper_u": 4.550000000000001,
+        "box_length_forearm_u": 4.25,
+        "shoulder_to_elbow_u": 4.250000000000001,
+        "elbow_to_wrist_u": 4.25
+      },
+      "checks": {
+        "all_elements_are_cubes": true,
+        "chest_abdomen_pelvis_are_separate": true,
+        "abdomen_width_less_than_pelvis": true,
+        "abdomen_depth_less_than_pelvis": true,
+        "pelvis_height_is_1p5u": true,
+        "ten_fingers_join_palms": true,
+        "male_wrist_faces_match": true
+      },
+      "numeric_pass": true,
+      "application_roundtrip": "separate R2 application evidence required"
+    },
+    {
+      "case_id": "F-standard",
+      "pose": "measurement",
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+      "sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+      "dimensions_u": {
+        "head": [
+          5.8,
+          5.799999999999997,
+          5.8
+        ],
+        "neck": [
+          2.3,
+          0.8000000000000007,
+          2.3
+        ],
+        "chest": [
+          6.2,
+          3.6000000000000014,
+          3.2
+        ],
+        "abdomen": [
+          4.9,
+          3.0,
+          2.0
+        ],
+        "pelvis": [
+          5.3,
+          1.5,
+          2.2
+        ],
+        "arm_R_upper": [
+          2.0000000000000004,
+          4.300000000000001,
+          2.0
+        ],
+        "arm_R_lower": [
+          1.9047619047620001,
+          3.9999999999999982,
+          1.809523809524
+        ],
+        "hand_R_palm": [
+          1.1500000000000004,
+          1.5500000000000007,
+          1.45
+        ]
+      },
+      "hand_checks": [
+        {
+          "side": "R",
+          "five_fingers": true,
+          "palm_contact": [
+            {
+              "finger": "index",
+              "maximum_separating_axis_gap_u": -0.22102152594945146,
+              "intersects_palm": true,
+              "origin_u": [
+                4.9645700807,
+                12.4268821454,
+                -0.58125
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.3800000000000008,
+                0.5499999999999999
+              ]
+            },
+            {
+              "finger": "middle",
+              "maximum_separating_axis_gap_u": -0.23735717157262215,
+              "intersects_palm": true,
+              "origin_u": [
+                4.9645700807,
+                12.4268821454,
+                -0.19375
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.3800000000000008,
+                0.55
+              ]
+            },
+            {
+              "finger": "ring",
+              "maximum_separating_axis_gap_u": -0.25075065228998206,
+              "intersects_palm": true,
+              "origin_u": [
+                4.9645700807,
+                12.4268821454,
+                0.19375
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.3800000000000008,
+                0.55
+              ]
+            },
+            {
+              "finger": "little",
+              "maximum_separating_axis_gap_u": -0.27033068468649013,
+              "intersects_palm": true,
+              "origin_u": [
+                4.9645700807,
+                12.4268821454,
+                0.58125
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.3800000000000008,
+                0.5499999999999999
+              ]
+            },
+            {
+              "finger": "thumb",
+              "maximum_separating_axis_gap_u": -0.3766304100796425,
+              "intersects_palm": true,
+              "origin_u": [
+                4.8343339475,
+                13.1654879601,
+                -0.635
+              ],
+              "dimensions_u": [
+                1.5,
+                0.4499999999999993,
+                0.55
+              ]
+            }
+          ],
+          "all_fingers_join_palm": true,
+          "wrist_face_hausdorff_error_u": 0.2525437480630447,
+          "wrist_face_identity_required": false,
+          "wrist_face_identity_pass": null,
+          "scope": "女性掌は v17 の幅・厚みを保持。男性だけ前腕の手首面との完全一致を要求。指の視認性は同条件画像でも判断する。"
+        },
+        {
+          "side": "L",
+          "five_fingers": true,
+          "palm_contact": [
+            {
+              "finger": "index",
+              "maximum_separating_axis_gap_u": -0.22102152594945146,
+              "intersects_palm": true,
+              "origin_u": [
+                -4.9645700807,
+                12.4268821454,
+                -0.58125
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.3800000000000008,
+                0.5499999999999999
+              ]
+            },
+            {
+              "finger": "middle",
+              "maximum_separating_axis_gap_u": -0.23735717157262215,
+              "intersects_palm": true,
+              "origin_u": [
+                -4.9645700807,
+                12.4268821454,
+                -0.19375
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.3800000000000008,
+                0.55
+              ]
+            },
+            {
+              "finger": "ring",
+              "maximum_separating_axis_gap_u": -0.25075065228998206,
+              "intersects_palm": true,
+              "origin_u": [
+                -4.9645700807,
+                12.4268821454,
+                0.19375
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.3800000000000008,
+                0.55
+              ]
+            },
+            {
+              "finger": "little",
+              "maximum_separating_axis_gap_u": -0.27033068468649013,
+              "intersects_palm": true,
+              "origin_u": [
+                -4.9645700807,
+                12.4268821454,
+                0.58125
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.3800000000000008,
+                0.5499999999999999
+              ]
+            },
+            {
+              "finger": "thumb",
+              "maximum_separating_axis_gap_u": -0.3766304100796425,
+              "intersects_palm": true,
+              "origin_u": [
+                -4.8343339475,
+                13.1654879601,
+                -0.635
+              ],
+              "dimensions_u": [
+                1.5,
+                0.4499999999999993,
+                0.55
+              ]
+            }
+          ],
+          "all_fingers_join_palm": true,
+          "wrist_face_hausdorff_error_u": 0.2525437480630447,
+          "wrist_face_identity_required": false,
+          "wrist_face_identity_pass": null,
+          "scope": "女性掌は v17 の幅・厚みを保持。男性だけ前腕の手首面との完全一致を要求。指の視認性は同条件画像でも判断する。"
+        }
+      ],
+      "arm_ratios": {
+        "width_forearm_over_upper": 0.9523809523809998,
+        "depth_forearm_over_upper": 0.904761904762,
+        "box_length_upper_u": 4.300000000000001,
+        "box_length_forearm_u": 3.9999999999999982,
+        "shoulder_to_elbow_u": 4.000000000038633,
+        "elbow_to_wrist_u": 3.9999999999575135
+      },
+      "checks": {
+        "all_elements_are_cubes": true,
+        "chest_abdomen_pelvis_are_separate": true,
+        "abdomen_width_less_than_pelvis": true,
+        "abdomen_depth_less_than_pelvis": true,
+        "pelvis_height_is_1p5u": true,
+        "ten_fingers_join_palms": true,
+        "female_v17_width_ratio": true,
+        "female_v17_depth_ratio": true
+      },
+      "numeric_pass": true,
+      "application_roundtrip": "separate R2 application evidence required"
+    },
+    {
+      "case_id": "F-standard",
+      "pose": "T",
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__T.bbmodel",
+      "sha256": "7d6298548ec0954999aa458e58a4332bd243bf263c5cdffff300afa2bdd97d21",
+      "dimensions_u": {
+        "head": [
+          5.8,
+          5.799999999999997,
+          5.8
+        ],
+        "neck": [
+          2.3,
+          0.8000000000000007,
+          2.3
+        ],
+        "chest": [
+          6.2,
+          3.6000000000000014,
+          3.2
+        ],
+        "abdomen": [
+          4.9,
+          3.0,
+          2.0
+        ],
+        "pelvis": [
+          5.3,
+          1.5,
+          2.2
+        ],
+        "arm_R_upper": [
+          2.0000000000000004,
+          4.300000000000001,
+          2.0
+        ],
+        "arm_R_lower": [
+          1.904761904762001,
+          4.0,
+          1.809523809524
+        ],
+        "hand_R_palm": [
+          1.1500000000000004,
+          1.5500000000000007,
+          1.45
+        ]
+      },
+      "hand_checks": [
+        {
+          "side": "R",
+          "five_fingers": true,
+          "palm_contact": [
+            {
+              "finger": "index",
+              "maximum_separating_axis_gap_u": -0.1715174198446796,
+              "intersects_palm": true,
+              "origin_u": [
+                12.41,
+                21.88125,
+                0.0
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.379999999999999,
+                0.55
+              ]
+            },
+            {
+              "finger": "middle",
+              "maximum_separating_axis_gap_u": -0.14994383168616032,
+              "intersects_palm": true,
+              "origin_u": [
+                12.41,
+                21.49375,
+                0.0
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.379999999999999,
+                0.55
+              ]
+            },
+            {
+              "finger": "ring",
+              "maximum_separating_axis_gap_u": -0.14994383168616032,
+              "intersects_palm": true,
+              "origin_u": [
+                12.41,
+                21.10625,
+                0.0
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.379999999999999,
+                0.55
+              ]
+            },
+            {
+              "finger": "little",
+              "maximum_separating_axis_gap_u": -0.17151741984467783,
+              "intersects_palm": true,
+              "origin_u": [
+                12.41,
+                20.71875,
+                0.0
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.38000000000000256,
+                0.55
+              ]
+            },
+            {
+              "finger": "thumb",
+              "maximum_separating_axis_gap_u": -0.26905469817898364,
+              "intersects_palm": true,
+              "origin_u": [
+                11.66,
+                21.935,
+                0.0
+              ],
+              "dimensions_u": [
+                1.5,
+                0.4499999999999993,
+                0.55
+              ]
+            }
+          ],
+          "all_fingers_join_palm": true,
+          "wrist_face_hausdorff_error_u": 0.2525437480343812,
+          "wrist_face_identity_required": false,
+          "wrist_face_identity_pass": null,
+          "scope": "女性掌は v17 の幅・厚みを保持。男性だけ前腕の手首面との完全一致を要求。指の視認性は同条件画像でも判断する。"
+        },
+        {
+          "side": "L",
+          "five_fingers": true,
+          "palm_contact": [
+            {
+              "finger": "index",
+              "maximum_separating_axis_gap_u": -0.1715174198446796,
+              "intersects_palm": true,
+              "origin_u": [
+                -12.41,
+                21.88125,
+                0.0
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.379999999999999,
+                0.55
+              ]
+            },
+            {
+              "finger": "middle",
+              "maximum_separating_axis_gap_u": -0.14994383168616032,
+              "intersects_palm": true,
+              "origin_u": [
+                -12.41,
+                21.49375,
+                0.0
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.379999999999999,
+                0.55
+              ]
+            },
+            {
+              "finger": "ring",
+              "maximum_separating_axis_gap_u": -0.14994383168616032,
+              "intersects_palm": true,
+              "origin_u": [
+                -12.41,
+                21.10625,
+                0.0
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.379999999999999,
+                0.55
+              ]
+            },
+            {
+              "finger": "little",
+              "maximum_separating_axis_gap_u": -0.17151741984467783,
+              "intersects_palm": true,
+              "origin_u": [
+                -12.41,
+                20.71875,
+                0.0
+              ],
+              "dimensions_u": [
+                2.1500000000000004,
+                0.38000000000000256,
+                0.55
+              ]
+            },
+            {
+              "finger": "thumb",
+              "maximum_separating_axis_gap_u": -0.26905469817898364,
+              "intersects_palm": true,
+              "origin_u": [
+                -11.66,
+                21.935,
+                0.0
+              ],
+              "dimensions_u": [
+                1.5,
+                0.4499999999999993,
+                0.55
+              ]
+            }
+          ],
+          "all_fingers_join_palm": true,
+          "wrist_face_hausdorff_error_u": 0.2525437480343812,
+          "wrist_face_identity_required": false,
+          "wrist_face_identity_pass": null,
+          "scope": "女性掌は v17 の幅・厚みを保持。男性だけ前腕の手首面との完全一致を要求。指の視認性は同条件画像でも判断する。"
+        }
+      ],
+      "arm_ratios": {
+        "width_forearm_over_upper": 0.9523809523810003,
+        "depth_forearm_over_upper": 0.904761904762,
+        "box_length_upper_u": 4.300000000000001,
+        "box_length_forearm_u": 4.0,
+        "shoulder_to_elbow_u": 4.0,
+        "elbow_to_wrist_u": 4.0
+      },
+      "checks": {
+        "all_elements_are_cubes": true,
+        "chest_abdomen_pelvis_are_separate": true,
+        "abdomen_width_less_than_pelvis": true,
+        "abdomen_depth_less_than_pelvis": true,
+        "pelvis_height_is_1p5u": true,
+        "ten_fingers_join_palms": true,
+        "female_v17_width_ratio": true,
+        "female_v17_depth_ratio": true
+      },
+      "numeric_pass": true,
+      "application_roundtrip": "separate R2 application evidence required"
+    }
+  ],
+  "numeric_pass": true
+}
