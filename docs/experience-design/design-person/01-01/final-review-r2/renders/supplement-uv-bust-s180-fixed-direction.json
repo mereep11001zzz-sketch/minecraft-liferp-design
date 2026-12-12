@@ -1,0 +1,175 @@
+{
+  "inputs": {
+    "model_sha256": "f89636fc70f3b7d76375c40c17bc8c1bc2f576e4571dd326f6b319ab506610fd",
+    "renderer_sha256": "b1e1e72026912b7026174cbd644e616f8a22b54df49a106408ac1b348a5f4757",
+    "view": {
+      "name": "oblique",
+      "direction": [
+        0.65,
+        0.12,
+        -1
+      ],
+      "center": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "span": 8.2,
+      "width": 720,
+      "height": 720,
+      "selected_names": [
+        "chest",
+        "breast_R",
+        "breast_L"
+      ]
+    },
+    "variant": "line",
+    "supersample": 1
+  },
+  "image": "supplement-uv-bust-s180-fixed-direction.png",
+  "image_sha256": "da24f5ee7a53f5936b5cf66d4d33a3f421decd73e449be8171b49615066b16c2",
+  "model_path": "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s180-fixed-direction__measurement.bbmodel",
+  "projection": "orthographic",
+  "camera_position_u": [
+    54.22506537132365,
+    30.010781299321287,
+    -83.42317749434407
+  ],
+  "pixels_per_u_vertical": 87.8048780487805,
+  "selected_names": [
+    "chest",
+    "breast_R",
+    "breast_L"
+  ],
+  "projected_bbox_px": [
+    55.21552055256834,
+    176.10304234794145,
+    664.7844794474316,
+    543.8969576520585
+  ],
+  "clipped_vertex_count": 0,
+  "floor_origin_px": [
+    360.0,
+    2107.2759727485773
+  ],
+  "visible_subpixels": 207168,
+  "textures": [
+    {
+      "sha256": "8d45478e6e664b92940cee8fc4e213a1ee7aef6ab9b47b19a812aa70553377ce",
+      "size": [
+        48,
+        96
+      ]
+    },
+    {
+      "sha256": "c97a361cc9ad09c9e1ff2ee5a28a005c24af9fdb772170d9cd803b4a7148ba82",
+      "size": [
+        48,
+        96
+      ]
+    },
+    {
+      "sha256": "d081cbf3870a117898b65b7698c36a33828e7a7fb982bcb379b142821eb4c005",
+      "size": [
+        48,
+        96
+      ]
+    },
+    {
+      "sha256": "cf70a89cae2d354ee2f79d697da70a4bba07d475d7565d0c5552a2c1211f9cd9",
+      "size": [
+        16,
+        32
+      ]
+    }
+  ],
+  "render_seconds": 0.404,
+  "exact_saved_cube_geometry": true,
+  "image_retouching": false,
+  "texture_filter": "nearest; actual saved per-face UV winding",
+  "light_rig": [
+    {
+      "name": "Key",
+      "direction": [
+        -35,
+        39.8,
+        -44.9
+      ],
+      "strength": 0.57,
+      "samples_disk": [
+        [
+          0.04,
+          0.0
+        ],
+        [
+          -0.05108641443006843,
+          0.046799340387224435
+        ],
+        [
+          0.007819594537972234,
+          -0.08910024658361904
+        ],
+        [
+          0.06439111656549888,
+          0.08398680912767395
+        ],
+        [
+          -0.11816561823785143,
+          -0.020901834045517396
+        ],
+        [
+          0.11193678911073701,
+          -0.07120502260078558
+        ],
+        [
+          -0.037440665306140174,
+          0.13927740872601554
+        ],
+        [
+          -0.07140340923459557,
+          -0.13748291948339209
+        ]
+      ]
+    },
+    {
+      "name": "Fill",
+      "direction": [
+        45,
+        7.8,
+        -14.9
+      ],
+      "strength": 0.2,
+      "samples_disk": [
+        [
+          0.09,
+          0.0
+        ],
+        [
+          -0.11494443246765394,
+          0.10529851587125497
+        ]
+      ]
+    },
+    {
+      "name": "Rim",
+      "direction": [
+        10,
+        26.8,
+        42.1
+      ],
+      "strength": 0.23,
+      "samples_disk": [
+        [
+          0.09,
+          0.0
+        ],
+        [
+          -0.11494443246765394,
+          0.10529851587125497
+        ]
+      ]
+    }
+  ],
+  "ambient": 0.38,
+  "variant": "line"
+}

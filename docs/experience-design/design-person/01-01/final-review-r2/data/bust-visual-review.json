@@ -1,0 +1,237 @@
+{
+  "edition": "P01-01-FINAL-REVIEW-R2",
+  "scope": "胸・胸変更の影響姿勢の比較図。Blockbench実アプリ・PDF全頁検版の記録は別台帳。",
+  "visual_review": {
+    "all_18_composite_sheets": "3枚の一覧画像で全18図の存在、構成、ラベル、候補/不成立の分離を目視。",
+    "selected_full_sheets": [
+      "bust-prominence-volume",
+      "bust-thin-anchor",
+      "posture-bust-thin-s280-explicit-opening0p5-six",
+      "bust-placement-sections",
+      "bust-thin-horizontal",
+      "posture-bust-low-s280-explicit-face87-six",
+      "posture-thin-anchor-before-after"
+    ],
+    "observations_ja": [
+      "薄胸yaw0.5°はハの字が弱く中央間隔が狭いので外観要判断を保持。",
+      "低身長pitch87°は前方出幅が小さいので標準輪郭と同一とは扱わない。",
+      "全身姿勢図の床線はレンダー記録floor_origin_pxからY=0を描画し、支持足と同じ座標系で示す。",
+      "初期薄胸の前かがみ/身構えは診断不成立として候補と並列表示。"
+    ],
+    "checks": [
+      "ラベルと図が存在する",
+      "画像の白抜け/空欄なし",
+      "同一比較内のカメラ条件を保持",
+      "不成立と候補の識別あり",
+      "正面/側面の床線を目視確認"
+    ]
+  },
+  "automated_consistency": {
+    "source_model_sha256_matches": true,
+    "render_image_sha256_matches": true,
+    "figure_sha256_matches": true,
+    "render_count": 98,
+    "figure_count": 18,
+    "all_render_clipped_vertex_count_zero": true,
+    "minimum_composite_width_px": 2400,
+    "minimum_label_px": 20,
+    "errors": []
+  },
+  "figures": [
+    {
+      "id": "bust-same-size-opening",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-same-size-opening.png",
+      "sha256": "0222fdcf14505eb8d8ea7226d0543b3f9d75546445cdd67732b9da2b2f0a21b1",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-opening-6__measurement.bbmodel": "98ce7a8207bd325c9b9c5e3eb43ae1de81d66eb3a7ba1a1bcb9cf310122c7a77",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-control-standard__measurement.bbmodel": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-opening-10__measurement.bbmodel": "e1b87585a416e68b914a84b4856944c4ab75adfe2b20bb005e4155737283d710"
+      }
+    },
+    {
+      "id": "bust-same-size-face",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-same-size-face.png",
+      "sha256": "a56e8650eb3f34b6a8df9a3dc726726b8a95736405529edbca0dde1c5c7eca29",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s220-face60__measurement.bbmodel": "0ff00ce2dc776d43f4b87eabab3143374f3b4c492b2f2e9b35d214fafbb52c0d",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-control-standard__measurement.bbmodel": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-small__measurement.bbmodel": "ef48b9e31bbd0216ae474a49d5a965b1ce19c1b846890ef2401e8463a124b185"
+      }
+    },
+    {
+      "id": "bust-same-direction-size",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-same-direction-size.png",
+      "sha256": "3d0a728b6222b308e7cef96d50671ee19ea30affdadee49e64c15ea94af1c72e",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s180-fixed-direction__measurement.bbmodel": "f89636fc70f3b7d76375c40c17bc8c1bc2f576e4571dd326f6b319ab506610fd",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-control-standard__measurement.bbmodel": "1687683b4295f0d3ecfb7770268ce707dfd0f471afe68b1c6d497dd7a5add5a1",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s250-fixed-direction__measurement.bbmodel": "899cbc871c8581302118fd6cadf821a9a9180c0b5ea209fd683671d3d75d77f4",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd"
+      }
+    },
+    {
+      "id": "bust-prominence-volume",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-prominence-volume.png",
+      "sha256": "7ce6e784da4b11bd8dddf55228d7b5080c231a717c9c80f33a35726b48faf028",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large__measurement.bbmodel": "a512285210346d8b2b44e3aa8413025ebc10a744405cfe917fdafb3c71b4a6fb",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s290-volume-comparison__measurement.bbmodel": "c18be4d2f6fb4eba40ba198175eff246310a9b8b468e9496ce94afa414e21751"
+      }
+    },
+    {
+      "id": "bust-low-fit",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-low-fit.png",
+      "sha256": "d3052e216ef7e6cb975a8e434f7b320477423c5254d427c1d96e16f0366a5be3",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/age/AGE-F-25-low-default-size-REJECTED.bbmodel": "40eb880dc718b0866efa04bbc8b0ea8d4e2f0fbed3a1622e17008907ab764b61",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-low-s280-explicit-face87__measurement.bbmodel": "88590e209a648b4d8837f9624e0d4ae6206696747eb98607d69e7c099d96812c"
+      }
+    },
+    {
+      "id": "bust-thin-fit",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-thin-fit.png",
+      "sha256": "b750e683e7d5f09569f1d2d7c7c440e7911570463c07bbebca882b9501c96a9d",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/thin-standard-size.bbmodel": "ef265f5d1f9ca904f0e0dc4ef3d80f6ea02939f4b6e76e20bf0b142ae5f63d82",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-thin-s280-explicit-opening0p5__measurement.bbmodel": "788512c5fad53d4ebe9cc984b6c11a522aa338ad5789c786f2a7b30cc9e994e1"
+      }
+    },
+    {
+      "id": "bust-lean-limit",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-lean-limit.png",
+      "sha256": "e4a8b490d4b5b73e4068ed69b1785c7825e724e707bce921c5d3cb33e1879ac8",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/lean-standard-size.bbmodel": "7384626c8e6e17295f210674756709250eced2d4f1b6132b5838b4b0370c99c1",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-lean-cube-middle__measurement.bbmodel": "38eb4f9d56026d2148efa9afc2f9823e85d3719eff0a0326ae3538e7f83bfa64"
+      }
+    },
+    {
+      "id": "bust-thin-anchor",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-thin-anchor.png",
+      "sha256": "0960016ea1a5cece9e385923e6e6eaa151e54952d2143d907575aed2f163ae86",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/bust-thin-initial-placement__measurement.bbmodel": "0f56fb16e939ec13aadb45da791f1f39502a85c9b4583c4c7c3332c49787cae0",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-thin-s280-explicit-opening0p5__measurement.bbmodel": "788512c5fad53d4ebe9cc984b6c11a522aa338ad5789c786f2a7b30cc9e994e1"
+      }
+    },
+    {
+      "id": "bust-volume-sections",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-volume-sections.png",
+      "sha256": "c175493fabca460f035a5844837493a8d5a48b970aac21b18f3774c26ae9229c",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large__measurement.bbmodel": "a512285210346d8b2b44e3aa8413025ebc10a744405cfe917fdafb3c71b4a6fb",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s290-volume-comparison__measurement.bbmodel": "c18be4d2f6fb4eba40ba198175eff246310a9b8b468e9496ce94afa414e21751"
+      }
+    },
+    {
+      "id": "bust-placement-sections",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-placement-sections.png",
+      "sha256": "d16906a4b7751244994aef87c3e7703459b0b2951093358146875c44601e4760",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/age/AGE-F-25-low-default-size-REJECTED.bbmodel": "40eb880dc718b0866efa04bbc8b0ea8d4e2f0fbed3a1622e17008907ab764b61",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-low-s280-explicit-face87__measurement.bbmodel": "88590e209a648b4d8837f9624e0d4ae6206696747eb98607d69e7c099d96812c",
+        "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/thin-standard-size.bbmodel": "ef265f5d1f9ca904f0e0dc4ef3d80f6ea02939f4b6e76e20bf0b142ae5f63d82",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-thin-s280-explicit-opening0p5__measurement.bbmodel": "788512c5fad53d4ebe9cc984b6c11a522aa338ad5789c786f2a7b30cc9e994e1"
+      }
+    },
+    {
+      "id": "bust-thin-horizontal",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/bust-thin-horizontal.png",
+      "sha256": "6a9c457f4f5d44ef95b19fb04fdadd4fac2bf907bb3114da55b833dae6f50989",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/bust-thin-initial-placement__measurement.bbmodel": "0f56fb16e939ec13aadb45da791f1f39502a85c9b4583c4c7c3332c49787cae0",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/bust-thin-s280-explicit-opening0p5__measurement.bbmodel": "788512c5fad53d4ebe9cc984b6c11a522aa338ad5789c786f2a7b30cc9e994e1"
+      }
+    },
+    {
+      "id": "posture-bust-low-s280-explicit-face87-six",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/posture-bust-low-s280-explicit-face87-six.png",
+      "sha256": "babd05ffaed3fb1152aab9aaca7f79d8cbeaac8c39cbdea30457811440415dba",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-low-s280-explicit-face87-natural.bbmodel": "918ae63258d5f4d0d817a7700d7a41939d9f1fcaa24889a39711bb7e2e5f14a2",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-low-s280-explicit-face87-upright.bbmodel": "c6da0a82592bab5512a08d473f6756cbc2e49672a239389a3cb5711db39ca868",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-low-s280-explicit-face87-forward.bbmodel": "2037dfdb31c9158683cfbff75586dc1f817a53555ca2009a38c93927e1cdc089",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-low-s280-explicit-face87-imposing.bbmodel": "73315a49440e900d23f80808d75fdaea01f85b75a56c8ce51109927e78044114",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-low-s280-explicit-face87-weight_shift.bbmodel": "c4eb75ed90596cd97ba311b9c131cebf288c796b3b10deac85191be02017760a",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-low-s280-explicit-face87-braced.bbmodel": "1ce2bd4fea54be2e66273f69d9abfc2baa92a9667fc9bdc1b4343e88189c6344"
+      }
+    },
+    {
+      "id": "posture-bust-thin-s280-explicit-opening0p5-six",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/posture-bust-thin-s280-explicit-opening0p5-six.png",
+      "sha256": "7632401feb837e11d085bc11bb57691f2df5d80a906ad8cfdb274116ebc144ee",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-thin-s280-explicit-opening0p5-natural.bbmodel": "9e0c28515813ec35b9b5cf13b50d473e2f5d561a59a545a52b8118d1f1d1807c",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-thin-s280-explicit-opening0p5-upright.bbmodel": "a523b7e0d1f1feeda9fb1bc1ce2d53df6857c056b8a1e0d546eae49671fd2828",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-thin-s280-explicit-opening0p5-forward.bbmodel": "67d8dc93b142fe99ef64a68d2915ee38b5ca5a73ee2cc71f835ac9fbf46df846",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-thin-s280-explicit-opening0p5-imposing.bbmodel": "924951f5ba18d0518450b42d8c1f504af2b88fedc384d72fb9bfa7fdf76dfb2a",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-thin-s280-explicit-opening0p5-weight_shift.bbmodel": "9be7c5351219d9f45525a519f115130b2cc34db517ef181941db0d27107a15dd",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-thin-s280-explicit-opening0p5-braced.bbmodel": "38774213729ccd90d778fedc06332b5bbea9cffd3c04e45f64f3767c505287ca"
+      }
+    },
+    {
+      "id": "posture-bust-s290-volume-comparison-six",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/posture-bust-s290-volume-comparison-six.png",
+      "sha256": "c9b6d334662992455f204ea856286f88bd68b63a53c0e348138df0be6bc0f910",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s290-volume-comparison-natural.bbmodel": "0b77c88c01109c06c810e5eae383f2cc8994ec029b98cc4086ea5403a03d6e5b",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s290-volume-comparison-upright.bbmodel": "d6c161d3721ae49bd5a9794f5b478c4c349d5d3fa82ec7f217d0d252643fa3e8",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s290-volume-comparison-forward.bbmodel": "0c9661ac80832f1eaf21df26f84ba4eefa0b6426474d2b3b77a0b3c8c443d8a3",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s290-volume-comparison-imposing.bbmodel": "7fbc4903694a5ea3bc62cc8c84565b8cb8859832b10a72f8e4c8e27a0d041249",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s290-volume-comparison-weight_shift.bbmodel": "d0d89ce469db6093c2c511720a74df589de566f620263d6a0b16ebfe474abd5c",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s290-volume-comparison-braced.bbmodel": "ba8f9e97aa498bb474174c9698932256360c60aca51a4838232b3ad68893aedd"
+      }
+    },
+    {
+      "id": "posture-small-comparisons-forward",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/posture-small-comparisons-forward.png",
+      "sha256": "f48f114ac271ef61171ab9db7847e6868cef95a55a39228cf4ddc7ef005fa83e",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s220-face60-forward.bbmodel": "faea7f3ec556f68add789a38d1d93fb8322ef4c17119a57c257f2327fb0e4274",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s220-face80-forward.bbmodel": "8f8c31ca945e76187e7d0b83235bea9bc49c0c04b06d051a55591b50367c7a40",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s180-fixed-direction-forward.bbmodel": "2d23efd5fd8439b6b952d737115b3322e25fd42d3f5b696aa00e4b5d6d08afa9",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s250-fixed-direction-forward.bbmodel": "30f0eaef34c13d3d50890decef35f11df90216a42c173a469339b58d5aa29941"
+      }
+    },
+    {
+      "id": "posture-small-comparisons-braced",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/posture-small-comparisons-braced.png",
+      "sha256": "d844b09a6417fab3b8a3b8a30746ec310f787df5afc0164cd240e5224c9b12f1",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s220-face60-braced.bbmodel": "dd3808a38981e3c7c8c5b2d33399b7994a61a28dd6d30d99608c28eec4f8251a",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s220-face80-braced.bbmodel": "c59554e1089da87bea344c5d3357a4454bed1cfe0665a5f492d397349499581f",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s180-fixed-direction-braced.bbmodel": "15e4410c713bd809dea624fcbed24d613d6adbb9c93510e8c510b75129858a58",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-s250-fixed-direction-braced.bbmodel": "bef38d6bdd4de05ca23d58543250ec7d63c9a0f2b34b41ee1d260e26750fa03e"
+      }
+    },
+    {
+      "id": "posture-thin-anchor-before-after",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/posture-thin-anchor-before-after.png",
+      "sha256": "0bb6419b9dea4b8ffaed7ea68cf2e7969bb292085aff3e85254162fb6577e298",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/posture-bust-thin-s280-explicit-opening0p5-forward.bbmodel": "da22e3822bb60dee5d13287130c82da565f343227a941571419cd7b4ee52dc97",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-thin-s280-explicit-opening0p5-forward.bbmodel": "67d8dc93b142fe99ef64a68d2915ee38b5ca5a73ee2cc71f835ac9fbf46df846",
+        "docs/experience-design/design-person/01-01/final-review-r2/diagnostics/posture-bust-thin-s280-explicit-opening0p5-braced.bbmodel": "7423e82845e0f017f9767a3ba87a02723446ef7cae1e6c49af77d85a24a8537f",
+        "docs/experience-design/design-person/01-01/final-review-r2/models/posture-bust-thin-s280-explicit-opening0p5-braced.bbmodel": "38774213729ccd90d778fedc06332b5bbea9cffd3c04e45f64f3767c505287ca"
+      }
+    },
+    {
+      "id": "posture-r1-arm-plus2",
+      "path": "docs/experience-design/design-person/01-01/final-review-r2/figures/posture-r1-arm-plus2.png",
+      "sha256": "96bc13837eea4fc688f10683d4b347d831a36ccd257ae6d72f8a63577fa12060",
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/diagnostics/postures/posture-F-standard-braced.bbmodel": "9d0a913848ec6e9bceb3c515c95c6a12dc68cf95f0b1092730767e0fdfce38b0",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/postures/posture-F-standard-braced.bbmodel": "2291905e68e16563a72fe1ddc263a6a826223a382449c707b4e0ca70b72658a2"
+      }
+    }
+  ],
+  "limitations_ja": [
+    "数値合格は保存した入力・保存した静止姿勢に限定する。",
+    "外観採用・全入力域・全姿勢・動作中の接触成立は主張しない。",
+    "本記録はBlockbench開く→別名保存→再読込の代わりに使用しない。",
+    "日本語PDFの最終全頁検版は統合後に別途記録する。"
+  ]
+}
