@@ -4,7 +4,9 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-### 01-01 素体と体格差｜全体の採否レビュー　2026-12-13
+**01-01「素体と体格差」設計完了・正式採用（2026-12-13 JST）。** 大きめは成人標準・LeanをB、薄い胸郭をA。女性の掌は前腕の手首側に合わせた修正版。[採用記録と固定原本](docs/experience-design/design-person/01-01/adoption-accepted-01-01.md)。次は01-02「関節と身体の接点」（未着手）。main・MOD実装は未変更。以下のレビューや未採用表記は各保存時点の履歴。
+
+### 比較履歴｜01-01 全体の採否レビュー（当時の記録）
 
 **現状は正式採用を見送り。** [画像付き判定一覧](docs/experience-design/design-person/01-01/adoption-review-01-01/README.md) ／ [日本語PDF 22頁](docs/experience-design/design-person/01-01/adoption-review-01-01/review.pdf) ／ [標準の脇・原本と位置候補](docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p13.png?raw=1) ／ [薄胸・大きめの身構え](docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p14.png?raw=1) ／ [実機309件](docs/experience-design/design-person/01-01/adoption-review-01-01/blockbench.md)
 

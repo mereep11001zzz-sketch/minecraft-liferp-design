@@ -1,6 +1,8 @@
 # 新01-01｜素体と体格差
 
-## 最新｜大きめの高さ比較
+**01-01「素体と体格差」設計完了・正式採用（2026-12-13 JST）。** 大きめは成人標準・LeanをB、薄い胸郭をA。女性の掌は前腕の手首側に合わせた修正版。[採用記録と固定原本](adoption-accepted-01-01.md)。次は01-02「関節と身体の接点」（未着手）。main・MOD実装は未変更。以下のレビューや未採用表記は各保存時点の履歴。
+
+## 比較履歴｜大きめの高さ（採用前の記録）
 
 [現行・A・Bの比較と35原本](adoption-height-review/README.md) ／ [2頁PDF](adoption-height-review/review.pdf) ／ [比較PNG](adoption-height-review/figures/p01.png?raw=1)
 
@@ -12,7 +14,7 @@
 
 女性の掌を前腕の接続面に合わせ、成人の大きめを3体格で追加。前回の16件を含め差分58件のBlockbench 5.2.4往復とUVを照合。既存原本を保持し、外観の最終判断・正式採用は未確定。
 
-### 01-01 素体と体格差｜全体の採否レビュー　2026-12-13
+### 比較履歴｜01-01 全体の採否レビュー（当時の記録）
 
 **現状は正式採用を見送り。** [画像付き判定一覧](adoption-review-01-01/README.md) ／ [日本語PDF 22頁](adoption-review-01-01/review.pdf) ／ [標準の脇・原本と位置候補](adoption-review-01-01/figures/p13.png?raw=1) ／ [薄胸・大きめの身構え](adoption-review-01-01/figures/p14.png?raw=1) ／ [実機309件](adoption-review-01-01/blockbench.md)
 
