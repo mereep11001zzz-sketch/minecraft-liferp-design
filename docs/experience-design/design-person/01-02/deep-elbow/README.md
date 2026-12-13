@@ -1,4 +1,6 @@
 # 01-02｜深い肘曲げ：前腕の付け根だけを補正
+
+**追試：** [上腕に残る段差を約2割減らす案](upper-edge/README.md)。元の案は比較用に保持。
 ![真横と斜めの比較](deep-comparison.svg)
 
 [図を開く](deep-comparison.svg) ／ [測定と頂点](deep-audit.json) ／ [再現コード](deep_check.cjs)
