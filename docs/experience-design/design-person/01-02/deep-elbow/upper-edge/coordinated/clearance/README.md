@@ -1,5 +1,7 @@
 # 01-02｜白丸の段差を85%まで減らす候補
 
+**肩から指先まで：** [女性標準・右腕](full-arm-F.svg) ／ [男性標準・右腕](full-arm-M.svg)。真横と斜めを同倍率で並べた形状比較。0°と90°は補正なし、110°だけ50%案と85%案を比較。手・指は採用原本を使用。Blockbenchの実機キャプチャではない。
+
 ![110度で50・85・90%の比較](clearance-comparison.svg)
 
 [比較図](clearance-comparison.svg) ／ [測定値](clearance-audit.json) ／ [再現コード](clearance_check.cjs)
