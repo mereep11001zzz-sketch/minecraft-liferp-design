@@ -2,6 +2,10 @@
 
 **01-01「素体と体格差」設計完了・正式採用（2026-12-13 JST）。** 大きめは成人標準・LeanをB、薄い胸郭をA。女性の掌は前腕の手首側に合わせた修正版。[採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md)。01-02「関節と身体の接点」は[肘・膝の初回設計試験](design-person/01-02/README.md)から開始。基準原本と実装は未変更。main・MOD実装は未変更。以下のレビューや未採用表記は各保存時点の履歴。
 
+## 人の動きに共通する基準
+
+[形に命が宿って見える動き](design-person/living-motion.md)。息・荷重・力の入り抜きを止まった姿勢にも残す。写実より、ゲーム画面で意図と重さが読める大きさを優先。体格・性格・癖は同じ行動にも違いを生むが、接地・把持・安全な関節接続は守る。
+
 ### 比較履歴｜01-01 全体の採否レビュー（当時の記録）
 
 **現状は正式採用を見送り。** [画像付き判定一覧](design-person/01-01/adoption-review-01-01/README.md) ／ [日本語PDF 22頁](design-person/01-01/adoption-review-01-01/review.pdf) ／ [標準の脇・原本と位置候補](design-person/01-01/adoption-review-01-01/figures/p13.png?raw=1) ／ [薄胸・大きめの身構え](design-person/01-01/adoption-review-01-01/figures/p14.png?raw=1) ／ [実機309件](design-person/01-01/adoption-review-01-01/blockbench.md)
