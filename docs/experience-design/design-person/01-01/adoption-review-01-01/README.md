@@ -2,13 +2,13 @@
 
 **現状のままの正式採用は見送り。** 技術確認は7項目のうち4項目が合格、3項目が要修正。小さめの見た目は **R3-D134** で承認済み。今回の外観判断と正式採用は保留した。
 
-[日本語PDF・全22頁](review.pdf) ／ [判定一覧のPNG](figures/p01.png?raw=1) ／ [採否票のPNG](figures/p22.png?raw=1) ／ [モデル別の実機記録](blockbench.md) ／ [検証手順と保存範囲](audit.md)
+[日本語PDF・全22頁](review.pdf) ／ [判定一覧のPNG](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p01.png) ／ [採否票のPNG](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p22.png) ／ [モデル別の実機記録](blockbench.md) ／ [検証手順と保存範囲](audit.md)
 
 まず **A と B** の位置変更を見比べる。次に低身長の制約と、どこまでの入力を認めるかを決める。すべての頁を下のPNGリンクから直接開ける。既存図・原本・PDFは変更していない。
 
 ## A　標準の脇を内側へ寄せるか
 
-[本誌 p.13 PNG](figures/p13.png?raw=1) ／ [R3 p.17 外観の原寸PNG](../bust-common-rules-r3/figures/standard-junction.png?raw=1) ／ [R3 p.18 断面の原寸PNG](../bust-common-rules-r3/figures/standard-flank-detail.png?raw=1)
+[本誌 p.13 PNG](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p13.png) ／ [R3 p.17 外観の原寸PNG](../bust-common-rules-r3/figures/standard-junction.png?raw=1) ／ [R3 p.18 断面の原寸PNG](../bust-common-rules-r3/figures/standard-flank-detail.png?raw=1)
 
 ![標準の脇の原本と位置候補、断面と実機測定](figures/p13.png)
 
@@ -16,7 +16,7 @@
 
 ## B　薄い胸郭・大きめの位置変更を認めるか
 
-[本誌 p.14 PNG](figures/p14.png?raw=1) ／ [R3 p.56 比較の原寸PNG](../bust-common-rules-r3/figures/pose-thin-large-anchor-before-after.png?raw=1) ／ [6姿勢の記録](../bust-common-rules-r3/data/pose-coverage.json)
+[本誌 p.14 PNG](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p14.png) ／ [R3 p.56 比較の原寸PNG](../bust-common-rules-r3/figures/pose-thin-large-anchor-before-after.png?raw=1) ／ [6姿勢の記録](../bust-common-rules-r3/data/pose-coverage.json)
 
 ![薄胸の大きめ、元の身構えと位置候補、再読込した表示](figures/p14.png)
 
@@ -26,13 +26,13 @@
 
 | 対象 | 技術判定 | 対象IDと根拠 | 外観・適用範囲の判断 |
 |---|---|---|---|
-| 1　標準素体 | 合格 | [B-M2 v16・B-F2 v17の基準照合](../final-review-r2/data/standard-geometry-audit.json)。M0350/0351・M0138/0139で四方向、指40接続を照合。v09の脇は項目3で扱う。 | [腕下ろし](figures/p02.png?raw=1)・[T](figures/p03.png?raw=1)・[親指](figures/p04.png?raw=1) |
-| 2　年齢・身長 | 要修正 | [54境界・96方向](../final-review-r2/data/age-boundary-audit.json)。低身長女性16・25・70・100歳の既定入力4点は下辺が出る。別条件M0274の背面露出はM0280で解消。 | [9節点](figures/p05.png?raw=1)・[低身長の制約](figures/p06.png?raw=1) |
-| 3　体格差 | 要修正 | [独立入力](../final-review-r2/data/input-parameters-combined.csv)と[胸の39入力](../bust-common-rules-r3/data/feasibility-register.csv)。筋肉で胸郭が広がり、脂肪で腹・腰・脚が厚くなる。M0139はA。開き8°で幅不足6入力、INPUT-015は有限探索で未発見。 | [D134と旧案](figures/p12.png?raw=1)・[A](figures/p13.png?raw=1)・[開きや一辺の別入力](figures/p15.png?raw=1) |
-| 4　姿勢・接続 | 要修正 | [R2 64＋R3 72の足・視線・接続](data/support.json)。腰中心の投影は支持域内。R3は71件成立、1件がB。M0076→M0258の腕追加2°も別判断。 | [B](figures/p14.png?raw=1)・[腕と荷重](figures/p18.png?raw=1) |
-| 5　寸法 | 合格 | [112件の照合](data/measurement-check.json)。R3対応44測定を含め対象値の差0。座高106件、乳児6件は適用外。 | [静止寸法と手の基準](figures/p19.png?raw=1)を渡す範囲 |
-| 6　UV | 合格 | [R2の監査](../final-review-r2/data/uv-audit-combined.json)と[R3の37,230面](data/uv-r3.csv)。顔8×8、整数、画像内、重複0、面間1px以上。実機で面と画素が一致。 | [チェック・線と画素密度](figures/p20.png?raw=1) |
-| 7　資料・原本 | 合格 | [頁から原本、SHA、図へ](data/page-map.json)。[実機309件](data/application.csv)の未実施0。再保存で微小差が出るため元の編集原本を正とする。 | [実機判定](figures/p21.png?raw=1)・[採否票](figures/p22.png?raw=1) |
+| 1　標準素体 | 合格 | [B-M2 v16・B-F2 v17の基準照合](../final-review-r2/data/standard-geometry-audit.json)。M0350/0351・M0138/0139で四方向、指40接続を照合。v09の脇は項目3で扱う。 | [腕下ろし](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p02.png)・[T](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p03.png)・[親指](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p04.png) |
+| 2　年齢・身長 | 要修正 | [54境界・96方向](../final-review-r2/data/age-boundary-audit.json)。低身長女性16・25・70・100歳の既定入力4点は下辺が出る。別条件M0274の背面露出はM0280で解消。 | [9節点](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p05.png)・[低身長の制約](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p06.png) |
+| 3　体格差 | 要修正 | [独立入力](../final-review-r2/data/input-parameters-combined.csv)と[胸の39入力](../bust-common-rules-r3/data/feasibility-register.csv)。筋肉で胸郭が広がり、脂肪で腹・腰・脚が厚くなる。M0139はA。開き8°で幅不足6入力、INPUT-015は有限探索で未発見。 | [D134と旧案](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p12.png)・[A](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p13.png)・[開きや一辺の別入力](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p15.png) |
+| 4　姿勢・接続 | 要修正 | [R2 64＋R3 72の足・視線・接続](data/support.json)。腰中心の投影は支持域内。R3は71件成立、1件がB。M0076→M0258の腕追加2°も別判断。 | [B](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p14.png)・[腕と荷重](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p18.png) |
+| 5　寸法 | 合格 | [112件の照合](data/measurement-check.json)。R3対応44測定を含め対象値の差0。座高106件、乳児6件は適用外。 | [静止寸法と手の基準](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p19.png)を渡す範囲 |
+| 6　UV | 合格 | [R2の監査](../final-review-r2/data/uv-audit-combined.json)と[R3の37,230面](data/uv-r3.csv)。顔8×8、整数、画像内、重複0、面間1px以上。実機で面と画素が一致。 | [チェック・線と画素密度](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p20.png) |
+| 7　資料・原本 | 合格 | [頁から原本、SHA、図へ](data/page-map.json)。[実機309件](data/application.csv)の未実施0。再保存で微小差が出るため元の編集原本を正とする。 | [実機判定](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p21.png)・[採否票](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p22.png) |
 
 ## 入力の差が見える比較図
 
@@ -53,28 +53,32 @@ PDFから同じ版の全頁を描画した。小さな文字はPNGを原寸で�
 
 | 本誌 | PNG | R2・R3 |
 |---|---|---|
-| 01 | [現状のままでは正式採用を見送る](figures/p01.png?raw=1) | R2 p.2,99 ／ R3 p.18,56 |
-| 02 | [腕下ろしで見る胸郭・胴・腰の段差](figures/p02.png?raw=1) | R2 p.4-7 |
-| 03 | [Tポーズで見る肩から指先までの長さ](figures/p03.png?raw=1) | R2 p.4-7 |
-| 04 | [開いた掌と親指の付け根](figures/p04.png?raw=1) | R2 p.3,8 |
-| 05 | [9つの制御点で身長の両端を照合](figures/p05.png?raw=1) | R2 p.54-65 |
-| 06 | [女性低身長の4境界は既定のまま通らない](figures/p06.png?raw=1) | R2 p.33,65,80,82 ／ R3 p.26 |
-| 07 | [骨格は胸郭と骨盤の比率で読む](figures/p07.png?raw=1) | R2 p.16-17 |
-| 08 | [筋肉量を上げると胸郭まで広がる](figures/p08.png?raw=1) | R2 p.9-10 |
-| 09 | [体脂肪は腹・腰・太ももの輪郭を変える](figures/p09.png?raw=1) | R2 p.11-12 |
-| 10 | [下腹の変化は真横で見分ける](figures/p10.png?raw=1) | R2 p.14-15 |
-| 11 | [一辺・開き・面の向きを一つずつ変える](figures/p11.png?raw=1) | R2 p.29-31 ／ R3 p.2,4 |
-| 12 | [小さめの基準は右案 D134](figures/p12.png?raw=1) | R2 p.31 ／ R3 p.2-4,14-16 |
-| 13 | [標準の脇から出る接合部をどう扱うか](figures/p13.png?raw=1) | R3 p.17-18,35-36 |
-| 14 | [薄い胸郭・大きめで上腕が胸と交差する](figures/p14.png?raw=1) | R3 p.51-56 |
-| 15 | [薄胸・Leanで成立する入力を区別する](figures/p15.png?raw=1) | R3 p.21-27,76-79 |
-| 16 | [男性標準の6姿勢を正面と横で見る](figures/p16.png?raw=1) | R2 p.40-42 |
-| 17 | [女性標準の6姿勢を正面と横で見る](figures/p17.png?raw=1) | R2 p.43-45 ／ R3 p.35-36 |
-| 18 | [腕の追加2°と、位置変更の効果を分ける](figures/p18.png?raw=1) | R2 p.46,50-53 ／ R3 p.28-36,41-56 |
-| 19 | [静止した素体から渡せる値](figures/p19.png?raw=1) | R2 p.83-86,93-98 |
-| 20 | [顔正面8×8pxと全身の整数境界](figures/p20.png?raw=1) | R2 p.87-91 ／ R3 p.33-34 |
-| 21 | [別名保存の丸めを、元の形状不良と区別する](figures/p21.png?raw=1) | R2 p.92 ／ R3 p.79 |
-| 22 | [採用を決める前に残ること](figures/p22.png?raw=1) | R2 p.99-100 ／ R3 p.18,56,76-79 |
+| 01 | [現状のままでは正式採用を見送る](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p01.png) | R2 p.2,99 ／ R3 p.18,56 |
+| 02 | [腕下ろしで見る胸郭・胴・腰の段差](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p02.png) | R2 p.4-7 |
+| 03 | [Tポーズで見る肩から指先までの長さ](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p03.png) | R2 p.4-7 |
+| 04 | [開いた掌と親指の付け根](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p04.png) | R2 p.3,8 |
+| 05 | [9つの制御点で身長の両端を照合](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p05.png) | R2 p.54-65 |
+| 06 | [女性低身長の4境界は既定のまま通らない](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p06.png) | R2 p.33,65,80,82 ／ R3 p.26 |
+| 07 | [骨格は胸郭と骨盤の比率で読む](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p07.png) | R2 p.16-17 |
+| 08 | [筋肉量を上げると胸郭まで広がる](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p08.png) | R2 p.9-10 |
+| 09 | [体脂肪は腹・腰・太ももの輪郭を変える](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p09.png) | R2 p.11-12 |
+| 10 | [下腹の変化は真横で見分ける](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p10.png) | R2 p.14-15 |
+| 11 | [一辺・開き・面の向きを一つずつ変える](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p11.png) | R2 p.29-31 ／ R3 p.2,4 |
+| 12 | [小さめの基準は右案 D134](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p12.png) | R2 p.31 ／ R3 p.2-4,14-16 |
+| 13 | [標準の脇から出る接合部をどう扱うか](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p13.png) | R3 p.17-18,35-36 |
+| 14 | [薄い胸郭・大きめで上腕が胸と交差する](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p14.png) | R3 p.51-56 |
+| 15 | [薄胸・Leanで成立する入力を区別する](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p15.png) | R3 p.21-27,76-79 |
+| 16 | [男性標準の6姿勢を正面と横で見る](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p16.png) | R2 p.40-42 |
+| 17 | [女性標準の6姿勢を正面と横で見る](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p17.png) | R2 p.43-45 ／ R3 p.35-36 |
+| 18 | [腕の追加2°と、位置変更の効果を分ける](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p18.png) | R2 p.46,50-53 ／ R3 p.28-36,41-56 |
+| 19 | [静止した素体から渡せる値](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p19.png) | R2 p.83-86,93-98 |
+| 20 | [顔正面8×8pxと全身の整数境界](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p20.png) | R2 p.87-91 ／ R3 p.33-34 |
+| 21 | [別名保存の丸めを、元の形状不良と区別する](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p21.png) | R2 p.92 ／ R3 p.79 |
+| 22 | [採用を決める前に残ること](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p22.png) | R2 p.99-100 ／ R3 p.18,56,76-79 |
+
+## 保存後の再取得
+
+[刊行コミット ee34f3b](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/ee34f3b47335a921e12a27cdfce09515ece2b251) から別の作業先へ再取得し、変更44ファイルのバイト一致と両ZIPのCRCを確認した。**再取得した[固定版PDF](https://raw.githubusercontent.com/mereep11001zzz-sketch/minecraft-liferp-design/ee34f3b47335a921e12a27cdfce09515ece2b251/docs/experience-design/design-person/01-01/adoption-review-01-01/review.pdf)から画像のある21頁を含め全22頁を再描画し、各頁のPNG・RGB・文字数・画像数・リンク数が検版記録と一致した。** 上の22本のPNG直リンクとPDFも個別に取得してハッシュ一致を確認した。[再取得記録](data/fixed-retrieval.json) ／ [全頁の検版値](data/proof.json)
 
 ## 編集原本の入口
 
