@@ -1,0 +1,1755 @@
+{
+  "edition": "P01-01-BUST-COMMON-RULES-R3",
+  "source_commit": "e2cc3a24be123becf45466edae16d0ab4025753d",
+  "date": "2026-12-13 JST",
+  "file_count": 349,
+  "total_bytes": 63014221,
+  "scope": "All342 published source files, final PDF and report/proof, plus lossless PDF compression code and record. Reproducible raw render caches are excluded; all61 final comparison figures are included. Publication audit, this manifest, and later retrieval records are excluded from self-referential hashes.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 35028,
+      "sha256": "d76452c473b76835f9baf72aa8ac5fc90b5cc564f3500e6e04ccee75a609a092"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/.gitignore",
+      "bytes": 28,
+      "sha256": "fd9d13f850202046244d65247547c90b4bec68ae3320392ad3046dd66726da6a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/README.md",
+      "bytes": 9611,
+      "sha256": "5ef1bb9a0ae7c8beaa884c735d93d9523ab800d555d9f22c683bb773815dda4c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/application-status.json",
+      "bytes": 106442,
+      "sha256": "a7cbac19db7b716465c1981e3a58abafe1245271c93d5971499a475bb64a2f50"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/approved-pose-integration-audit.json",
+      "bytes": 14267,
+      "sha256": "7665caf330b973a52cb2f05fb2fd8a3e6d69dba8c5215f0a8d9d2f37443e1244"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/approved-pose-visual-review.json",
+      "bytes": 1839,
+      "sha256": "32b681f2874e098c4e1ac3d3d32c1814f21114811f10815ba8b59761c2f0d4e0"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/approved-reference-independent-audit.json",
+      "bytes": 345358,
+      "sha256": "b178f43a15f4aeab9575164987bff6cedbe7d82947b30917995d86eb5bc787a3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/approved-small-reference.json",
+      "bytes": 21525,
+      "sha256": "ab5bb0e549710882c186c121d860ecd7864c87226931a8afb49a6610f3953ccb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/comparison-cases.json",
+      "bytes": 244958,
+      "sha256": "f9ddbfbd74af78b3c336c26877bbe3255885fd707e47faa6494134b131d12401"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/comparison-figures.json",
+      "bytes": 17727,
+      "sha256": "bdd40178541a73ca078c259dd613458dd53ba36fe75824e4e43a85825855fb0a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/comparison-render-manifest.json",
+      "bytes": 114265,
+      "sha256": "627a878845b1fc84258660656da8875bdac3daedc5addf70c82bd17ecbba898c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/continuous-rule-plot-data.json",
+      "bytes": 114678,
+      "sha256": "29e2c0f4bfd5ed5d35b0fef5915256e6ee498462e70e0e068986339097b6ff69"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/current-inputs.csv",
+      "bytes": 160394,
+      "sha256": "1c467fa529f6d75fb078ede90c638298c8a12148814f916125ebda3ab05661b2"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/current-inputs.json",
+      "bytes": 411572,
+      "sha256": "82c116f07cc11fcd82331db99b6190a71054d386f671b89c10274b87f877e618"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/current-verification.json",
+      "bytes": 606002,
+      "sha256": "d60c3e067ba4fc6220f30afae6f66c28bcc7ebd24a7635789dcf2f8dc46e3742"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/decision-register.csv",
+      "bytes": 199150,
+      "sha256": "add725812b8d76eb5708c4f4085fb6124733371b3abbb8f8c3b0132216f9bfeb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/delivery-figures.json",
+      "bytes": 51844,
+      "sha256": "721fc1fd6bc84f30cd006c9b7c5fab7f8e65423fd3f4a7b5953a250b3b471f50"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/derivative-cases.json",
+      "bytes": 5313202,
+      "sha256": "29d608738a2f516d94fa7148326efea95a16ef894677e09ddb091ec618607efb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/editable-package-manifest.json",
+      "bytes": 190650,
+      "sha256": "6d42287a2f23f47d0539238ba3d5208ec7c6c56df39ce3ae3cc3ea26817ff5d0"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/family-sweep-independent.json",
+      "bytes": 37104,
+      "sha256": "d10fa61455d924fe49dd5067e04d7a48522a95b28be8528ceb1961da0d8bb689"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/feasibility-register.csv",
+      "bytes": 11164,
+      "sha256": "556f5b753322da06211882135c9fa1b9626637a961469f368e5d76a8ba409dc5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/feasibility-register.json",
+      "bytes": 167865,
+      "sha256": "146136a7210ccfaeb7f994e6344b5149aedfcc9911b3320ce6b5113b49a35b82"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/final-independent-audit.json",
+      "bytes": 164670,
+      "sha256": "d63e604c0c36660a59f6e88d534ffb63f35b6107d7d44c984d6c145091be3e87"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/independent-derivative-audit.json",
+      "bytes": 205845,
+      "sha256": "e75f8fd4c1ffa9c8caba1f57f4244b0a6cd207a4988f0e3fecf1da6326a414e8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/inherited-audit.csv",
+      "bytes": 156772,
+      "sha256": "6cd664aa4cd20afdf8201886b451696611728078bd5f65b9b28f3e5752cab319"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/inherited-audit.json",
+      "bytes": 4780116,
+      "sha256": "53fd0c6895dce56a5caffba200b53aba5019f890a24bf7bc68b00d2c7be23f98"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/input-solutions.json",
+      "bytes": 132613,
+      "sha256": "216eef9125f49f681fd183ab9d515e1a19282ae0537c5382f3835186c059295b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/inventory-render-manifest.json",
+      "bytes": 698625,
+      "sha256": "d17e73e0bf818a999e7011550daa5bf1fb0234f21595b394fb2cea10a1cebc30"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/measured-case-review.json",
+      "bytes": 1200999,
+      "sha256": "be652a791fc37c74ab0d2f8c061663afd7da2f05af8abda5667788721cda2eb4"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/pdf-lossless-compression.json",
+      "bytes": 35277,
+      "sha256": "5b86aac9cdaba71aa06b99f0197c662115237320ff10d768e73f2ae9c0d020a7"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/pdf-page-map.json",
+      "bytes": 485179,
+      "sha256": "88d8fb8c3920eb4733705d984a8b6c6e655fd62c9acf3a2375b93ddf95d2503b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/pdf-proof.json",
+      "bytes": 46241,
+      "sha256": "a101fc26c8c919cf5447ccd3cc2d10bfb89087f8a46d6857c74be212270b82d1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/pdf-visual-review.json",
+      "bytes": 6437,
+      "sha256": "0c51ae2c48c43cfeac1bac8093a2be45bf6ee36dec3b3d53b66b8f6b8e375adb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/pose-coverage.json",
+      "bytes": 3123287,
+      "sha256": "b7fd7fd854b147e006051333de7edab5460d1eb20509838fb6c2a45f45ee857c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/report.json",
+      "bytes": 117673,
+      "sha256": "9b31b95f3519c09ae4a6ed96fc3764c97d2a62d3c22cf3f4daa2761ed4e9231e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/review-catalog.json",
+      "bytes": 500654,
+      "sha256": "75c539da9042706d36bfed0bd0e2e13b71708691e64a23b864947bb06eef37eb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/review-register.csv",
+      "bytes": 236583,
+      "sha256": "a55cf78c1bfba2c0340a7e09ee387ed7d2ef63713c6c8b3afac1a8cc627cea88"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/data/rule-figures.json",
+      "bytes": 4331,
+      "sha256": "415d4d4667523ec4ed78019f6457131b9e4004de1fee04d0224d7db68f8f27e9"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/design.md",
+      "bytes": 35993,
+      "sha256": "9ecb9906dda353125620eaeadc882b97c6dd33a79188bfb88bb9f7942f810697"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/diagnostics/postures/pose-F-thorax-low-cube-large-braced.bbmodel",
+      "bytes": 50441,
+      "sha256": "44e8217403c88425ddbf5ee7889e5bdb231db7d6f4dfac033f61f2d38779ecea"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/editable-models.zip",
+      "bytes": 4350903,
+      "sha256": "de54f43774b9f37e858ced637fa5570ec65fc131c04567729143772a6e17c178"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/approved-small-reference.png",
+      "bytes": 329075,
+      "sha256": "c1487eaf61878668b412fabe23f982376fcf778358ca1f7d4803da5b3b9e3f11"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/boundary-F-lean-cube-small.png",
+      "bytes": 156957,
+      "sha256": "12bd10b11caf64c614fbbeecf2aa1382b6e7f5ba0027af925ef163e69b6f2e4b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/boundary-F-thinlean.png",
+      "bytes": 165287,
+      "sha256": "65ace11790da87c772c310f8572656b18e24cbd535800343ae4da347968317be"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/boundary-F-thorax-low-cube-small.png",
+      "bytes": 160712,
+      "sha256": "52e1ccc9adf6e7a02c6da6461b1d21acf770888a1c6d58a9ab3f0ecc8660d5ed"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/boundary-bust-low-s280-explicit-face87.png",
+      "bytes": 154671,
+      "sha256": "ea92ee0f383030a0b898c2f109fafcc2fd65380106adbbc41eabf41ee0d38644"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/comparison-front.png",
+      "bytes": 171197,
+      "sha256": "ba65d9a375108639eb679eb028dfc5050170e545729bb6234ffe48c77311ba41"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/comparison-side.png",
+      "bytes": 131070,
+      "sha256": "939c820c84a2414f40aa4771e0ee570a2a5017249b4241d9a7f1579e59e7f5b4"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/comparison-under.png",
+      "bytes": 269809,
+      "sha256": "d2068d33aee4ad373069f3e62726af73d1258a25a64b406fad92bdb5cf088b0e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-01.png",
+      "bytes": 220366,
+      "sha256": "af83799cacfa1d061b7291a392c747d8267d44610f06d09a8b9fddecf7771b6f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-02.png",
+      "bytes": 228373,
+      "sha256": "6ee81bd2c78c2c5a97f703030b9f9cbe7cd6b209b0897478ef7fcbe92c5990e1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-03.png",
+      "bytes": 222770,
+      "sha256": "d3999a55b35574efdd6a51978c0321ba61e2c11f2730fdf591f0db1e78ff61d6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-04.png",
+      "bytes": 234377,
+      "sha256": "9e8283f378e885e684657abdd2b216c7ca9f973b5776039bf4ca35ec637c7eba"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-05.png",
+      "bytes": 216442,
+      "sha256": "63a5643f2650c0bed42608fe17b653461206c9878433eebb163de70390c9d49d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-06.png",
+      "bytes": 224094,
+      "sha256": "81be43566e2f3864a3569757942ee47ff1c173ee99b38e582e21ba1b161dfaae"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-07.png",
+      "bytes": 219840,
+      "sha256": "59844481495bf0eb475cd6e18f34158e2a0d5046e667900d60db0c6a9e7ff8ec"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-08.png",
+      "bytes": 225498,
+      "sha256": "72bb93a2e2309f8b015575af79deec981633fcbcc6a6727962c2c653b94db851"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-09.png",
+      "bytes": 223419,
+      "sha256": "fa072d73cb62fbeb4ecc0f4c3f69c04e99703d1e642bd30bacd42acd9e7f3625"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-10.png",
+      "bytes": 190597,
+      "sha256": "85d2b33856fde45091ffc8c58a19f1cdeef24c8e3dd0cf6e66e48cbc29446262"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-11.png",
+      "bytes": 206448,
+      "sha256": "16e97bfa3ed328d0ed1132b67a7d7121e1d89c395fd258c9cc61328c7fdaeffc"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-12.png",
+      "bytes": 222772,
+      "sha256": "5fa4c3d82a34f1b1d062483282cbaf5b43f65397cf59938ead1aa5bd0b6e91a5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-13.png",
+      "bytes": 231030,
+      "sha256": "2d5924f353b2f9a9666d743cef59e1b979eecdd224d5ce0bc6068ab1d995ce82"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-14.png",
+      "bytes": 225584,
+      "sha256": "0b4799e630054c5a1ab70a47e6d2d90cc2ce4408184019d68c7697beb92d416c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-15.png",
+      "bytes": 246433,
+      "sha256": "9c9a3ac1db6b666283c48f3653290b5a1d8b610e8707671879f0549b41a9e893"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-16.png",
+      "bytes": 218544,
+      "sha256": "c9c58094c097da24e996590764888ac3ff65abc7633b8f1100d4764b862223ac"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-17.png",
+      "bytes": 218617,
+      "sha256": "e283b65aa61aebbd019513257e1c8ff3800dcb15a5bf7ed39b2c8596545d086f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/inventory-18.png",
+      "bytes": 164486,
+      "sha256": "ded4f115d4da8247fba0ca869bbbb74007f4ac3a32633312b4a52549c2f9ba70"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/large-extension.png",
+      "bytes": 203290,
+      "sha256": "ad97f022b4c0506d1999d041c01ce9c67116ec504c9ea4a00e8f2e808c5aac58"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/major-size-comparison.png",
+      "bytes": 229027,
+      "sha256": "d95a8ee6872edcbcafea14b871668cdcfa9d85af879ca5017f50d8709de8a4d5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-lean-cube-large-six-1.png",
+      "bytes": 232744,
+      "sha256": "8e438d05dadb360655b0528830446791f036978eace3fb78b81a456570c5a29d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-lean-cube-large-six-2.png",
+      "bytes": 266886,
+      "sha256": "0911e71dc1a5dbaa695e9ccbb0ff675afd3218dfc48038d0ce88f69335a47b66"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-lean-cube-middle-six-1.png",
+      "bytes": 224414,
+      "sha256": "2f6b5bc1cc3b69d987cac04a08883a35328ce8e9a1a1e246be52cc4ce8c209f3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-lean-cube-middle-six-2.png",
+      "bytes": 258599,
+      "sha256": "94be7d2cc99f0bbebcd4a37327208b19961f3902a892c4bb8fa0803d4529475e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-lean-cube-small-six-1.png",
+      "bytes": 221249,
+      "sha256": "297f099c9e2855688391730793ea6926462025d02246fa25f951811c1132cdde"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-lean-cube-small-six-2.png",
+      "bytes": 254910,
+      "sha256": "2a303f3213169d691b077c81e09b09988b9d97f61c533d5286dbc53f25d32644"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-thorax-low-cube-large-contact-failures.png",
+      "bytes": 172859,
+      "sha256": "a3fb12574394ae7ae4a8fa36a9b5ecaf21717828f6e27ec060a31e49f541ef52"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-thorax-low-cube-large-six-1.png",
+      "bytes": 239369,
+      "sha256": "5894516303fc39331a30149c66513bc9e817bb1b807665ebc608f9cd0ec3a45b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-thorax-low-cube-large-six-2.png",
+      "bytes": 275705,
+      "sha256": "559a1a854dd9764bfebda8779fb8302ffe98755f91b9681ce559faf67bdbb280"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-thorax-low-cube-middle-six-1.png",
+      "bytes": 230492,
+      "sha256": "667228e1f863e49840caecb9ab597533d5e527b91413c8a3ca42fb61b0e442ce"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-thorax-low-cube-middle-six-2.png",
+      "bytes": 268283,
+      "sha256": "7859b916c3873427f0fd064458f007877da59211d2e763ade9bb881b6e9a9ca6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-thorax-low-cube-small-six-1.png",
+      "bytes": 227654,
+      "sha256": "462470bd73b42fe11fe24d9afe555647a957f86ca5806d66fee3278d7e26d5a1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-F-thorax-low-cube-small-six-2.png",
+      "bytes": 265235,
+      "sha256": "d8712bad4ae59901e8ff1ec389ec3ac372b15dbbc567f3cd89b5079a5585d230"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-large-extension-six-1.png",
+      "bytes": 241237,
+      "sha256": "ca770add3c48ad9f2443f4d5bba8be20ce1b3de4f2feec3ae3b367c0e6a86bc7"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-large-extension-six-2.png",
+      "bytes": 277986,
+      "sha256": "30c2b2302253862052f1ac1419b329ed503c0a8ad20a2755a05b404192a41d74"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-large-retained-six-1.png",
+      "bytes": 240329,
+      "sha256": "631656b6e0aba7830c77a0dcdf1008bdd78e56ee614c876c116c4e5dfdda424b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-large-retained-six-2.png",
+      "bytes": 277725,
+      "sha256": "f21e8d7b375caf1ca52b8586b9d24f1ba144e0063979c942cb6a99c09c2293f4"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-middle-broad-root-six-1.png",
+      "bytes": 234946,
+      "sha256": "fae6e599e30f002d90366833e198343354340044289fc7afc62edbb3d5cc0f35"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-middle-broad-root-six-2.png",
+      "bytes": 271741,
+      "sha256": "c640939649bf4045246342254b31b27a4562af92ccb7c7f4b2ca707318152a95"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-small-broad-root-six-1.png",
+      "bytes": 236148,
+      "sha256": "e2bf850623c8aff425c11614bc66c82ae6b174c527916eb9a727ec9d70d01101"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-small-broad-root-six-2.png",
+      "bytes": 273148,
+      "sha256": "91165db9d80e3927842547c96b65769966742b77e7c661e693fe72698ef7f950"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-standard-junction-six-1.png",
+      "bytes": 239773,
+      "sha256": "9edd177fa0fc41a60a914b60a7206646098627643274d5666c95ee133582652d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-standard-junction-six-2.png",
+      "bytes": 277210,
+      "sha256": "7ce6e564c055c6f637bd8c481d75e9336f405a4e13fa3f1883ec54904909ebf3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-thin-large-anchor-before-after.png",
+      "bytes": 290777,
+      "sha256": "dfcdce85711a73926d7e3f989187dc32e2031a1474cde820bbbeb2439eb901bf"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-thin-large-position-alternative-six-1.png",
+      "bytes": 243865,
+      "sha256": "dc4dd85463de2c2180f76576f764de862c39b068574ba7047218b4aaae16a628"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/pose-thin-large-position-alternative-six-2.png",
+      "bytes": 282365,
+      "sha256": "fd28effedb8db7eac74a611c354157099763ba2e792818f27b34ce6c870eeb0e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/rule-continuity.png",
+      "bytes": 299303,
+      "sha256": "1bed6c8fb74e936874da2b51ae22aabfd530ad878ae8b8eaa547457d438c356b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/section-horizontal.png",
+      "bytes": 303587,
+      "sha256": "92f6d93340f5ad99b0dd75ab97579d37e5320e4965bb375784176537f063a007"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/section-x1p5.png",
+      "bytes": 352012,
+      "sha256": "7b01af613a878016951462d8083f1efeff33c20d2134569e32ed39f32961d50b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/section-x2p75.png",
+      "bytes": 283126,
+      "sha256": "1237174eef258b412988e97e59102ce79129c67d11f5750f508e11ae8fbcc2fc"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/standard-flank-detail.png",
+      "bytes": 286610,
+      "sha256": "1ad1cf05b4997b4ab2ab254d2ad1efb204e0b8a7107c0acbe6249340b68bd955"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/standard-junction.png",
+      "bytes": 176140,
+      "sha256": "59338a5bf7406766d302e4689cd96fa74cec192abc6242358457f157ebc55a65"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/thin-lean-size-comparison.png",
+      "bytes": 201875,
+      "sha256": "21ab05ba0b886dac4782226468944b97a4ff5649a40b3782b76372a6c6bc1fbb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/README.md",
+      "bytes": 72687,
+      "sha256": "c23cd1092e32fa2da6105592be2651ecfce1acadb5555b926e6a50dd9316a376"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/large-extension__measurement.bbmodel",
+      "bytes": 51046,
+      "sha256": "aabef732cb1a37a7352bb03a5366d460cfe5c79191e98cf7707cef32bbb67aaa"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/middle-broad-root__measurement.bbmodel",
+      "bytes": 51007,
+      "sha256": "14a8adbbf534ecc6bc6743f6fabc0b05fbde071163b88e338d257e26de7ef98e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/small-broad-root__measurement.bbmodel",
+      "bytes": 51070,
+      "sha256": "8452b0a0c6a9f63ea67a0815e17ad3df56903c3035cc9d28ebb548e40b4301ed"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/standard-junction__measurement.bbmodel",
+      "bytes": 50966,
+      "sha256": "85571a8de8352114df3e55a4a7f0ffbd48de3a69e0bcc7379150e71c20181fbd"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D001--F-belly-0p5__T.bbmodel",
+      "bytes": 48504,
+      "sha256": "fd0f54c10769d4631acb357f253edd6adaff294517ace4b9011713499f1a0008"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D002--F-belly-0p5__measurement.bbmodel",
+      "bytes": 49438,
+      "sha256": "16ccef27c2186981f6d6cdb3eca8d9cd7d34426396409fddffdc3f4daf7cdee6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D003--F-belly-0p5__seat.bbmodel",
+      "bytes": 48582,
+      "sha256": "6f7f3ae73f0c1608b65576b9354b18af476962a4cbd706ff502fc9c0ec8dda5f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D004--F-belly-1p0__T.bbmodel",
+      "bytes": 48510,
+      "sha256": "89a416973c38b7ce351ba36c5c85e105d1e52226cd3bb630af41876d530129e1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D005--F-belly-1p0__measurement.bbmodel",
+      "bytes": 49444,
+      "sha256": "d8e7273c5ef6fd18bf025e793f0f43d452cc965eec435cb855615e0d8eeb0f3c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D006--F-belly-1p0__seat.bbmodel",
+      "bytes": 48588,
+      "sha256": "a0b3a93259d67933f3ebe1feecc26eecd8a94a015344bd31ac5bb8cafdbade64"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D007--F-control-flesh-high__T.bbmodel",
+      "bytes": 48053,
+      "sha256": "0888ba916ff8689c6287d15cc06ccd2a2656997083573fd2c5033d1a9d69f3e3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D008--F-control-flesh-high__measurement.bbmodel",
+      "bytes": 49251,
+      "sha256": "514729be089f9a149fe077c5f67a9ea28749eec1711fb9cf656536611bb566c0"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D009--F-control-flesh-high__seat.bbmodel",
+      "bytes": 48128,
+      "sha256": "ba930fefbeee57215407d0af276f2e729abdd51041e9fe9ea6b25911401cc04c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D010--F-control-standard__T.bbmodel",
+      "bytes": 47917,
+      "sha256": "10945c89455fe76bb745429bf277f94e21757530ff76b2fe4752c56700628769"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D011--F-control-standard__measurement.bbmodel",
+      "bytes": 48851,
+      "sha256": "a8d31627ee15cf22b5d84311d78b61f45c3ea4b9b94d9f9cac67157314401ea2"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D012--F-control-standard__seat.bbmodel",
+      "bytes": 47995,
+      "sha256": "a2fb162d62f94077785a7bd48f50e40c9a310de84a0325e0a43933747a2e7cb9"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D013--F-cube-opening-10__T.bbmodel",
+      "bytes": 50187,
+      "sha256": "a2fa0b4dd6ec5782bc8c1129a7f96408a97c1b8c6bb4260e5671623a34be9fac"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D014--F-cube-opening-10__measurement.bbmodel",
+      "bytes": 51121,
+      "sha256": "7dbcf536c85c1ad60be699ba0540464d19049b74f1420734a7a24412a3490eb7"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D015--F-cube-opening-10__seat.bbmodel",
+      "bytes": 48002,
+      "sha256": "25e4d6b91041ee17aeadeceb500d030cb13fa0fea4650c17a64f4feb1884d8a8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D016--F-cube-opening-6__T.bbmodel",
+      "bytes": 50179,
+      "sha256": "10e12e83e34f6b481b04652812dae5792098bad99ad6535ad35df013364f7331"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D017--F-cube-opening-6__measurement.bbmodel",
+      "bytes": 51113,
+      "sha256": "02c398d449bebb4aee234879893b5e337982637df414fe1e7b3aa511058d97dc"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D018--F-cube-opening-6__seat.bbmodel",
+      "bytes": 48004,
+      "sha256": "cea55ec98c2f42de5547b0b35e14f496bf1125105e40cb21900165f4e46a1675"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D019--F-cube-small__T.bbmodel",
+      "bytes": 50146,
+      "sha256": "3ddac2fcfa1e445cd1d4a0f8ff7b8d4c106b67633a0f4bf6049f1f63b195c5f3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D020--F-cube-small__measurement.bbmodel",
+      "bytes": 51080,
+      "sha256": "58344a3c0aac0523fd5db14c962e1499422123bee0447895a6e8b037a6d641d6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D021--F-cube-small__seat.bbmodel",
+      "bytes": 47965,
+      "sha256": "1b000235858adea070e531ccf20bf83b9ea3ef1af80720a5fd60086d89470585"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D022--F-flesh-high__T.bbmodel",
+      "bytes": 47889,
+      "sha256": "52c28fe3b14d096ec05d6f654b59691075ba15358bfeaaea3784f0db804d890c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D023--F-flesh-high__measurement.bbmodel",
+      "bytes": 49087,
+      "sha256": "1e3a6622aae344d0445b5bd356451308849e03dc1995103124a7120f921c1220"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D024--F-flesh-high__seat.bbmodel",
+      "bytes": 47970,
+      "sha256": "4e83505f1a0a75db9bd997ec1c4ece215f5f37998534bdcdf52d71b126caba2a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D025--F-flesh-low__T.bbmodel",
+      "bytes": 47990,
+      "sha256": "0db8f626cdb1fd44bbe3e8b7d4adac01270f2a5605375feecc87c82771860a2b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D026--F-flesh-low__measurement.bbmodel",
+      "bytes": 49188,
+      "sha256": "ae5b53e0e9ffa45f9aa4545bea63f2c105bfe8b359082d8df6d1c96796c36143"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D027--F-flesh-low__seat.bbmodel",
+      "bytes": 48064,
+      "sha256": "999b03a873304df3a23f59220d9c5d26bf83635eb2bffbcf127e59e9aaa7a930"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D028--F-lean-cube-middle__T.bbmodel",
+      "bytes": 47998,
+      "sha256": "7e55fd2573adcae94a9d000801989f820f958ad880098bf7397351308559d87d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D029--F-lean-cube-middle__measurement.bbmodel",
+      "bytes": 49184,
+      "sha256": "cc5ae718ffa7eef6033af501afb15770453383a1b87ab798e9217b4e0d31b9bd"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D030--F-lean-cube-middle__seat.bbmodel",
+      "bytes": 48074,
+      "sha256": "f6432a7f8975794c11bde9e24b372fdee2348b9921816c79e76e4d6e433e5537"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D031--F-lean-cube-small__T.bbmodel",
+      "bytes": 48034,
+      "sha256": "2b0add0aa25fc8652bd81514bac678e1aee9472062853a016d7d4e07f6517870"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D032--F-lean-cube-small__measurement.bbmodel",
+      "bytes": 49220,
+      "sha256": "91de1a0b1577f2ecb34013076ae898eddc77bcb3b7593a6b0612f033a2d11d30"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D033--F-lean-cube-small__seat.bbmodel",
+      "bytes": 48110,
+      "sha256": "707028c7ecf81d06b4a12d8ed55bba4e1bd6fa5c777adbbcafb826416b4d00fc"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D034--F-lean__T.bbmodel",
+      "bytes": 47998,
+      "sha256": "7703e472d08e947d6081c4694fec700ea073fd268a15838b873874049e54e95c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D035--F-lean__measurement.bbmodel",
+      "bytes": 49184,
+      "sha256": "a702c1a62382dd16fc620698ed6dc4fd02c00a241cc7a35f850023b9af6f284a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D036--F-lean__seat.bbmodel",
+      "bytes": 48074,
+      "sha256": "09362403dd9d296c3801b65a56855732f3e3a8f72ed370048080c839abb46323"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D037--F-mass-hh__T.bbmodel",
+      "bytes": 47977,
+      "sha256": "5a521cfe96506e2bfd289e7adc7843a0e037d0ab282e62e8eb9a96ff85ece542"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D038--F-mass-hh__measurement.bbmodel",
+      "bytes": 49171,
+      "sha256": "8f28c27acec1e57015baf1e452c72324e10821cab952ca58fe52dcbd9cc79f04"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D039--F-mass-hh__seat.bbmodel",
+      "bytes": 48058,
+      "sha256": "2bb4db7c72223e3f885796ea3c3f8e0e3f13b9fbbf65fc726a68bb44ef91e7c4"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D040--F-mass-ll__T.bbmodel",
+      "bytes": 47962,
+      "sha256": "50c5bbb0d392f574be5696716ebd61961bdb72d3db18982466933e738efaaa3c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D041--F-mass-ll__measurement.bbmodel",
+      "bytes": 49160,
+      "sha256": "c3b73dd7d559cf5b37c0ad6930b10b3adad0a2bc0b0850f617053538626b3fce"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D042--F-mass-ll__seat.bbmodel",
+      "bytes": 48040,
+      "sha256": "0ea1a5cad5b5380e7c8aa071e3784ef8f5781aafcaf7e49e16db3eb41d9dbe0e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D043--F-muscle-high__T.bbmodel",
+      "bytes": 47923,
+      "sha256": "d323162e2c0c3fa9319e1f969e39cce70325fc0d447ad8a90075818bf3cc243f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D044--F-muscle-high__measurement.bbmodel",
+      "bytes": 49117,
+      "sha256": "21f0b88bd9d2e4089bff72060330a21e40359591d7ac85aa7247322645bfceaa"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D045--F-muscle-high__seat.bbmodel",
+      "bytes": 47997,
+      "sha256": "d0863af3c0f7e9528667ddb3958c96898fe68e9ab7e7239283deec09a6b417ec"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D046--F-muscle-low__T.bbmodel",
+      "bytes": 48005,
+      "sha256": "c0bccca236fc1b412527adfaa4c9c9e0759b917cb32941301ddab5eec6128e31"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D047--F-muscle-low__measurement.bbmodel",
+      "bytes": 49203,
+      "sha256": "ba318307cda0c9245e19bc0ff86ba212bfa5ea7b7edcc193f80db4e6479300ff"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D048--F-muscle-low__seat.bbmodel",
+      "bytes": 48079,
+      "sha256": "eac3a7423d1db3cb87df13c530a6945b34d2722ae4cd2e4e63e2b3dc5267e1a8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D049--F-standard__T.bbmodel",
+      "bytes": 50022,
+      "sha256": "519cca15b12201eef7e2903bc7858992822639f5532029260468d01350d05f0f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D050--F-standard__measurement.bbmodel",
+      "bytes": 50956,
+      "sha256": "706dd773a764a41d366db29ceb6adcb19a05af91569115fab305e42fe6e1e15d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D051--F-standard__seat.bbmodel",
+      "bytes": 47867,
+      "sha256": "b4d44fa3f945a79c7d74e71644f5d0a48f743eae80e2cab91f0fc24178a673de"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D052--F-thinlean__T.bbmodel",
+      "bytes": 51210,
+      "sha256": "8ec64a8514f804976da5af0f076406be85671d70c6f3f643914356b6c7bcf27a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D053--F-thinlean__measurement.bbmodel",
+      "bytes": 52434,
+      "sha256": "741404364c0a20ee6e994a7f9c0332627c833fb967d130de0b78cee7af5dcfff"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D054--F-thinlean__seat.bbmodel",
+      "bytes": 51286,
+      "sha256": "254f009a66f295040a69fb0918aca3f53b02579cb02de842efeb561cf86c3147"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D055--F-thorax-low-cube-middle__T.bbmodel",
+      "bytes": 47834,
+      "sha256": "71f20c379e1ebd43127c6a2223166461d8244d84b2aa8a2b6c8ab0e482d6e49d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D056--F-thorax-low-cube-middle__measurement.bbmodel",
+      "bytes": 49036,
+      "sha256": "f63e391cb7438f9b0c9e763da2f65184e5fd4b7357c7a274a0b6fbba9bc1120f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D057--F-thorax-low-cube-middle__seat.bbmodel",
+      "bytes": 47916,
+      "sha256": "2a0cc73e2d82c044ef80b23924044a8f76717c574d733f0d44c89a7cf6552b1c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D058--F-thorax-low-cube-small__T.bbmodel",
+      "bytes": 47878,
+      "sha256": "707a1723e6139978a4f931021646f437e701ce721c128736a22f4241b8553e38"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D059--F-thorax-low-cube-small__measurement.bbmodel",
+      "bytes": 49080,
+      "sha256": "36a14fb3a321c3df630bf7ee60e35500b0731053de51bb16e34bc796ed1c75fc"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D060--F-thorax-low-cube-small__seat.bbmodel",
+      "bytes": 47960,
+      "sha256": "d1a92436d4e5b582d7ba92a9b4ec9b8b6a210fbd06e58a7d5211494130723cf8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D061--R5-F-natural__T.bbmodel",
+      "bytes": 51258,
+      "sha256": "8e163d00190abb288b282f5c873efdf4e98f08b30455a78763fc07398b7a20f5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D062--R5-F-natural__measurement.bbmodel",
+      "bytes": 52402,
+      "sha256": "81ab423a4ad60e43d3c383ff421084b16c9850000021839da98d5405fdf05c67"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D063--R5-F-natural__seat.bbmodel",
+      "bytes": 52084,
+      "sha256": "367bf3e5a7930e2f93b3b029b6b9616b589d161705a5d697592f836587c0474f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D064--R5-F-straight__T.bbmodel",
+      "bytes": 51135,
+      "sha256": "84dd72421866ae2beecaca116f19b74b38ec31e2daa08276c9ad150061edf2a6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D065--R5-F-straight__measurement.bbmodel",
+      "bytes": 52375,
+      "sha256": "b7fcb8cdb78901ea18133596a988cec0f0c9f6610b157be40626cc5025e4e152"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D066--R5-F-straight__seat.bbmodel",
+      "bytes": 51957,
+      "sha256": "a5b6a0880eb9f994619e6e107bad7966c45db71b168f71d2524e4a85027e616b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D067--R5-F-wave__T.bbmodel",
+      "bytes": 51195,
+      "sha256": "dfff37bd19033e7e751082d8751a68dcc01f8962768078aaecab7fe7a9827e0c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D068--R5-F-wave__measurement.bbmodel",
+      "bytes": 52441,
+      "sha256": "e5ad5d106e4ccaf70bab054da9dae0f8d7691916741517980cdcdc5f0090d8c7"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D069--R5-F-wave__seat.bbmodel",
+      "bytes": 51281,
+      "sha256": "3ad92f19ad1db7f47bbb64bf3f68ad6c3ccf2297315503eb854494c60e2ef692"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D070--AGE-F-13-center__measurement.bbmodel",
+      "bytes": 49438,
+      "sha256": "6d58181a11e4391226a23f0d751858785feb1af3a54862315f07773c7299f2b6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D071--AGE-F-13-center__seat.bbmodel",
+      "bytes": 49285,
+      "sha256": "ea31a3e45db3d8597e4e06b9df073dd171579a0925120b4136a84d3b6c5ad5e0"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D072--AGE-F-13-high__measurement.bbmodel",
+      "bytes": 49712,
+      "sha256": "c0d25ae19b530ebd4366096963b9342b3f6e28164befc2e693a1c2143cb262c5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D073--AGE-F-13-high__seat.bbmodel",
+      "bytes": 49523,
+      "sha256": "8496b6e60146ea60065369f8c2c42ae56e2d8f19c3b4cc6e21914dbb4536d6e5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D074--AGE-F-13-low__measurement.bbmodel",
+      "bytes": 49642,
+      "sha256": "b074a1bc4b1c66cbc3546963aac352a55bb53482ecc230b8ba8362be84d84550"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D075--AGE-F-13-low__seat.bbmodel",
+      "bytes": 49491,
+      "sha256": "cb383be91c4fb75c3e113703357585bef5dc1a750c54e38bd291cd3c42cb3318"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D076--AGE-F-16-center__measurement.bbmodel",
+      "bytes": 49312,
+      "sha256": "67c52082dc0caaccc71dc2e6bdcee14d365c616111165b7fd4ada36c8d41a88e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D077--AGE-F-16-center__seat.bbmodel",
+      "bytes": 49287,
+      "sha256": "d1c1572c630582cd711f695b2fdc6f7d505065a2abfc36f8c3f8ea1c596de3ef"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D078--AGE-F-16-high__measurement.bbmodel",
+      "bytes": 49671,
+      "sha256": "8f544b3b0bd65c8917139bc0efaf7d86502b4be6b75062e2d381220020157428"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D079--AGE-F-16-high__seat.bbmodel",
+      "bytes": 49394,
+      "sha256": "431b4e8680f55652205343c8da47182c725a1c0fbb0e25cb482e8e417a10f0b2"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D080--AGE-F-16-low__measurement.bbmodel",
+      "bytes": 49535,
+      "sha256": "a631f33ef1b1c07db3cbdd04947a891ddd77303b6fbab0119e2ce7e0e2c6ea11"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D081--AGE-F-16-low__seat.bbmodel",
+      "bytes": 49339,
+      "sha256": "280c4fe8a6cb725ddf55263860f7a80dea24ea1983fe84a7fedbec7cc3df422f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D082--AGE-F-16-reference__measurement.bbmodel",
+      "bytes": 49285,
+      "sha256": "1cc3d230790afee2490c8714741646fc4a7c304cf1cd63ab2daf9021923d731f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D083--AGE-F-16-reference__seat.bbmodel",
+      "bytes": 49252,
+      "sha256": "04f1968dadea6ab97b17f668477224762ec9f92cbedf3fff0305230cf4b1cd26"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D084--AGE-F-25-center__measurement.bbmodel",
+      "bytes": 48851,
+      "sha256": "e06476870da7606c7cf557375fb55268e00e56cf4a0e759758ef10bc46caae4b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D085--AGE-F-25-center__seat.bbmodel",
+      "bytes": 47995,
+      "sha256": "9831c58a073f49d49fba0dd6cd242cf4862a37ec1382a698074c82e03aa22a81"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D086--AGE-F-25-high__measurement.bbmodel",
+      "bytes": 49178,
+      "sha256": "b80c48a5e187921c528f2596e43bd7810f2f57f6812353e96b7b13b2ab8856c3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D087--AGE-F-25-high__seat.bbmodel",
+      "bytes": 48820,
+      "sha256": "4ffcc7d581c3eb7c98744aa8e6ea0d150da0997d352d4977705951eff83e7fc8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D088--AGE-F-25-low__measurement.bbmodel",
+      "bytes": 49130,
+      "sha256": "0d7ff858f7b9c5444379133d108b3f9f94fd27fa15fcf909f34b057e58c860d3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D089--AGE-F-25-low__seat.bbmodel",
+      "bytes": 48696,
+      "sha256": "155da56d76f582640e650cc1327abd30468ae3c9cd19a0364eb5d179e7003e49"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D090--AGE-F-25-reference__measurement.bbmodel",
+      "bytes": 48693,
+      "sha256": "2b1bd4774fcbcc85cfd5ac570e71ef40425f12252cb9d14f8a2e58aaa6e44ea7"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D091--AGE-F-25-reference__seat.bbmodel",
+      "bytes": 47867,
+      "sha256": "ddc82632b031eec824e9f58efac33d55b58a3bd1533ed78fd4e397db3a5b31d9"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D092--AGE-F-70-center__measurement.bbmodel",
+      "bytes": 49210,
+      "sha256": "3b49915632c173f369936a228eb4298a994ff968725eb11df17ac5551a318084"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D093--AGE-F-70-center__seat.bbmodel",
+      "bytes": 48142,
+      "sha256": "87af79408c3a089d555065c5eda390c21dcb46e0a52da57911177bc5b23b8614"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D094--AGE-F-70-high__measurement.bbmodel",
+      "bytes": 49408,
+      "sha256": "d20da2baffb88010ed339b9f5837ff64f4f5305f6dfa03bcc9ab3fd4eb8dfa5b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D095--AGE-F-70-high__seat.bbmodel",
+      "bytes": 49120,
+      "sha256": "da6b5c7b896f9458ab27a0b8469ec4475636b3d4bc05d0e7085376afae62e154"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D096--AGE-F-70-low__measurement.bbmodel",
+      "bytes": 49695,
+      "sha256": "51300a007d331c0f07d9041ffa05876537f3926270af5c77647f3ebca4631a44"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D097--AGE-F-70-low__seat.bbmodel",
+      "bytes": 49127,
+      "sha256": "096edffbdc40045bd6b0543d4e48b2b0845bcb9eea25576410dfe526f0e3f9fb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D098--AGE-F-70-reference__measurement.bbmodel",
+      "bytes": 49169,
+      "sha256": "9b2b2d59c68570954a59333e8df25ddae2622e5794c5aa24dafb41227d7e593b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D099--AGE-F-70-reference__seat.bbmodel",
+      "bytes": 48131,
+      "sha256": "c8ccf44afdf3d8f4354ed5f7fdf1251140065b173f9b5be64fb45f5db094c200"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D100--posture-F-flesh-high-braced.bbmodel",
+      "bytes": 50493,
+      "sha256": "b89e14e7b1a0e3ef71076bcd5a51a26d9c1e474ca4795979dc960bc18012cbba"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D101--posture-F-flesh-high-forward.bbmodel",
+      "bytes": 50403,
+      "sha256": "2b82b3aaba76309b7ca9f92c73762a706613473eba928d38420096cf6306ef6d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D102--posture-F-flesh-high-imposing.bbmodel",
+      "bytes": 50343,
+      "sha256": "9c32695f29a6ede5965afa10542dd6831b8c9a70b3a4eedb947ab4b0436a78c1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D103--posture-F-flesh-high-natural.bbmodel",
+      "bytes": 50329,
+      "sha256": "2a52f46c1f522d5a9e17cabf944573ed40c0b9af853bda58dc31b9d49d539826"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D104--posture-F-flesh-high-upright.bbmodel",
+      "bytes": 49087,
+      "sha256": "2fa37695cb84ae81e4923e39afda1794da5424f34a7f014df2c2d4f23bb7f526"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D105--posture-F-flesh-high-weight_shift.bbmodel",
+      "bytes": 50406,
+      "sha256": "91b55a2522bdf7eaee7a94480d0222fd903d5610ec01a3f14bb644ce38aa02ec"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D106--posture-F-lean-braced.bbmodel",
+      "bytes": 50445,
+      "sha256": "8e7021192e0cace363080b98b134a371c70b38c0801c334c1528896f089b2185"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D107--posture-F-lean-forward.bbmodel",
+      "bytes": 50390,
+      "sha256": "68a39fea586c9b2cbe9642f4182e60a808949b1101adfbd41c23fef69978cb49"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D108--posture-F-lean-imposing.bbmodel",
+      "bytes": 50373,
+      "sha256": "27d5051a6f28bed01405910300c2c6df839fdb7e996bf111747e3af14f16a292"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D109--posture-F-lean-natural.bbmodel",
+      "bytes": 50407,
+      "sha256": "74231fba9e789164d932db2d5e14cbbbf8661bcf68f8126777fa9779c60004f0"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D110--posture-F-lean-upright.bbmodel",
+      "bytes": 49184,
+      "sha256": "cf78066c04cf8a93146c6a97f0d6c1daa367fd0ae599565feb87945e9b918b94"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D111--posture-F-lean-weight_shift.bbmodel",
+      "bytes": 50371,
+      "sha256": "b46e2388d027998e7d1ff7f5148ecea10410f2245489d860be24d8d97eea6aab"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D112--posture-F-standard-braced.bbmodel",
+      "bytes": 53162,
+      "sha256": "4ae0a01113be35fb762b904b8cb03d37ea22b5a6332af5df983dfe0f2f4f7336"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D113--posture-F-standard-forward.bbmodel",
+      "bytes": 52485,
+      "sha256": "03b282f0f33fef7159e1763fda0e90e61dc971362594d3e81c68b96d1dbd73e1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D114--posture-F-standard-imposing.bbmodel",
+      "bytes": 52425,
+      "sha256": "1b8939c56b5b93c8131302023e52173c936fa2b57d9634d1bc83bd3e82f72f56"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D115--posture-F-standard-natural.bbmodel",
+      "bytes": 52432,
+      "sha256": "b30f9d6222b2c4029fc4e07cb2cc68e5c6a8812c48696e63cf23f22f2e3abb3e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D116--posture-F-standard-upright.bbmodel",
+      "bytes": 50956,
+      "sha256": "549d363ffa49b46540fbb457adc2852fe7b5fda76c555c395767efd249e847ed"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D117--posture-F-standard-weight_shift.bbmodel",
+      "bytes": 52545,
+      "sha256": "2621bfa2c17d5ffa17308a9b7b4903e9d58582b529d940f22d97cb79a19c98fe"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D118--posture-F-thinlean-v09-recheck-braced.bbmodel",
+      "bytes": 53787,
+      "sha256": "9b75d0a361e767ea5a621baccfaeea6039ada897de5d99b124a629ffbd88db85"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D119--posture-F-thinlean-v09-recheck-forward.bbmodel",
+      "bytes": 53759,
+      "sha256": "648ce541cc6eea8c62984b49e4f02c6a466152061b0053d1cd3190941f369483"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D120--F-cube-small__checker.bbmodel",
+      "bytes": 51288,
+      "sha256": "2845bb88d18b6d76dc04ad012deb51c188fe7d265bc63aa7e57abdeaa410da39"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D121--F-cube-small__line.bbmodel",
+      "bytes": 51330,
+      "sha256": "66f7fb0b5f62cb2f1b6985b164d2906a08a980acf7707d6b927538154cbef145"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D122--F-standard__checker.bbmodel",
+      "bytes": 51164,
+      "sha256": "ada27fc888e99c7366b1b76712994e288699bc664c7ea9db603581f1e1059dbc"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D123--F-standard__line.bbmodel",
+      "bytes": 51206,
+      "sha256": "a10a1a17e799d8838677c3d4d874f33efaf85f0fa737808a0e96f9c0ded0bf73"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D124--age-F-16-high-mass__measurement.bbmodel",
+      "bytes": 50499,
+      "sha256": "0fa2b3f7a6297c501a2fa2cf9a8a9d6662ea39dea2d29ced2cca2e69328da764"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D125--age-F-16-high-mass__seat.bbmodel",
+      "bytes": 50216,
+      "sha256": "3ef729c1ea98ffc68ce450dc10fd34b052b381c85ad397f50527171951463000"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D126--age-F-70-high-mass__measurement.bbmodel",
+      "bytes": 50105,
+      "sha256": "76b8cb7b08d415ef63acf0f0a9265399dcaa454d869ffe1044184061746a687c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D127--age-F-70-high-mass__seat.bbmodel",
+      "bytes": 49759,
+      "sha256": "be05f2cbfd653ecaf52d936f20fe522cbef964072ee48c784e16a720cb0fe589"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D128--age-F-70-low-lean__measurement.bbmodel",
+      "bytes": 50225,
+      "sha256": "a1b148cb85dd89b7a8e61bd664b0588e8c84fafe15b92113e91105883bcd661c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D129--age-F-70-low-lean__seat.bbmodel",
+      "bytes": 49667,
+      "sha256": "2bba23a9d2b5e21966371502a97931744e7c36ca46a5d93dff2fbe6a7a8b3cc2"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D130--bust-low-s280-explicit-face87__T.bbmodel",
+      "bytes": 48025,
+      "sha256": "651431c868c387d71abf3a8798017c62cd80bc8fcbe7fe0c147847825bb27e02"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D131--bust-low-s280-explicit-face87__measurement.bbmodel",
+      "bytes": 49169,
+      "sha256": "37c1f92fbdd2c9ea6bcd76459eb1d25081f40c080a80d62e4b9eaeeea5bc07a0"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D132--bust-low-s280-explicit-face87__seat.bbmodel",
+      "bytes": 48733,
+      "sha256": "61b8bbc23147bc49d3c7e48dbab998897691d1cee037f1dd479d53c2d8aedd82"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D133--bust-s180-fixed-direction__T.bbmodel",
+      "bytes": 50181,
+      "sha256": "d939ac039b7e4711d83f2420eb74a7627bd01fb666b81f0d0709e0753d953527"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D134--bust-s180-fixed-direction__measurement.bbmodel",
+      "bytes": 51115,
+      "sha256": "64afe9390ce329ff5173d2cb2d9ab3beea2625d9658816f80d23366de6b0d398"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D135--bust-s180-fixed-direction__seat.bbmodel",
+      "bytes": 47998,
+      "sha256": "ec6f7e9636324582727e569a84ea1b2fce81bf92330c0af3da75dd855d85445d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D136--bust-s220-face60__T.bbmodel",
+      "bytes": 50094,
+      "sha256": "4db10e6d0244c6347773d997535553ce59b08e45271991514f0fc49967a4151a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D137--bust-s220-face60__measurement.bbmodel",
+      "bytes": 51028,
+      "sha256": "3a34af7969e43d339c0ace7756477a9ed905579398469dabac0f069b13b6fc7e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D138--bust-s220-face60__seat.bbmodel",
+      "bytes": 47909,
+      "sha256": "d4c7e8b45c234b526a80c61cda8aa338f4435d2bdb9eb3ed408cf437db709b69"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D139--posture-bust-low-s280-explicit-face87-braced.bbmodel",
+      "bytes": 50362,
+      "sha256": "64ef79bf5ca11d6e55c5fcd33bdab0710876bbe92b4ea0771bcc7be8aa4d2295"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D140--posture-bust-low-s280-explicit-face87-forward.bbmodel",
+      "bytes": 50294,
+      "sha256": "9d8a64acba99609244b0dae3d7f561b845f5e2424b2bfe2a0485e775e1b2e1a3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D141--posture-bust-low-s280-explicit-face87-imposing.bbmodel",
+      "bytes": 50246,
+      "sha256": "05a397c04b90a59878ff8eb4f3e412a3b752c143d30c7824fe9ec6601f99837a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D142--posture-bust-low-s280-explicit-face87-natural.bbmodel",
+      "bytes": 50268,
+      "sha256": "2655d79548731a84f32e4e0b527d3eb5c0a7406b8763a0b11ab54eff0df666e7"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D143--posture-bust-low-s280-explicit-face87-upright.bbmodel",
+      "bytes": 49169,
+      "sha256": "01acd9f0fe2cf510148d1cf4f879bde940c577aa7b1721072c917467ae4c0cfb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D144--posture-bust-low-s280-explicit-face87-weight_shift.bbmodel",
+      "bytes": 50226,
+      "sha256": "d4ae11d6659d466d201a6b95527b7a85ecdd55b4a6d1574b85b7075e9b723647"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D145--posture-bust-s180-fixed-direction-braced.bbmodel",
+      "bytes": 53185,
+      "sha256": "2648bea9efb69015b4a12f4955c59e7907e4f3769be39daf526b8932c2a5247f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D146--posture-bust-s180-fixed-direction-forward.bbmodel",
+      "bytes": 52509,
+      "sha256": "1af63115838cca81ff482852cd307a75440748c9fa4cbca01a4750c9d648cd17"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D147--posture-bust-s220-face60-braced.bbmodel",
+      "bytes": 53132,
+      "sha256": "80f0f7cf1eb233294f816c08a2e4897eb4d7a9110a718917c6567f3c1b40f853"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D148--posture-bust-s220-face60-forward.bbmodel",
+      "bytes": 52501,
+      "sha256": "9c2d37de5e780a15890105862a2dbe7f06bef33ac6a84f48952f1c179bcec75b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D149--posture-bust-s220-face80-braced.bbmodel",
+      "bytes": 53148,
+      "sha256": "5a0f0788417752d49f7cbafddcd1c474f7fde3e114768d1904ef8611b1cf9094"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D150--posture-bust-s220-face80-forward.bbmodel",
+      "bytes": 52499,
+      "sha256": "69bd6432e9330189d07676035133678f15ee0f8ccbf7c8d5cb868b12d7920d7d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/body-thin-large-position-alternative__T.bbmodel",
+      "bytes": 47754,
+      "sha256": "a641dbeeeb4d49b935f20c800a8d38e48d65b03e4c3d1b2456c09f9111700760"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/body-thin-large-position-alternative__measurement.bbmodel",
+      "bytes": 48976,
+      "sha256": "49a9296b5ba7936ed2754b51cc970268f9d3254387f6dbc0345bc12cdb03021c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/body-thin-large-position-alternative__seat.bbmodel",
+      "bytes": 47844,
+      "sha256": "08d0159d0b804363810404101cea462a6914b2770f3116f4e32dce52f0419f47"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-large-braced.bbmodel",
+      "bytes": 50490,
+      "sha256": "d857d4aacdf5fbd1ae00735b65c165ee98797a1c65f8677813e196093261360d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-large-forward.bbmodel",
+      "bytes": 50450,
+      "sha256": "99e20beacc4e0502232cf0ace5bdb3280f8c231b9624ef32d17cbd2245021d11"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-large-imposing.bbmodel",
+      "bytes": 50386,
+      "sha256": "526012c6cd1d5913ac935ba9d87124143d0f9b77e92d364daa593b6a4f0a2025"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-large-natural.bbmodel",
+      "bytes": 50450,
+      "sha256": "985d1aa9360ab1fc55fa4f47d0f83935e08f1b92461594ec46b200816c197f4f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-large-upright.bbmodel",
+      "bytes": 49165,
+      "sha256": "4f6748aca36bd452c7f4f87edc0452281faa66198d20fd9c3d838f001815ea60"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-large-weight_shift.bbmodel",
+      "bytes": 50436,
+      "sha256": "609fb0d5d8c48dd8c5400f332279d1089f9b572f3662aadd2e5b20c5ea212a0b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-small-braced.bbmodel",
+      "bytes": 50520,
+      "sha256": "7ca4d37a4301037dc30b2bec40443bd13da67fb2b91c4bd9175c1fa03688241a"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-small-forward.bbmodel",
+      "bytes": 50428,
+      "sha256": "7cc03b5821bafb3dbd0e1f4bb1009e44eb83cb314ed278a18d392fd963d0cfa6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-small-imposing.bbmodel",
+      "bytes": 50416,
+      "sha256": "ace4eca70269c75e9eb1c2dd51e99cb4585ce7da72adca623714d5f69d7ae6e9"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-small-natural.bbmodel",
+      "bytes": 50440,
+      "sha256": "cd6e1a8b6c6e39a2324a0236c4dd0bdfc028f1275739367e00a4f6b77e1585c4"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-small-upright.bbmodel",
+      "bytes": 49255,
+      "sha256": "94d0d395e9338f51bae00fe1af3324255346d60d0a2faf923a6c0cc2c4d378cd"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-lean-cube-small-weight_shift.bbmodel",
+      "bytes": 50413,
+      "sha256": "37162de520348dcd819ac517f87b279bd170c6cf65842b02475b16684c1cddf8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-large-forward.bbmodel",
+      "bytes": 50379,
+      "sha256": "19c97249ee3dbff5f3db261da7f424d6a75a7eab2908a3702a9f513420d4185c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-large-imposing.bbmodel",
+      "bytes": 50339,
+      "sha256": "ab84baf3e0d84687d4746b5ab75954d6b94dec178c3c0dfa8d0ef2f4834e7d03"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-large-natural.bbmodel",
+      "bytes": 50377,
+      "sha256": "4a40da3d529bd25dc059c0462f17c2606aadebfa7a8ab63e503efafa2764004e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-large-upright.bbmodel",
+      "bytes": 49066,
+      "sha256": "0538897f3e68bcb69b30913b532103cd5ff720506b33e8364726e3323cc8ac0b"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-large-weight_shift.bbmodel",
+      "bytes": 50350,
+      "sha256": "4cb659ec18b9d29b8ea2a019218513e348accfcf52879721a32b1ab9173f2300"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-middle-braced.bbmodel",
+      "bytes": 50434,
+      "sha256": "c8bc273594bbe606a37fc23fde246cba19f94dad575286209f83c1aaf22d63a1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-middle-forward.bbmodel",
+      "bytes": 50368,
+      "sha256": "0b4860eca686c431773d8fc89acd04b4037cfe9627aeca3fe08dd3299ded0359"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-middle-imposing.bbmodel",
+      "bytes": 50332,
+      "sha256": "d42677ad065d5554d2f85364ba8d4bbd72f8222c0c0bc894fa150433eb01a52e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-middle-natural.bbmodel",
+      "bytes": 50370,
+      "sha256": "ca4884a9e07099bd61ce19f7311c4818914b925f6ce6241c7a433d49b63e000e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-middle-upright.bbmodel",
+      "bytes": 49083,
+      "sha256": "c2256fa24c2a408d22512ea45d563c7e2afd2d83be59be00bd9be886b7eda5d2"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-middle-weight_shift.bbmodel",
+      "bytes": 50310,
+      "sha256": "8c85a8fb01e1d14aa95a72b80c1fba079787298b0c09f395537c899ca8c62730"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-small-braced.bbmodel",
+      "bytes": 50429,
+      "sha256": "22f8ba6d7ee2c631de10900a9014cd852611b774c146dc55952d46f1260807c0"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-small-forward.bbmodel",
+      "bytes": 50368,
+      "sha256": "5e160b93ba490766de5c278d4e7224b7688f5562fcbd0131f58123e9174f91e9"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-small-imposing.bbmodel",
+      "bytes": 50338,
+      "sha256": "8b6a18a082683443d3eb32bd4b0d87c2261575c3e0599acef81c985e2adbdc91"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-small-natural.bbmodel",
+      "bytes": 50376,
+      "sha256": "27629aa38df8ee09f322aaf90672f3e41e8eef64a734fffec09e97eeff11f89f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-small-upright.bbmodel",
+      "bytes": 49129,
+      "sha256": "fe98eae1a64f95a4655d16c3706a22998986349317d641085d6f935a0aa235ad"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-F-thorax-low-cube-small-weight_shift.bbmodel",
+      "bytes": 50333,
+      "sha256": "260eede3cd248366e55ec24a9886fee997c5e1c7eaf4701efc1b72f759ce1143"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-extension-braced.bbmodel",
+      "bytes": 53200,
+      "sha256": "03ee262b4fe6c2acf6455cfc86d45b0a81d639a3560561622b2396d09b57bc16"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-extension-forward.bbmodel",
+      "bytes": 52538,
+      "sha256": "ec31743e8fa59143f0732de87fbfaadb64d1c9c6df448d539cd5e910f0b34c42"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-extension-imposing.bbmodel",
+      "bytes": 52543,
+      "sha256": "b96a36365fd329aaa86e50379909da81a3ec419ac092676bf05528b9b3b066b8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-extension-natural.bbmodel",
+      "bytes": 52556,
+      "sha256": "d129f9acc017a41425505efed3a001311d53346b102b9397d9b1a5308def9cf5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-extension-upright.bbmodel",
+      "bytes": 51072,
+      "sha256": "d539313edb5dd1d92f5d56269c64ee28d0d04841f46697a2b5b00fd966787dc7"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-extension-weight_shift.bbmodel",
+      "bytes": 52588,
+      "sha256": "da53d1f34e023d024a68d6a7ecbeeb54141c968a672087bbe069d13a8132a109"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-retained-braced.bbmodel",
+      "bytes": 53166,
+      "sha256": "47507dd73be4f92778df1fb33a776dae20f6d809c746ba26ca46cc8eae1c3914"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-retained-forward.bbmodel",
+      "bytes": 52534,
+      "sha256": "83ee59af7c55de8cfe9b635857b8ae324d3dd3fe94b69dbadcc98b311c378347"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-retained-imposing.bbmodel",
+      "bytes": 52508,
+      "sha256": "96d2505d4336d6b1509fa2cc7ebb371f67e5ecff1977777c978d77eef64a2696"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-retained-natural.bbmodel",
+      "bytes": 52548,
+      "sha256": "b588fb8ce07da8162a0b6c53a715ca53dd8ef11436347ce2af501217b32385a9"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-retained-upright.bbmodel",
+      "bytes": 51029,
+      "sha256": "ec42e3ce82bf8c2e1a72af63ab21925ee131da1be13c9f12f570816ab3ed65f1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-large-retained-weight_shift.bbmodel",
+      "bytes": 52589,
+      "sha256": "373c69683ae5d8cb14539c32445b2c8bab8d4768b689cee638f7cd41ac830745"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-braced-approved-reference.bbmodel",
+      "bytes": 50955,
+      "sha256": "1d6d619ae8c44038c76ab73616541723b7d86cb6f6a846a20ad33bfc2ebaad9e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-braced.bbmodel",
+      "bytes": 53188,
+      "sha256": "477f03f4269c516ac05d72aa67546d6963785330a4e593fc648e0acbc3fd620e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-forward-approved-reference.bbmodel",
+      "bytes": 50278,
+      "sha256": "11019c2268991123db9c5cfed2aca9e17e9b62248b9cfe5cd159adfbb737e368"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-forward.bbmodel",
+      "bytes": 52524,
+      "sha256": "7072eda66471ce93b07bccfcf2807d24b43963abdc8a3a83e6995ddf6b937977"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-imposing-approved-reference.bbmodel",
+      "bytes": 50307,
+      "sha256": "29224792a0633f4c96c6d054c20c7f0655020beb3a636350d3b2fc7affe7f13c"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-imposing.bbmodel",
+      "bytes": 52477,
+      "sha256": "53677885e248aa7f3c59e7617aee8a78c3057c2e4c133669b3f7df246e05f170"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-natural-approved-reference.bbmodel",
+      "bytes": 50291,
+      "sha256": "d5d514cb6b4082cd756b1bbe4d0e87bed9dfc8b6d72e1efa9c7cffd55185bfb8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-natural.bbmodel",
+      "bytes": 52491,
+      "sha256": "3ba5b997d6f8d620a35c68f85b78419899d7bfe8f8596d183315567c6b298f13"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-upright-approved-reference.bbmodel",
+      "bytes": 48888,
+      "sha256": "72f545fdae69d0d45d50e47c60c82ee4609c447eaaf07fd7b769e3e0e2a42b36"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-upright.bbmodel",
+      "bytes": 51066,
+      "sha256": "31d029d312e48e9ba34e148412219aa09b660e10f622947a60c13359f9541789"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-weight_shift-approved-reference.bbmodel",
+      "bytes": 50329,
+      "sha256": "779072ebd31c9552c94a4ab594994b78b76633e71c9da99fb4801f46489e3fe6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-middle-broad-root-weight_shift.bbmodel",
+      "bytes": 52571,
+      "sha256": "79a07a120bb358dc546fb627736061d0844fec14ca344f4f7c3ed7b4c7aa81cb"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-braced.bbmodel",
+      "bytes": 53216,
+      "sha256": "6663e8b2c989a72241462bfcaf96ba98f4adae0a345e05c0d64e9441ef11fe27"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-forward.bbmodel",
+      "bytes": 52524,
+      "sha256": "8761cd1e4d53ed9e75f3560389992eee9881d8126ca8bc371f6f75174617d4a8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-imposing-approved-reference.bbmodel",
+      "bytes": 52564,
+      "sha256": "e1b7018b18d13e654d723835a7c4b86bf5fb1234ff151b8d0257e4f6644057f1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-imposing.bbmodel",
+      "bytes": 52505,
+      "sha256": "7617695839fcbcf855e5facb74a606a2035e031552dc3ed4c2b7f9d919e5d2e3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-natural-approved-reference.bbmodel",
+      "bytes": 52555,
+      "sha256": "7dec2bf03dc823c322f30a29457062ae3cb718e2ab5890cba1e0f634781f3ad7"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-natural.bbmodel",
+      "bytes": 52496,
+      "sha256": "b73b6d93ba84ce12f6b3398cc98365b634f858d70e60614044439dfc489102b8"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-upright-approved-reference.bbmodel",
+      "bytes": 51151,
+      "sha256": "72cfb751d379fbd399980b703fa802326c5e649210db1b5c67ee3ce4bbb66990"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-upright.bbmodel",
+      "bytes": 51094,
+      "sha256": "8c06bd1917e3046cba17d86a48abc734e43e9330c42d0b0e9bfa004826af6925"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-weight_shift-approved-reference.bbmodel",
+      "bytes": 52592,
+      "sha256": "3ebd5c28e13e6b83b0baf650729b1d113c8bcf1fb2cee62c55075037825137bf"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-small-broad-root-weight_shift.bbmodel",
+      "bytes": 52596,
+      "sha256": "76cfdbb49931b5b52b1d200e91ba00e516c24dfcf54a5dc01c7ccd18b0399529"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-thin-large-position-alternative-braced.bbmodel",
+      "bytes": 50458,
+      "sha256": "ca04a995f87aea5c7317a5377389a4a7f12124b0bfe037e4f6e3b9876dcd4a80"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-thin-large-position-alternative-forward.bbmodel",
+      "bytes": 50385,
+      "sha256": "2d2959fdd1a89c4fea1f18515d7e6332fa21fb56ced30936dd62ebaa50089420"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-thin-large-position-alternative-imposing.bbmodel",
+      "bytes": 50271,
+      "sha256": "a1b5ed8993c7b21541c0c1ddaa0100c4a90fd286ef564f90eb2ed35dcf558f3f"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-thin-large-position-alternative-natural.bbmodel",
+      "bytes": 50311,
+      "sha256": "f5da4de2e05a45ed6b6c89b4e00271c04554b0429851370cbac9a4aba5f827a0"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-thin-large-position-alternative-upright.bbmodel",
+      "bytes": 49000,
+      "sha256": "97108a7aac3723b097bf6c8332fbb6c113fa2c2312ee0b35e107dfdbcedda25e"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/postures/pose-thin-large-position-alternative-weight_shift.bbmodel",
+      "bytes": 50366,
+      "sha256": "8c87dc649e1080d5e5d6213b3fd454180b4b8a36d36379929491bde7af8f8a54"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/review.pdf",
+      "bytes": 12478497,
+      "sha256": "5a5153190683ee96b96d154d9404fa738b869aedb3c1b7b5179ee676ecc966d3"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/audit_approved_poses.py",
+      "bytes": 10386,
+      "sha256": "a7dcb491c80671f60b5bff61953648363c5013fa23d7a0ad955c07a8908c4208"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/build_catalog.py",
+      "bytes": 8779,
+      "sha256": "029b995aaa049960a986ebf33f5f6c9e41e2d531d94388b63776ecb82248edaa"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/build_comparison.py",
+      "bytes": 10410,
+      "sha256": "9e5d71e7721fa39b0dc1b651995a98935ae076fe2c16d311d8e649f59c1fb0b6"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/build_delivery_figures.py",
+      "bytes": 4991,
+      "sha256": "8524acd90f3e5b953377991f6382f7920954b11d5b15a0ff7f005d17aabf0059"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/build_derivatives.py",
+      "bytes": 11385,
+      "sha256": "46e31dbc71b3eea41162c5cbab359874362c8702bc5bf0c63297e23d54b3a611"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/build_handoff.py",
+      "bytes": 9381,
+      "sha256": "b1fc04201f8eb644320881f2be8858145a2de41942c85f0a1919d984608598d1"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/build_pose_coverage.py",
+      "bytes": 45815,
+      "sha256": "3e36d44f04286da248263348f6dd062647eaedd3be5d1f43a97ad13562e2f153"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/common_audit.py",
+      "bytes": 24439,
+      "sha256": "49ce0ce05d9fa3079d2802d53c52ce40eed063b087022ee0d887d023d32b6eab"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/compact_pdf_lossless.py",
+      "bytes": 6353,
+      "sha256": "f585834ff4b733d4e0577ceb70a60d6f2d47d0532400072816cd5d248a68e850"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/compose_review.py",
+      "bytes": 17793,
+      "sha256": "78b91163e1d34df527e2a85ab249e7d5f254726b7754b65706c8f461674e94df"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/draw_rules.py",
+      "bytes": 10187,
+      "sha256": "9ed52d610700a2be48085de70cf301e2743c0235b9b4c56217e884f1d2599665"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/package_models.py",
+      "bytes": 3720,
+      "sha256": "dc14a3da0dd32fd848fdf8434dc63ee4959034111d4f22292f90454445fad692"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/prepare_report.py",
+      "bytes": 40883,
+      "sha256": "2868eee6b1289e6ce23b9094fa78ac53a9fcb54fd2cf9982ee7c762bf339f75d"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/render_inventory.py",
+      "bytes": 9577,
+      "sha256": "3dc4ceba2c788d924ac1fa351811a6241e795abc984ae7d83ab41e9cbd7132f5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/render_review.py",
+      "bytes": 9240,
+      "sha256": "5dc64c6f96aa03e79c094044c2d8bf70766f6c189ba88a91087ccbf44a24e587"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/solve_inputs.py",
+      "bytes": 10858,
+      "sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/verify_approved_family.py",
+      "bytes": 12226,
+      "sha256": "baed07f8c4ffb34a3bf4456d712e413ae392f50a907e4691d6d1ec82a32ad049"
+    },
+    {
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/tools/verify_current_release.py",
+      "bytes": 5738,
+      "sha256": "d39df6e24d8d95f03e5c320406a81c13b26ae30ff9f09b99f2ce8e7a2a6fabb9"
+    },
+    {
+      "path": "docs/experience-design/phase-01-person.md",
+      "bytes": 30413,
+      "sha256": "9f8a09d8312cd460e3de22a0213996f844ff776d0c94833ae49afaff1e25af85"
+    }
+  ]
+}
