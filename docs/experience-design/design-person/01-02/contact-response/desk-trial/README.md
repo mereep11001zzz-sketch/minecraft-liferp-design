@@ -1,5 +1,7 @@
 # 01-02｜同じ机への接触・反射・かすめ
 
+**手元の追試：** [掌と5本指、支持・握り・離しの設計](../hand-contact/README.md)。元の全身GIFは指を開いた状態のまま。
+
 ![全身の動き・親指の付け根を黄点で表示](desk-contact.gif)
 
 [アニメを開く](desk-contact.gif) ／ [角度ごとの形状検査](desk-audit.json) ／ [再現コード](desk-check.cjs)
