@@ -1,0 +1,61 @@
+{
+  "edition": "P01-01-BUST-COMMON-RULES-R3",
+  "revision": "APPROVED_SMALL_REFERENCE_INTEGRATION",
+  "figures": [
+    {
+      "id": "rule-continuity",
+      "title": "承認小さめを通る共通曲線と連続性",
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/rule-continuity.png",
+      "sha256": "1bed6c8fb74e936874da2b51ae22aabfd530ad878ae8b8eaa547457d438c356b",
+      "source_models": [
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+        "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D134--bust-s180-fixed-direction__measurement.bbmodel",
+        "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D011--F-control-standard__measurement.bbmodel",
+        "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/standard-junction__measurement.bbmodel",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large-mid__measurement.bbmodel",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large__measurement.bbmodel"
+      ],
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D134--bust-s180-fixed-direction__measurement.bbmodel": "64afe9390ce329ff5173d2cb2d9ab3beea2625d9658816f80d23366de6b0d398",
+        "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D011--F-control-standard__measurement.bbmodel": "a8d31627ee15cf22b5d84311d78b61f45c3ea4b9b94d9f9cac67157314401ea2",
+        "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/standard-junction__measurement.bbmodel": "85571a8de8352114df3e55a4a7f0ffbd48de3a69e0bcc7379150e71c20181fbd",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large-mid__measurement.bbmodel": "ca0279f56ec967ed2dabf557d6874c2693ed77a397393cf1aa3603c2efe7bc8a",
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large__measurement.bbmodel": "a512285210346d8b2b44e3aa8413025ebc10a744405cfe917fdafb3c71b4a6fb"
+      },
+      "independent_sweep_sha256": "d10fa61455d924fe49dd5067e04d7a48522a95b28be8528ceb1961da0d8bb689"
+    },
+    {
+      "id": "standard-flank-detail",
+      "title": "標準の脇の実断面と修正候補",
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/standard-flank-detail.png",
+      "sha256": "1ad1cf05b4997b4ab2ab254d2ad1efb204e0b8a7107c0acbe6249340b68bd955",
+      "source_models": [
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+        "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/standard-junction__measurement.bbmodel"
+      ],
+      "source_sha256": {
+        "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+        "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/standard-junction__measurement.bbmodel": "85571a8de8352114df3e55a4a7f0ffbd48de3a69e0bcc7379150e71c20181fbd"
+      }
+    }
+  ],
+  "flank_measurements": [
+    {
+      "id": "current-standard",
+      "source_path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+      "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+      "flank_overflow_u": 0.014938993703088155,
+      "side_plane_back_area_u2": 0.18572892351836232,
+      "root_plane_outside_area_u2": 0.023497871733948017
+    },
+    {
+      "id": "standard-junction",
+      "source_path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/standard-junction__measurement.bbmodel",
+      "source_sha256": "85571a8de8352114df3e55a4a7f0ffbd48de3a69e0bcc7379150e71c20181fbd",
+      "flank_overflow_u": 0.0,
+      "side_plane_back_area_u2": 0.0,
+      "root_plane_outside_area_u2": 0.0
+    }
+  ]
+}

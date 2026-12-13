@@ -1,0 +1,5638 @@
+{
+  "edition": "P01-01-BUST-COMMON-RULES-R3",
+  "solver": "tools/solve_inputs.py",
+  "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+  "results": {
+    "FOUND": 29,
+    "POSITION_ONLY": 3,
+    "PROVEN_WIDTH_INFEASIBLE": 6,
+    "NO_SOLUTION_IN_RECORDED_SEARCH": 1
+  },
+  "entries": [
+    {
+      "signature_id": "INPUT-001",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-belly-0p5__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.2
+      ],
+      "target_projection_u": 0.67469699489128,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.67469699489128,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066244,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.738795845725413,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.7546805825077905,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.6345804101598,
+        "anchor_x_u": 0.27900007674341754,
+        "top_clearance_u": 0.12695269950752616,
+        "front_inset_u": 0.002102455083907051
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 11,
+      "affected_ids": [
+        "R3-D001",
+        "R3-D002",
+        "R3-D003",
+        "R3-D004",
+        "R3-D005",
+        "R3-D006",
+        "R3-D010",
+        "R3-D011",
+        "R3-D012",
+        "R3-D084",
+        "R3-D085"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.7546805825077905
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.6345804101598
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27900007674341754
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.12695269950752616
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.002102455083907051
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-002",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-control-flesh-high__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.78
+      ],
+      "target_projection_u": 0.6746969948912793,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912793,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066239,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.738795845725388,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.754680993167098,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.6345722949548,
+        "anchor_x_u": 0.27900014806707635,
+        "top_clearance_u": 0.126951957584819,
+        "front_inset_u": 0.002102930266371872
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D007",
+        "R3-D008",
+        "R3-D009"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.754680993167098
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.6345722949548
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27900014806707635
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.126951957584819
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.002102930266371872
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-003",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-opening-10__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 9.999999999999975,
+        "pitch_deg": 71.00000000000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.2
+      ],
+      "target_projection_u": 0.6707860440788025,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6707860440788025,
+        "opening_deg": 9.999999999999975,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 3.9224943744911958,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.62061742870185,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            71.00000000000001,
+            9.999999999999975
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          9.999999999999975,
+          9.999999999999975
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.7423254783069284,
+        "yaw_deg": 9.999999999999975,
+        "pitch_deg": 75.61821494312258,
+        "anchor_x_u": 0.27899995952432843,
+        "top_clearance_u": 0.1389584140954044,
+        "front_inset_u": 9.999980940311737e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D013",
+        "R3-D014",
+        "R3-D015"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.7423254783069284
+        },
+        "pitch_deg": {
+          "before": 71.00000000000001,
+          "after": 75.61821494312258
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27899995952432843
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.1389584140954044
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999980940311737e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-004",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-opening-6__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 5.999999999999996,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.2
+      ],
+      "target_projection_u": 0.6777437979565994,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6777437979565994,
+        "opening_deg": 5.999999999999996,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 6.519535243938373,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.83110326792521,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            71.0,
+            5.999999999999996
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          5.999999999999996,
+          5.999999999999996
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.7663052700924204,
+        "yaw_deg": 5.999999999999996,
+        "pitch_deg": 75.6311604154909,
+        "anchor_x_u": 0.27900001306351196,
+        "top_clearance_u": 0.11565100330490033,
+        "front_inset_u": 0.004990360401999516
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D016",
+        "R3-D017",
+        "R3-D018"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.7663052700924204
+        },
+        "pitch_deg": {
+          "before": 71.0,
+          "after": 75.6311604154909
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27900001306351196
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.11565100330490033
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.004990360401999516
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-005",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-small__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 79.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.2
+      ],
+      "target_projection_u": 0.34372569044877244,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.34372569044877244,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 2.4940428660691296,
+        "necessary_opening_upper_bound_deg_within_0_30": 8.59909923066802,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            79.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.7993333120263793,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 82.87706256338112,
+        "anchor_x_u": 0.27860070648322044,
+        "top_clearance_u": 0.1488959279953122,
+        "front_inset_u": 9.99999275264063e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 7,
+      "affected_ids": [
+        "R3-D019",
+        "R3-D020",
+        "R3-D021",
+        "R3-D120",
+        "R3-D121",
+        "R3-D149",
+        "R3-D150"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.7993333120263793
+        },
+        "pitch_deg": {
+          "before": 79.99999999999999,
+          "after": 82.87706256338112
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27860070648322044
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.1488959279953122
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.99999275264063e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-006",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-flesh-high__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.78
+      ],
+      "target_projection_u": 0.8681368434261072,
+      "original_opening_result": "POSITION_ONLY",
+      "result_ja": "左右位置のみ修正",
+      "root_width_certificate": {
+        "projection_u": 0.8681368434261072,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 6.29912328721133,
+        "necessary_opening_upper_bound_deg_within_0_30": 24.15629678727794,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "direct_anchor_correction",
+      "position_only_formula": "a=min(0.25, original_a - maximum_backing_flank_overflow - 0.01)",
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.25,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 9,
+      "affected_ids": [
+        "R3-D022",
+        "R3-D023",
+        "R3-D024",
+        "R3-D100",
+        "R3-D101",
+        "R3-D102",
+        "R3-D103",
+        "R3-D104",
+        "R3-D105"
+      ],
+      "changed_inputs": {
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.25
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-007",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-flesh-low__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        2.9
+      ],
+      "target_projection_u": 0.6746969948912798,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912798,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066242,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.738795845725402,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.6458591160670775,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.07757744715207,
+        "anchor_x_u": 0.278999995247347,
+        "top_clearance_u": 0.23179866968965931,
+        "front_inset_u": 9.999999999732445e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D025",
+        "R3-D026",
+        "R3-D027"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.6458591160670775
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.07757744715207
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.278999995247347
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.23179866968965931
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999999999732445e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-008",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-lean-cube-middle__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.03,
+        3.6000000000000014,
+        2.62
+      ],
+      "target_projection_u": 0.6746969948912798,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912798,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.03,
+        "required_root_width_u": 2.2725,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066242,
+        "necessary_opening_upper_bound_deg_within_0_30": 18.21330833467038,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.1816,
+          3.939
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9089999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.406062614003391,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 73.55018611677964,
+        "anchor_x_u": 0.27269999249235766,
+        "top_clearance_u": 0.4612525376570567,
+        "front_inset_u": 9.99999999995449e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 12,
+      "affected_ids": [
+        "R3-D028",
+        "R3-D029",
+        "R3-D030",
+        "R3-D034",
+        "R3-D035",
+        "R3-D036",
+        "R3-D106",
+        "R3-D107",
+        "R3-D108",
+        "R3-D109",
+        "R3-D110",
+        "R3-D111"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.406062614003391
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 73.55018611677964
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27269999249235766
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.4612525376570567
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.99999999995449e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-009",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-lean-cube-small__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 1.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 79.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.03,
+        3.6000000000000014,
+        2.62
+      ],
+      "target_projection_u": 0.27494239223328254,
+      "original_opening_result": "PROVEN_WIDTH_INFEASIBLE",
+      "result_ja": "幅の必要条件から不成立",
+      "root_width_certificate": {
+        "projection_u": 0.27494239223328254,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.03,
+        "required_root_width_u": 2.2725,
+        "all_edge_lengths_root_width_upper_bound_u": 1.9949574063961202,
+        "necessary_opening_upper_bound_deg_within_0_30": 7.0015236994249,
+        "fixed_opening_proven_infeasible_for_proposed_width": true,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "analytic_width_rejection_before_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            79.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.1816,
+          3.939
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9089999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": true,
+      "solution_inputs": {
+        "edge_u": 2.4192687110668873,
+        "yaw_deg": 5.387388193493379,
+        "pitch_deg": 83.44509365973835,
+        "anchor_x_u": 0.27269999770631886,
+        "top_clearance_u": 0.5348134269683211,
+        "front_inset_u": 9.999999951992855e-06
+      },
+      "explicit_opening_alternative": true,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D031",
+        "R3-D032",
+        "R3-D033"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 1.8,
+          "after": 2.4192687110668873
+        },
+        "yaw_deg": {
+          "before": 7.999999999999998,
+          "after": 5.387388193493379
+        },
+        "pitch_deg": {
+          "before": 79.99999999999999,
+          "after": 83.44509365973835
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27269999770631886
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.5348134269683211
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999999951992855e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-010",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-mass-hh__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.7,
+        3.6000000000000014,
+        4.18
+      ],
+      "target_projection_u": 0.67469699489128,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.67469699489128,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.7,
+        "required_root_width_u": 2.7750000000000004,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066244,
+        "necessary_opening_upper_bound_deg_within_0_30": 14.54779430610102,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.664,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          1.11
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.9594174633839723,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.66553317654365,
+        "anchor_x_u": 0.2825615287367642,
+        "top_clearance_u": 1.0000000000009716e-05,
+        "front_inset_u": 0.050870601869027476
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D037",
+        "R3-D038",
+        "R3-D039"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.9594174633839723
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.66553317654365
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.2825615287367642
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 1.0000000000009716e-05
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.050870601869027476
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-011",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-mass-ll__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.0,
+        3.6000000000000014,
+        2.5
+      ],
+      "target_projection_u": 0.6746969948912798,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912798,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.0,
+        "required_root_width_u": 2.25,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066242,
+        "necessary_opening_upper_bound_deg_within_0_30": 18.425305087961288,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.16,
+          3.9000000000000004
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.8999999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.30382269231205,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 72.79794821475626,
+        "anchor_x_u": 0.2699999924778878,
+        "top_clearance_u": 0.5582995515440515,
+        "front_inset_u": 1.0000000000065512e-05
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D040",
+        "R3-D041",
+        "R3-D042"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.30382269231205
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 72.79794821475626
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.2699999924778878
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.5582995515440515
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 1.0000000000065512e-05
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-012",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-muscle-high__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.7,
+        3.6000000000000014,
+        3.6
+      ],
+      "target_projection_u": 0.6746969948912798,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912798,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.7,
+        "required_root_width_u": 2.7750000000000004,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066242,
+        "necessary_opening_upper_bound_deg_within_0_30": 14.547794306101016,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.664,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          1.11
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.9594174780563116,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.66553365558757,
+        "anchor_x_u": 0.28256152800903817,
+        "top_clearance_u": 1e-05,
+        "front_inset_u": 0.050870581726545905
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D043",
+        "R3-D044",
+        "R3-D045"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.9594174780563116
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.66553365558757
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.28256152800903817
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 1e-05
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.050870581726545905
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-013",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-muscle-low__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.0,
+        3.6000000000000014,
+        2.8
+      ],
+      "target_projection_u": 0.67469699489128,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.67469699489128,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.0,
+        "required_root_width_u": 2.25,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066244,
+        "necessary_opening_upper_bound_deg_within_0_30": 18.425305087961295,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.16,
+          3.9000000000000004
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.8999999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.560038862031894,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.56508861979324,
+        "anchor_x_u": 0.26999999256385415,
+        "top_clearance_u": 0.3141773711827482,
+        "front_inset_u": 9.999999999177334e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D046",
+        "R3-D047",
+        "R3-D048"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.560038862031894
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 74.56508861979324
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.26999999256385415
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.3141773711827482
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999999999177334e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-014",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.2
+      ],
+      "target_projection_u": 0.868136843426107,
+      "original_opening_result": "POSITION_ONLY",
+      "result_ja": "左右位置のみ修正",
+      "root_width_certificate": {
+        "projection_u": 0.868136843426107,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 6.299123287211328,
+        "necessary_opening_upper_bound_deg_within_0_30": 24.15629678727793,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "direct_anchor_correction",
+      "position_only_formula": "a=min(0.25, original_a - maximum_backing_flank_overflow - 0.01)",
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.25,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 13,
+      "affected_ids": [
+        "R3-D049",
+        "R3-D050",
+        "R3-D051",
+        "R3-D090",
+        "R3-D091",
+        "R3-D112",
+        "R3-D113",
+        "R3-D114",
+        "R3-D115",
+        "R3-D116",
+        "R3-D117",
+        "R3-D122",
+        "R3-D123"
+      ],
+      "changed_inputs": {
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.25
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-015",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-thinlean__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 1.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        2.83,
+        3.6000000000000014,
+        2.12
+      ],
+      "target_projection_u": 0.5457370958680614,
+      "original_opening_result": "NO_SOLUTION_IN_RECORDED_SEARCH",
+      "result_ja": "記録した探索範囲で候補未発見",
+      "root_width_certificate": {
+        "projection_u": 0.5457370958680614,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 2.83,
+        "required_root_width_u": 2.1225,
+        "all_edge_lengths_root_width_upper_bound_u": 3.95981955530285,
+        "necessary_opening_upper_bound_deg_within_0_30": 15.473331246939743,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.0376,
+          3.6790000000000003
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.849
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": true,
+      "solution_inputs": {
+        "edge_u": 2.1213102632029175,
+        "yaw_deg": 1.9265318452415419,
+        "pitch_deg": 75.08330469095363,
+        "anchor_x_u": 0.2546994777536171,
+        "top_clearance_u": 0.7747147454390074,
+        "front_inset_u": 1.0000002399590535e-05
+      },
+      "explicit_opening_alternative": true,
+      "affected_model_count": 5,
+      "affected_ids": [
+        "R3-D052",
+        "R3-D053",
+        "R3-D054",
+        "R3-D118",
+        "R3-D119"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 1.8,
+          "after": 2.1213102632029175
+        },
+        "yaw_deg": {
+          "before": 7.999999999999998,
+          "after": 1.9265318452415419
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.08330469095363
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.2546994777536171
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.7747147454390074
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 1.0000002399590535e-05
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-016",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-thorax-low-cube-middle__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        2.7
+      ],
+      "target_projection_u": 0.67469699489128,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.67469699489128,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066244,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.738795845725413,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.4744115556215305,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.01692218853798,
+        "anchor_x_u": 0.27899999255229574,
+        "top_clearance_u": 0.39609181119650777,
+        "front_inset_u": 1.0000000000176534e-05
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D055",
+        "R3-D056",
+        "R3-D057"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.4744115556215305
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 74.01692218853798
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27899999255229574
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.39609181119650777
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 1.0000000000176534e-05
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-017",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/F-thorax-low-cube-small__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 1.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 79.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        2.7
+      ],
+      "target_projection_u": 0.27494239223328254,
+      "original_opening_result": "PROVEN_WIDTH_INFEASIBLE",
+      "result_ja": "幅の必要条件から不成立",
+      "root_width_certificate": {
+        "projection_u": 0.27494239223328254,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 1.9949574063961202,
+        "necessary_opening_upper_bound_deg_within_0_30": 6.8403121712229416,
+        "fixed_opening_proven_infeasible_for_proposed_width": true,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "analytic_width_rejection_before_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            79.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": true,
+      "solution_inputs": {
+        "edge_u": 2.483225955958859,
+        "yaw_deg": 5.6418835522035495,
+        "pitch_deg": 83.6118814814516,
+        "anchor_x_u": 0.27899999413088006,
+        "top_clearance_u": 0.47126049138416265,
+        "front_inset_u": 9.999999878329557e-06
+      },
+      "explicit_opening_alternative": true,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D058",
+        "R3-D059",
+        "R3-D060"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 1.8,
+          "after": 2.483225955958859
+        },
+        "yaw_deg": {
+          "before": 7.999999999999998,
+          "after": 5.6418835522035495
+        },
+        "pitch_deg": {
+          "before": 79.99999999999999,
+          "after": 83.6118814814516
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27899999413088006
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.47126049138416265
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999999878329557e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-018",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/R5-F-natural__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.18,
+        3.3760000000000012,
+        3.2
+      ],
+      "target_projection_u": 0.67469699489128,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.67469699489128,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.18,
+        "required_root_width_u": 2.3850000000000002,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066244,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.22836331209176,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2896,
+          3.713600000000002
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.954
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.700800000000001
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.72536791221417,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.59128555021456,
+        "anchor_x_u": 0.28256160144145964,
+        "top_clearance_u": 1e-05,
+        "front_inset_u": 0.04239349350512345
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D061",
+        "R3-D062",
+        "R3-D063"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.72536791221417
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 74.59128555021456
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.28256160144145964
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 1e-05
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.04239349350512345
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-019",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/R5-F-straight__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.18,
+        3.5199999999999996,
+        3.6
+      ],
+      "target_projection_u": 0.6746969948912798,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912798,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.18,
+        "required_root_width_u": 2.3850000000000002,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066242,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.228363312091755,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2896,
+          3.872
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.954
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.816
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.8192386033993118,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.27908259210338,
+        "anchor_x_u": 0.28256162132561463,
+        "top_clearance_u": 1e-05,
+        "front_inset_u": 0.03473074970004364
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D064",
+        "R3-D065",
+        "R3-D066"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.8192386033993118
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.27908259210338
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.28256162132561463
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 1e-05
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.03473074970004364
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-020",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/R5-F-wave__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        2.86,
+        3.6000000000000014,
+        3.0
+      ],
+      "target_projection_u": 0.6746969948912795,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912795,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 2.86,
+        "required_root_width_u": 2.145,
+        "all_edge_lengths_root_width_upper_bound_u": 4.8955410480662405,
+        "necessary_opening_upper_bound_deg_within_0_30": 19.491438366041777,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.0591999999999997,
+          3.718
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.858
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.580836193123272,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.69252859149505,
+        "anchor_x_u": 0.25279904662061853,
+        "top_clearance_u": 0.2942389142438822,
+        "front_inset_u": 9.999981803399116e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 3,
+      "affected_ids": [
+        "R3-D067",
+        "R3-D068",
+        "R3-D069"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.580836193123272
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 74.69252859149505
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.25279904662061853
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.2942389142438822
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999981803399116e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-021",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-13-center__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 1.2935999999999999,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2472413512615789,
+        "top_clearance_u": 0.017499999999998295,
+        "front_inset_u": 0.27632286844961107
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        2.7125,
+        3.200000000000001,
+        2.8
+      ],
+      "target_projection_u": 0.14073344499147744,
+      "original_opening_result": "PROVEN_WIDTH_INFEASIBLE",
+      "result_ja": "幅の必要条件から不成立",
+      "root_width_certificate": {
+        "projection_u": 0.14073344499147744,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 2.7125,
+        "required_root_width_u": 2.034375,
+        "all_edge_lengths_root_width_upper_bound_u": 1.0211492892488279,
+        "necessary_opening_upper_bound_deg_within_0_30": 3.9763474983543396,
+        "fixed_opening_proven_infeasible_for_proposed_width": true,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "analytic_width_rejection_before_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          1.9529999999999998,
+          3.5200000000000014
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.81375
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.560000000000001
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": true,
+      "solution_inputs": {
+        "edge_u": 2.465469293243921,
+        "yaw_deg": 3.362205500715468,
+        "pitch_deg": 86.72179301713709,
+        "anchor_x_u": 0.24200590385534496,
+        "top_clearance_u": 0.17049157552348265,
+        "front_inset_u": 9.999989178027802e-06
+      },
+      "explicit_opening_alternative": true,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D070",
+        "R3-D071"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 1.2935999999999999,
+          "after": 2.465469293243921
+        },
+        "yaw_deg": {
+          "before": 7.999999999999998,
+          "after": 3.362205500715468
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 86.72179301713709
+        },
+        "anchor_x_u": {
+          "before": 0.2472413512615789,
+          "after": 0.24200590385534496
+        },
+        "top_clearance_u": {
+          "before": 0.017499999999998295,
+          "after": 0.17049157552348265
+        },
+        "front_inset_u": {
+          "before": 0.27632286844961107,
+          "after": 9.999989178027802e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-022",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-13-high__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 1.2935999999999999,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2472413512615789,
+        "top_clearance_u": 0.017499999999998295,
+        "front_inset_u": 0.27632286844961107
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        2.7125,
+        3.6400000000000006,
+        2.8
+      ],
+      "target_projection_u": 0.14073344499147744,
+      "original_opening_result": "PROVEN_WIDTH_INFEASIBLE",
+      "result_ja": "幅の必要条件から不成立",
+      "root_width_certificate": {
+        "projection_u": 0.14073344499147744,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 2.7125,
+        "required_root_width_u": 2.034375,
+        "all_edge_lengths_root_width_upper_bound_u": 1.0211492892488279,
+        "necessary_opening_upper_bound_deg_within_0_30": 3.9763474983543396,
+        "fixed_opening_proven_infeasible_for_proposed_width": true,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "analytic_width_rejection_before_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          1.9529999999999998,
+          3.52625
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.81375
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.912000000000001
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": true,
+      "solution_inputs": {
+        "edge_u": 2.4807081062405656,
+        "yaw_deg": 3.362234512975201,
+        "pitch_deg": 86.74195251213644,
+        "anchor_x_u": 0.22679332312899955,
+        "top_clearance_u": 0.5182761703727248,
+        "front_inset_u": 9.999999548787608e-06
+      },
+      "explicit_opening_alternative": true,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D072",
+        "R3-D073"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 1.2935999999999999,
+          "after": 2.4807081062405656
+        },
+        "yaw_deg": {
+          "before": 7.999999999999998,
+          "after": 3.362234512975201
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 86.74195251213644
+        },
+        "anchor_x_u": {
+          "before": 0.2472413512615789,
+          "after": 0.22679332312899955
+        },
+        "top_clearance_u": {
+          "before": 0.017499999999998295,
+          "after": 0.5182761703727248
+        },
+        "front_inset_u": {
+          "before": 0.27632286844961107,
+          "after": 9.999999548787608e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-023",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-13-low__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 1.2935999999999999,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2472413512615789,
+        "top_clearance_u": 0.017499999999998295,
+        "front_inset_u": 0.27632286844961107
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        2.7125,
+        2.7199999999999935,
+        2.8
+      ],
+      "target_projection_u": 0.14073344499147744,
+      "original_opening_result": "PROVEN_WIDTH_INFEASIBLE",
+      "result_ja": "幅の必要条件から不成立",
+      "root_width_certificate": {
+        "projection_u": 0.14073344499147744,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 2.7125,
+        "required_root_width_u": 2.034375,
+        "all_edge_lengths_root_width_upper_bound_u": 1.0211492892488279,
+        "necessary_opening_upper_bound_deg_within_0_30": 3.9763474983543396,
+        "fixed_opening_proven_infeasible_for_proposed_width": true,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "analytic_width_rejection_before_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          1.9529999999999998,
+          2.9919999999999933
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.81375
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.175999999999995
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": true,
+      "solution_inputs": {
+        "edge_u": 2.268909261783104,
+        "yaw_deg": 3.5561633048469394,
+        "pitch_deg": 86.21949975387801,
+        "anchor_x_u": 0.24412511984842708,
+        "top_clearance_u": 1.000000000472131e-05,
+        "front_inset_u": 0.008577465153590924
+      },
+      "explicit_opening_alternative": true,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D074",
+        "R3-D075"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 1.2935999999999999,
+          "after": 2.268909261783104
+        },
+        "yaw_deg": {
+          "before": 7.999999999999998,
+          "after": 3.5561633048469394
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 86.21949975387801
+        },
+        "anchor_x_u": {
+          "before": 0.2472413512615789,
+          "after": 0.24412511984842708
+        },
+        "top_clearance_u": {
+          "before": 0.017499999999998295,
+          "after": 1.000000000472131e-05
+        },
+        "front_inset_u": {
+          "before": 0.27632286844961107,
+          "after": 0.008577465153590924
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-024",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-16-center__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.27408469796997886,
+        "top_clearance_u": 0.019400000000000972,
+        "front_inset_u": 0.16121527627731536
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.007,
+        3.5,
+        3.104
+      ],
+      "target_projection_u": 0.5480641683503862,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.5480641683503862,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.007,
+        "required_root_width_u": 2.25525,
+        "all_edge_lengths_root_width_upper_bound_u": 3.976704585094456,
+        "necessary_opening_upper_bound_deg_within_0_30": 14.540122053227394,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.16504,
+          3.8500000000000005
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9021
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8000000000000003
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.68224524198016,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.09191805173232,
+        "anchor_x_u": 0.2706299467494967,
+        "top_clearance_u": 0.14626515169484058,
+        "front_inset_u": 9.999989781572793e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D076",
+        "R3-D077"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.68224524198016
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 78.09191805173232
+        },
+        "anchor_x_u": {
+          "before": 0.27408469796997886,
+          "after": 0.2706299467494967
+        },
+        "top_clearance_u": {
+          "before": 0.019400000000000972,
+          "after": 0.14626515169484058
+        },
+        "front_inset_u": {
+          "before": 0.16121527627731536,
+          "after": 9.999989781572793e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-025",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-16-high__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.27408469796997886,
+        "top_clearance_u": 0.019400000000000972,
+        "front_inset_u": 0.16121527627731536
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.007,
+        3.979999999999997,
+        3.104
+      ],
+      "target_projection_u": 0.5480641683503862,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.5480641683503862,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.007,
+        "required_root_width_u": 2.25525,
+        "all_edge_lengths_root_width_upper_bound_u": 3.976704585094456,
+        "necessary_opening_upper_bound_deg_within_0_30": 14.540122053227394,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.16504,
+          3.9091000000000005
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9021
+        ],
+        "top_clearance_u": [
+          1e-05,
+          3.1839999999999975
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.7191220488532366,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.2557328379848,
+        "anchor_x_u": 0.2601541766194544,
+        "top_clearance_u": 0.5062410676918058,
+        "front_inset_u": 9.99995141603982e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D078",
+        "R3-D079"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.7191220488532366
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 78.2557328379848
+        },
+        "anchor_x_u": {
+          "before": 0.27408469796997886,
+          "after": 0.2601541766194544
+        },
+        "top_clearance_u": {
+          "before": 0.019400000000000972,
+          "after": 0.5062410676918058
+        },
+        "front_inset_u": {
+          "before": 0.16121527627731536,
+          "after": 9.99995141603982e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-026",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-16-low__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.27408469796997886,
+        "top_clearance_u": 0.019400000000000972,
+        "front_inset_u": 0.16121527627731536
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.007,
+        2.940000000000005,
+        3.104
+      ],
+      "target_projection_u": 0.5480641683503862,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.5480641683503862,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.007,
+        "required_root_width_u": 2.25525,
+        "all_edge_lengths_root_width_upper_bound_u": 3.976704585094456,
+        "necessary_opening_upper_bound_deg_within_0_30": 14.540122053227394,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.16504,
+          3.2340000000000058
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9021
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.352000000000004
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.4187391587007134,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.74073948538361,
+        "anchor_x_u": 0.2706299923469192,
+        "top_clearance_u": 1e-05,
+        "front_inset_u": 0.041897445859702676
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D080",
+        "R3-D081"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.4187391587007134
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.74073948538361
+        },
+        "anchor_x_u": {
+          "before": 0.27408469796997886,
+          "after": 0.2706299923469192
+        },
+        "top_clearance_u": {
+          "before": 0.019400000000000972,
+          "after": 1e-05
+        },
+        "front_inset_u": {
+          "before": 0.16121527627731536,
+          "after": 0.041897445859702676
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-027",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-16-reference__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.324896,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.27408469796997886,
+        "top_clearance_u": 0.019400000000000972,
+        "front_inset_u": 0.16846323527409712
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.007,
+        3.5,
+        3.104
+      ],
+      "target_projection_u": 0.5810826482246143,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.5810826482246143,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.007,
+        "required_root_width_u": 2.25525,
+        "all_edge_lengths_root_width_upper_bound_u": 4.216283721792819,
+        "necessary_opening_upper_bound_deg_within_0_30": 15.509273111547717,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.16504,
+          3.8500000000000005
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9021
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8000000000000003
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.680293097023485,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.35365626340888,
+        "anchor_x_u": 0.27062997865634436,
+        "top_clearance_u": 0.14056845473043378,
+        "front_inset_u": 9.999981914532441e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D082",
+        "R3-D083"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.324896,
+          "after": 2.680293097023485
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 77.35365626340888
+        },
+        "anchor_x_u": {
+          "before": 0.27408469796997886,
+          "after": 0.27062997865634436
+        },
+        "top_clearance_u": {
+          "before": 0.019400000000000972,
+          "after": 0.14056845473043378
+        },
+        "front_inset_u": {
+          "before": 0.16846323527409712,
+          "after": 9.999981914532441e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-028",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-25-high__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        4.079999999999998,
+        3.2
+      ],
+      "target_projection_u": 0.67469699489128,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.67469699489128,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066244,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.738795845725413,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          4.03
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          3.263999999999999
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.801186013964741,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.9226329079041,
+        "anchor_x_u": 0.27028372193706807,
+        "top_clearance_u": 0.4780869570938066,
+        "front_inset_u": 9.999997496179525e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D086",
+        "R3-D087"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.801186013964741
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.9226329079041
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.27028372193706807
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.4780869570938066
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999997496179525e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-029",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-25-low__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        2.960000000000001,
+        3.2
+      ],
+      "target_projection_u": 0.67469699489128,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.67469699489128,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066244,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.738795845725413,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.256000000000001
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.3680000000000008
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.3613945622970514,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 72.58189402202039,
+        "anchor_x_u": 0.2789999940070142,
+        "top_clearance_u": 1e-05,
+        "front_inset_u": 0.025289180581118065
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D088",
+        "R3-D089"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.3613945622970514
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 72.58189402202039
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.2789999940070142
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 1e-05
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.025289180581118065
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-030",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-70-center__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.065,
+        3.6000000000000014,
+        3.1470000000000002
+      ],
+      "target_projection_u": 0.6746969948912795,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912795,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.065,
+        "required_root_width_u": 2.29875,
+        "all_edge_lengths_root_width_upper_bound_u": 4.8955410480662405,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.972630443846192,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2068,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9195
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.732829696875889,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.56296927571887,
+        "anchor_x_u": 0.2758499763716705,
+        "top_clearance_u": 0.1480625341057764,
+        "front_inset_u": 9.999961467443974e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D092",
+        "R3-D093"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.732829696875889
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.56296927571887
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.2758499763716705
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.1480625341057764
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999961467443974e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-031",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-70-high__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.065,
+        4.079999999999998,
+        3.1470000000000002
+      ],
+      "target_projection_u": 0.6746969948912795,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912795,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.065,
+        "required_root_width_u": 2.29875,
+        "all_edge_lengths_root_width_upper_bound_u": 4.8955410480662405,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.972630443846192,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2068,
+          3.9845
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9195
+        ],
+        "top_clearance_u": [
+          1e-05,
+          3.263999999999999
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.7706403938496664,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.76417803763485,
+        "anchor_x_u": 0.26612953135019746,
+        "top_clearance_u": 0.5075851187478312,
+        "front_inset_u": 9.999994127096734e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D094",
+        "R3-D095"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.7706403938496664
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 75.76417803763485
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.26612953135019746
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.5075851187478312
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999994127096734e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-032",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-70-low__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.065,
+        2.960000000000001,
+        3.1470000000000002
+      ],
+      "target_projection_u": 0.6746969948912795,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912795,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.065,
+        "required_root_width_u": 2.29875,
+        "all_edge_lengths_root_width_upper_bound_u": 4.8955410480662405,
+        "necessary_opening_upper_bound_deg_within_0_30": 17.972630443846192,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2068,
+          3.256000000000001
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9195
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.3680000000000008
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.3608159767071113,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 72.55500143814035,
+        "anchor_x_u": 0.275849993403245,
+        "top_clearance_u": 1e-05,
+        "front_inset_u": 0.02616457661912408
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D096",
+        "R3-D097"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.3608159767071113
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 72.55500143814035
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.275849993403245
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 1e-05
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.02616457661912408
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-033",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r1/models/age/AGE-F-70-reference__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.065,
+        3.6000000000000014,
+        3.1470000000000002
+      ],
+      "target_projection_u": 0.868136843426107,
+      "original_opening_result": "POSITION_ONLY",
+      "result_ja": "左右位置のみ修正",
+      "root_width_certificate": {
+        "projection_u": 0.868136843426107,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.065,
+        "required_root_width_u": 2.29875,
+        "all_edge_lengths_root_width_upper_bound_u": 6.299123287211328,
+        "necessary_opening_upper_bound_deg_within_0_30": 24.526323869883186,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "direct_anchor_correction",
+      "position_only_formula": "a=min(0.25, original_a - maximum_backing_flank_overflow - 0.01)",
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2068,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9195
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.222622550595859,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D098",
+        "R3-D099"
+      ],
+      "changed_inputs": {
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.222622550595859
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-034",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r2/models/age-F-16-high-mass__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.27408469796997886,
+        "top_clearance_u": 0.019400000000000972,
+        "front_inset_u": 0.16121527627731536
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.4726,
+        3.979999999999997,
+        3.977
+      ],
+      "target_projection_u": 0.5480641683503864,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.5480641683503864,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.4726,
+        "required_root_width_u": 2.60445,
+        "all_edge_lengths_root_width_upper_bound_u": 3.9767045850944576,
+        "necessary_opening_upper_bound_deg_within_0_30": 12.444683967386377,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.500272,
+          4.377999999999997
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          1.04178
+        ],
+        "top_clearance_u": [
+          1e-05,
+          3.1839999999999975
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 3.0792871858836164,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 79.64558594406456,
+        "anchor_x_u": 0.27408469604405133,
+        "top_clearance_u": 0.1532376150593347,
+        "front_inset_u": 9.999999991849862e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D124",
+        "R3-D125"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 3.0792871858836164
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 79.64558594406456
+        },
+        "top_clearance_u": {
+          "before": 0.019400000000000972,
+          "after": 0.1532376150593347
+        },
+        "front_inset_u": {
+          "before": 0.16121527627731536,
+          "after": 9.999999991849862e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-035",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r2/models/age-F-70-high-mass__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.7,
+        4.079999999999998,
+        4.180000000000001
+      ],
+      "target_projection_u": 0.6746969948912795,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.6746969948912795,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.7,
+        "required_root_width_u": 2.7750000000000004,
+        "all_edge_lengths_root_width_upper_bound_u": 4.8955410480662405,
+        "necessary_opening_upper_bound_deg_within_0_30": 14.547794306101009,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.664,
+          4.487999999999999
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          1.11
+        ],
+        "top_clearance_u": [
+          1e-05,
+          3.263999999999999
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 3.2750422201397305,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.4434823555329,
+        "anchor_x_u": 0.28256154151470786,
+        "top_clearance_u": 0.017538166956895175,
+        "front_inset_u": 0.030376360510554257
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D126",
+        "R3-D127"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 3.2750422201397305
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 77.4434823555329
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.017538166956895175
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.030376360510554257
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-036",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r2/models/age-F-70-low-lean__measurement.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.0,
+        2.960000000000001,
+        2.5
+      ],
+      "target_projection_u": 0.67469699489128,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.67469699489128,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.0,
+        "required_root_width_u": 2.25,
+        "all_edge_lengths_root_width_upper_bound_u": 4.895541048066244,
+        "necessary_opening_upper_bound_deg_within_0_30": 18.425305087961295,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.16,
+          3.256000000000001
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.8999999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.3680000000000008
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.3008987464998594,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 72.64393035560214,
+        "anchor_x_u": 0.2699999939648464,
+        "top_clearance_u": 0.032921119311405025,
+        "front_inset_u": 0.005002155480604564
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 2,
+      "affected_ids": [
+        "R3-D128",
+        "R3-D129"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.3008987464998594
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 72.64393035560214
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.2699999939648464
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.032921119311405025
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.005002155480604564
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-037",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r2/models/bust-low-s280-explicit-face87__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 86.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.004999999999999005,
+        "front_inset_u": 0.020000000000000018
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        2.960000000000001,
+        3.2
+      ],
+      "target_projection_u": 0.12511455368044255,
+      "original_opening_result": "PROVEN_WIDTH_INFEASIBLE",
+      "result_ja": "幅の必要条件から不成立",
+      "root_width_certificate": {
+        "projection_u": 0.12511455368044255,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 0.9078200108951016,
+        "necessary_opening_upper_bound_deg_within_0_30": 3.0892247973842966,
+        "fixed_opening_proven_infeasible_for_proposed_width": true,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": false,
+      "method": "analytic_width_rejection_before_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            86.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.256000000000001
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.3680000000000008
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": true,
+      "solution_inputs": {
+        "edge_u": 2.4960685946480643,
+        "yaw_deg": 2.8731346168109453,
+        "pitch_deg": 86.92464013190309,
+        "anchor_x_u": 0.2790039507980457,
+        "top_clearance_u": 1.0000000000047469e-05,
+        "front_inset_u": 0.008629661418674828
+      },
+      "explicit_opening_alternative": true,
+      "affected_model_count": 9,
+      "affected_ids": [
+        "R3-D130",
+        "R3-D131",
+        "R3-D132",
+        "R3-D139",
+        "R3-D140",
+        "R3-D141",
+        "R3-D142",
+        "R3-D143",
+        "R3-D144"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.8,
+          "after": 2.4960685946480643
+        },
+        "yaw_deg": {
+          "before": 7.999999999999998,
+          "after": 2.8731346168109453
+        },
+        "pitch_deg": {
+          "before": 86.99999999999999,
+          "after": 86.92464013190309
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.2790039507980457
+        },
+        "top_clearance_u": {
+          "before": 0.004999999999999005,
+          "after": 1.0000000000047469e-05
+        },
+        "front_inset_u": {
+          "before": 0.020000000000000018,
+          "after": 0.008629661418674828
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-038",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s180-fixed-direction__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 1.8,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.2
+      ],
+      "target_projection_u": 0.5457370958680614,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 0.5457370958680614,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 3.95981955530285,
+        "necessary_opening_upper_bound_deg_within_0_30": 13.999341435829846,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            70.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.759920284167976,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.4815500430036,
+        "anchor_x_u": 0.2789999226212596,
+        "top_clearance_u": 0.15335552946037492,
+        "front_inset_u": 9.999965802864885e-06
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 5,
+      "affected_ids": [
+        "R3-D133",
+        "R3-D134",
+        "R3-D135",
+        "R3-D145",
+        "R3-D146"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 1.8,
+          "after": 2.759920284167976
+        },
+        "pitch_deg": {
+          "before": 70.99999999999999,
+          "after": 78.4815500430036
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.2789999226212596
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 0.15335552946037492
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 9.999965802864885e-06
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    },
+    {
+      "signature_id": "INPUT-039",
+      "source_example": "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s220-face60__T.bbmodel",
+      "original_inputs": {
+        "edge_u": 2.2,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 59.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "chest_dimensions_halfwidth_height_depth_u": [
+        3.1,
+        3.6000000000000014,
+        3.2
+      ],
+      "target_projection_u": 1.054712425879306,
+      "original_opening_result": "FOUND",
+      "result_ja": "固定開きで候補あり",
+      "root_width_certificate": {
+        "projection_u": 1.054712425879306,
+        "opening_deg": 7.999999999999998,
+        "chest_halfwidth_u": 3.1,
+        "required_root_width_u": 2.325,
+        "all_edge_lengths_root_width_upper_bound_u": 7.652899025628076,
+        "necessary_opening_upper_bound_deg_within_0_30": 30.0,
+        "fixed_opening_proven_infeasible_for_proposed_width": false,
+        "scope": "Necessary root-width condition only. A non-rejection is not full feasibility.",
+        "proof": "W_root <= min(S/cos(alpha), P/(sin(alpha)*cos(alpha))); translation cannot enlarge this plane section.",
+        "proposed_threshold_not_anatomical_standard": true
+      },
+      "bounds_origin": "reconstructed_from_matching_saved_solver",
+      "solver_sha256": "17d272805eb3eaa59a87ccee229e3890cb5371a646a9bcafb2050e5834d2a1f5",
+      "fixed_opening_search_executed": true,
+      "method": "finite_SLSQP_search",
+      "position_only_formula": null,
+      "search_method": {
+        "name": "SLSQP",
+        "maxiter": 240,
+        "ftol": 1e-10,
+        "pitch_opening_starts": [
+          [
+            59.99999999999999,
+            7.999999999999998
+          ],
+          [
+            80.0,
+            8.0
+          ],
+          [
+            75.0,
+            4.0
+          ],
+          [
+            78.0,
+            1.0
+          ],
+          [
+            60.0,
+            8.0
+          ],
+          [
+            50.0,
+            8.0
+          ],
+          [
+            84.0,
+            2.0
+          ]
+        ]
+      },
+      "constraint_tolerance_u": 1e-08,
+      "search_buffers_u": {
+        "geometry": 1e-05,
+        "screen": 1e-05,
+        "flank": 0.001
+      },
+      "original_opening_search_bounds": {
+        "edge_u": [
+          2.2319999999999998,
+          3.9600000000000017
+        ],
+        "pitch_deg": [
+          25.0,
+          89.5
+        ],
+        "anchor_x_u": [
+          0.05,
+          0.9299999999999999
+        ],
+        "top_clearance_u": [
+          1e-05,
+          2.8800000000000012
+        ],
+        "yaw_deg": [
+          7.999999999999998,
+          7.999999999999998
+        ],
+        "front_inset_u": "S*cos(alpha)*cos(phi)-requested_projection"
+      },
+      "alternate_opening_search_bounds_deg": [
+        0.5,
+        15.0
+      ],
+      "alternate_opening_search_executed": false,
+      "solution_inputs": {
+        "edge_u": 2.720521014734473,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 65.65973747410328,
+        "anchor_x_u": 0.278999973278681,
+        "top_clearance_u": 1.0000000000017e-05,
+        "front_inset_u": 0.055650954062709035
+      },
+      "explicit_opening_alternative": false,
+      "affected_model_count": 5,
+      "affected_ids": [
+        "R3-D136",
+        "R3-D137",
+        "R3-D138",
+        "R3-D147",
+        "R3-D148"
+      ],
+      "changed_inputs": {
+        "edge_u": {
+          "before": 2.2,
+          "after": 2.720521014734473
+        },
+        "pitch_deg": {
+          "before": 59.99999999999999,
+          "after": 65.65973747410328
+        },
+        "anchor_x_u": {
+          "before": 0.2825615442989473,
+          "after": 0.278999973278681
+        },
+        "top_clearance_u": {
+          "before": 0.019999999999999574,
+          "after": 1.0000000000017e-05
+        },
+        "front_inset_u": {
+          "before": 0.03458244973642177,
+          "after": 0.055650954062709035
+        }
+      },
+      "domain_scope_ja": "記録した入力と胸郭の成立例・必要条件・有限探索範囲。未列挙の組合せや動作全体の保証ではない。"
+    }
+  ],
+  "non_rejection_is_not_sufficient_for_feasibility": true,
+  "no_hidden_projection_shrink": true,
+  "standard_body_continuous_scope": "data/family-sweep-independent.json",
+  "static_pose_scope": "data/pose-coverage.json"
+}

@@ -1,8 +1,12 @@
 # 現行設計01｜人体・内面・全身動作
 
+**01-01の最新の胸形状差分は[バスト共通ルールR3・承認基準反映版](design-person/01-01/bust-common-rules-r3/README.md)。** 比較PNG右案D134を小さめの見た目の承認基準として保持し、大小・薄胸郭・Lean・指定6静止姿勢へ同じ条件を適用した。[日本語79頁PDF](design-person/01-01/bust-common-rules-r3/review.pdf)、[現行原本・設定値](design-person/01-01/bust-common-rules-r3/models/README.md)、[判定表](design-person/01-01/bust-common-rules-r3/data/review-register.csv)、[不成立の原因と範囲](design-person/01-01/bust-common-rules-r3/data/feasibility-register.json)を同版で保存。標準素体・v09を上書きせず、実アプリ再読込は別枠。正式採用・01-02・MOD実装は未着手。
+
+以下はR2で保存した全体基礎と完成条件。胸形状の現行差分と小さめの承認状態は上記R3を参照する。
+
 [現行の進行順](phase-sequence.md#design-order) ／ [従来の人物仕様](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/people.md) ／ [旧D06・人物生成](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-06.md) ／ [旧D07・身体と動作](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-07.md)
 
-**範囲は合意済み。01-01の現在地は[FINAL-REVIEW-R2の継承保存版](design-person/01-01/final-review-r2/README.md)。必須の実アプリ確認96件が全件未実施のため、最終レビューの完成ゲートは未通過。** 男性B-M2 v16、女性B-F2 v17の非胸要素、確認済みv09の左右2立方体を保持する。R1の92ケース・38静止姿勢・270原本を引き継ぎ、不足する年齢×身長×体格14ケース、胸6ケースと影響26姿勢を追加した。新規は76原本（候補72・不成立4）のみ。現在の対象は**112測定ケース・64静止姿勢・候補とUV診断342原本（UV診断8点を含む）・不成立診断9原本**で、候補と不成立は別台帳・別ZIPに分ける。
+**範囲は合意済み。01-01の全体基礎は[FINAL-REVIEW-R2の継承保存版](design-person/01-01/final-review-r2/README.md)。必須の実アプリ確認96件が全件未実施のため、最終レビューの完成ゲートは未通過。** 男性B-M2 v16、女性B-F2 v17の非胸要素、確認済みv09の左右2立方体を保持する。R1の92ケース・38静止姿勢・270原本を引き継ぎ、不足する年齢×身長×体格14ケース、胸6ケースと影響26姿勢を追加した。新規は76原本（候補72・不成立4）のみ。現在の対象は**112測定ケース・64静止姿勢・候補とUV診断342原本（UV診断8点を含む）・不成立診断9原本**で、候補と不成立は別台帳・別ZIPに分ける。
 
 [レビューPDF・100頁](design-person/01-01/final-review-r2/review.pdf) ／ [設計本文](design-person/01-01/final-review-r2/design.md) ／ [原本・入力・寸法](design-person/01-01/final-review-r2/models/README.md) ／ [採否・必須残件](design-person/01-01/final-review-r2/decision-register.md) ／ [検版・固定保存記録](design-person/01-01/final-review-r2/publication-audit.md)。最初は **2頁→28〜39頁→52〜53頁→64〜82頁→86頁→92頁→99頁**。胸の独立入力・基準角の可配置域・不成立、標準女性の身構え追加2°と薄胸の配置差分、年齢×身長×体格、測定とUVを確認する。
 

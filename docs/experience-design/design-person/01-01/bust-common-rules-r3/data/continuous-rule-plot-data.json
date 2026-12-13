@@ -1,0 +1,3506 @@
+{
+  "edition": "P01-01-BUST-COMMON-RULES-R3",
+  "revision": "APPROVED_SMALL_REFERENCE_INTEGRATION",
+  "source_model": "docs/experience-design/design-person/01-01/final-review-r1/models/F-standard__measurement.bbmodel",
+  "source_sha256": "4cc071e06e31e64fd13408ee957a3ddb367821fbfd8797a9344a37a4a3de27bd",
+  "trajectory_nodes": [
+    {
+      "t": 0.0,
+      "case_id": "small-broad-root",
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D134--bust-s180-fixed-direction__measurement.bbmodel",
+      "sha256": "64afe9390ce329ff5173d2cb2d9ab3beea2625d9658816f80d23366de6b0d398",
+      "inputs": {
+        "edge_u": 2.759920284167976,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.4815500430036,
+        "anchor_x_u": 0.2789999226212596,
+        "top_clearance_u": 0.15335552946037492,
+        "front_inset_u": 9.999965802864885e-06
+      },
+      "projection_u": 0.5457370958680614
+    },
+    {
+      "t": 0.5,
+      "case_id": "middle-broad-root",
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D011--F-control-standard__measurement.bbmodel",
+      "sha256": "a8d31627ee15cf22b5d84311d78b61f45c3ea4b9b94d9f9cac67157314401ea2",
+      "inputs": {
+        "edge_u": 2.7546805825077905,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.6345804101598,
+        "anchor_x_u": 0.27900007674341754,
+        "top_clearance_u": 0.12695269950752616,
+        "front_inset_u": 0.002102455083907051
+      },
+      "projection_u": 0.67469699489128
+    },
+    {
+      "t": 1.0,
+      "case_id": "standard-junction",
+      "path": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/comparison/standard-junction__measurement.bbmodel",
+      "sha256": "85571a8de8352114df3e55a4a7f0ffbd48de3a69e0bcc7379150e71c20181fbd",
+      "inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.25,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.868136843426107
+    },
+    {
+      "t": 1.5,
+      "case_id": "large-middle-retained",
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large-mid__measurement.bbmodel",
+      "sha256": "ca0279f56ec967ed2dabf557d6874c2693ed77a397393cf1aa3603c2efe7bc8a",
+      "inputs": {
+        "edge_u": 2.7,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.50000000000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0741927368820847
+    },
+    {
+      "t": 2.0,
+      "case_id": "large-retained",
+      "path": "docs/experience-design/design-person/01-01/final-review-r1/models/F-cube-large__measurement.bbmodel",
+      "sha256": "a512285210346d8b2b44e3aa8413025ebc10a744405cfe917fdafb3c71b4a6fb",
+      "inputs": {
+        "edge_u": 2.5999999999999996,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 59.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2527660396276197
+    }
+  ],
+  "samples": [
+    {
+      "t": 0.0,
+      "inputs": {
+        "edge_u": 2.759920284167976,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.4815500430036,
+        "anchor_x_u": 0.2789999226212596,
+        "top_clearance_u": 0.15335552946037492,
+        "front_inset_u": 9.999965802864885e-06
+      },
+      "projection_u": 0.5457370958680614,
+      "root_start_below_top_u": 0.15340508222057725,
+      "root_return_below_top_u": 2.9699997302280154,
+      "root_width_u": 2.787043600906242,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.01,
+      "inputs": {
+        "edge_u": 2.7599140803612103,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.4781792309583,
+        "anchor_x_u": 0.27899992280374025,
+        "top_clearance_u": 0.15332426850971076,
+        "front_inset_u": 1.2477432662700242e-05
+      },
+      "projection_u": 0.545890942915312,
+      "root_start_below_top_u": 0.1533860792584938,
+      "root_return_below_top_u": 2.969995401856605,
+      "root_width_u": 2.7870373361311156,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.02,
+      "inputs": {
+        "edge_u": 2.7598958042818196,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.46824900087894,
+        "anchor_x_u": 0.27899992334131835,
+        "top_clearance_u": 0.15323217543883522,
+        "front_inset_u": 1.9775916114647643e-05
+      },
+      "projection_u": 0.5463441528995641,
+      "root_start_below_top_u": 0.15333005476049477,
+      "root_return_below_top_u": 2.9699827094186917,
+      "root_width_u": 2.7870188804422282,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.03,
+      "inputs": {
+        "edge_u": 2.7598659589411634,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.45203266185027,
+        "anchor_x_u": 0.27899992421919817,
+        "top_clearance_u": 0.15308178491942379,
+        "front_inset_u": 3.1694540467369086e-05
+      },
+      "projection_u": 0.547084208772687,
+      "root_start_below_top_u": 0.1532384281697503,
+      "root_return_below_top_u": 2.9699621708148882,
+      "root_width_u": 2.786988741794323,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.04,
+      "inputs": {
+        "edge_u": 2.7598250473506005,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.42980352295703,
+        "anchor_x_u": 0.27899992542258395,
+        "top_clearance_u": 0.15287563162315193,
+        "front_inset_u": 4.803243002952657e-05
+      },
+      "projection_u": 0.5480985695240559,
+      "root_start_below_top_u": 0.15311255259133727,
+      "root_return_below_top_u": 2.969934396799916,
+      "root_width_u": 2.786947428142138,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.05,
+      "inputs": {
+        "edge_u": 2.7597735725214907,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.40183489328396,
+        "anchor_x_u": 0.27899992693668,
+        "top_clearance_u": 0.15261625022169517,
+        "front_inset_u": 6.858870910978211e-05
+      },
+      "projection_u": 0.549374673912078,
+      "root_start_below_top_u": 0.15295372699387677,
+      "root_return_below_top_u": 2.969900076153299,
+      "root_width_u": 2.7868954474404113,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.06,
+      "inputs": {
+        "edge_u": 2.7597120374651936,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.36840008191585,
+        "anchor_x_u": 0.27899992874669066,
+        "top_clearance_u": 0.15230617538672891,
+        "front_inset_u": 9.316250201679765e-05
+      },
+      "projection_u": 0.5508999440053981,
+      "root_start_below_top_u": 0.1527632081282504,
+      "root_return_below_top_u": 2.9698599615346595,
+      "root_width_u": 2.786833307643886,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.07,
+      "inputs": {
+        "edge_u": 2.7596409451930684,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.32977239793743,
+        "anchor_x_u": 0.2789999308378201,
+        "top_clearance_u": 0.15194794178992865,
+        "front_inset_u": 0.00012155293305923527
+      },
+      "projection_u": 0.5526617885459264,
+      "root_start_below_top_u": 0.1525422220034196,
+      "root_return_below_top_u": 2.9698148560117152,
+      "root_width_u": 2.786761516707301,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.08,
+      "inputs": {
+        "edge_u": 2.759560798716474,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.28622515043345,
+        "anchor_x_u": 0.2789999331952726,
+        "top_clearance_u": 0.15154408410296988,
+        "front_inset_u": 0.0001535591265457569
+      },
+      "projection_u": 0.5546476061442704,
+      "root_start_below_top_u": 0.15229197478338863,
+      "root_return_below_top_u": 2.9697656002510344,
+      "root_width_u": 2.7866805825853955,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.09,
+      "inputs": {
+        "edge_u": 2.75947210104677,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.23803164848867,
+        "anchor_x_u": 0.27899993580425253,
+        "top_clearance_u": 0.15109713699752805,
+        "front_inset_u": 0.00018898020678502457
+      },
+      "projection_u": 0.5568447883164618,
+      "root_start_below_top_u": 0.15201366299366859,
+      "root_return_below_top_u": 2.9697130603626074,
+      "root_width_u": 2.7865910132329104,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.1,
+      "inputs": {
+        "edge_u": 2.7593753551953166,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.18546520118784,
+        "anchor_x_u": 0.27899993864996403,
+        "top_clearance_u": 0.15060963514527864,
+        "front_inset_u": 0.0002276152980857003
+      },
+      "projection_u": 0.5592407223694438,
+      "root_start_below_top_u": 0.15170848295047357,
+      "root_return_below_top_u": 2.969658116391047,
+      "root_width_u": 2.786493316604586,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.11,
+      "inputs": {
+        "edge_u": 2.7592710641734723,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.12879911761571,
+        "anchor_x_u": 0.27899994171761144,
+        "top_clearance_u": 0.15008411321789716,
+        "front_inset_u": 0.000269263524756446
+      },
+      "projection_u": 0.5618227941412668,
+      "root_start_below_top_u": 0.1513776393494708,
+      "root_return_below_top_u": 2.969601651447227,
+      "root_width_u": 2.7863880006551613,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.12,
+      "inputs": {
+        "edge_u": 2.7591597309925966,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.06830670685706,
+        "anchor_x_u": 0.27899994499239905,
+        "top_clearance_u": 0.14952310588705903,
+        "front_inset_u": 0.0003137240111059237
+      },
+      "projection_u": 0.5645783906006003,
+      "root_start_below_top_u": 0.15102235297349376,
+      "root_return_below_top_u": 2.969544541475444,
+      "root_width_u": 2.786275573339377,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.13,
+      "inputs": {
+        "edge_u": 2.759041858664049,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 78.00426127799659,
+        "anchor_x_u": 0.27899994845953113,
+        "top_clearance_u": 0.14892914782443972,
+        "front_inset_u": 0.0003607958814427955
+      },
+      "projection_u": 0.5674949023089355,
+      "root_start_below_top_u": 0.1506438674990207,
+      "root_return_below_top_u": 2.9694876456522583,
+      "root_width_u": 2.786156542611972,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.14,
+      "inputs": {
+        "edge_u": 2.758917950199189,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.9369361401191,
+        "anchor_x_u": 0.2789999521042119,
+        "top_clearance_u": 0.14830477370171477,
+        "front_inset_u": 0.0004102782600757233
+      },
+      "projection_u": 0.5705597257475632,
+      "root_start_below_top_u": 0.15024345539967143,
+      "root_return_below_top_u": 2.9694317974142987,
+      "root_width_u": 2.786031416427689,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.15,
+      "inputs": {
+        "edge_u": 2.758788508609376,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.86660460230934,
+        "anchor_x_u": 0.2789999559116457,
+        "top_clearance_u": 0.14765251819055958,
+        "front_inset_u": 0.0004619702713133691
+      },
+      "projection_u": 0.5737602655103746,
+      "root_start_below_top_u": 0.14982242296076098,
+      "root_return_below_top_u": 2.9693777961131023,
+      "root_width_u": 2.785900702741264,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.16,
+      "inputs": {
+        "edge_u": 2.758654036905969,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.79353997365203,
+        "anchor_x_u": 0.2789999598670368,
+        "top_clearance_u": 0.1469749159626497,
+        "front_inset_u": 0.000515671039464395
+      },
+      "projection_u": 0.5770839363624587,
+      "root_start_below_top_u": 0.14938211443234906,
+      "root_return_below_top_u": 2.96932639929632,
+      "root_width_u": 2.7857649095074404,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.17,
+      "inputs": {
+        "edge_u": 2.7585150381003274,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.71801556323194,
+        "anchor_x_u": 0.2789999639555894,
+        "top_clearance_u": 0.1462745016896605,
+        "front_inset_u": 0.0005711796888374629
+      },
+      "projection_u": 0.5805181651634839,
+      "root_start_below_top_u": 0.14892391535908178,
+      "root_return_below_top_u": 2.9692783156152105,
+      "root_width_u": 2.785624544680956,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.18,
+      "inputs": {
+        "edge_u": 2.758372015203811,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.64030468013385,
+        "anchor_x_u": 0.2789999681625078,
+        "top_clearance_u": 0.14555381004326756,
+        "front_inset_u": 0.0006282953437412347
+      },
+      "projection_u": 0.5840503926540643,
+      "root_start_below_top_u": 0.14844925513351992,
+      "root_return_below_top_u": 2.969234198359394,
+      "root_width_u": 2.785480116216553,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.19,
+      "inputs": {
+        "edge_u": 2.758225471227779,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.56068063344247,
+        "anchor_x_u": 0.27899997247299635,
+        "top_clearance_u": 0.14481537569514627,
+        "front_inset_u": 0.0006868171284843726
+      },
+      "projection_u": 0.5876680751024081,
+      "root_start_below_top_u": 0.14795960882578996,
+      "root_return_below_top_u": 2.9691946396206736,
+      "root_width_u": 2.7853321320689695,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.2,
+      "inputs": {
+        "edge_u": 2.7580759091835905,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.47941673224258,
+        "anchor_x_u": 0.2789999768722592,
+        "top_clearance_u": 0.14406173331697217,
+        "front_inset_u": 0.0007465441673755386
+      },
+      "projection_u": 0.5913586858079034,
+      "root_start_below_top_u": 0.1474564983464739,
+      "root_return_below_top_u": 2.969160165088363,
+      "root_width_u": 2.785181100192946,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.21,
+      "inputs": {
+        "edge_u": 2.7579238320826054,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.39678628561892,
+        "anchor_x_u": 0.2789999813455007,
+        "top_clearance_u": 0.1432954175804207,
+        "front_inset_u": 0.0008072755847233943
+      },
+      "projection_u": 0.5951097164576877,
+      "root_start_below_top_u": 0.146941493001862,
+      "root_return_below_top_u": 2.9691312294794923,
+      "root_width_u": 2.785027528543222,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.22,
+      "inputs": {
+        "edge_u": 2.757769742936183,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.31306260265625,
+        "anchor_x_u": 0.2789999858779251,
+        "top_clearance_u": 0.1425189631571673,
+        "front_inset_u": 0.0008688105048366022
+      },
+      "projection_u": 0.5989086783316124,
+      "root_start_below_top_u": 0.1464162095012771,
+      "root_return_below_top_u": 2.9691082126078125,
+      "root_width_u": 2.7848719250745386,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.23,
+      "inputs": {
+        "edge_u": 2.757614144755682,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.22851899243932,
+        "anchor_x_u": 0.2789999904547367,
+        "top_clearance_u": 0.1417349047188875,
+        "front_inset_u": 0.0009309480520238242
+      },
+      "projection_u": 0.6027431033506185,
+      "root_start_below_top_u": 0.14588231147552566,
+      "root_return_below_top_u": 2.9690914160963064,
+      "root_width_u": 2.7847147977416356,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.24,
+      "inputs": {
+        "edge_u": 2.7574575405524624,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.14342876405289,
+        "anchor_x_u": 0.2789999950611398,
+        "top_clearance_u": 0.14094577693725677,
+        "front_inset_u": 0.000993487350593722
+      },
+      "projection_u": 0.606600544963158,
+      "root_start_below_top_u": 0.14534150856351769,
+      "root_return_below_top_u": 2.969081060738387,
+      "root_width_u": 2.7845566544992515,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.25,
+      "inputs": {
+        "edge_u": 2.757300433337883,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 77.0580652265817,
+        "anchor_x_u": 0.2789999996823386,
+        "top_clearance_u": 0.14015411448395054,
+        "front_inset_u": 0.001056227524854958
+      },
+      "projection_u": 0.6104685788639159,
+      "root_start_below_top_u": 0.14479555512143483,
+      "root_return_below_top_u": 2.9690772845136055,
+      "root_width_u": 2.784398003302128,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.26,
+      "inputs": {
+        "edge_u": 2.757143326123304,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.97270168911051,
+        "anchor_x_u": 0.27900000430353733,
+        "top_clearance_u": 0.13936245203064432,
+        "front_inset_u": 0.001118967699116194
+      },
+      "projection_u": 0.6143348035389695,
+      "root_start_below_top_u": 0.14424624860537927,
+      "root_return_below_top_u": 2.969080141264124,
+      "root_width_u": 2.7842393521050055,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.27,
+      "inputs": {
+        "edge_u": 2.7569867219200845,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.88761146072407,
+        "anchor_x_u": 0.2790000089099404,
+        "top_clearance_u": 0.13857332424901359,
+        "front_inset_u": 0.0011815069976860919
+      },
+      "projection_u": 0.6181868406312732,
+      "root_start_below_top_u": 0.1436954276744027,
+      "root_return_below_top_u": 2.9690896000386315,
+      "root_width_u": 2.78408120886262,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.28,
+      "inputs": {
+        "edge_u": 2.7568311237395835,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.80306785050715,
+        "anchor_x_u": 0.279000013486752,
+        "top_clearance_u": 0.13778926581073378,
+        "front_inset_u": 0.001243644544873314
+      },
+      "projection_u": 0.6220123351203823,
+      "root_start_below_top_u": 0.14314497005662163,
+      "root_return_below_top_u": 2.9691055451107395,
+      "root_width_u": 2.7839240815297175,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.29,
+      "inputs": {
+        "edge_u": 2.756677034593161,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.71934416754448,
+        "anchor_x_u": 0.27900001801917645,
+        "top_clearance_u": 0.13701281138748042,
+        "front_inset_u": 0.0013051794649865216
+      },
+      "projection_u": 0.625798955310263,
+      "root_start_below_top_u": 0.1425967902165035,
+      "root_return_below_top_u": 2.9691277766790294,
+      "root_width_u": 2.783768478061034,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.3,
+      "inputs": {
+        "edge_u": 2.756524957492176,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.63671372092081,
+        "anchor_x_u": 0.27900002249241795,
+        "top_clearance_u": 0.13624649565092892,
+        "front_inset_u": 0.0013659108823343776
+      },
+      "projection_u": 0.629534392619203,
+      "root_start_below_top_u": 0.14205283685697623,
+      "root_return_below_top_u": 2.9691560122562723,
+      "root_width_u": 2.783614906411311,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.31,
+      "inputs": {
+        "edge_u": 2.7563753954479875,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.55544981972092,
+        "anchor_x_u": 0.2790000268916808,
+        "top_clearance_u": 0.13549285327275482,
+        "front_inset_u": 0.0014256379212255435
+      },
+      "projection_u": 0.6332063611659384,
+      "root_start_below_top_u": 0.14151509028525222,
+      "root_return_below_top_u": 2.9691898887551798,
+      "root_width_u": 2.783463874535287,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.32,
+      "inputs": {
+        "edge_u": 2.7562288514719553,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.47582577302954,
+        "anchor_x_u": 0.2790000312021693,
+        "top_clearance_u": 0.13475441892463352,
+        "front_inset_u": 0.0014841597059686814
+      },
+      "projection_u": 0.6368025971464433,
+      "root_start_below_top_u": 0.14098555966682325,
+      "root_return_below_top_u": 2.9692289652781416,
+      "root_width_u": 2.783315890387704,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.33,
+      "inputs": {
+        "edge_u": 2.756085828575439,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.39811488993143,
+        "anchor_x_u": 0.27900003540908774,
+        "top_clearance_u": 0.1340337272782406,
+        "front_inset_u": 0.0015412753608724532
+      },
+      "projection_u": 0.6403108579960404,
+      "root_start_below_top_u": 0.1404662801876575,
+      "root_return_below_top_u": 2.9692727266181334,
+      "root_width_u": 2.7831714619233003,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.34,
+      "inputs": {
+        "edge_u": 2.7559468297697975,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.32259047951136,
+        "anchor_x_u": 0.27900003949764035,
+        "top_clearance_u": 0.1333333130052514,
+        "front_inset_u": 0.0015967840102455212
+      },
+      "projection_u": 0.6437189213320345,
+      "root_start_below_top_u": 0.1399593101402985,
+      "root_return_below_top_u": 2.9693205874777533,
+      "root_width_u": 2.7830310970968166,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.35000000000000003,
+      "inputs": {
+        "edge_u": 2.7558123580663905,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.24952585085406,
+        "anchor_x_u": 0.2790000434530314,
+        "top_clearance_u": 0.13265571077734148,
+        "front_inset_u": 0.0016504847783965471
+      },
+      "projection_u": 0.6470145836724184,
+      "root_start_below_top_u": 0.13946672794550707,
+      "root_return_below_top_u": 2.9693718974128434,
+      "root_width_u": 2.782895303862991,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.36,
+      "inputs": {
+        "edge_u": 2.7556829164765775,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.17919431304429,
+        "anchor_x_u": 0.27900004726046523,
+        "top_clearance_u": 0.13200345526618631,
+        "front_inset_u": 0.0017021767896341926
+      },
+      "projection_u": 0.650185658926846,
+      "root_start_below_top_u": 0.13899062911709548,
+      "root_return_below_top_u": 2.969425946506658,
+      "root_width_u": 2.7827645901765687,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.37,
+      "inputs": {
+        "edge_u": 2.7555590080117174,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.1118691751668,
+        "anchor_x_u": 0.279000050905146,
+        "top_clearance_u": 0.13137908114346136,
+        "front_inset_u": 0.0017516591682671203
+      },
+      "projection_u": 0.6532199766566604,
+      "root_start_below_top_u": 0.13853312317377897,
+      "root_return_below_top_u": 2.9694819717797274,
+      "root_width_u": 2.782639463992284,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.38,
+      "inputs": {
+        "edge_u": 2.75544113568317,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 76.04782374630634,
+        "anchor_x_u": 0.2790000543722781,
+        "top_clearance_u": 0.13078512308084206,
+        "front_inset_u": 0.001798731038603992
+      },
+      "projection_u": 0.6561053801014749,
+      "root_start_below_top_u": 0.13809633049822256,
+      "root_return_below_top_u": 2.9695391643398605,
+      "root_width_u": 2.782520433264879,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.39,
+      "inputs": {
+        "edge_u": 2.755329802502294,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.98733133554768,
+        "anchor_x_u": 0.2790000576470657,
+        "top_clearance_u": 0.13022411575000392,
+        "front_inset_u": 0.0018431915249534701
+      },
+      "projection_u": 0.6588297239705954,
+      "root_start_below_top_u": 0.13768237913984072,
+      "root_return_below_top_u": 2.969596677275524,
+      "root_width_u": 2.7824080059490948,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.4,
+      "inputs": {
+        "edge_u": 2.75522551148045,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.93066525197555,
+        "anchor_x_u": 0.2790000607147131,
+        "top_clearance_u": 0.12969859382262244,
+        "front_inset_u": 0.001884839751624216
+      },
+      "projection_u": 0.6613808719984253,
+      "root_start_below_top_u": 0.13729340155438718,
+      "root_return_below_top_u": 2.96965363429489,
+      "root_width_u": 2.7823026899996703,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.41000000000000003,
+      "inputs": {
+        "edge_u": 2.7551287656289962,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.87809880467472,
+        "anchor_x_u": 0.2790000635604246,
+        "top_clearance_u": 0.12921109197037303,
+        "front_inset_u": 0.0019234748429248914
+      },
+      "projection_u": 0.6637466942639376,
+      "root_start_below_top_u": 0.13693153126986646,
+      "root_return_below_top_u": 2.969709139111388,
+      "root_width_u": 2.782204993371346,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.42,
+      "inputs": {
+        "edge_u": 2.7550400679592926,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.82990530272994,
+        "anchor_x_u": 0.27900006616940454,
+        "top_clearance_u": 0.1287641448649312,
+        "front_inset_u": 0.001958895923164159
+      },
+      "projection_u": 0.6659150642752669,
+      "root_start_below_top_u": 0.1365988994646643,
+      "root_return_below_top_u": 2.9697622855751282,
+      "root_width_u": 2.782115424018861,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.43,
+      "inputs": {
+        "edge_u": 2.754959921482698,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.78635805522597,
+        "anchor_x_u": 0.27900006852685705,
+        "top_clearance_u": 0.12836028717797243,
+        "front_inset_u": 0.0019909021166506806
+      },
+      "projection_u": 0.6678738558216408,
+      "root_start_below_top_u": 0.13629763144019513,
+      "root_return_below_top_u": 2.9698121685481356,
+      "root_width_u": 2.7820344898969562,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.44,
+      "inputs": {
+        "edge_u": 2.754888829210573,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.74773037124754,
+        "anchor_x_u": 0.2790000706179865,
+        "top_clearance_u": 0.12800205358117217,
+        "front_inset_u": 0.002019292547693118
+      },
+      "projection_u": 0.6696109395959353,
+      "root_start_below_top_u": 0.13602984296640175,
+      "root_return_below_top_u": 2.969857895519362,
+      "root_width_u": 2.7819626989603705,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.45,
+      "inputs": {
+        "edge_u": 2.7548272941542757,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.71429555987943,
+        "anchor_x_u": 0.2790000724279971,
+        "top_clearance_u": 0.12769197874620591,
+        "front_inset_u": 0.0020438663406001337
+      },
+      "projection_u": 0.6711141795924269,
+      "root_start_below_top_u": 0.13579763647431298,
+      "root_return_below_top_u": 2.9698985989537094,
+      "root_width_u": 2.7819005591638453,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.46,
+      "inputs": {
+        "edge_u": 2.754775819325166,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.68632693020636,
+        "anchor_x_u": 0.2790000739420932,
+        "top_clearance_u": 0.12743259734474915,
+        "front_inset_u": 0.0020644226196803893
+      },
+      "projection_u": 0.6723714292856546,
+      "root_start_below_top_u": 0.13560309706533813,
+      "root_return_below_top_u": 2.9699334493672938,
+      "root_width_u": 2.78184857846212,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.47000000000000003,
+      "inputs": {
+        "edge_u": 2.754734907734603,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.66409779131313,
+        "anchor_x_u": 0.279000075145479,
+        "top_clearance_u": 0.1272264440484773,
+        "front_inset_u": 0.002080760509242547
+      },
+      "projection_u": 0.6733705275975996,
+      "root_start_below_top_u": 0.13544828830186972,
+      "root_return_below_top_u": 2.969961669119006,
+      "root_width_u": 2.7818072648099337,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.48,
+      "inputs": {
+        "edge_u": 2.754705062393947,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.64788145228445,
+        "anchor_x_u": 0.2790000760233588,
+        "top_clearance_u": 0.12707605352906587,
+        "front_inset_u": 0.002092679133595268
+      },
+      "projection_u": 0.6740992946620019,
+      "root_start_below_top_u": 0.1353352477381602,
+      "root_return_below_top_u": 2.9699825469063277,
+      "root_width_u": 2.7817771261620265,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.49,
+      "inputs": {
+        "edge_u": 2.754686786314556,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.63795122220509,
+        "anchor_x_u": 0.2790000765609369,
+        "top_clearance_u": 0.12698396045819033,
+        "front_inset_u": 0.0020999776170472157
+      },
+      "projection_u": 0.6745455273960301,
+      "root_start_below_top_u": 0.13526598214387153,
+      "root_return_below_top_u": 2.969995452950995,
+      "root_width_u": 2.781758670473141,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.5,
+      "inputs": {
+        "edge_u": 2.7546805825077905,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.6345804101598,
+        "anchor_x_u": 0.27900007674341754,
+        "top_clearance_u": 0.12695269950752616,
+        "front_inset_u": 0.002102455083907051
+      },
+      "projection_u": 0.67469699489128,
+      "root_start_below_top_u": 0.13524246236524773,
+      "root_return_below_top_u": 2.9699998548578614,
+      "root_width_u": 2.7817524056980147,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.51,
+      "inputs": {
+        "edge_u": 2.754734240698101,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.62909306695417,
+        "anchor_x_u": 0.2789657406525533,
+        "top_clearance_u": 0.12682606751130926,
+        "front_inset_u": 0.0021409113975756284
+      },
+      "projection_u": 0.6749248094442741,
+      "root_start_below_top_u": 0.13526409722152666,
+      "root_return_below_top_u": 2.969988211513352,
+      "root_width_u": 2.781806591218082,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.52,
+      "inputs": {
+        "edge_u": 2.7548923148263142,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.61292765048353,
+        "anchor_x_u": 0.27886458838487227,
+        "top_clearance_u": 0.126453016495427,
+        "front_inset_u": 0.0022542016189236003
+      },
+      "projection_u": 0.6755959600029322,
+      "root_start_below_top_u": 0.13532714560990655,
+      "root_return_below_top_u": 2.969954052040352,
+      "root_width_u": 2.7819662188312533,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.53,
+      "inputs": {
+        "edge_u": 2.7551504542283496,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.58652908046726,
+        "anchor_x_u": 0.2786994039477418,
+        "top_clearance_u": 0.12584381391903213,
+        "front_inset_u": 0.0024392076684643244
+      },
+      "projection_u": 0.6766920352452748,
+      "root_start_below_top_u": 0.13542790806620753,
+      "root_return_below_top_u": 2.969898722170811,
+      "root_width_u": 2.782226895116982,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.54,
+      "inputs": {
+        "edge_u": 2.7555043082401287,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.55034227662473,
+        "anchor_x_u": 0.27847297134852916,
+        "top_clearance_u": 0.12500872724127737,
+        "front_inset_u": 0.0026928114667111596
+      },
+      "projection_u": 0.6781946568000383,
+      "root_start_below_top_u": 0.1355616266667119,
+      "root_return_below_top_u": 2.9698237916050663,
+      "root_width_u": 2.7825842266547225,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.55,
+      "inputs": {
+        "edge_u": 2.7559495261975724,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.50481215867532,
+        "anchor_x_u": 0.2781880745946018,
+        "top_clearance_u": 0.12395802392131543,
+        "front_inset_u": 0.0030118949341774648
+      },
+      "projection_u": 0.6800854732887216,
+      "root_start_below_top_u": 0.13572268683830035,
+      "root_return_below_top_u": 2.969731019046703,
+      "root_width_u": 2.7830338200239306,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.56,
+      "inputs": {
+        "edge_u": 2.756481757436601,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.45038364633841,
+        "anchor_x_u": 0.2778474976933272,
+        "top_clearance_u": 0.12270197141829904,
+        "front_inset_u": 0.0033933399913765984
+      },
+      "projection_u": 0.682346154507997,
+      "root_start_below_top_u": 0.13590481537231103,
+      "root_return_below_top_u": 2.969622319010698,
+      "root_width_u": 2.7835712818040568,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.5700000000000001,
+      "inputs": {
+        "edge_u": 2.757096651293135,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.38750165933335,
+        "anchor_x_u": 0.2774540246520725,
+        "top_clearance_u": 0.12125083719138091,
+        "front_inset_u": 0.003834028558821919
+      },
+      "projection_u": 0.6849583858136907,
+      "root_start_below_top_u": 0.13610127124221805,
+      "root_return_below_top_u": 2.969499730303176,
+      "root_width_u": 2.7841922185745567,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.58,
+      "inputs": {
+        "edge_u": 2.757789857103096,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.31661111737955,
+        "anchor_x_u": 0.27701043947820514,
+        "top_clearance_u": 0.11961488869971382,
+        "front_inset_u": 0.0043308425570267785
+      },
+      "projection_u": 0.6879038627590823,
+      "root_start_below_top_u": 0.13630502634796882,
+      "root_return_below_top_u": 2.9693653860847675,
+      "root_width_u": 2.7848922369148856,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.59,
+      "inputs": {
+        "edge_u": 2.7585570242024042,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.23815694019638,
+        "anchor_x_u": 0.2765195261790926,
+        "top_clearance_u": 0.11780439340245041,
+        "front_inset_u": 0.004880663906504549
+      },
+      "projection_u": 0.6911642860324436,
+      "root_start_below_top_u": 0.13650893386121776,
+      "root_return_below_top_u": 2.9692214854423837,
+      "root_width_u": 2.7856669434044963,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.6,
+      "inputs": {
+        "edge_u": 2.75939380192698,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.15258404750318,
+        "anchor_x_u": 0.27598406876210213,
+        "top_clearance_u": 0.11582961875874345,
+        "front_inset_u": 0.00548037452776858
+      },
+      "projection_u": 0.6947213567311685,
+      "root_start_below_top_u": 0.13670588240049186,
+      "root_return_below_top_u": 2.9690702664059345,
+      "root_width_u": 2.7865119446228426,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.61,
+      "inputs": {
+        "edge_u": 2.7602958396127453,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 75.06033735901936,
+        "anchor_x_u": 0.2754068512346011,
+        "top_clearance_u": 0.11370083222774564,
+        "front_inset_u": 0.006126856341332235
+      },
+      "projection_u": 0.6985567720027328,
+      "root_start_below_top_u": 0.1368889348017559,
+      "root_return_below_top_u": 2.968913980357463,
+      "root_width_u": 2.7874228471493794,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.62,
+      "inputs": {
+        "edge_u": 2.7612587865956195,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.96186179446428,
+        "anchor_x_u": 0.274790657603957,
+        "top_clearance_u": 0.11142830126860973,
+        "front_inset_u": 0.006816991267708868
+      },
+      "projection_u": 0.7026522210760828,
+      "root_start_below_top_u": 0.1370514507508056,
+      "root_return_below_top_u": 2.9687548677904108,
+      "root_width_u": 2.788395257563559,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.63,
+      "inputs": {
+        "edge_u": 2.7622782922115245,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.85760227355733,
+        "anchor_x_u": 0.2741382718775371,
+        "top_clearance_u": 0.10902229334048841,
+        "front_inset_u": 0.00754766122741184
+      },
+      "projection_u": 0.7069893817006818,
+      "root_start_below_top_u": 0.1371871929963202,
+      "root_return_below_top_u": 2.9685951353864404,
+      "root_width_u": 2.7894247824448373,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.64,
+      "inputs": {
+        "edge_u": 2.7633500057963802,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.74800371601788,
+        "anchor_x_u": 0.2734524780627087,
+        "top_clearance_u": 0.10649307590253443,
+        "front_inset_u": 0.008315748140954508
+      },
+      "projection_u": 0.7115499170045316,
+      "root_start_below_top_u": 0.13729041725719693,
+      "root_return_below_top_u": 2.968436934386225,
+      "root_width_u": 2.7905070283726676,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.65,
+      "inputs": {
+        "edge_u": 2.764469576686108,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.63351104156528,
+        "anchor_x_u": 0.2727360601668393,
+        "top_clearance_u": 0.10385091641390051,
+        "front_inset_u": 0.009118133928850233
+      },
+      "projection_u": 0.7163154727769743,
+      "root_start_below_top_u": 0.13735594627071013,
+      "root_return_below_top_u": 2.968282340239291,
+      "root_width_u": 2.791637601926503,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.66,
+      "inputs": {
+        "edge_u": 2.7656326542166276,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 74.51456916991894,
+        "anchor_x_u": 0.2719918021972963,
+        "top_clearance_u": 0.10110608233373936,
+        "front_inset_u": 0.009951700511612371
+      },
+      "projection_u": 0.7212676751768821,
+      "root_start_below_top_u": 0.1373792286974873,
+      "root_return_below_top_u": 2.9681333335261746,
+      "root_width_u": 2.7928121096858,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.67,
+      "inputs": {
+        "edge_u": 2.766834887723861,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 74.39162302079822,
+        "anchor_x_u": 0.2712224881614469,
+        "top_clearance_u": 0.0982688411212037,
+        "front_inset_u": 0.010813329809754283
+      },
+      "projection_u": 0.7263881288620753,
+      "root_start_below_top_u": 0.13735638380675264,
+      "root_return_below_top_u": 2.9679917821538844,
+      "root_width_u": 2.7940261582300083,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.68,
+      "inputs": {
+        "edge_u": 2.7680719265437284,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 74.2651175139225,
+        "anchor_x_u": 0.2704309020666586,
+        "top_clearance_u": 0.09534946023544626,
+        "front_inset_u": 0.011699903743789325
+      },
+      "projection_u": 0.7316584155313763,
+      "root_start_below_top_u": 0.13728423301475923,
+      "root_return_below_top_u": 2.967859424833088,
+      "root_width_u": 2.795275354138588,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.6900000000000001,
+      "inputs": {
+        "edge_u": 2.7693394200121504,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 74.13549756901115,
+        "anchor_x_u": 0.26961982792029865,
+        "top_clearance_u": 0.09235820713561976,
+        "front_inset_u": 0.012608304234230858
+      },
+      "projection_u": 0.7370600928666842,
+      "root_start_below_top_u": 0.13716031944591878,
+      "root_return_below_top_u": 2.9677378558524614,
+      "root_width_u": 2.7965553039909876,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.7000000000000001,
+      "inputs": {
+        "edge_u": 2.770633017465048,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 74.00320810578354,
+        "anchor_x_u": 0.2687920497297346,
+        "top_clearance_u": 0.08930534928087694,
+        "front_inset_u": 0.013535413201592239
+      },
+      "projection_u": 0.7425746938588085,
+      "root_start_below_top_u": 0.13698291673622975,
+      "root_return_below_top_u": 2.9676285111722844,
+      "root_width_u": 2.7978616143666635,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.71,
+      "inputs": {
+        "edge_u": 2.771948368238342,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 73.86869404395907,
+        "anchor_x_u": 0.2679503515023336,
+        "top_clearance_u": 0.08620115413037052,
+        "front_inset_u": 0.014478112566386817
+      },
+      "projection_u": 0.7481837264974858,
+      "root_start_below_top_u": 0.13675102830913444,
+      "root_return_below_top_u": 2.967532655865695,
+      "root_width_u": 2.799189891845069,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.72,
+      "inputs": {
+        "edge_u": 2.773281121667953,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 73.7324003032571,
+        "anchor_x_u": 0.2670975172454632,
+        "top_clearance_u": 0.08305588914325318,
+        "front_inset_u": 0.015433284249127972
+      },
+      "projection_u": 0.7538686738031215,
+      "root_start_below_top_u": 0.13646437833157155,
+      "root_return_below_top_u": 2.967451372941884,
+      "root_width_u": 2.8005357430056588,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.73,
+      "inputs": {
+        "edge_u": 2.7746269270898014,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 73.59477180339698,
+        "anchor_x_u": 0.2662363309664907,
+        "top_clearance_u": 0.0798798217786777,
+        "front_inset_u": 0.016397810170329048
+      },
+      "projection_u": 0.759610994175274,
+      "root_start_below_top_u": 0.13612339550978358,
+      "root_return_below_top_u": 2.967385553591013,
+      "root_width_u": 2.801894774427887,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.74,
+      "inputs": {
+        "edge_u": 2.7759814338398088,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 73.45625346409813,
+        "anchor_x_u": 0.2653695766727834,
+        "top_clearance_u": 0.07668321949579675,
+        "front_inset_u": 0.01736857225050341
+      },
+      "projection_u": 0.7653921220307938,
+      "root_start_below_top_u": 0.13572919081611268,
+      "root_return_below_top_u": 2.967335888895749,
+      "root_width_u": 2.803262592691207,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.75,
+      "inputs": {
+        "edge_u": 2.7773402912538954,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 73.3172902050799,
+        "anchor_x_u": 0.26450003837170877,
+        "top_clearance_u": 0.07347634975376308,
+        "front_inset_u": 0.01834245241016441
+      },
+      "projection_u": 0.7711934687027329,
+      "root_start_below_top_u": 0.13528353015569916,
+      "root_return_below_top_u": 2.967302863058783,
+      "root_width_u": 2.8046348043750737,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.76,
+      "inputs": {
+        "edge_u": 2.7786991486679815,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 73.17832694606167,
+        "anchor_x_u": 0.26363050007063416,
+        "top_clearance_u": 0.07026948001172942,
+        "front_inset_u": 0.019316332569825415
+      },
+      "projection_u": 0.7769964235698752,
+      "root_start_below_top_u": 0.1347888028900277,
+      "root_return_below_top_u": 2.9672867481998293,
+      "root_width_u": 2.8060070160589383,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.77,
+      "inputs": {
+        "edge_u": 2.780053655417989,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 73.03980860676282,
+        "anchor_x_u": 0.26276374577692685,
+        "top_clearance_u": 0.06707287772884847,
+        "front_inset_u": 0.020287094649999775
+      },
+      "projection_u": 0.7827823553857018,
+      "root_start_below_top_u": 0.1342479870371034,
+      "root_return_below_top_u": 2.967287600778999,
+      "root_width_u": 2.807374834322259,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.78,
+      "inputs": {
+        "edge_u": 2.7813994608398374,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 72.9021801069027,
+        "anchor_x_u": 0.2619025594979543,
+        "top_clearance_u": 0.06389681036427297,
+        "front_inset_u": 0.021251620571200853
+      },
+      "projection_u": 0.7885326137751778,
+      "root_start_below_top_u": 0.13366461186898437,
+      "root_return_below_top_u": 2.967305259706295,
+      "root_width_u": 2.808733865744486,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.79,
+      "inputs": {
+        "edge_u": 2.782732214269448,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 72.76588636620073,
+        "anchor_x_u": 0.26104972524108394,
+        "top_clearance_u": 0.060751545377155644,
+        "front_inset_u": 0.022206792253942006
+      },
+      "projection_u": 0.7942285308674983,
+      "root_start_below_top_u": 0.133042718528932,
+      "root_return_below_top_u": 2.9673393461990982,
+      "root_width_u": 2.810079716905076,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.8,
+      "inputs": {
+        "edge_u": 2.784047565042742,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 72.63137230437624,
+        "anchor_x_u": 0.26020802701368295,
+        "top_clearance_u": 0.0576473502266492,
+        "front_inset_u": 0.023149491618736594
+      },
+      "projection_u": 0.7998514230332905,
+      "root_start_below_top_u": 0.1323868191948101,
+      "root_return_below_top_u": 2.967389265450809,
+      "root_width_u": 2.8114079943834813,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.81,
+      "inputs": {
+        "edge_u": 2.78534116249564,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 72.49908284114865,
+        "anchor_x_u": 0.25938024882311883,
+        "top_clearance_u": 0.054594492371906375,
+        "front_inset_u": 0.024076600586097976
+      },
+      "projection_u": 0.8053825926954663,
+      "root_start_below_top_u": 0.1317018552238145,
+      "root_return_below_top_u": 2.9674542101743757,
+      "root_width_u": 2.8127143047591576,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.8200000000000001,
+      "inputs": {
+        "edge_u": 2.786608655964062,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 72.3694628962373,
+        "anchor_x_u": 0.25856917467675894,
+        "top_clearance_u": 0.05160323927207987,
+        "front_inset_u": 0.02498500107653951
+      },
+      "projection_u": 0.8108033301839557,
+      "root_start_below_top_u": 0.13099315462728223,
+      "root_return_below_top_u": 2.9675331660839603,
+      "root_width_u": 2.813994254611557,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.8300000000000001,
+      "inputs": {
+        "edge_u": 2.7878456947839294,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 72.24295738936158,
+        "anchor_x_u": 0.25777758858197064,
+        "top_clearance_u": 0.04868385838632243,
+        "front_inset_u": 0.025871575010574552
+      },
+      "projection_u": 0.8160949156062243,
+      "root_start_below_top_u": 0.13026638914337685,
+      "root_return_below_top_u": 2.967624919376707,
+      "root_width_u": 2.815243450520135,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.84,
+      "inputs": {
+        "edge_u": 2.7890479282911627,
+        "yaw_deg": 8.0,
+        "pitch_deg": 72.12001124024086,
+        "anchor_x_u": 0.25700827454612124,
+        "top_clearance_u": 0.04584661717378681,
+        "front_inset_u": 0.02673320430871645
+      },
+      "projection_u": 0.8212386207073252,
+      "root_start_below_top_u": 0.12952753110050175,
+      "root_return_below_top_u": 2.967728066274035,
+      "root_width_u": 2.8164574990643447,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.85,
+      "inputs": {
+        "edge_u": 2.7902110058216825,
+        "yaw_deg": 8.0,
+        "pitch_deg": 72.00106936859451,
+        "anchor_x_u": 0.2562640165765782,
+        "top_clearance_u": 0.04310178309362567,
+        "front_inset_u": 0.02756677089147859
+      },
+      "projection_u": 0.8262157106956947,
+      "root_start_below_top_u": 0.12878281019466398,
+      "root_return_below_top_u": 2.967841024678397,
+      "root_width_u": 2.817632006823641,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.86,
+      "inputs": {
+        "edge_u": 2.79133057671141,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.88657669414192,
+        "anchor_x_u": 0.2555475986807088,
+        "top_clearance_u": 0.040459623604991724,
+        "front_inset_u": 0.028369156679374317
+      },
+      "projection_u": 0.8310074460137584,
+      "root_start_below_top_u": 0.12803867023977622,
+      "root_return_below_top_u": 2.967962047996654,
+      "root_width_u": 2.8187625803774776,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.87,
+      "inputs": {
+        "edge_u": 2.7924022902962657,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.77697813660247,
+        "anchor_x_u": 0.25486180486588045,
+        "top_clearance_u": 0.037930406167037745,
+        "front_inset_u": 0.029137243592916983
+      },
+      "projection_u": 0.8355950840355741,
+      "root_start_below_top_u": 0.12730172589016364,
+      "root_return_below_top_u": 2.968089241175298,
+      "root_width_u": 2.8198448263053084,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.88,
+      "inputs": {
+        "edge_u": 2.7934217959121708,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.67271861569552,
+        "anchor_x_u": 0.25420941913946055,
+        "top_clearance_u": 0.03552439823891644,
+        "front_inset_u": 0.029867913552619953
+      },
+      "projection_u": 0.8399598806775859,
+      "root_start_below_top_u": 0.12657871927868136,
+      "root_return_below_top_u": 2.9682205789854716,
+      "root_width_u": 2.820874351186585,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.89,
+      "inputs": {
+        "edge_u": 2.794384742895045,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.57424305114044,
+        "anchor_x_u": 0.2535932255088164,
+        "top_clearance_u": 0.03325186727978051,
+        "front_inset_u": 0.03055804847899659
+      },
+      "projection_u": 0.8440830919125442,
+      "root_start_below_top_u": 0.12587647646105493,
+      "root_return_below_top_u": 2.968353926587157,
+      "root_width_u": 2.8218467616007668,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.9,
+      "inputs": {
+        "edge_u": 2.79528678058081,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.48199636265662,
+        "anchor_x_u": 0.2530160079813154,
+        "top_clearance_u": 0.031123080748782714,
+        "front_inset_u": 0.031204530292560245
+      },
+      "projection_u": 0.8479459751813567,
+      "root_start_below_top_u": 0.1252018635061094,
+      "root_return_below_top_u": 2.9684870623920525,
+      "root_width_u": 2.8227576641273036,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.91,
+      "inputs": {
+        "edge_u": 2.796123558305386,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.39642346996342,
+        "anchor_x_u": 0.25248055056432495,
+        "top_clearance_u": 0.029148306105075752,
+        "front_inset_u": 0.03180424091382428
+      },
+      "projection_u": 0.8515297907025166,
+      "root_start_below_top_u": 0.12456174202169157,
+      "root_return_below_top_u": 2.9686177032333223,
+      "root_width_u": 2.823602665345649,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.92,
+      "inputs": {
+        "edge_u": 2.7968907254046944,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.31796929278025,
+        "anchor_x_u": 0.2519896372652124,
+        "top_clearance_u": 0.027337810807812363,
+        "front_inset_u": 0.03235406226330204
+      },
+      "projection_u": 0.8548158026842829,
+      "root_start_below_top_u": 0.12396292385566099,
+      "root_return_below_top_u": 2.9687435318379256,
+      "root_width_u": 2.8243773718352596,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.93,
+      "inputs": {
+        "edge_u": 2.797583931214655,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.24707875082643,
+        "anchor_x_u": 0.25154605209134506,
+        "top_clearance_u": 0.025701862316145227,
+        "front_inset_u": 0.032850876261506914
+      },
+      "projection_u": 0.8577852804506261,
+      "root_start_below_top_u": 0.12341212465942286,
+      "root_return_below_top_u": 2.9688622265831963,
+      "root_width_u": 2.8250773901755877,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.9400000000000001,
+      "inputs": {
+        "edge_u": 2.7981988250711893,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.18419676382139,
+        "anchor_x_u": 0.25115257905009036,
+        "top_clearance_u": 0.02425072808922711,
+        "front_inset_u": 0.03329156482895223
+      },
+      "projection_u": 0.860419499498208,
+      "root_start_below_top_u": 0.12291591594623119,
+      "root_return_below_top_u": 2.9689714935043905,
+      "root_width_u": 2.825698326946089,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.9500000000000001,
+      "inputs": {
+        "edge_u": 2.798731056310218,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.12976825148448,
+        "anchor_x_u": 0.2508120021488157,
+        "top_clearance_u": 0.022994675586210725,
+        "front_inset_u": 0.033673009886151364
+      },
+      "projection_u": 0.8626997425084633,
+      "root_start_below_top_u": 0.1224806752163814,
+      "root_return_below_top_u": 2.9690691005033703,
+      "root_width_u": 2.826235788726215,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.96,
+      "inputs": {
+        "edge_u": 2.7991762742676616,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.08423813353507,
+        "anchor_x_u": 0.25052710539488837,
+        "top_clearance_u": 0.021943972266248807,
+        "front_inset_u": 0.033992093353617664
+      },
+      "projection_u": 0.8646073003459191,
+      "root_start_below_top_u": 0.12211253365459829,
+      "root_return_below_top_u": 2.9691529136914463,
+      "root_width_u": 2.8266853820954223,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.97,
+      "inputs": {
+        "edge_u": 2.7995301282794407,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.04805132969254,
+        "anchor_x_u": 0.25030067279567575,
+        "top_clearance_u": 0.021108885588494025,
+        "front_inset_u": 0.0342456971518645
+      },
+      "projection_u": 0.8661234730814953,
+      "root_start_below_top_u": 0.12181732082877339,
+      "root_return_below_top_u": 2.969220935780825,
+      "root_width_u": 2.8270427136331637,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.98,
+      "inputs": {
+        "edge_u": 2.799788267681476,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.02165275967627,
+        "anchor_x_u": 0.25013548835854527,
+        "top_clearance_u": 0.020499683012099174,
+        "front_inset_u": 0.034430703201405226
+      },
+      "projection_u": 0.867229571087424,
+      "root_start_below_top_u": 0.12160050573170134,
+      "root_return_below_top_u": 2.969271346420159,
+      "root_width_u": 2.8273033899188924,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 0.99,
+      "inputs": {
+        "edge_u": 2.7999463418096893,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.00548734320563,
+        "anchor_x_u": 0.25003433609086423,
+        "top_clearance_u": 0.02012663199621692,
+        "front_inset_u": 0.034543993422753196
+      },
+      "projection_u": 0.867906916258891,
+      "root_start_below_top_u": 0.12146713340473303,
+      "root_return_below_top_u": 2.9693025443498784,
+      "root_width_u": 2.827463017532063,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.0,
+      "inputs": {
+        "edge_u": 2.8,
+        "yaw_deg": 8.0,
+        "pitch_deg": 71.0,
+        "anchor_x_u": 0.25,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.868136843426107,
+      "root_start_below_top_u": 0.12142175626124008,
+      "root_return_below_top_u": 2.9693131912328403,
+      "root_width_u": 2.827517203052131,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.01,
+      "inputs": {
+        "edge_u": 2.7998816,
+        "yaw_deg": 8.0,
+        "pitch_deg": 70.993488,
+        "anchor_x_u": 0.25003855286844995,
+        "top_clearance_u": 0.02,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8683966229274258,
+      "root_start_below_top_u": 0.12138432214569672,
+      "root_return_below_top_u": 2.969299439320704,
+      "root_width_u": 2.8273976394675437,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.02,
+      "inputs": {
+        "edge_u": 2.7995327999999997,
+        "yaw_deg": 8.0,
+        "pitch_deg": 70.974304,
+        "anchor_x_u": 0.2501521275349647,
+        "top_clearance_u": 0.019999999999999997,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8691617050286902,
+      "root_start_below_top_u": 0.1212741867047149,
+      "root_return_below_top_u": 2.9692591430291952,
+      "root_width_u": 2.8270454116102495,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.03,
+      "inputs": {
+        "edge_u": 2.7989631999999998,
+        "yaw_deg": 8.0,
+        "pitch_deg": 70.942976,
+        "anchor_x_u": 0.25033759809129147,
+        "top_clearance_u": 0.019999999999999997,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8704104172020748,
+      "root_start_below_top_u": 0.12109479157973135,
+      "root_return_below_top_u": 2.969194031910339,
+      "root_width_u": 2.826470213824943,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.04,
+      "inputs": {
+        "edge_u": 2.7981824,
+        "yaw_deg": 8.0,
+        "pitch_deg": 70.900032,
+        "anchor_x_u": 0.25059183862917767,
+        "top_clearance_u": 0.019999999999999993,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.872120747957505,
+      "root_start_below_top_u": 0.12084979994446599,
+      "root_return_below_top_u": 2.969106177379894,
+      "root_width_u": 2.825681740456321,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.05,
+      "inputs": {
+        "edge_u": 2.7971999999999997,
+        "yaw_deg": 8.0,
+        "pitch_deg": 70.846,
+        "anchor_x_u": 0.25091172324037053,
+        "top_clearance_u": 0.01999999999999999,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8742704008788347,
+      "root_start_below_top_u": 0.12054305480104022,
+      "root_return_below_top_u": 2.9689979382334304,
+      "root_width_u": 2.824689685849078,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.06,
+      "inputs": {
+        "edge_u": 2.7960255999999997,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 70.781408,
+        "anchor_x_u": 0.2512941260166174,
+        "top_clearance_u": 0.019999999999999983,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8768368461529952,
+      "root_start_below_top_u": 0.12017853811955748,
+      "root_return_below_top_u": 2.968871908707822,
+      "root_width_u": 2.8235037443479127,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.07,
+      "inputs": {
+        "edge_u": 2.7946687999999997,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 70.706784,
+        "anchor_x_u": 0.25173592104966547,
+        "top_clearance_u": 0.019999999999999976,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8797973696479087,
+      "root_start_below_top_u": 0.11976033146652743,
+      "root_return_below_top_u": 2.9687308690390686,
+      "root_width_u": 2.8221336102975183,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.08,
+      "inputs": {
+        "edge_u": 2.7931391999999997,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 70.622656,
+        "anchor_x_u": 0.25223398243126216,
+        "top_clearance_u": 0.019999999999999973,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8831291195872657,
+      "root_start_below_top_u": 0.11929257866978071,
+      "root_return_below_top_u": 2.96857773847383,
+      "root_width_u": 2.820588978042595,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.09,
+      "inputs": {
+        "edge_u": 2.7914464,
+        "yaw_deg": 7.999999999999999,
+        "pitch_deg": 70.529552,
+        "anchor_x_u": 0.25278518425315477,
+        "top_clearance_u": 0.019999999999999962,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8868091508626517,
+      "root_start_below_top_u": 0.11877945096522158,
+      "root_return_below_top_u": 2.968415530697482,
+      "root_width_u": 2.8188795419278354,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.1,
+      "inputs": {
+        "edge_u": 2.7895999999999996,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.428,
+        "anchor_x_u": 0.2533864006070905,
+        "top_clearance_u": 0.019999999999999955,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8908144670161109,
+      "root_start_below_top_u": 0.11822511496813659,
+      "root_return_below_top_u": 2.968247311645951,
+      "root_width_u": 2.817014996297937,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.11,
+      "inputs": {
+        "edge_u": 2.7876095999999997,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.318528,
+        "anchor_x_u": 0.25403450558481677,
+        "top_clearance_u": 0.01999999999999995,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8951220599192311,
+      "root_start_below_top_u": 0.1176337037123858,
+      "root_return_below_top_u": 2.968076159672753,
+      "root_width_u": 2.8150050354975957,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.12,
+      "inputs": {
+        "edge_u": 2.7854848,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 70.20166400000001,
+        "anchor_x_u": 0.2547263732780808,
+        "top_clearance_u": 0.019999999999999938,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.8997089471680639,
+      "root_start_below_top_u": 0.11700929090768053,
+      "root_return_below_top_u": 2.9679051280461395,
+      "root_width_u": 2.812859353871508,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.1300000000000001,
+      "inputs": {
+        "edge_u": 2.7832352,
+        "yaw_deg": 7.999999999999997,
+        "pitch_deg": 70.07793600000001,
+        "anchor_x_u": 0.2554588777786299,
+        "top_clearance_u": 0.019999999999999928,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9045522072069105,
+      "root_start_below_top_u": 0.11635586848050705,
+      "root_return_below_top_u": 2.9677372097547585,
+      "root_width_u": 2.810587645764371,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.1400000000000001,
+      "inputs": {
+        "edge_u": 2.7808704,
+        "yaw_deg": 7.999999999999997,
+        "pitch_deg": 69.947872,
+        "anchor_x_u": 0.25622889317821146,
+        "top_clearance_u": 0.019999999999999917,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9096290121880881,
+      "root_start_below_top_u": 0.11567732738960679,
+      "root_return_below_top_u": 2.9675753046034763,
+      "root_width_u": 2.8081996055208784,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.1500000000000001,
+      "inputs": {
+        "edge_u": 2.7784,
+        "yaw_deg": 7.999999999999997,
+        "pitch_deg": 69.812,
+        "anchor_x_u": 0.25703329356857263,
+        "top_clearance_u": 0.019999999999999907,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9149166585694513,
+      "root_start_below_top_u": 0.11497744164322521,
+      "root_return_below_top_u": 2.967422188584332,
+      "root_width_u": 2.8057049274857286,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.16,
+      "inputs": {
+        "edge_u": 2.7758336,
+        "yaw_deg": 7.9999999999999964,
+        "pitch_deg": 69.670848,
+        "anchor_x_u": 0.2578689530414608,
+        "top_clearance_u": 0.019999999999999896,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9203925954464429,
+      "root_start_below_top_u": 0.11425985539284111,
+      "root_return_below_top_u": 2.967280485511022,
+      "root_width_u": 2.8031133060036155,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.17,
+      "inputs": {
+        "edge_u": 2.7731808,
+        "yaw_deg": 7.9999999999999964,
+        "pitch_deg": 69.524944,
+        "anchor_x_u": 0.25873274568862326,
+        "top_clearance_u": 0.019999999999999886,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9260344506111053,
+      "root_start_below_top_u": 0.11352807293668565,
+      "root_return_below_top_u": 2.9671526409088016,
+      "root_width_u": 2.800434435419239,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.18,
+      "inputs": {
+        "edge_u": 2.7704512,
+        "yaw_deg": 7.999999999999996,
+        "pitch_deg": 69.37481600000001,
+        "anchor_x_u": 0.25962154560180734,
+        "top_clearance_u": 0.019999999999999876,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9318200543265176,
+      "root_start_below_top_u": 0.11278545143546692,
+      "root_return_below_top_u": 2.96704089815547,
+      "root_width_u": 2.797678010077293,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.19,
+      "inputs": {
+        "edge_u": 2.7676544,
+        "yaw_deg": 7.999999999999996,
+        "pitch_deg": 69.22099200000001,
+        "anchor_x_u": 0.2605322268727603,
+        "top_clearance_u": 0.01999999999999986,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9377274608018076,
+      "root_start_below_top_u": 0.11203519612151558,
+      "root_return_below_top_u": 2.966947276873004,
+      "root_width_u": 2.794853724322473,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.2,
+      "inputs": {
+        "edge_u": 2.7648,
+        "yaw_deg": 7.999999999999995,
+        "pitch_deg": 69.06400000000001,
+        "anchor_x_u": 0.2614616635932294,
+        "top_clearance_u": 0.01999999999999985,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9437349673499793,
+      "root_start_below_top_u": 0.11128035777003964,
+      "root_return_below_top_u": 2.96687355357356,
+      "root_width_u": 2.791971272499476,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.21,
+      "inputs": {
+        "edge_u": 2.7618976,
+        "yaw_deg": 7.999999999999995,
+        "pitch_deg": 68.904368,
+        "anchor_x_u": 0.2624067298549621,
+        "top_clearance_u": 0.019999999999999837,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9498211312084281,
+      "root_start_below_top_u": 0.11052383219621742,
+      "root_return_below_top_u": 2.966821244567896,
+      "root_width_u": 2.7890403489529976,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.22,
+      "inputs": {
+        "edge_u": 2.7589568,
+        "yaw_deg": 7.999999999999994,
+        "pitch_deg": 68.742624,
+        "anchor_x_u": 0.26336429974970554,
+        "top_clearance_u": 0.019999999999999827,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.955964784000169,
+      "root_start_below_top_u": 0.10976836154321479,
+      "root_return_below_top_u": 2.966791591148694,
+      "root_width_u": 2.7860706480277346,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.23,
+      "inputs": {
+        "edge_u": 2.7559872,
+        "yaw_deg": 7.999999999999994,
+        "pitch_deg": 68.57929600000001,
+        "anchor_x_u": 0.2643312473692071,
+        "top_clearance_u": 0.019999999999999813,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9621450438123871,
+      "root_start_below_top_u": 0.10901653713285686,
+      "root_return_below_top_u": 2.9667855470659332,
+      "root_width_u": 2.7830718640683827,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.24,
+      "inputs": {
+        "edge_u": 2.7529984,
+        "yaw_deg": 7.999999999999993,
+        "pitch_deg": 68.41491200000002,
+        "anchor_x_u": 0.26530444680521403,
+        "top_clearance_u": 0.0199999999999998,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9683413248680197,
+      "root_start_below_top_u": 0.10827080366140107,
+      "root_return_below_top_u": 2.966803768316061,
+      "root_width_u": 2.7800536914196403,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.25,
+      "inputs": {
+        "edge_u": 2.75,
+        "yaw_deg": 7.999999999999993,
+        "pitch_deg": 68.25000000000001,
+        "anchor_x_u": 0.26628077214947365,
+        "top_clearance_u": 0.01999999999999979,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9745333447654767,
+      "root_start_below_top_u": 0.10753346453672652,
+      "root_return_below_top_u": 2.9668466052713285,
+      "root_width_u": 2.7770258244262,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.26,
+      "inputs": {
+        "edge_u": 2.7470016,
+        "yaw_deg": 7.999999999999993,
+        "pitch_deg": 68.08508800000001,
+        "anchor_x_u": 0.2672570974937333,
+        "top_clearance_u": 0.019999999999999775,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9807011292616497,
+      "root_start_below_top_u": 0.10680668816933947,
+      "root_return_below_top_u": 2.9669140971802426,
+      "root_width_u": 2.77399795743276,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.27,
+      "inputs": {
+        "edge_u": 2.7440128,
+        "yaw_deg": 7.999999999999992,
+        "pitch_deg": 67.92070400000001,
+        "anchor_x_u": 0.2682302969297402,
+        "top_clearance_u": 0.01999999999999976,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9868250145734749,
+      "root_start_below_top_u": 0.10609251504712347,
+      "root_return_below_top_u": 2.967005969074317,
+      "root_width_u": 2.770979784784016,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.28,
+      "inputs": {
+        "edge_u": 2.7410432,
+        "yaw_deg": 7.999999999999992,
+        "pitch_deg": 67.75737600000002,
+        "anchor_x_u": 0.26919724454924177,
+        "top_clearance_u": 0.019999999999999747,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9928856471740968,
+      "root_start_below_top_u": 0.10539286544211635,
+      "root_return_below_top_u": 2.967121631120471,
+      "root_width_u": 2.7679810008246655,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.29,
+      "inputs": {
+        "edge_u": 2.7381024,
+        "yaw_deg": 7.999999999999991,
+        "pitch_deg": 67.59563200000002,
+        "anchor_x_u": 0.2701548144439852,
+        "top_clearance_u": 0.019999999999999737,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 0.9988639810604814,
+      "root_start_below_top_u": 0.10470954761618989,
+      "root_return_below_top_u": 2.9672601804619627,
+      "root_width_u": 2.7650112998994016,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.3,
+      "inputs": {
+        "edge_u": 2.7352,
+        "yaw_deg": 7.999999999999991,
+        "pitch_deg": 67.43600000000002,
+        "anchor_x_u": 0.2710998807057179,
+        "top_clearance_u": 0.019999999999999723,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0047412724706888,
+      "root_start_below_top_u": 0.1040442664109631,
+      "root_return_below_top_u": 2.9674204055939066,
+      "root_width_u": 2.7620803763529245,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.31,
+      "inputs": {
+        "edge_u": 2.7323456,
+        "yaw_deg": 7.99999999999999,
+        "pitch_deg": 67.27900800000002,
+        "anchor_x_u": 0.272029317426187,
+        "top_clearance_u": 0.019999999999999712,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0104990720304081,
+      "root_start_below_top_u": 0.10339863212527511,
+      "root_return_below_top_u": 2.967600793321912,
+      "root_width_u": 2.7591979245299267,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.32,
+      "inputs": {
+        "edge_u": 2.7295488,
+        "yaw_deg": 7.99999999999999,
+        "pitch_deg": 67.12518400000002,
+        "anchor_x_u": 0.27293999869714,
+        "top_clearance_u": 0.0199999999999997,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0161192143101334,
+      "root_start_below_top_u": 0.10277416960084151,
+      "root_return_below_top_u": 2.967799538354116,
+      "root_width_u": 2.756373638775108,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.33,
+      "inputs": {
+        "edge_u": 2.7268192,
+        "yaw_deg": 7.999999999999989,
+        "pitch_deg": 66.97505600000002,
+        "anchor_x_u": 0.27382879861032405,
+        "top_clearance_u": 0.019999999999999688,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0215838047762893,
+      "root_start_below_top_u": 0.10217232745317784,
+      "root_return_below_top_u": 2.9680145555777417,
+      "root_width_u": 2.7536172134331607,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.34,
+      "inputs": {
+        "edge_u": 2.7241664,
+        "yaw_deg": 7.999999999999989,
+        "pitch_deg": 66.82915200000002,
+        "anchor_x_u": 0.2746925912574865,
+        "top_clearance_u": 0.019999999999999678,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0268752041216538,
+      "root_start_below_top_u": 0.10159448740047372,
+      "root_return_below_top_u": 2.9682434950711825,
+      "root_width_u": 2.7509383428487832,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.35,
+      "inputs": {
+        "edge_u": 2.7216,
+        "yaw_deg": 7.9999999999999885,
+        "pitch_deg": 66.68800000000002,
+        "anchor_x_u": 0.2755282507303747,
+        "top_clearance_u": 0.019999999999999667,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0319760099627486,
+      "root_start_below_top_u": 0.10104197365773837,
+      "root_return_below_top_u": 2.9684837599013933,
+      "root_width_u": 2.7483467213666715,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.36,
+      "inputs": {
+        "edge_u": 2.7191296,
+        "yaw_deg": 7.9999999999999885,
+        "pitch_deg": 66.55212800000002,
+        "anchor_x_u": 0.2763326511207359,
+        "top_clearance_u": 0.019999999999999657,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.03686903589418,
+      "root_start_below_top_u": 0.10051606237734978,
+      "root_return_below_top_u": 2.9687325267538807,
+      "root_width_u": 2.745852043331522,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.37,
+      "inputs": {
+        "edge_u": 2.7167648,
+        "yaw_deg": 7.9999999999999885,
+        "pitch_deg": 66.42206400000002,
+        "anchor_x_u": 0.2771026665203174,
+        "top_clearance_u": 0.019999999999999647,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0415372878924667,
+      "root_start_below_top_u": 0.10001799113015508,
+      "root_return_below_top_u": 2.968986769438953,
+      "root_width_u": 2.7434640030880284,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.3800000000000001,
+      "inputs": {
+        "edge_u": 2.7145152,
+        "yaw_deg": 7.999999999999988,
+        "pitch_deg": 66.29833600000002,
+        "anchor_x_u": 0.2778351710208665,
+        "top_clearance_u": 0.019999999999999636,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0459639380644163,
+      "root_start_below_top_u": 0.09954896843360661,
+      "root_return_below_top_u": 2.969243285312622,
+      "root_width_u": 2.741192294980891,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.3900000000000001,
+      "inputs": {
+        "edge_u": 2.7123904000000003,
+        "yaw_deg": 7.999999999999988,
+        "pitch_deg": 66.18147200000003,
+        "anchor_x_u": 0.27852703871413054,
+        "top_clearance_u": 0.019999999999999626,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0501322957378503,
+      "root_start_below_top_u": 0.09911018334526567,
+      "root_return_below_top_u": 2.9694987246441125,
+      "root_width_u": 2.7390466133548044,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.4000000000000001,
+      "inputs": {
+        "edge_u": 2.7104,
+        "yaw_deg": 7.999999999999988,
+        "pitch_deg": 66.07200000000002,
+        "anchor_x_u": 0.2791751436918568,
+        "top_clearance_u": 0.01999999999999962,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0540257758952012,
+      "root_start_below_top_u": 0.0987028151515017,
+      "root_return_below_top_u": 2.9697496229538096,
+      "root_width_u": 2.7370366525544623,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.41,
+      "inputs": {
+        "edge_u": 2.7085536,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 65.97044800000003,
+        "anchor_x_u": 0.27977636004579254,
+        "top_clearance_u": 0.019999999999999612,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0576278649533974,
+      "root_start_below_top_u": 0.09832804319259081,
+      "root_return_below_top_u": 2.969992436336018,
+      "root_width_u": 2.7351721069245647,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.42,
+      "inputs": {
+        "edge_u": 2.7068608000000003,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 65.87734400000002,
+        "anchor_x_u": 0.28032756186768515,
+        "top_clearance_u": 0.0199999999999996,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0609220838963922,
+      "root_start_below_top_u": 0.09798705687689768,
+      "root_return_below_top_u": 2.9702235797698187,
+      "root_width_u": 2.7334626708098053,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.43,
+      "inputs": {
+        "edge_u": 2.7053312000000003,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 65.79321600000003,
+        "anchor_x_u": 0.28082562324928184,
+        "top_clearance_u": 0.019999999999999598,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.06389194876972,
+      "root_start_below_top_u": 0.0976810659486862,
+      "root_return_below_top_u": 2.9704394684089555,
+      "root_width_u": 2.731918038554881,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.44,
+      "inputs": {
+        "edge_u": 2.7039744000000003,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 65.71859200000003,
+        "anchor_x_u": 0.28126741828232993,
+        "top_clearance_u": 0.01999999999999959,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0665209285497732,
+      "root_start_below_top_u": 0.09741131108661882,
+      "root_return_below_top_u": 2.970636561827895,
+      "root_width_u": 2.730547904504487,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.45,
+      "inputs": {
+        "edge_u": 2.7028000000000003,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.65400000000002,
+        "anchor_x_u": 0.2816498210585768,
+        "top_clearance_u": 0.019999999999999584,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0687924004037082,
+      "root_start_below_top_u": 0.09717907492354838,
+      "root_return_below_top_u": 2.970811411186232,
+      "root_width_u": 2.729361963003322,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.46,
+      "inputs": {
+        "edge_u": 2.7018176,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.59996800000003,
+        "anchor_x_u": 0.28196970566976964,
+        "top_clearance_u": 0.01999999999999958,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0706896023596184,
+      "root_start_below_top_u": 0.09698569359311637,
+      "root_return_below_top_u": 2.9709607092576285,
+      "root_width_u": 2.7283699083960786,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.47,
+      "inputs": {
+        "edge_u": 2.7010368000000002,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.55702400000003,
+        "anchor_x_u": 0.28222394620765584,
+        "top_clearance_u": 0.019999999999999577,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0721955834103052,
+      "root_start_below_top_u": 0.09683256892547432,
+      "root_return_below_top_u": 2.9710813432527168,
+      "root_width_u": 2.7275814350274565,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.48,
+      "inputs": {
+        "edge_u": 2.7004672000000003,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.52569600000002,
+        "anchor_x_u": 0.2824094167639826,
+        "top_clearance_u": 0.019999999999999577,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0732931510782007,
+      "root_start_below_top_u": 0.09672118143357222,
+      "root_return_below_top_u": 2.9711704503479552,
+      "root_width_u": 2.7270062372421506,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.49,
+      "inputs": {
+        "edge_u": 2.7001184,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.50651200000003,
+        "anchor_x_u": 0.28252299143049736,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0739648164734348,
+      "root_start_below_top_u": 0.09665310425364249,
+      "root_return_below_top_u": 2.971225475814988,
+      "root_width_u": 2.7266540093848555,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.5,
+      "inputs": {
+        "edge_u": 2.7,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.50000000000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0741927368820838,
+      "root_start_below_top_u": 0.09663001822940265,
+      "root_return_below_top_u": 2.9712442336275298,
+      "root_width_u": 2.7265344458002687,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.51,
+      "inputs": {
+        "edge_u": 2.6998816000000003,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.49348800000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0744206187158762,
+      "root_start_below_top_u": 0.09660694371736911,
+      "root_return_below_top_u": 2.97126303171404,
+      "root_width_u": 2.7264148822156837,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.52,
+      "inputs": {
+        "edge_u": 2.6995328,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.47430400000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.075091722056563,
+      "root_start_below_top_u": 0.09653903427610144,
+      "root_return_below_top_u": 2.9713186439925785,
+      "root_width_u": 2.7260626543583886,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.53,
+      "inputs": {
+        "edge_u": 2.6989632,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.44297600000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.076186932403696,
+      "root_start_below_top_u": 0.09642835030310914,
+      "root_return_below_top_u": 2.9714102122438018,
+      "root_width_u": 2.7254874565730813,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.54,
+      "inputs": {
+        "edge_u": 2.6981824000000003,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.40003200000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0776867807033508,
+      "root_start_below_top_u": 0.09627705592317914,
+      "root_return_below_top_u": 2.9715372491382674,
+      "root_width_u": 2.7246989832044597,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.55,
+      "inputs": {
+        "edge_u": 2.6972,
+        "yaw_deg": 7.999999999999986,
+        "pitch_deg": 65.34600000000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0795715000610167,
+      "root_start_below_top_u": 0.09608740008985528,
+      "root_return_below_top_u": 2.971699579725901,
+      "root_width_u": 2.723706928597217,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.56,
+      "inputs": {
+        "edge_u": 2.6960256,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 65.28140800000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0818210798599832,
+      "root_start_below_top_u": 0.09586169814827228,
+      "root_return_below_top_u": 2.9718972857771346,
+      "root_width_u": 2.722520987096051,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.57,
+      "inputs": {
+        "edge_u": 2.6946688,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 65.20678400000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.084415317325441,
+      "root_start_below_top_u": 0.09560231408818032,
+      "root_return_below_top_u": 2.972130652867297,
+      "root_width_u": 2.7211508530456574,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.58,
+      "inputs": {
+        "edge_u": 2.6931392,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 65.12265600000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.087333866568978,
+      "root_start_below_top_u": 0.09531164368231959,
+      "root_return_below_top_u": 2.972400120110365,
+      "root_width_u": 2.719606220790733,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.59,
+      "inputs": {
+        "edge_u": 2.6914464000000002,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 65.02955200000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.090556285142481,
+      "root_start_below_top_u": 0.09499209867062186,
+      "root_return_below_top_u": 2.9727062324610594,
+      "root_width_u": 2.717896784675974,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.6,
+      "inputs": {
+        "edge_u": 2.6896,
+        "yaw_deg": 7.999999999999987,
+        "pitch_deg": 64.92800000000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.0940620781250776,
+      "root_start_below_top_u": 0.09464609211615249,
+      "root_return_below_top_u": 2.97304959551569,
+      "root_width_u": 2.716032239046074,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.61,
+      "inputs": {
+        "edge_u": 2.6876096,
+        "yaw_deg": 7.999999999999988,
+        "pitch_deg": 64.81852800000003,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.097830739761506,
+      "root_start_below_top_u": 0.09427602502526389,
+      "root_return_below_top_u": 2.973430832752768,
+      "root_width_u": 2.7140222782457344,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.62,
+      "inputs": {
+        "edge_u": 2.6854848000000002,
+        "yaw_deg": 7.999999999999988,
+        "pitch_deg": 64.70166400000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1018417926652604,
+      "root_start_below_top_u": 0.0938842742928565,
+      "root_return_below_top_u": 2.9738505451639354,
+      "root_width_u": 2.7118765966196468,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.6300000000000001,
+      "inputs": {
+        "edge_u": 2.6832352,
+        "yaw_deg": 7.999999999999988,
+        "pitch_deg": 64.57793600000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1060748245952383,
+      "root_start_below_top_u": 0.09347318200463883,
+      "root_return_below_top_u": 2.9743092732349323,
+      "root_width_u": 2.7096048885125077,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.6400000000000001,
+      "inputs": {
+        "edge_u": 2.6808704,
+        "yaw_deg": 7.9999999999999885,
+        "pitch_deg": 64.44787200000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.110509522810184,
+      "root_start_below_top_u": 0.0930450461022283,
+      "root_return_below_top_u": 2.9748074612448594,
+      "root_width_u": 2.707216848269016,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.6500000000000001,
+      "inputs": {
+        "edge_u": 2.6784,
+        "yaw_deg": 7.9999999999999885,
+        "pitch_deg": 64.31200000000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1151257060012925,
+      "root_start_below_top_u": 0.09260211239417426,
+      "root_return_below_top_u": 2.9753454238603485,
+      "root_width_u": 2.704722170233867,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.6600000000000001,
+      "inputs": {
+        "edge_u": 2.6758336,
+        "yaw_deg": 7.9999999999999885,
+        "pitch_deg": 64.17084800000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.119903353799717,
+      "root_start_below_top_u": 0.09214656787661646,
+      "root_return_below_top_u": 2.975923315009434,
+      "root_width_u": 2.7021305487517555,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.67,
+      "inputs": {
+        "edge_u": 2.6731808,
+        "yaw_deg": 7.999999999999989,
+        "pitch_deg": 64.02494400000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1248226338525291,
+      "root_start_below_top_u": 0.091680535311363,
+      "root_return_below_top_u": 2.9765410990277976,
+      "root_width_u": 2.6994516781673776,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.68,
+      "inputs": {
+        "edge_u": 2.6704512,
+        "yaw_deg": 7.999999999999989,
+        "pitch_deg": 63.87481600000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1298639264579058,
+      "root_start_below_top_u": 0.09120606899655659,
+      "root_return_below_top_u": 2.977198524078138,
+      "root_width_u": 2.6966952528254304,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.69,
+      "inputs": {
+        "edge_u": 2.6676544,
+        "yaw_deg": 7.99999999999999,
+        "pitch_deg": 63.72099200000002,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1350078467479565,
+      "root_start_below_top_u": 0.09072515165561423,
+      "root_return_below_top_u": 2.9778950978512446,
+      "root_width_u": 2.6938709670706094,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.7,
+      "inputs": {
+        "edge_u": 2.6648,
+        "yaw_deg": 7.99999999999999,
+        "pitch_deg": 63.564000000000014,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1402352644056886,
+      "root_start_below_top_u": 0.09023969236355578,
+      "root_return_below_top_u": 2.9786300655653437,
+      "root_width_u": 2.6909885152476134,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.71,
+      "inputs": {
+        "edge_u": 2.6618976,
+        "yaw_deg": 7.99999999999999,
+        "pitch_deg": 63.40436800000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1455273209010097,
+      "root_start_below_top_u": 0.08975152542587672,
+      "root_return_below_top_u": 2.9794023902880302,
+      "root_width_u": 2.688057591701135,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.72,
+      "inputs": {
+        "edge_u": 2.6589568,
+        "yaw_deg": 7.999999999999991,
+        "pitch_deg": 63.24262400000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1508654442295505,
+      "root_start_below_top_u": 0.08926241012345093,
+      "root_return_below_top_u": 2.9802107356130176,
+      "root_width_u": 2.685087890775872,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.73,
+      "inputs": {
+        "edge_u": 2.6559871999999998,
+        "yaw_deg": 7.999999999999991,
+        "pitch_deg": 63.079296000000014,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1562313611373418,
+      "root_start_below_top_u": 0.08877403123727534,
+      "root_return_below_top_u": 2.98105345073157,
+      "root_width_u": 2.682089106816522,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.74,
+      "inputs": {
+        "edge_u": 2.6529984,
+        "yaw_deg": 7.999999999999992,
+        "pitch_deg": 62.914912000000015,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1616071068138738,
+      "root_start_below_top_u": 0.08828800026884576,
+      "root_return_below_top_u": 2.9819285579459245,
+      "root_width_u": 2.6790709341677776,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.75,
+      "inputs": {
+        "edge_u": 2.65,
+        "yaw_deg": 7.999999999999992,
+        "pitch_deg": 62.750000000000014,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1669750320361056,
+      "root_start_below_top_u": 0.08780585727531953,
+      "root_return_below_top_u": 2.9828337426793667,
+      "root_width_u": 2.6760430671743376,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.76,
+      "inputs": {
+        "edge_u": 2.6470016,
+        "yaw_deg": 7.999999999999992,
+        "pitch_deg": 62.58508800000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1723178077460523,
+      "root_start_below_top_u": 0.08732907324304007,
+      "root_return_below_top_u": 2.9837663460443036,
+      "root_width_u": 2.673015200180897,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.77,
+      "inputs": {
+        "edge_u": 2.6440128,
+        "yaw_deg": 7.999999999999993,
+        "pitch_deg": 62.42070400000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.177618427045203,
+      "root_start_below_top_u": 0.08685905292827112,
+      "root_return_below_top_u": 2.984723360036171,
+      "root_width_u": 2.6699970275321543,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.78,
+      "inputs": {
+        "edge_u": 2.6410432,
+        "yaw_deg": 7.999999999999993,
+        "pitch_deg": 62.25737600000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.182860204589662,
+      "root_start_below_top_u": 0.08639713809985139,
+      "root_return_below_top_u": 2.9857014254266105,
+      "root_width_u": 2.666998243572803,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.79,
+      "inputs": {
+        "edge_u": 2.6381023999999997,
+        "yaw_deg": 7.999999999999994,
+        "pitch_deg": 62.09563200000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1880267733709222,
+      "root_start_below_top_u": 0.08594461112475749,
+      "root_return_below_top_u": 2.9866968324344225,
+      "root_width_u": 2.66402854264754,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.8,
+      "inputs": {
+        "edge_u": 2.6351999999999998,
+        "yaw_deg": 7.999999999999994,
+        "pitch_deg": 61.93600000000001,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.1931020788682485,
+      "root_start_below_top_u": 0.0855026988440808,
+      "root_return_below_top_u": 2.987705524256676,
+      "root_width_u": 2.6610976191010622,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.81,
+      "inputs": {
+        "edge_u": 2.6323456,
+        "yaw_deg": 7.999999999999994,
+        "pitch_deg": 61.779008000000005,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.198070370560019,
+      "root_start_below_top_u": 0.08507257669355495,
+      "root_return_below_top_u": 2.988723103545456,
+      "root_width_u": 2.658215167278065,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.82,
+      "inputs": {
+        "edge_u": 2.6295488,
+        "yaw_deg": 7.999999999999995,
+        "pitch_deg": 61.625184000000004,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.202916190782728,
+      "root_start_below_top_u": 0.08465537302940707,
+      "root_return_below_top_u": 2.989744841917271,
+      "root_width_u": 2.6553908815232448,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.83,
+      "inputs": {
+        "edge_u": 2.6268192,
+        "yaw_deg": 7.999999999999995,
+        "pitch_deg": 61.475056,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2076243609278796,
+      "root_start_below_top_u": 0.08425217362688153,
+      "root_return_below_top_u": 2.990765692582487,
+      "root_width_u": 2.6526344561812985,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.84,
+      "inputs": {
+        "edge_u": 2.6241663999999996,
+        "yaw_deg": 7.999999999999996,
+        "pitch_deg": 61.329152,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2121799649686058,
+      "root_start_below_top_u": 0.08386402632520973,
+      "root_return_below_top_u": 2.9917803061807686,
+      "root_width_u": 2.6499555855969206,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.85,
+      "inputs": {
+        "edge_u": 2.6216,
+        "yaw_deg": 7.999999999999996,
+        "pitch_deg": 61.188,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.216568330309491,
+      "root_start_below_top_u": 0.08349194579909325,
+      "root_return_below_top_u": 2.992783049905499,
+      "root_width_u": 2.6473639641148083,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.86,
+      "inputs": {
+        "edge_u": 2.6191295999999995,
+        "yaw_deg": 7.999999999999996,
+        "pitch_deg": 61.052127999999996,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2207750059546574,
+      "root_start_below_top_u": 0.08313691844289428,
+      "root_return_below_top_u": 2.993768029995009,
+      "root_width_u": 2.644869286079658,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.87,
+      "inputs": {
+        "edge_u": 2.6167648,
+        "yaw_deg": 7.9999999999999964,
+        "pitch_deg": 60.922064,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2247857379909557,
+      "root_start_below_top_u": 0.08279990735967147,
+      "root_return_below_top_u": 2.994729117661576,
+      "root_width_u": 2.6424812458361675,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.8800000000000001,
+      "inputs": {
+        "edge_u": 2.6145151999999996,
+        "yaw_deg": 7.9999999999999964,
+        "pitch_deg": 60.798336,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2285864423846933,
+      "root_start_below_top_u": 0.08248185745302328,
+      "root_return_below_top_u": 2.9956599785198104,
+      "root_width_u": 2.640209537729029,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.8900000000000001,
+      "inputs": {
+        "edge_u": 2.6123904,
+        "yaw_deg": 7.9999999999999964,
+        "pitch_deg": 60.681472,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.232163175091996,
+      "root_start_below_top_u": 0.08218370062543601,
+      "root_return_below_top_u": 2.9965541055646407,
+      "root_width_u": 2.6380638561029413,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.9000000000000001,
+      "inputs": {
+        "edge_u": 2.6104,
+        "yaw_deg": 7.999999999999997,
+        "pitch_deg": 60.571999999999996,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2355020994845605,
+      "root_start_below_top_u": 0.08190636109249727,
+      "root_return_below_top_u": 2.9974048557352653,
+      "root_width_u": 2.6360538953026,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.9100000000000001,
+      "inputs": {
+        "edge_u": 2.6085535999999996,
+        "yaw_deg": 7.999999999999997,
+        "pitch_deg": 60.470448,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2385894510941582,
+      "root_start_below_top_u": 0.08165076082804346,
+      "root_return_below_top_u": 2.9982054900853266,
+      "root_width_u": 2.634189349672702,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.92,
+      "inputs": {
+        "edge_u": 2.6068607999999998,
+        "yaw_deg": 7.999999999999997,
+        "pitch_deg": 60.377343999999994,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2414114996808956,
+      "root_start_below_top_u": 0.08141782516110752,
+      "root_return_below_top_u": 2.9989492175610697,
+      "root_width_u": 2.632479913557942,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.93,
+      "inputs": {
+        "edge_u": 2.6053311999999997,
+        "yaw_deg": 7.999999999999997,
+        "pitch_deg": 60.293215999999994,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2439545086318393,
+      "root_start_below_top_u": 0.08120848855152296,
+      "root_return_below_top_u": 2.9996292423684636,
+      "root_width_u": 2.6309352813030173,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.94,
+      "inputs": {
+        "edge_u": 2.6039744,
+        "yaw_deg": 7.999999999999997,
+        "pitch_deg": 60.218591999999994,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.246204691698305,
+      "root_start_below_top_u": 0.0810237005773522,
+      "root_return_below_top_u": 3.00023881488743,
+      "root_width_u": 2.6295651472526242,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.95,
+      "inputs": {
+        "edge_u": 2.6028,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 60.153999999999996,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2481481670818253,
+      "root_start_below_top_u": 0.08086443217403039,
+      "root_return_below_top_u": 3.0007712860663864,
+      "root_width_u": 2.6283792057514583,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.96,
+      "inputs": {
+        "edge_u": 2.6018175999999995,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 60.099968,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.249770908880643,
+      "root_start_below_top_u": 0.08073168217243287,
+      "root_return_below_top_u": 3.0012201652038266,
+      "root_width_u": 2.627387151144217,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.97,
+      "inputs": {
+        "edge_u": 2.6010367999999997,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 60.05702399999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2510586959105674,
+      "root_start_below_top_u": 0.08062648419115748,
+      "root_return_below_top_u": 3.001579180995608,
+      "root_width_u": 2.626598677775594,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.98,
+      "inputs": {
+        "edge_u": 2.6004671999999998,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 60.025695999999996,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2519970579161952,
+      "root_start_below_top_u": 0.08054991394733113,
+      "root_return_below_top_u": 3.0018423456977024,
+      "root_width_u": 2.626023479990287,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 1.99,
+      "inputs": {
+        "edge_u": 2.6001183999999995,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 60.006511999999994,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2525712191910112,
+      "root_start_below_top_u": 0.0805030970604883,
+      "root_return_below_top_u": 3.0020040222246194,
+      "root_width_u": 2.6256712521329932,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    },
+    {
+      "t": 2.0,
+      "inputs": {
+        "edge_u": 2.5999999999999996,
+        "yaw_deg": 7.999999999999998,
+        "pitch_deg": 59.99999999999999,
+        "anchor_x_u": 0.2825615442989473,
+        "top_clearance_u": 0.019999999999999574,
+        "front_inset_u": 0.03458244973642177
+      },
+      "projection_u": 1.2527660396276197,
+      "root_start_below_top_u": 0.08048721743578113,
+      "root_return_below_top_u": 3.0020589939741282,
+      "root_width_u": 2.6255516885484065,
+      "geometry_pass": true,
+      "broad_root_pass": true
+    }
+  ],
+  "independent_sweep_sha256": "d10fa61455d924fe49dd5067e04d7a48522a95b28be8528ceb1961da0d8bb689",
+  "approved_small_visual_reference_sha256": "64afe9390ce329ff5173d2cb2d9ab3beea2625d9658816f80d23366de6b0d398",
+  "root_entry_and_return_fixed": false,
+  "note": "Plot samples201; fresh independent sweep6001 in family-sweep-independent.json. Contacts and arbitrary continuous inputs are not proven."
+}

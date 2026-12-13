@@ -1,0 +1,705 @@
+{
+  "edition": "P01-01-BUST-COMMON-RULES-R3",
+  "revision": "承認基準反映版",
+  "user_approval_date_jst": "2026-12-13",
+  "approval_status": "APPROVED_SMALL_VISUAL_REFERENCE",
+  "approval_scope_ja": "比較PNG右案を小さめの見た目の基準として承認。全体の正式採用、他入力の外観承認、Blockbench再読込合格ではない。",
+  "user_approval_evidence": "Current user instruction in this conversation",
+  "review_image_message_url": "https://chatgpt.com/c/6b1de06d-2560-83e8-a2d4-9b12e3c37438?messageId=c62335e7-253c-56d9-a18f-158f5b147c9b",
+  "reference_model": "docs/experience-design/design-person/01-01/bust-common-rules-r3/models/derived/R3-D134--bust-s180-fixed-direction__measurement.bbmodel",
+  "reference_model_sha256": "64afe9390ce329ff5173d2cb2d9ab3beea2625d9658816f80d23366de6b0d398",
+  "reference_case_id": "R3-D134",
+  "source_model": "docs/experience-design/design-person/01-01/final-review-r2/models/bust-s180-fixed-direction__measurement.bbmodel",
+  "source_model_sha256": "f89636fc70f3b7d76375c40c17bc8c1bc2f576e4571dd326f6b319ab506610fd",
+  "source_ref": "472a251f2ea85344d1c8bc070a11cb73705d2e30",
+  "comparison_image": "docs/experience-design/design-person/01-01/bust-common-rules-r3/figures/approved-small-reference.png",
+  "comparison_image_sha256": "c1487eaf61878668b412fabe23f982376fcf778358ca1f7d4803da5b3b9e3f11",
+  "recovered_exact_original": true,
+  "replacement_by_similar_shape": false,
+  "inputs": {
+    "edge_u": 2.759920284167976,
+    "yaw_deg": 7.999999999999998,
+    "pitch_deg": 78.4815500430036,
+    "anchor_x_u": 0.2789999226212596,
+    "top_clearance_u": 0.15335552946037492,
+    "front_inset_u": 9.999965802864885e-06
+  },
+  "audit": {
+    "edition": "P01-01-BUST-COMMON-RULES-R3",
+    "coordinate_frame": "chest-centered local axes, rigid pose removed",
+    "tolerance_u": 1e-08,
+    "formal_adoption": false,
+    "appearance_gate": "REVIEW_REQUIRED",
+    "application_roundtrip_gate": "NOT_EXECUTED",
+    "proposed_screen_contract": {
+      "root_width_over_chest_halfwidth_min": 0.75,
+      "root_height_over_chest_height_min": 0.6,
+      "return_height_above_bottom_over_chest_height_max": 0.3,
+      "start_depth_below_top_over_chest_height_max": 0.25,
+      "status": "PROPOSED_DESIGN_SCREEN_NOT_ADOPTED",
+      "not_anatomical_standard": true,
+      "appearance_review_still_required": true,
+      "no_external_contour_models_are_not_screened": true
+    },
+    "chest_dimensions_u": [
+      6.2,
+      3.6000000000000014,
+      3.2
+    ],
+    "chest_center_world_u": [
+      -1.1102230246251565e-16,
+      20.000000000000004,
+      0.0
+    ],
+    "chest_bounds_local_u": [
+      [
+        -3.1,
+        -1.8000000000000007,
+        -1.6
+      ],
+      [
+        3.1,
+        1.8000000000000007,
+        1.6
+      ]
+    ],
+    "contour_kind": "VISIBLE_BREAST_PAIR",
+    "sides": {
+      "R": {
+        "edge_u": 2.759920284167976,
+        "visible_prominence": true,
+        "projection_u": 0.5457370958680614,
+        "bounds_chest_centered_u": [
+          [
+            -0.09737100822006406,
+            -1.6088027394512388,
+            -2.1457370958680615
+          ],
+          [
+            3.088760604689864,
+            1.6466444705396235,
+            1.4621349900099658
+          ]
+        ],
+        "vertices_chest_centered_u": [
+          [
+            -0.020671255835167157,
+            -1.6088027394512388,
+            0.5322812298258599
+          ],
+          [
+            -0.09737100822006406,
+            1.095534005544625,
+            1.0780283256597243
+          ],
+          [
+            0.3556996750061566,
+            -1.0576922744562438,
+            -2.1457370958680615
+          ],
+          [
+            0.2789999226212597,
+            1.6466444705396235,
+            -1.5999900000341971
+          ],
+          [
+            2.7123896738485405,
+            -1.6088027394512388,
+            0.9163878941761014
+          ],
+          [
+            2.635689921463644,
+            1.095534005544625,
+            1.4621349900099658
+          ],
+          [
+            3.088760604689864,
+            -1.0576922744562438,
+            -1.76163043151782
+          ],
+          [
+            3.0120608523049675,
+            1.6466444705396235,
+            -1.2158833356839556
+          ]
+        ],
+        "root_section": {
+          "polygon_chest_centered_u": [
+            [
+              0.2790013280248004,
+              -1.169999730228016,
+              -1.6
+            ],
+            [
+              3.066044928931042,
+              -1.0909542657639568,
+              -1.6
+            ],
+            [
+              3.066044928931042,
+              -0.256766134125044,
+              -1.6
+            ],
+            [
+              0.27900132802480065,
+              1.6465949177794235,
+              -1.6
+            ]
+          ],
+          "area_u2": 5.0874453921560345,
+          "width_u": 2.787043600906242,
+          "height_u": 2.8165946480074395,
+          "start_y_u": 1.6465949177794235,
+          "return_y_u": -1.169999730228016,
+          "start_depth_below_top_u": 0.15340508222057725,
+          "return_height_above_bottom_u": 0.6300002697719846,
+          "width_over_chest_halfwidth": 0.8990463228729813,
+          "height_over_chest_height": 0.7823874022242885,
+          "start_depth_below_top_over_chest_height": 0.04261252283904922,
+          "return_height_above_bottom_over_chest_height": 0.17500007493666234
+        },
+        "backing_clipped_vertices_chest_centered_u": [
+          [
+            -0.020671255835167157,
+            -1.6088027394512388,
+            0.5322812298258599
+          ],
+          [
+            -0.09737100822006406,
+            1.095534005544625,
+            1.0780283256597243
+          ],
+          [
+            0.2789999226212597,
+            1.6466444705396235,
+            -1.5999900000341971
+          ],
+          [
+            2.7123896738485405,
+            -1.6088027394512388,
+            0.9163878941761014
+          ],
+          [
+            2.635689921463644,
+            1.095534005544625,
+            1.4621349900099658
+          ],
+          [
+            3.0120608523049675,
+            1.6466444705396235,
+            -1.2158833356839556
+          ],
+          [
+            0.2790013280248004,
+            -1.169999730228016,
+            -1.6
+          ],
+          [
+            3.066044928931042,
+            -1.0909542657639568,
+            -1.6
+          ],
+          [
+            3.066044928931042,
+            -0.256766134125044,
+            -1.6
+          ],
+          [
+            0.27900132802480065,
+            1.6465949177794235,
+            -1.6
+          ]
+        ],
+        "backing_overflow_u": {
+          "flank": 0.0,
+          "bottom": 0.0,
+          "top": 0.0,
+          "back": 0.0
+        },
+        "all_vertices_bottom_clearance_u": 0.19119726054876196,
+        "all_vertices_top_clearance_u": 0.15335552946037723,
+        "all_vertices_rear_clearance_u": 0.13786500999003426,
+        "exterior_half_gap_u": 0.2790013280248004,
+        "root_face_min_margin_u": 9.999965802975908e-06,
+        "down_face_min_margin_u": 0.13786500999003426,
+        "upper_edge_min_margin_u": 9.999965802975908e-06,
+        "lower_edge_min_margin_u": 0.19119726054876196,
+        "whole_cube_inside_chest": false,
+        "forward_face_normal_chest_local": [
+          0.027790568019256875,
+          -0.9798604548504684,
+          -0.1977401662520803
+        ],
+        "checks": {
+          "true_cube_positive_size": true,
+          "no_inflate_stretch_rescale": true,
+          "upper_design_edge_inside": true,
+          "lower_design_edge_inside": true,
+          "entire_root_face_inside": true,
+          "entire_down_face_inside": true,
+          "all_vertices_above_chest_bottom": true,
+          "all_vertices_below_chest_top": true,
+          "no_rear_protrusion": true,
+          "backing_region_exists": true,
+          "no_backing_flank_breakthrough": true,
+          "no_backing_bottom_breakthrough": true,
+          "no_backing_top_breakthrough": true,
+          "no_backing_back_breakthrough": true,
+          "positive_root_section_when_visible": true,
+          "central_corridor_visible": true,
+          "forward_face_points_forward": true
+        },
+        "pass": true,
+        "proposed_broad_root_screen": {
+          "status": "PROPOSED_SCREEN_PASS",
+          "pass": true,
+          "checks": {
+            "broad_root_width": true,
+            "broad_root_height": true,
+            "return_not_high_on_chest": true,
+            "start_near_upper_chest": true
+          },
+          "failures": [],
+          "visual_adoption": false
+        }
+      },
+      "L": {
+        "edge_u": 2.759920284167976,
+        "visible_prominence": true,
+        "projection_u": 0.5457370958680614,
+        "bounds_chest_centered_u": [
+          [
+            -3.0887606046898646,
+            -1.6088027394512388,
+            -2.1457370958680615
+          ],
+          [
+            0.097371008220065,
+            1.6466444705396235,
+            1.4621349900099663
+          ]
+        ],
+        "vertices_chest_centered_u": [
+          [
+            -2.71238967384854,
+            -1.6088027394512388,
+            0.9163878941761019
+          ],
+          [
+            -2.635689921463643,
+            1.095534005544625,
+            1.4621349900099663
+          ],
+          [
+            -3.0887606046898646,
+            -1.0576922744562438,
+            -1.761630431517819
+          ],
+          [
+            -3.0120608523049675,
+            1.6466444705396235,
+            -1.215883335683955
+          ],
+          [
+            0.02067125583516799,
+            -1.6088027394512388,
+            0.5322812298258599
+          ],
+          [
+            0.097371008220065,
+            1.095534005544625,
+            1.0780283256597243
+          ],
+          [
+            -0.3556996750061565,
+            -1.0576922744562438,
+            -2.1457370958680615
+          ],
+          [
+            -0.2789999226212595,
+            1.6466444705396235,
+            -1.5999900000341971
+          ]
+        ],
+        "root_section": {
+          "polygon_chest_centered_u": [
+            [
+              -3.0660449289310425,
+              -0.256766134125048,
+              -1.6
+            ],
+            [
+              -3.0660449289310425,
+              -1.0909542657639566,
+              -1.6
+            ],
+            [
+              -0.27900132802480015,
+              -1.169999730228016,
+              -1.6
+            ],
+            [
+              -0.27900132802480043,
+              1.6465949177794235,
+              -1.6
+            ]
+          ],
+          "area_u2": 5.087445392156029,
+          "width_u": 2.7870436009062423,
+          "height_u": 2.8165946480074395,
+          "start_y_u": 1.6465949177794235,
+          "return_y_u": -1.169999730228016,
+          "start_depth_below_top_u": 0.15340508222057725,
+          "return_height_above_bottom_u": 0.6300002697719846,
+          "width_over_chest_halfwidth": 0.8990463228729814,
+          "height_over_chest_height": 0.7823874022242885,
+          "start_depth_below_top_over_chest_height": 0.04261252283904922,
+          "return_height_above_bottom_over_chest_height": 0.17500007493666234
+        },
+        "backing_clipped_vertices_chest_centered_u": [
+          [
+            -2.71238967384854,
+            -1.6088027394512388,
+            0.9163878941761019
+          ],
+          [
+            -2.635689921463643,
+            1.095534005544625,
+            1.4621349900099663
+          ],
+          [
+            -3.0120608523049675,
+            1.6466444705396235,
+            -1.215883335683955
+          ],
+          [
+            0.02067125583516799,
+            -1.6088027394512388,
+            0.5322812298258599
+          ],
+          [
+            0.097371008220065,
+            1.095534005544625,
+            1.0780283256597243
+          ],
+          [
+            -0.2789999226212595,
+            1.6466444705396235,
+            -1.5999900000341971
+          ],
+          [
+            -3.0660449289310425,
+            -0.256766134125048,
+            -1.6
+          ],
+          [
+            -3.0660449289310425,
+            -1.0909542657639566,
+            -1.6
+          ],
+          [
+            -0.27900132802480015,
+            -1.169999730228016,
+            -1.6
+          ],
+          [
+            -0.27900132802480043,
+            1.6465949177794235,
+            -1.6
+          ]
+        ],
+        "backing_overflow_u": {
+          "flank": 0.0,
+          "bottom": 0.0,
+          "top": 0.0,
+          "back": 0.0
+        },
+        "all_vertices_bottom_clearance_u": 0.19119726054876196,
+        "all_vertices_top_clearance_u": 0.15335552946037723,
+        "all_vertices_rear_clearance_u": 0.13786500999003382,
+        "exterior_half_gap_u": 0.27900132802480015,
+        "root_face_min_margin_u": 9.999965802975908e-06,
+        "down_face_min_margin_u": 0.13786500999003382,
+        "upper_edge_min_margin_u": 9.999965802975908e-06,
+        "lower_edge_min_margin_u": 0.19119726054876196,
+        "whole_cube_inside_chest": false,
+        "forward_face_normal_chest_local": [
+          -0.027790568019256917,
+          -0.9798604548504684,
+          -0.1977401662520803
+        ],
+        "checks": {
+          "true_cube_positive_size": true,
+          "no_inflate_stretch_rescale": true,
+          "upper_design_edge_inside": true,
+          "lower_design_edge_inside": true,
+          "entire_root_face_inside": true,
+          "entire_down_face_inside": true,
+          "all_vertices_above_chest_bottom": true,
+          "all_vertices_below_chest_top": true,
+          "no_rear_protrusion": true,
+          "backing_region_exists": true,
+          "no_backing_flank_breakthrough": true,
+          "no_backing_bottom_breakthrough": true,
+          "no_backing_top_breakthrough": true,
+          "no_backing_back_breakthrough": true,
+          "positive_root_section_when_visible": true,
+          "central_corridor_visible": true,
+          "forward_face_points_forward": true
+        },
+        "pass": true,
+        "proposed_broad_root_screen": {
+          "status": "PROPOSED_SCREEN_PASS",
+          "pass": true,
+          "checks": {
+            "broad_root_width": true,
+            "broad_root_height": true,
+            "return_not_high_on_chest": true,
+            "start_near_upper_chest": true
+          },
+          "failures": [],
+          "visual_adoption": false
+        }
+      }
+    },
+    "mirror_max_vertex_error_u": 9.930136612989092e-16,
+    "pair_checks": {
+      "left_right_mirror_about_chest_center": true,
+      "same_positive_edge": true
+    },
+    "geometry_gate": {
+      "status": "PASS",
+      "pass": true,
+      "failures": []
+    },
+    "proposed_broad_root_gate": {
+      "status": "PROPOSED_SCREEN_PASS",
+      "pass": true,
+      "failures": [],
+      "visual_adoption": false
+    },
+    "contact_gate": {
+      "status": "PASS",
+      "pass": true,
+      "method": "Saved SAT plus exact convex intersection vertices; positive overlap wholly inside chest is allowed.",
+      "tested_unique_breast_pairs": 53,
+      "positive_volume_intersections": [
+        {
+          "parts": [
+            "breast_L",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.19284680052300573,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 0.08121126548146371,
+          "vertices_u": [
+            [
+              -0.09737100822006411,
+              21.09553400554463,
+              1.0780283256597238
+            ],
+            [
+              0.09737100822006484,
+              21.09553400554463,
+              1.0780283256597243
+            ],
+            [
+              2.525779076413805e-16,
+              21.23811191797064,
+              0.38519760193265273
+            ],
+            [
+              1.623444131794489e-15,
+              21.09553400554463,
+              1.0917129284307854
+            ],
+            [
+              0.02070323470035985,
+              18.392324795091096,
+              0.5325087712750032
+            ],
+            [
+              -0.020703234700359126,
+              18.392324795091092,
+              0.5325087712750022
+            ],
+            [
+              2.7385333333954245e-16,
+              18.421465659306033,
+              0.3851976019326504
+            ],
+            [
+              1.752661333373129e-15,
+              18.391197260548765,
+              0.5351863853752805
+            ]
+          ],
+          "outside_chest_u": 0.0,
+          "maximum_signed_chest_plane_distance_u": -0.1911972605487655,
+          "inside_chest": true
+        },
+        {
+          "parts": [
+            "arm_R_upper",
+            "breast_R"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6126022414687928,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.282755378951068,
+          "vertices_u": [
+            [
+              2.3630977936877122,
+              21.421794148236735,
+              -1.0000000000000002
+            ],
+            [
+              2.9817204281096084,
+              21.530874009562265,
+              -1.0000000000000002
+            ],
+            [
+              2.3630977936877122,
+              21.421794148236735,
+              -0.19288992520700277
+            ],
+            [
+              2.9263270788134648,
+              21.521106667529548,
+              -0.6058558395967684
+            ],
+            [
+              2.859493012200627,
+              18.606596970139282,
+              -0.1303067455959721
+            ],
+            [
+              2.8287002202849285,
+              18.781231571106055,
+              -1.0000000000000002
+            ],
+            [
+              2.9817204281096075,
+              18.78557149366627,
+              -1.0
+            ],
+            [
+              2.7006387587048257,
+              19.507504209958963,
+              0.9999999999999998
+            ],
+            [
+              2.4053338476748203,
+              21.182261583127257,
+              0.9999999999999998
+            ],
+            [
+              2.700638758704826,
+              21.190636950431628,
+              0.9999999999999998
+            ]
+          ],
+          "outside_chest_u": 0.0,
+          "maximum_signed_chest_plane_distance_u": -0.11827957189039173,
+          "inside_chest": true
+        },
+        {
+          "parts": [
+            "arm_L_upper",
+            "breast_L"
+          ],
+          "separation_u": 0.0,
+          "minimum_separating_translation_u": 0.6126022414687933,
+          "interior_overlap": true,
+          "contact_or_overlap": true,
+          "positive_volume": true,
+          "volume_u3": 1.2827553789510668,
+          "vertices_u": [
+            [
+              -2.981720428109608,
+              21.530874009562265,
+              -1.0000000000000002
+            ],
+            [
+              -2.3630977936877122,
+              21.421794148236735,
+              -1.0000000000000002
+            ],
+            [
+              -2.9263270788134643,
+              21.521106667529548,
+              -0.6058558395967676
+            ],
+            [
+              -2.3630977936877122,
+              21.421794148236735,
+              -0.19288992520700243
+            ],
+            [
+              -2.859493012200627,
+              18.606596970139282,
+              -0.13030674559597666
+            ],
+            [
+              -2.9817204281096075,
+              18.785571493666268,
+              -1.0
+            ],
+            [
+              -2.828700220284929,
+              18.781231571106048,
+              -1.0000000000000002
+            ],
+            [
+              -2.700638758704825,
+              19.507504209958967,
+              1.0
+            ],
+            [
+              -2.700638758704825,
+              21.190636950431628,
+              1.0
+            ],
+            [
+              -2.40533384767482,
+              21.182261583127257,
+              0.9999999999999998
+            ]
+          ],
+          "outside_chest_u": 0.0,
+          "maximum_signed_chest_plane_distance_u": -0.11827957189039218,
+          "inside_chest": true
+        }
+      ],
+      "external_intersections": [],
+      "dynamic_contact_tested": false
+    },
+    "all_numeric_pass": true,
+    "all_numeric_scope": "attachment plus current static contacts"
+  },
+  "body_and_hierarchy_unchanged": {
+    "non_breast_elements_exactly_equal": true,
+    "outliner_equal": true
+  },
+  "formal_adoption": false,
+  "application_roundtrip": "NOT_EXECUTED",
+  "next_phase_started": false,
+  "mod_implementation_started": false,
+  "inputs_remeasured_from_serialized_vertices": {
+    "edge_u": 2.759920284167976,
+    "yaw_deg": 7.999999999999973,
+    "pitch_deg": 78.4815500430036,
+    "anchor_x_u": 0.2789999226212596,
+    "top_clearance_u": 0.15335552946037367,
+    "front_inset_u": 9.999965802975908e-06
+  },
+  "input_signature_id": "INPUT-038",
+  "settings_source": "data/derivative-cases.json#R3-D134",
+  "settings_note_ja": "inputsは回収した制作設定値。inputs_remeasured_from_serialized_verticesは保存座標からの再計測値で、浮動小数の演算順による末尾差を区別する。原本バイトは変更していない。",
+  "target_projection_u": 0.5457370958680614
+}
