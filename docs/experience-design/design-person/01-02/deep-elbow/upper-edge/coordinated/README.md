@@ -1,5 +1,7 @@
 # 01-02｜白丸で示された上腕の下角：両側の付け根を補正
 
+**追試：** [85%減・90%減と理論限界を比較](clearance/README.md)。半減案を比較用に保持。
+
 ![白丸の段差の三案比較](joint-comparison.svg)
 
 [比較図](joint-comparison.svg) ／ [数値・断面](joint-audit.json) ／ [再現コード](joint_edge_check.cjs)
