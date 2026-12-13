@@ -1,5 +1,7 @@
 # 01-02｜深い肘曲げで残る上腕側の段差
 
+**追試：** [白丸で指摘された位置を、両側の付け根補正で比較](coordinated/README.md)。
+
 ![110°の前後比較](upper-edge-comparison.svg)
 
 [比較図を開く](upper-edge-comparison.svg) ／ [記録](upper-edge-audit.json) ／ [再現コード](upper_edge_check.cjs)
