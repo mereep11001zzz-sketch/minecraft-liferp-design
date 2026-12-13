@@ -1,5 +1,13 @@
 # 現行設計01｜人体・内面・全身動作
 
+### 01-01 素体と体格差｜全体の採否レビュー　2026-12-13
+
+**現状は正式採用を見送り。** [画像付き判定一覧](design-person/01-01/adoption-review-01-01/README.md) ／ [日本語PDF 22頁](design-person/01-01/adoption-review-01-01/review.pdf) ／ [標準の脇・原本と位置候補](design-person/01-01/adoption-review-01-01/figures/p13.png?raw=1) ／ [薄胸・大きめの身構え](design-person/01-01/adoption-review-01-01/figures/p14.png?raw=1) ／ [実機309件](design-person/01-01/adoption-review-01-01/blockbench.md)
+
+R2全体とR3の胸差分を照合し、Windows版Blockbench 5.2.4でR2必須96件・R3追加213件の別名保存と再読込を実施。旧版の未実施表示は各版の当時の記録。再保存には丸め差があるため元の編集原本を保持する。低身長側の既定4境界、標準の脇と薄胸大の交差は要修正。小さめD134の外観承認のみを継承し、位置候補・適用範囲と全体の採否は保留。01-02・MOD実装は未着手。
+
+### 継承した胸差分と全体基礎（以下、各版の保存時点）
+
 **01-01の最新の胸形状差分は[バスト共通ルールR3・承認基準反映版](design-person/01-01/bust-common-rules-r3/README.md)。** 比較PNG右案D134を小さめの見た目の承認基準として保持し、大小・薄胸郭・Lean・指定6静止姿勢へ同じ条件を適用した。[日本語79頁PDF](design-person/01-01/bust-common-rules-r3/review.pdf)、[現行原本・設定値](design-person/01-01/bust-common-rules-r3/models/README.md)、[判定表](design-person/01-01/bust-common-rules-r3/data/review-register.csv)、[不成立の原因と範囲](design-person/01-01/bust-common-rules-r3/data/feasibility-register.json)を同版で保存。標準素体・v09を上書きせず、実アプリ再読込は別枠。正式採用・01-02・MOD実装は未着手。
 
 以下はR2で保存した全体基礎と完成条件。胸形状の現行差分と小さめの承認状態は上記R3を参照する。

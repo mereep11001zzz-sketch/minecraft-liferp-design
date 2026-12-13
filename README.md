@@ -4,7 +4,13 @@ Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動
 
 ## 現在地と次の作業
 
-### 01-01 バスト共通ルール R3｜承認小さめから全登録ケースへ
+### 01-01 素体と体格差｜全体の採否レビュー　2026-12-13
+
+**現状は正式採用を見送り。** [画像付き判定一覧](docs/experience-design/design-person/01-01/adoption-review-01-01/README.md) ／ [日本語PDF 22頁](docs/experience-design/design-person/01-01/adoption-review-01-01/review.pdf) ／ [標準の脇・原本と位置候補](docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p13.png?raw=1) ／ [薄胸・大きめの身構え](docs/experience-design/design-person/01-01/adoption-review-01-01/figures/p14.png?raw=1) ／ [実機309件](docs/experience-design/design-person/01-01/adoption-review-01-01/blockbench.md)
+
+R2全体とR3の胸差分を照合し、Windows版Blockbench 5.2.4でR2必須96件・R3追加213件の別名保存と再読込を実施。旧版の未実施表示は各版の当時の記録。再保存には丸め差があるため元の編集原本を保持する。低身長側の既定4境界、標準の脇と薄胸大の交差は要修正。小さめD134の外観承認のみを継承し、位置候補・適用範囲と全体の採否は保留。01-02・MOD実装は未着手。
+
+### 胸の追加レビュー｜バスト共通ルール R3・当時の記録
 
 **比較PNG右案R3-D134を小さめの見た目の基準として承認。** 原本をバイト一致で回収し、小さめ・中間・大きめ、薄い胸郭・Lean、指定6静止姿勢へ同じ付け根・突き抜け防止条件を適用した。旧351原本を保持し、現行414原本、設定値、判定表、比較図と日本語79頁PDFをまとめた。標準素体・v09は上書きしない。
 
