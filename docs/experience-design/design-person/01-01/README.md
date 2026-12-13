@@ -1,5 +1,11 @@
 # 新01-01｜素体と体格差
 
+## 最新｜手首と大きめの最終差分
+
+[差分索引](adoption-final-candidates/README.md) ／ [4頁PDF](adoption-final-candidates/review.pdf) ／ [掌の前後](adoption-final-candidates/figures/p01.png?raw=1) ／ [大きめ比較](adoption-final-candidates/figures/p02.png?raw=1)
+
+女性の掌を前腕の接続面に合わせ、成人の大きめを3体格で追加。前回の16件を含め差分58件のBlockbench 5.2.4往復とUVを照合。既存原本を保持し、外観の最終判断・正式採用は未確定。
+
 ### 01-01 素体と体格差｜全体の採否レビュー　2026-12-13
 
 **現状は正式採用を見送り。** [画像付き判定一覧](adoption-review-01-01/README.md) ／ [日本語PDF 22頁](adoption-review-01-01/review.pdf) ／ [標準の脇・原本と位置候補](adoption-review-01-01/figures/p13.png?raw=1) ／ [薄胸・大きめの身構え](adoption-review-01-01/figures/p14.png?raw=1) ／ [実機309件](adoption-review-01-01/blockbench.md)
