@@ -1,6 +1,12 @@
 # 新01-01｜素体と体格差
 
-## 最新｜手首と大きめの最終差分
+## 最新｜大きめの高さ比較
+
+[現行・A・Bの比較と35原本](adoption-height-review/README.md) ／ [2頁PDF](adoption-height-review/review.pdf) ／ [比較PNG](adoption-height-review/figures/p01.png?raw=1)
+
+前への出幅1.580uを維持。Aは胸郭の底付近、Bは胴の上部の前まで。薄い胸郭はAのみ。35原本はBlockbench往復済み。掌は前版の修正を維持。最終採否は高さ案の外観判断待ち。
+
+## 手首と大きめの最終差分
 
 [差分索引](adoption-final-candidates/README.md) ／ [4頁PDF](adoption-final-candidates/review.pdf) ／ [掌の前後](adoption-final-candidates/figures/p01.png?raw=1) ／ [大きめ比較](adoption-final-candidates/figures/p02.png?raw=1)
 
