@@ -1,5 +1,7 @@
 # 01-02｜掌面固定、指の並びと途中の曲げを見直す
 
+**追加比較：** [持ち手の太さと、小指の差を増やした判定資料](multi-handle/README.md)。B/Cの決定は保留。
+
 ![掌面と持ち手を固定した動き](hand-shape.gif)
 
 [動きの比較](hand-shape.gif) ／ [検査記録](contact-audit.json) ／ [丸い持ち手の再現コード](round_check.cjs)
