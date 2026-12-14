@@ -1,5 +1,7 @@
 # 01-02｜手の3比率を、動かして比較する
 
+**掌面固定の追試：** [小指の長さ・指の根元・途中の曲げを分けて比較](fixed-palm/README.md)。小物をつまむ前版の形は不採用。
+
 ![女性標準・右手の全試験](hand-ratio-F.gif)
 
 [女性の比較アニメ](hand-ratio-F.gif) ／ [男性の比較アニメ](hand-ratio-M.gif) ／ [接点と交差の記録](grip-audit.json) ／ [再現コード](grip_check.cjs)
