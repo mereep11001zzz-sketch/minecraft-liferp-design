@@ -2,9 +2,9 @@
 
 01-01 採用原本からの非破壊試作。旧「厚み 40%」は今回の設計条件ではない。指は長さ 2 倍・厚み 1/2 とし、4 本の根元を甲側の縁にそろえる。親指は掌の側面、屈曲は掌側。ここで示すのはデザインと幾何確認で、採用・ゲーム実装ではない。
 
-- [女性：全身・肩から指先](${imgs[0]})
-- [男性：全身・肩から指先](${imgs[1]})
-- [支点と曲げの側面断面](${imgs[2]})
+- [女性：全身・肩から指先](LifeRP-0102-palm-balance-F.png)
+- [男性：全身・肩から指先](LifeRP-0102-palm-balance-M.png)
+- [支点と曲げの側面断面](LifeRP-0102-palm-bend-section.png)
 - [01-01 採用記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/blob/68c86e80f5b4fd36661e0265187010bf1b0293c3/docs/experience-design/design-person/01-01/adoption-accepted-01-01.md)
 
 ## 寸法
