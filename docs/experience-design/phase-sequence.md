@@ -1,10 +1,12 @@
 # LifeRP：設計と実装の進行順
 
+**2026-12-16 JST ｜ [01-02 関節と身体の接点 J2](design-person/01-02/contact-response/joint-contact-r2/README.md)**　[レビューPDF・12頁](design-person/01-02/contact-response/joint-contact-r2/review.pdf) ／ [三面・等速とスロー](design-person/01-02/contact-response/joint-contact-r2/index.md) ／ [検証台帳](design-person/01-02/contact-response/joint-contact-r2/register.csv)。01-01正式採用とB方針を継承。10体の数値試験まで。外観・ゲーム内確認・01-02採用は保留。以下の旧版の記述は各保存時点の履歴。
+
 **現行の設計順は01「人体・内面・全身動作」から。** 人を基準に、本編開始時にすでに存在する人・自然・物を分野ごとに揃える。既製品から何を設計・改造できるかを決め、必要な施設・動線・生息条件をもとに街と惑星を組み立てる。そのうえで、住民・企業・公共機関がどう動き、世界がどう変わっていくかを設計する。惑星全体が本編の舞台で、開始地点や初回の開放範囲はこの並べ替えでは固定しない。
 
 [前の31設計・5実装の固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/5b8f790a054148d0166411e4af47790e5937bf4a/docs/experience-design/phase-sequence.md) ／ [既存の全411要素の台帳](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/inventory.md) ／ [旧ID対応](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/old-id-map.md) ／ [採用・レビュー記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/phase-reviews.md) ／ [刊行・版合わせのルール](phase-publication.md)
 
-## 現在地｜01-01の最終設計レビュー待ち
+## 履歴｜01-01の最終設計レビュー待ち
 
 **01-01「素体と体格差」は[FINAL-REVIEW-R1](design-person/01-01/final-review-r1/README.md)で最終レビューを受ける。** 標準男性B-M2 v16・女性B-F2 v17を保ち、女性標準胸へ確認済みv09の左右2立方体を統合。BODY-R5を引き継いだ92ケース（体格41＋年齢51）、38静止姿勢、診断8点を含むUV270原本が対象で、有限の保存例に残る数値未解決必須条件は0。全入力域・物理重心・動作中の接触の合格とはしない。
 

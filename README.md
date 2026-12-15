@@ -1,10 +1,12 @@
 # LifeRP 設計
 
+**2026-12-16 JST ｜ [01-02 関節と身体の接点 J2](docs/experience-design/design-person/01-02/contact-response/joint-contact-r2/README.md)**　[レビューPDF・12頁](docs/experience-design/design-person/01-02/contact-response/joint-contact-r2/review.pdf) ／ [三面・等速とスロー](docs/experience-design/design-person/01-02/contact-response/joint-contact-r2/index.md) ／ [検証台帳](docs/experience-design/design-person/01-02/contact-response/joint-contact-r2/register.csv)。01-01正式採用とB方針を継承。10体の数値試験まで。外観・ゲーム内確認・01-02採用は保留。以下の旧版の記述は各保存時点の履歴。
+
 Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動作」から26まで、世界でプレイヤーや住民が体験する要素を順に設計する。旧リポジトリのMODや設計履歴は変更しない。
 
 ## 現在地と次の作業
 
-**01-01「素体と体格差」設計完了・正式採用（2026-12-13 JST）。** 大きめは成人標準・LeanをB、薄い胸郭をA。女性の掌は前腕の手首側に合わせた修正版。[採用記録と固定原本](docs/experience-design/design-person/01-01/adoption-accepted-01-01.md)。01-02「関節と身体の接点」は[肘・膝の初回設計試験](docs/experience-design/design-person/01-02/README.md)から開始。基準原本と実装は未変更。main・MOD実装は未変更。以下のレビューや未採用表記は各保存時点の履歴。
+**01-01「素体と体格差」設計完了・正式採用（2026-12-13 JST）。** 大きめは成人標準・LeanをB、薄い胸郭をA。女性の掌は前腕の手首側に合わせた修正版。[採用記録と固定原本](docs/experience-design/design-person/01-01/adoption-accepted-01-01.md)。以下のレビューや未採用表記は各保存時点の履歴。
 
 ### 比較履歴｜01-01 全体の採否レビュー（当時の記録）
 

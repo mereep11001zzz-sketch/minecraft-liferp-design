@@ -1,6 +1,8 @@
 # 現行設計01｜人体・内面・全身動作
 
-**01-01「素体と体格差」設計完了・正式採用（2026-12-13 JST）。** 大きめは成人標準・LeanをB、薄い胸郭をA。女性の掌は前腕の手首側に合わせた修正版。[採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md)。01-02「関節と身体の接点」は[肘・膝の初回設計試験](design-person/01-02/README.md)から開始。基準原本と実装は未変更。main・MOD実装は未変更。以下のレビューや未採用表記は各保存時点の履歴。
+**2026-12-16 JST ｜ [01-02 関節と身体の接点 J2](design-person/01-02/contact-response/joint-contact-r2/README.md)**　[レビューPDF・12頁](design-person/01-02/contact-response/joint-contact-r2/review.pdf) ／ [三面・等速とスロー](design-person/01-02/contact-response/joint-contact-r2/index.md) ／ [検証台帳](design-person/01-02/contact-response/joint-contact-r2/register.csv)。01-01正式採用とB方針を継承。10体の数値試験まで。外観・ゲーム内確認・01-02採用は保留。以下の旧版の記述は各保存時点の履歴。
+
+**01-01「素体と体格差」設計完了・正式採用（2026-12-13 JST）。** 大きめは成人標準・LeanをB、薄い胸郭をA。女性の掌は前腕の手首側に合わせた修正版。[採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md)。以下のレビューや未採用表記は各保存時点の履歴。
 
 ## 人の動きに共通する基準
 
