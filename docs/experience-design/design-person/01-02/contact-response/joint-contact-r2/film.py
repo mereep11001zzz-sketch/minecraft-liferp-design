@@ -111,7 +111,7 @@ if __name__=='__main__':
     Path('images').mkdir(exist_ok=True)
     video='all' in sys.argv
     if video:
-        writer=ff.write_frames('normal.mp4',(W,H),fps=60,codec='libx264',pix_fmt_out='yuv420p',quality=None,output_params=['-crf','18','-preset','veryfast','-movflags','+faststart']);writer.send(None)
+        writer=ff.write_frames('normal.mp4',(W,H),fps=60,macro_block_size=2,codec='libx264',pix_fmt_out='yuv420p',quality=None,output_params=['-crf','18','-preset','veryfast','-movflags','+faststart']);writer.send(None)
     for item in plan():
         k=item['k']
         if not video and (k not in sys.argv or item['m']!='F-std'):continue

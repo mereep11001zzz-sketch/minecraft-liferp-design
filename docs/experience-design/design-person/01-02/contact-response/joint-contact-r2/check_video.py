@@ -1,6 +1,7 @@
-import cv2, hashlib
+import cv2, hashlib, zlib
 import numpy as np
 from pathlib import Path
+from tempfile import gettempdir
 from rig import dump
 def decode(p):
     cap=cv2.VideoCapture(p)
@@ -10,15 +11,15 @@ def decode(p):
     while True:
         ok,f=cap.read()
         if not ok:break
-        assert f.shape==(816,1440,3)
+        assert f.shape==(810,1440,3)
         if n in [round(u*60) for u in inspect]:
             frames.append(cv2.resize(f[130:700],(396,157),interpolation=cv2.INTER_AREA))
-        digest.update(f);n+=1
+        digest.update(zlib.crc32(f).to_bytes(4,"big"));n+=1
     cap.release();assert n==9180
     if p=='normal.mp4':
         for i in [0,24]:
-            cv2.imwrite(str(Path.home()/('AppData/Local/Temp/j2-check%d.png'%i)),np.vstack([np.hstack(frames[j:j+4])for j in range(i,i+24,4)]))
-    return dict(file=p,frames=n,fps=fps,hashRGB=digest.hexdigest(),sampleTimesNormal=inspect)
+            cv2.imwrite(str(Path(gettempdir())/('j2-check%d.png'%i)),np.vstack([np.hstack(frames[j:j+4])for j in range(i,i+24,4)]))
+    return dict(file=p,frames=n,fps=fps,sha256OfFrameCRCs=digest.hexdigest(),sampleTimesNormal=inspect)
 a,b=[decode(p) for p in ['normal.mp4','slow.mp4']]
-assert a['hashRGB']==b['hashRGB']
+assert a['sha256OfFrameCRCs']==b['sha256OfFrameCRCs']
 dump('video-check.json',[a,b])

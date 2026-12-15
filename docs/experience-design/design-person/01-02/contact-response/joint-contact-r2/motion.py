@@ -70,26 +70,31 @@ def motion(r,k,g,t,fast=False):
             a['abdomen']=X(6*pulse(u,.49,.6,.66,.92)*reaction)
             pre=r.fk(N,a);tip=min((b.c[:,2]-b.radius()[:,2]).min() for n,b in pre.items() if '_'+s+'_' in n)
             plane=tip-(.65 if not reaction else 0)
-            extra['pad']=Box(vec(g*7,15,plane-.3),vec(5,12,.3),I).batch(N)
+            tips=np.concatenate([b.vertices() for n,b in pre.items() if n.startswith('hand_'+s)],axis=1).reshape(-1,3)
+            x,y,_=tips[tips[:,2].argmin()]
+            extra['pad']=Box(vec(x,y,plane-.3),vec(1.2,1.2,.3),I).batch(N)
             details['trigger']=float(plane)
         if desk:
             lean=pulse(u,.32,.52,.57,.75) if k=='press' else u*0
             approach=pulse(u,.04,.27,.8,.98)
             # Hold the shoulder fixed in space as the pelvis translates forward.
-            bend=12*lean
+            bend=-9*lean
             a['abdomen']=X(bend)
             arm='arm_'+s+'_upper';p=r.p[arm]-r.p['abdomen']
             offset=p-mv(X(bend),p)
-            dy=-.65+offset[:,1]+.52*(1-approach);dz=offset[:,2]
-            a[arm]=X(37-bend)@Z(-g*90)
-            a['arm_'+s+'_lower']=X(-90)@Y(g*0)@X(-90)
-            a['hand_'+s+'_palm']=Y(-g*53)
+            theta=32-12*lean
+            cap=r.p['arm_'+s+'_lower']-r.p[arm]
+            offset+=mv((X(32)-X(theta))@Z(-g*90),cap)
+            dy=-.82+offset[:,1]+.62*(1-approach);dz=offset[:,2]
+            a[arm]=X(theta-bend)@Z(-g*90)
+            a['arm_'+s+'_lower']=Y(g*(55-theta))@X(-180)
+            a['hand_'+s+'_palm']=Y(-g*35)
             hand(a,g,0,0)
         root=vec(dx,dy,dz);legs(r,a,root,targets,au)
     q=r.fk(N,a,root)
     if desk:
         b=q['hand_'+s+'_palm'];low=b.c[:,1]-b.radius()[:,1];i=N//2
-        extra['desk']=Box(vec(b.c[i,0],low[i]-.26,b.c[i,2]),vec(.85,.26,.48),I).batch(N)
+        extra['desk']=Box(vec(b.c[i,0]+g*2.35,low[i]-.26,b.c[i,2]-1.45),vec(3.2,.26,1.93),I).batch(N)
         hold=(u>=.27)&(u<=.8)
         au.check('滑り','掌',np.where(hold,np.linalg.norm(b.c-b.c[i],axis=1),0),.002)
         au.check('机接続','掌',np.where(hold,abs(low-low[i]),0))
