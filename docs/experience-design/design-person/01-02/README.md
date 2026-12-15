@@ -1,5 +1,7 @@
 # 01-02｜関節と身体の接点・初回設計試験
 
+**2026-12-16 JST・最新判断：01-02 J2は手と全身モーションの外観を差し戻し。** [修正指示と更新ルール](j2-revision-handoff.md)を参照。以下のJ2資料は数値試験・当時のレビューの履歴。修正版は未保存。
+
 **2026-12-16 JST ｜ [01-02 関節と身体の接点 J2](contact-response/joint-contact-r2/README.md)**　[レビューPDF・12頁](contact-response/joint-contact-r2/review.pdf) ／ [三面・等速とスロー](contact-response/joint-contact-r2/index.md) ／ [検証台帳](contact-response/joint-contact-r2/register.csv)。01-01正式採用とB方針を継承。10体の数値試験まで。外観・ゲーム内確認・01-02採用は保留。以下の旧版の記述は各保存時点の履歴。
 
 **当時の比較：** [深い肘曲げの付け根補正](deep-elbow/README.md)。2箱のまま角の突出を抑え、手首・掌の位置を維持する形状試験。[椅子・掌の接触試験](contact-fixture/README.md) ／ [外側の切り欠き比較](outer-pivot/README.md)。以下は最初の分離試験の記録。

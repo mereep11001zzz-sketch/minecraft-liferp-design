@@ -1,5 +1,7 @@
 # 01-02　関節と身体の接点 ｜ J2
 
+**2026-12-16 JST・最新判断：01-02 J2は手と全身モーションの外観を差し戻し。** [修正指示と更新ルール](../../j2-revision-handoff.md)を参照。以下のJ2資料は数値試験・当時のレビューの履歴。修正版は未保存。
+
 **判定は設計候補。** 2026-12-16 JST。B-F2 v17 掌修正版、B-M2 v16。固定ID 01-02、旧01.0-03 / 010、肩 e-623291b641・肘 e-ce867f1660。起点 [5932115](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/commit/593211520a33f32e1b134966523cf7dcb409b449) → [修正後の原本・試験・動画 beace40](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/tree/beace40adb3c0f0c6935bf65c9d2541a9e2b7f63/docs/experience-design/design-person/01-02/contact-response/joint-contact-r2)。保存先 work/bust-deformation-v05。01-01とB方針を継承。正式採用・main・MOD実装は保留。
 
 [日本語レビューPDF 12頁](review.pdf)　／　[等速 2分33秒](normal.mp4)　／　[半速 5分06秒](slow.mp4)　／　[26場面・時刻と三面図](index.md)　／　[設計書](design.md)　／　[判定台帳 550行](register.csv)

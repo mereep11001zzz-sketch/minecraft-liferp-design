@@ -1,5 +1,7 @@
 # LifeRP｜設計26フェーズの進捗
 
+**2026-12-16 JST・最新判断：01-02 J2は手と全身モーションの外観を差し戻し。** [修正指示と更新ルール](design-person/01-02/j2-revision-handoff.md)を参照。以下のJ2資料は数値試験・当時のレビューの履歴。修正版は未保存。
+
 **2026-12-16 JST ｜ [01-02 関節と身体の接点 J2](design-person/01-02/contact-response/joint-contact-r2/README.md)**　[レビューPDF・12頁](design-person/01-02/contact-response/joint-contact-r2/review.pdf) ／ [三面・等速とスロー](design-person/01-02/contact-response/joint-contact-r2/index.md) ／ [検証台帳](design-person/01-02/contact-response/joint-contact-r2/register.csv)。01-01正式採用とB方針を継承。10体の数値試験まで。外観・ゲーム内確認・01-02採用は保留。以下の旧版の記述は各保存時点の履歴。
 
 **01-01「素体と体格差」設計完了・正式採用（2026-12-13 JST）。** 大きめは成人標準・LeanをB、薄い胸郭をA。女性の掌は前腕の手首側に合わせた修正版。[採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md)。以下のレビューや未採用表記は各保存時点の履歴。
@@ -59,7 +61,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | 01-01設計完了・正式採用。[01-02 J2](design-person/01-02/contact-response/joint-contact-r2/README.md) の数値試験と [12頁のレビュー](design-person/01-02/contact-response/joint-contact-r2/review.pdf) を保存。外観・実機・正式採用は保留。 | [01-01採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md) ／ [高さ比較PDF](design-person/01-01/adoption-height-review/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | 01-01設計完了・正式採用。[01-02 J2](design-person/01-02/contact-response/joint-contact-r2/README.md) の数値試験と [12頁のレビュー](design-person/01-02/contact-response/joint-contact-r2/review.pdf) を保存。外観は差し戻し。[修正指示](design-person/01-02/j2-revision-handoff.md)。実機・正式採用は未実施。 | [01-01採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md) ／ [高さ比較PDF](design-person/01-01/adoption-height-review/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
