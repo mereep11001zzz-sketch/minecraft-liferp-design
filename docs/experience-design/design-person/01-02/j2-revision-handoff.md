@@ -1,5 +1,7 @@
 # LifeRP 01-02｜J2差し戻し・修正指示（2026-12-16 JST）
 
+**進め方：テーマごとに比較・判断し、GitHubで保存を確認してから次へ進む。** [テーマ別レビューとGitHub反映](../../review-workflow.md)。
+
 **状態：手と全身モーションの外観を差し戻し。修正・再レビュー前。** [J2の固定版](https://github.com/mereep11001zzz-sketch/minecraft-liferp-design/tree/d4447b54c7c85183061a35ffc05c5661fc2ab6b8/docs/experience-design/design-person/01-02/contact-response/joint-contact-r2)の数値試験・原本・動画・PDFは履歴として維持する。作業先は `work/bust-deformation-v05`。完成モーション・正式採用・MOD実装・mainへのマージはこの指示では行わない。
 
 ## 1. 修正元と引き継ぎ
