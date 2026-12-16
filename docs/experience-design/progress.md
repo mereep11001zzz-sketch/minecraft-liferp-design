@@ -2,6 +2,8 @@
 
 **進め方：テーマごとに比較・判断し、GitHubで保存を確認してから次へ進む。** [テーマ別レビューとGitHub反映](review-workflow.md)。
 
+**2026-12-16 JST｜01-02 J3：手の造形を差し戻し。** [レビュー結果と次の確認](design-person/01-02/contact-response/joint-contact-r3/hand-review.md)。01-01は維持。01-02は未完了。下記のJ3は差し戻し時点の比較資料。
+
 **2026-12-16 JST｜[01-02 J3 比較候補](design-person/01-02/contact-response/joint-contact-r3/README.md)**　最初の判定は[手と腕の連動・等速23.4秒](design-person/01-02/contact-response/joint-contact-r3/hand.mp4)。[比較PDF 13頁](design-person/01-02/contact-response/joint-contact-r3/review.pdf) ／ [原本と映像時刻](design-person/01-02/contact-response/joint-contact-r3/index.md) ／ [検証台帳](design-person/01-02/contact-response/joint-contact-r3/register.csv)。01-01は維持。J2差し戻しに対する比較で、外観判断と正式採用は保留。
 
 **J2差し戻しの履歴。** [修正指示と更新ルール](design-person/01-02/j2-revision-handoff.md)を参照。以下のJ2資料は数値試験・当時のレビューの履歴。J3の比較は上記を参照。
@@ -65,7 +67,7 @@
 
 | 番号 | 設計フェーズ | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | 01-01設計完了・正式採用。[01-02 J3 比較候補](design-person/01-02/contact-response/joint-contact-r3/README.md) の最初の判定は手と腕。[J3 PDF](design-person/01-02/contact-response/joint-contact-r3/review.pdf)。J3外観・実機は未採用。履歴として[01-02 J2](design-person/01-02/contact-response/joint-contact-r2/README.md) の数値試験と [12頁のレビュー](design-person/01-02/contact-response/joint-contact-r2/review.pdf) を保存。外観は差し戻し。[修正指示](design-person/01-02/j2-revision-handoff.md)。実機・正式採用は未実施。 | [01-01採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md) ／ [高さ比較PDF](design-person/01-01/adoption-height-review/review.pdf) |
+| 01 | [人体・内面・全身動作](phase-01-person.md) | 01-01設計完了・正式採用。[01-02 J3 比較候補](design-person/01-02/contact-response/joint-contact-r3/README.md) の最初の判定は手と腕。[J3 PDF](design-person/01-02/contact-response/joint-contact-r3/review.pdf)。J3の手の造形は差し戻し。その他の外観・実機は未採用。履歴として[01-02 J2](design-person/01-02/contact-response/joint-contact-r2/README.md) の数値試験と [12頁のレビュー](design-person/01-02/contact-response/joint-contact-r2/review.pdf) を保存。外観は差し戻し。[修正指示](design-person/01-02/j2-revision-handoff.md)。実機・正式採用は未実施。 | [01-01採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md) ／ [高さ比較PDF](design-person/01-01/adoption-height-review/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
