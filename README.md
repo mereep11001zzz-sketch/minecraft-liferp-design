@@ -1,5 +1,7 @@
 # LifeRP 設計
 
+**設計は章、制作はフェーズ。** [設計26章の目次](docs/experience-design/phase-sequence.md#design-order) ／ [第01章｜人の設計](docs/experience-design/phase-01-person.md)。章は後から設計を足していく場所。制作フェーズは、比較・設計レビュー → Codexで制作・統合 → 実機検証の進行を指す。
+
 **進め方：テーマごとに比較・判断し、GitHubで保存を確認してから次へ進む。** [テーマ別レビューとGitHub反映](docs/experience-design/review-workflow.md)。
 
 **2026-12-16 JST｜01-02 J3：手の造形を差し戻し。** [レビュー結果と次の確認](docs/experience-design/design-person/01-02/contact-response/joint-contact-r3/hand-review.md)。01-01は維持。01-02は未完了。下記のJ3は差し戻し時点の比較資料。
@@ -10,7 +12,7 @@
 
 **2026-12-16 JST ｜ [01-02 関節と身体の接点 J2](docs/experience-design/design-person/01-02/contact-response/joint-contact-r2/README.md)**　[レビューPDF・12頁](docs/experience-design/design-person/01-02/contact-response/joint-contact-r2/review.pdf) ／ [三面・等速とスロー](docs/experience-design/design-person/01-02/contact-response/joint-contact-r2/index.md) ／ [検証台帳](docs/experience-design/design-person/01-02/contact-response/joint-contact-r2/register.csv)。01-01正式採用とB方針を継承。10体の数値試験まで。外観・ゲーム内確認・01-02採用は保留。以下の旧版の記述は各保存時点の履歴。
 
-Minecraft向けLifeRPの新しい設計正本。01「人体・内面・全身動作」から26まで、世界でプレイヤーや住民が体験する要素を順に設計する。旧リポジトリのMODや設計履歴は変更しない。
+Minecraft向けLifeRPの新しい設計正本。第01章「人の設計」から第26章まで、世界でプレイヤーや住民が体験する要素を順に設計する。旧リポジトリのMODや設計履歴は変更しない。
 
 ## 現在地と次の作業
 

@@ -1,4 +1,6 @@
-# LifeRP｜設計26フェーズの進捗
+# LifeRP｜設計26章の進捗
+
+章は設計の分野、制作フェーズは作業の段階。章番号と既存の採否は変更しない。
 
 **進め方：テーマごとに比較・判断し、GitHubで保存を確認してから次へ進む。** [テーマ別レビューとGitHub反映](review-workflow.md)。
 
@@ -65,9 +67,9 @@
 前版の[BODY-R4・119頁と照合済み原本](design-person/01-01/body-r4/README.md)、[BODY-R3](design-person/01-01/body-r3/README.md)、[BODY-R2](design-person/01-01/body-r2/README.md)、[BODY-R1](design-person/01-01/body-r1/README.md)を保持。現行モデルはBODY-R5のケース台帳が選び、R4の追加比較・保存姿勢は履歴参照を維持する。次は今回版の見え方のレビュー。正式採用・01-02・MOD実装・Codex起動には進めない。
 
 
-| 番号 | 設計フェーズ | 現在地 | PDF |
+| 番号 | 設計章 | 現在地 | PDF |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | 01-01設計完了・正式採用。[01-02 J3 比較候補](design-person/01-02/contact-response/joint-contact-r3/README.md) の最初の判定は手と腕。[J3 PDF](design-person/01-02/contact-response/joint-contact-r3/review.pdf)。J3の手の造形は差し戻し。その他の外観・実機は未採用。履歴として[01-02 J2](design-person/01-02/contact-response/joint-contact-r2/README.md) の数値試験と [12頁のレビュー](design-person/01-02/contact-response/joint-contact-r2/review.pdf) を保存。外観は差し戻し。[修正指示](design-person/01-02/j2-revision-handoff.md)。実機・正式採用は未実施。 | [01-01採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md) ／ [高さ比較PDF](design-person/01-01/adoption-height-review/review.pdf) |
+| 01 | [人の設計](phase-01-person.md) | 01-01設計完了・正式採用。[01-02 J3 比較候補](design-person/01-02/contact-response/joint-contact-r3/README.md) の最初の判定は手と腕。[J3 PDF](design-person/01-02/contact-response/joint-contact-r3/review.pdf)。J3の手の造形は差し戻し。その他の外観・実機は未採用。履歴として[01-02 J2](design-person/01-02/contact-response/joint-contact-r2/README.md) の数値試験と [12頁のレビュー](design-person/01-02/contact-response/joint-contact-r2/review.pdf) を保存。外観は差し戻し。[修正指示](design-person/01-02/j2-revision-handoff.md)。実機・正式採用は未実施。 | [01-01採用記録と固定原本](design-person/01-01/adoption-accepted-01-01.md) ／ [高さ比較PDF](design-person/01-01/adoption-height-review/review.pdf) |
 | 02 | 人物の外見・既製服 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 03 | 素材・資源 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |
 | 04 | 植物・菌類 | 新番号に旧資料を対応済み。個別設計の移行・再評価は未実施 | 新構成のPDFは未確認 |

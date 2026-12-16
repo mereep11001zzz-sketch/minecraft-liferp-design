@@ -25,13 +25,14 @@ PDF検版・固定コミット再取得の実施状態は刊行記録で確認�
 > **旧設計01「地形・地表・歩行」は新14に継承。** P01-R2の[検版済み64頁PDF](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/275ee748df0e246d8cbbdfe3327de1bdecd5387b/docs/experience-design/design-01/review.pdf)・[原本と記録](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-01/README.md)・[旧31設計／5実装に対する影響表](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-01/phase-impact.md)はそのまま。保存と検版は済み、設計採用・実機検証・他冊の未反映の扱いは変更しない。草花C・根元Jなど従来の部分採用は継承する。
 
 <a id="design-order"></a>
-## 設計フェーズ
+<a id="設計フェーズ"></a>
+## 設計26章
 
-番号は現行の進行順で、従来の01〜31やD/I識別子そのものではない。参照・ファイル名・レビュー記録は改名しない。既存詳細仕様の条件は移管先で保持する。
+章は分野ごとに設計を蓄積・更新する場所。番号と並びは従来の01〜26を維持するが、章の番号は作業工程や状態を表さない。従来の01〜31やD/I識別子、参照・ファイル名・レビュー記録は改名しない。制作フェーズは各章の比較・設計レビュー、Codexでの制作・統合、実機検証を指す。以下の既存の実装体験セットも維持する。
 
-| 順番 | フェーズ | このフェーズで決める範囲 | 主な既存D資料 |
+| 章番号 | 設計章 | この章で決める範囲 | 主な既存D資料 |
 |---|---|---|---|
-| 01 | [人体・内面・全身動作](phase-01-person.md) | 素体・関節・接点、顔・呼吸・仕草、性格・好み・習慣、欲求・感情・体調、本編の全動作と個人差・状況差・中断、比較見本。 | [D06](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d06)・[D07](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d07)・[D10](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d10)・[D11](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d11) |
+| 01 | [人の設計](phase-01-person.md) | 素体・関節・接点、顔・呼吸・仕草、性格・好み・習慣、欲求・感情・体調、動作台帳と個人差・状況差・中断、比較見本。 | [D06](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d06)・[D07](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d07)・[D10](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d10)・[D11](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d11) |
 | 02 | 人物の外見・既製服 | 年齢・体格・顔・髪・肌、装いと既製服ブランド、発祥・取扱い・ラインナップ。身体に沿う表現と立体部品を分ける。 | [D06](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d06)・[D07](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d07)・[D18](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d18) |
 | 03 | 素材・資源 | 土・石・砂礫・鉱石・木材・布などの種類、質感、寸法、用途、可採・残量。産地の位置は後で接続。 | [D05](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d05)・[D17](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d17) |
 | 04 | 植物・菌類 | 樹木・草花・果樹・作物・水生植物・菌類の種類、姿、生育条件、用途。配置は17、時間による更新は25。 | [D03](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d03)・[D01](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d01) |
@@ -56,11 +57,12 @@ PDF検版・固定コミット再取得の実施状態は刊行記録で確認�
 | 23 | 仕事・市場・創業 | 仕入れ・在庫・売買・返品・金融、就職・創業・委任、新商品を試験販売して普及・修理・終売する流れ。 | [D21](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d21)・[D20](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d20) |
 | 24 | 法律・公共サービス | 行政・医療・消防・警察・軍・司法・支援、反社会的勢力と社会への影響。権利、管轄、監督、相談と救済。 | [D24](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d24) |
 | 25 | 季節・経年・継承 | 生育・栽培・飼育・採取、季節、産業・街の変化、転居、世代交代、世界に残る履歴。 | [D03](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d03)・[D15](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d15)・[D26](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d26) |
-| 26 | 操作・共有・更新の全体確認 | UI・音・入力、同時操作、共有状態・永続化、再参加、導入・配布・互換。操作と保存の条件は各フェーズで先に決め、本行で統合する。 | [D08](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d08)・[D27](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d27)・[D28](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d28) |
+| 26 | 操作・共有・更新の全体確認 | UI・音・入力、同時操作、共有状態・永続化、再参加、導入・配布・互換。操作と保存の条件は各章で先に決め、本行で統合する。 | [D08](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d08)・[D27](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d27)・[D28](https://github.com/mereep11001zzz-sketch/minecraft-liferp/blob/331593bb841b015bcc249a1de96d0fb460a58c5b/docs/experience-design/design-roadmap.md#d28) |
 
-### 各フェーズに適用する共通基準
+<a id="各フェーズに適用する共通基準"></a>
+### 各章に適用する共通基準
 
-- 共通基準は独立フェーズに数えない。1ブロック＝1m、16px/m、Blockbench Minecraft Style Guide、寸法・上限挙動・保存・受入判定を、それが関わるフェーズに適用する。
+- 共通基準は独立した章に数えない。1ブロック＝1m、16px/m、Blockbench Minecraft Style Guide、寸法・上限挙動・保存・受入判定を、それが関わる章に適用する。
 - 世界の成り立ちを一から実行するのではなく、本編開始時の初期状態を先に設計する。各分野で登場範囲を一巡し、ブランドや型・種を代表例だけで打ち切らない。未定は未定とする。発祥・製造・販売・利用・修理は分け、元ネタと作中の由来も区別する。
 - 既製品とプレイヤーの製作品を別の世界にしない。既製品の違いから変更できる形・素材・機能を決め、原型・改造・新商品を区別する。本番モデルを全て作るのは設計段階の条件ではない。
 - 視覚資料は世界観を揃える。立体形状の判断が必要ならBlockbenchの代表原本と四面図・プレイ目線。歴史・法律・流通は地図・年表・関係図でよい。出典・地域・年代・固定条件・比較候補を記す。
