@@ -1,6 +1,8 @@
 # 01-02｜接触を感じる身体の動き
 
-**2026-12-16 JST・最新判断：01-02 J2は手と全身モーションの外観を差し戻し。** [修正指示と更新ルール](../j2-revision-handoff.md)を参照。以下のJ2資料は数値試験・当時のレビューの履歴。修正版は未保存。
+**2026-12-16 JST｜[01-02 J3 比較候補](joint-contact-r3/README.md)**　最初の判定は[手と腕の連動・等速23.4秒](joint-contact-r3/hand.mp4)。[比較PDF 13頁](joint-contact-r3/review.pdf) ／ [原本と映像時刻](joint-contact-r3/index.md) ／ [検証台帳](joint-contact-r3/register.csv)。01-01は維持。J2差し戻しに対する比較で、外観判断と正式採用は保留。
+
+**J2差し戻しの履歴。** [修正指示と更新ルール](../j2-revision-handoff.md)を参照。以下のJ2資料は数値試験・当時のレビューの履歴。J3の比較は上記を参照。
 
 **2026-12-16 JST ｜ [01-02 関節と身体の接点 J2](joint-contact-r2/README.md)**　[レビューPDF・12頁](joint-contact-r2/review.pdf) ／ [三面・等速とスロー](joint-contact-r2/index.md) ／ [検証台帳](joint-contact-r2/register.csv)。01-01正式採用とB方針を継承。10体の数値試験まで。外観・ゲーム内確認・01-02採用は保留。以下の旧版の記述は各保存時点の履歴。
 
